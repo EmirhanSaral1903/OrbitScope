@@ -314,7 +314,7 @@ def alias_weights(periods, dmeas, derr, k, rho=1.41, fraction=0.3, eccentric=Tru
     return out / out.sum() if out.sum() > 0 else np.full(len(out), 1 / len(out))
 
 
-def search(req):
+def search_once(req):
     lo = max(2.0, float(req.get("minPeriod", 10)))
     hi = min(300.0, float(req.get("maxPeriod", 300)))
     if not lo < hi:
@@ -323,6 +323,11 @@ def search(req):
     if window != 0 and not 0.5 <= window <= 10:
         raise ValueError("Trend penceresi 0 veya 0,5-10 gün olmalı.")
     t, y, w = binned(req["sectors"], known=req.get("known", []), window=window)
+    if req.get("invert"):
+        # Null realisation: dips become bumps; clip the bumps (>5 sigma) so real transits do not bias the fit.
+        y = -y
+        keep = y * np.sqrt(w) < 5
+        t, y, w = t[keep], y[keep], w[keep]
     redNoise = bool(req.get("redNoise", True))
     beta = red_noise(t, y, w) if redNoise else {d: 1.0 for d in DURATIONS}
     ev = events(t, y, w, beta=beta)
@@ -437,6 +442,32 @@ def search(req):
         + ("red-noise scaled SNR; " if redNoise else "white-noise SNR; ")
         + "sector-binned event-pair search; two-event minimum; uncalibrated SNR",
     )
+
+
+def search(req):
+    """Strongest signal first; with maxSignals > 1 mask it and search again (multi-planet systems)."""
+    count = max(1, min(5, int(req.get("maxSignals", 1))))
+    known = list(req.get("known", []))
+    result = None
+    signals = []
+    for _ in range(count):
+        res = search_once(dict(req, known=known))
+        if result is None:
+            result = res
+        found = res["found"]
+        if not found:
+            break
+        signals.append(found)
+        known.append(dict(period=found["period"], epoch=found["epoch"], duration=found["duration"]))
+    result["signals"] = signals
+    if req.get("nullTest") and not req.get("invert"):
+        # Same search on the inverted curve of this star: a per-target null level (no alias ranking needed).
+        null = search_once(dict(req, invert=True, known=list(req.get("known", [])), stellarDensity=None))["found"]
+        result["nullSnr"] = null["snr"] if null else None
+        result["nullPeriod"] = null["period"] if null else None
+        for s in signals:
+            s["nullSnr"] = result["nullSnr"]
+    return result
 
 
 if __name__ == "__main__":

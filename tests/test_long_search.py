@@ -27,6 +27,24 @@ class LongSearchTests(unittest.TestCase):
         self.assertIsNotNone(result["found"])
         self.assertAlmostEqual(result["found"]["period"], period, delta=0.15)
 
+    def test_second_signal_after_masking(self):
+        rng = np.random.default_rng(8)
+        sectors = []
+        planets = [(23.7, 5.1, 0.2, 0.006), (61.3, 30.2, 0.3, 0.003)]
+        for start in [0, 30, 60, 90, 120, 150, 180]:
+            t = np.arange(start, start + 25, 0.02)
+            y = 1 + rng.normal(0, 0.0003, len(t))
+            for period, epoch, duration, depth in planets:
+                phase = np.abs((t - epoch + period / 2) % period - period / 2)
+                y -= depth * (phase < duration / 2)
+            sectors.append(dict(points=np.column_stack((t, y)).tolist()))
+        result = module.search(dict(sectors=sectors, minPeriod=10, maxPeriod=150, maxSignals=2, nullTest=True))
+        periods = [s["period"] for s in result["signals"]]
+        self.assertEqual(len(periods), 2)
+        self.assertAlmostEqual(periods[0], 23.7, delta=0.1)
+        self.assertTrue(any(abs(p - 61.3) < 0.2 for p in periods[1:]), periods)
+        self.assertTrue(result["nullSnr"] is None or result["nullSnr"] < result["signals"][1]["snr"] / 2)
+
     def test_decimate_averages_instead_of_dropping(self):
         rng = np.random.default_rng(1)
         t = np.arange(0, 27, 2 / 1440)

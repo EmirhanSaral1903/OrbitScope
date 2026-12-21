@@ -143,8 +143,22 @@ export async function analyzeLongTarget(target, config, deps, progress = () => {
     sectors: sectors.map(s => ({ sector: s.sector, points: s.points })),
     minPeriod: config.minPeriod,
     maxPeriod: config.maxPeriod,
+    maxSignals: 3,
+    nullTest: true,
     known
   });
+  // Event-level centroid / data-gap check for each reported signal (needs the SPOC light-curve files).
+  const spans = sectors
+    .filter(s => s.source && s.points.length)
+    .map(s => ({ sector: s.sector, source: s.source, start: s.points[0][0], end: s.points.at(-1)[0] }));
+  if (config.vet && spans.length)
+    for (const s of search.signals || []) {
+      try {
+        s.systematics = await (deps.science || scienceProcess)('systematics', { sectors: spans, signal: s });
+      } catch (e) {
+        s.systematics = { error: e.message };
+      }
+    }
   const windows = observationWindows(sectors),
     found = search.found;
   const singles = search.events
