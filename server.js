@@ -15,6 +15,8 @@ import {autonomyState,configureAutonomy,startAutonomy,stopAutonomy,startAutonomy
 import {startTriceratops,triceratopsState} from './triceratops-service.js';
 import {publication} from './publication.js';
 import {combineSectors} from './autonomy-science.js';
+import {startPilot} from './discovery3.js';
+import {science3State,science3Model,science3Package} from './science3-service.js';
 const exec = promisify(execFile);
 const root = path.dirname(fileURLToPath(import.meta.url));
 let autonomyDepsPromise;
@@ -129,6 +131,15 @@ export const server=http.createServer(async(req,res)=>{
   try {
     const url=new URL(req.url,'http://localhost');
     const json=(obj,status=200)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(obj));};
+    if(req.method==='GET'&&url.pathname==='/api/science3')return json(await science3State());
+    if(req.method==='POST'&&url.pathname==='/api/science3/pilot'){
+      const b=await readJSON(req),{model,cut}=await science3Model();
+      return json(await startPilot(b.fields,(await autonomyDeps()).model,model,cut));
+    }
+    if(req.method==='GET'&&url.pathname==='/api/science3/package'){
+      const data=await science3Package();
+      res.writeHead(200,{'Content-Type':'application/zip','Content-Disposition':'attachment; filename="orbitscope-3-research.zip"'});return res.end(data);
+    }
     if(req.method==='POST'&&url.pathname.startsWith('/api/autonomy/')){
       const b=await readJSON(req),action=url.pathname.slice('/api/autonomy/'.length);
       if(action==='benchmark')return json(startBenchmark());
@@ -238,7 +249,7 @@ export const server=http.createServer(async(req,res)=>{
       period:Number(url.searchParams.get('period')),epoch:Number(url.searchParams.get('epoch')),duration:Number(url.searchParams.get('duration'))
     }));
     const name=url.pathname==='/'?'index.html':url.pathname.slice(1);
-    if(!['index.html','app.js','science.js','research.js','validation.js','advanced.js','discovery-core.js','discovery-ui.js','autonomy-ui.js','autonomy-core.js','lab-ui.js','worker.js','style.css'].includes(name)) return json({error:'Bulunamadı'},404);
+    if(!['index.html','app.js','science.js','research.js','validation.js','advanced.js','discovery-core.js','discovery-ui.js','autonomy-ui.js','autonomy-core.js','science3-ui.js','lab-ui.js','worker.js','style.css'].includes(name)) return json({error:'Bulunamadı'},404);
     const content=await readFile(path.join(root,'public',name));
     res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream'});res.end(content);
   } catch(e) {

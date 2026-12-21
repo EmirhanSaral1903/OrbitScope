@@ -1,5 +1,40 @@
 # OrbitScope
 
+## OrbitScope 3.0
+
+**OrbitScope 3.0** menüsünde TESS doğrulaması, yöntem karşılaştırması, enjeksiyon sonuçları, keşif pilotu, inceleme panosu ve araştırma paketi bulunur. GitHub Actions her push ve pull request için Node testlerini ve Python sözdizimi kontrolünü çalıştırır.
+
+### Ölçülen sonuçlar
+
+NASA TOI tablosundan 250 farklı TIC için birer SPOC sektörü kullanıldı. 50 yıldız geliştirme, 200 yıldız test kümesine ayrıldı. Ayrım TIC kimliğinin SHA-256 özetiyle yapılır. Test kümesinde 100 CP ve 100 FP kaydı vardır.
+
+| Yöntem | Duyarlılık | Yanlış pozitif oranı |
+|---|---:|---:|
+| Önceki kurallar | %41 | %28 |
+| Ek geçiş tutarlılığı kuralları | %41 | %27 |
+| Geliştirme kümesinde eğitilen lojistik model | %32 | %30 |
+
+Yeni model otomatik elemede kullanılmaz. Periyot geri bulma 72/200, doğrulanmış hedeflerde 34/100 oldu. Sınıf etiketinin doğru tahmini ve doğru periyodun bulunması ayrı ölçümlerdir. TOI seçkisi 0,7–20 gün periyot ve 200–100.000 ppm derinlikle sınırlıdır. Bu sonuçlar tüm TESS yıldızlarını temsil etmez.
+
+Altı test yıldızına 96 sentetik geçiş eklendi. 14,2 günlük enjeksiyonlarda geri bulma olmadı. Tek sektörün gözlem süresi ve aramanın en az 2,5 periyotluk taban gereksinimi bu sonucu sınırlar. Değişkenlik filtresi ayrı bir keşif deneyi olarak raporlanır ve otomatik elemede kullanılmaz.
+
+Pilot bir TESSCut alanında çalıştırıldı. Katalog kontrolleri tamamlanmadan sinyaller inceleme adayı olarak kaydedilmez. Pilot sonuçları `data/tess-benchmark/pilot.json` dosyasındadır. İnceleme adayı statüsü gezegen doğrulaması anlamına gelmez.
+
+### Sonuçları yeniden üretme
+
+```powershell
+npm test
+node prepare-tess-benchmark.js
+node evaluate-tess.js
+node evaluate-injection.js
+node evaluate-activity.js
+node run-pilot3.js
+```
+
+Veri hazırlama ve pilot işlemleri internet gerektirir. Diğer değerlendirmeler önbellek hazır olduğunda çevrimdışı çalışır. Ham ışık eğrileri Git'e eklenmez. Hazırlama komutu sabitlenmiş kaynak URL'lerinden `.cache/tess-benchmark` dizinini yeniden oluşturur. Pilot için bilimsel Python ortamı gerekir. Başka alanlar için `node run-pilot3.js alanlar.json` kullanın. Dosya `[{"ra":122.58,"dec":-5.51,"sector":34}]` biçimindedir.
+
+Sonuçlar ve kaynak adresleri `data/tess-benchmark` altında saklanır. Uygulamadaki ZIP paketi yöntemleri, CSV ölçütlerini, grafiği, kaynak listesini ve SHA-256 özetlerini içerir. Model ve değişkenlik deneylerinin yeniden ayarlanması için yeni, bağımsız bir test kümesi gerekir.
+
 ## OrbitScope 2.0
 
 **OrbitScope 2.0** menüsünde yedi çalışma alanı bulunur.

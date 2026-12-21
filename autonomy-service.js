@@ -6,6 +6,7 @@ import {scienceProcess} from './science-service.js';
 import {ffiCurve,ffiField} from './ffi-service.js';
 import {prepare} from './public/science.js';
 import {screen} from './autonomy-science.js';
+import {diagnostics} from './science3.js';
 const root=path.dirname(fileURLToPath(import.meta.url)),dir=path.join(root,'.cache','autonomy');
 export function compute(type,data={},progress=()=>{}){
   return new Promise((resolve,reject)=>{
@@ -73,7 +74,8 @@ export async function surveyField(target,model,progress=()=>{}){
     progress('Alan hedefi '+(results.length+1)+' / '+field.stars.length);
     try{
       const points=prepare(star.points),found=await compute('scan',{points});
-      results.push({ra:star.ra,dec:star.dec,pixel:star.pixel,found,assessment:screen(points,found,model)});
+      results.push({ra:star.ra,dec:star.dec,pixel:star.pixel,found,assessment:screen(points,found,model),
+        diagnostics:diagnostics(points,found)});
     }catch(e){results.push({ra:star.ra,dec:star.dec,error:e.message});}
   }
   return {sector:field.sector,source:field.source,method:field.method,

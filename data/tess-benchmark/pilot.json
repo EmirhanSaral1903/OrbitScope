@@ -1,0 +1,234 @@
+{
+  "status": "complete",
+  "started": "2026-12-21T04:48:22.913Z",
+  "fields": [
+    {
+      "ra": 122.580465,
+      "dec": -5.513852,
+      "sector": 34,
+      "limit": 12
+    }
+  ],
+  "done": 1,
+  "results": [
+    {
+      "field": {
+        "ra": 122.580465,
+        "dec": -5.513852,
+        "sector": 34,
+        "limit": 12
+      },
+      "source": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.580465&dec=-5.513852&sector=34&x=21&y=21",
+      "stars": [
+        {
+          "ra": 122.58239869829823,
+          "dec": -5.513429931059615,
+          "pixel": [
+            11,
+            11
+          ],
+          "found": {
+            "period": 9.223509673705601,
+            "epoch": 2229.036439642634,
+            "depth": 0.001740676301616525,
+            "snr": 36.908190859474026,
+            "duration": 11.990562575817282,
+            "count": 216
+          },
+          "assessment": {
+            "vet": {
+              "odd": 0.0000629006437085478,
+              "even": 0.0020711427234568333,
+              "secondary": 0.0002670404589160743,
+              "oddEvenSigma": 22.61480944042128,
+              "secondarySigma": 6.199382035364146,
+              "events": 3,
+              "variability": 0.000615219585794523,
+              "depthScatter": 0.0014862451798548864,
+              "flags": [
+                "Tek/çift geçiş farkı yüksek",
+                "İkincil tutulma işareti"
+              ]
+            },
+            "score": 0.30382370648229634,
+            "candidate": false
+          },
+          "diagnostics": {
+            "vet": {
+              "odd": 0.0000629006437085478,
+              "even": 0.0020711427234568333,
+              "secondary": 0.0002670404589160743,
+              "oddEvenSigma": 22.61480944042128,
+              "secondarySigma": 6.199382035364146,
+              "events": 3,
+              "variability": 0.000615219585794523,
+              "depthScatter": 0.0014862451798548864,
+              "flags": [
+                "Tek/çift geçiş farkı yüksek",
+                "İkincil tutulma işareti"
+              ]
+            },
+            "features": [
+              3.635167206402545,
+              1.3862943611198906,
+              20,
+              6.199382035364146,
+              0.853870752601408,
+              -1.2662678894047692
+            ],
+            "baseline": false,
+            "rules": false,
+            "scatterRatio": 0.853870752601408
+          },
+          "triage": {
+            "status": "screened-out",
+            "score": null
+          },
+          "catalog": {
+            "matches": [],
+            "complete": true,
+            "radiusArcsec": 5,
+            "source": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        },
+        {
+          "ra": 122.57654207645842,
+          "dec": -5.48833719622686,
+          "pixel": [
+            9,
+            15
+          ],
+          "found": {
+            "period": 6.4075017752194565,
+            "epoch": 2228.7999852176695,
+            "depth": 0.03210885186780823,
+            "snr": 32.76957241320492,
+            "duration": 0.6407501775219456,
+            "count": 8
+          },
+          "assessment": {
+            "vet": {
+              "odd": 0.0020106435816428002,
+              "even": 0.0643040612075635,
+              "secondary": -0.0008111184456137708,
+              "oddEvenSigma": 31.930097516177202,
+              "secondarySigma": -1.1386047624409583,
+              "events": 2,
+              "variability": 0.00275879663675909,
+              "depthScatter": null,
+              "flags": [
+                "Tek/çift geçiş farkı yüksek",
+                "Üçten az ölçülebilir geçiş"
+              ]
+            },
+            "score": 0.7197709911761062,
+            "candidate": false
+          },
+          "diagnostics": {
+            "vet": {
+              "odd": 0.0020106435816428002,
+              "even": 0.0643040612075635,
+              "secondary": -0.0008111184456137708,
+              "oddEvenSigma": 31.930097516177202,
+              "secondarySigma": -1.1386047624409583,
+              "events": 2,
+              "variability": 0.00275879663675909,
+              "depthScatter": null,
+              "flags": [
+                "Tek/çift geçiş farkı yüksek",
+                "Üçten az ölçülebilir geçiş"
+              ]
+            },
+            "features": [
+              3.5195601725821937,
+              1.0986122886681096,
+              20,
+              -1.1386047624409583,
+              1,
+              -2.380211241711606
+            ],
+            "baseline": false,
+            "rules": false,
+            "scatterRatio": 1
+          },
+          "triage": {
+            "status": "screened-out",
+            "score": null
+          },
+          "catalog": {
+            "matches": [],
+            "complete": true,
+            "radiusArcsec": 5,
+            "source": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        },
+        {
+          "ra": 122.54971808041027,
+          "dec": -5.499425455412876,
+          "pixel": [
+            5,
+            12
+          ],
+          "found": {
+            "period": 6.896558386423668,
+            "epoch": 2235.7456954437366,
+            "depth": 0.41507015743391423,
+            "snr": 6.120701267830835,
+            "duration": 2.758623354569467,
+            "count": 31
+          },
+          "assessment": {
+            "vet": {
+              "odd": 0.5971823958131762,
+              "even": 0.43964875059515884,
+              "secondary": -0.05269284421026868,
+              "oddEvenSigma": 1.039161986036599,
+              "secondarySigma": -0.9780981431916016,
+              "events": 3,
+              "variability": 0.3868961084398048,
+              "depthScatter": 0.014605215061371099,
+              "flags": []
+            },
+            "score": 0.13928193917796267,
+            "candidate": false
+          },
+          "diagnostics": {
+            "vet": {
+              "odd": 0.5971823958131762,
+              "even": 0.43964875059515884,
+              "secondary": -0.05269284421026868,
+              "oddEvenSigma": 1.039161986036599,
+              "secondarySigma": -0.9780981431916016,
+              "events": 3,
+              "variability": 0.3868961084398048,
+              "depthScatter": 0.014605215061371099,
+              "flags": []
+            },
+            "features": [
+              1.9630062132466697,
+              1.3862943611198906,
+              1.039161986036599,
+              -0.9780981431916016,
+              0.03538013696177654,
+              -1.7781512503836436
+            ],
+            "baseline": false,
+            "rules": false,
+            "scatterRatio": 0.03538013696177654
+          },
+          "triage": {
+            "status": "screened-out",
+            "score": null
+          },
+          "catalog": {
+            "matches": [],
+            "complete": true,
+            "radiusArcsec": 5,
+            "source": "https://exoplanetarchive.ipac.caltech.edu/"
+          }
+        }
+      ]
+    }
+  ],
+  "finished": "2026-12-21T04:48:27.982Z"
+}

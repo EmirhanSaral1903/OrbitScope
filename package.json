@@ -1,10 +1,13 @@
 {
   "name": "orbitscope",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test tests/science.test.js tests/research.test.js tests/ui-flow.test.js tests/validation.test.js tests/workspace.test.js tests/discovery.test.js tests/autonomy.test.js"
+    "test": "node --test tests/*.test.js",
+    "benchmark:tess": "node evaluate-tess.js",
+    "prepare:tess": "node prepare-tess-benchmark.js",
+    "benchmark:injection": "node evaluate-injection.js"
   }
 }

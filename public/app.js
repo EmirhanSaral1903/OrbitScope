@@ -3,6 +3,7 @@ import {maskTransit,classify,vet} from './research.js';
 import {analyze,labHTML,drawPeriod,orbitController,skyHTML,drawSky,reportHTML,drawPixels} from './lab-ui.js';
 import {discoveryHTML} from './discovery-ui.js';
 import {autonomyController} from './autonomy-ui.js';
+import {science3Controller} from './science3-ui.js';
 const paths={
   grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   radar:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l7-7M12 3v2M3 12h2M12 19v2"/>',
@@ -32,9 +33,11 @@ const state={view:'overview',rows:[],ready:0,selected:0,mode:'phase',curve:null,
 navs.push(['workspace','archive','Aday yönetimi'],['automation','history','Otomatik tarama']);
 navs.push(['discovery','spark','Keşif merkezi']);
 navs.push(['autonomy','radar','OrbitScope 2.0']);
+navs.push(['science3','radar','OrbitScope 3.0']);
 Object.assign(state,{validation:null,workspace:null,workspaceError:''});
 state.discoveries=new WeakMap();
 const autonomy=autonomyController({api,render:()=>{if(state.view==='autonomy')render();},toast});
+const science3=science3Controller({api,render:()=>{if(state.view==='science3')render();},toast});
 try{state.history=JSON.parse(localStorage.getItem('orbitscope-history')||'[]');if(!Array.isArray(state.history))state.history=[];}catch{}
 const current=()=>state.custom||state.rows[state.selected];
 const selectedIndex=()=>state.custom?-1:state.selected;
@@ -511,7 +514,7 @@ function render(){
   chartObserver?.disconnect();planetObserver?.disconnect();stopOrbit?.();stopOrbit=null;nav();
   const main=$('#main');
   if(!state.rows.length){main.innerHTML='<div class="empty">Katalog yükleniyor…</div>';return;}
-  main.innerHTML=({overview,scan:scanPage,archive,history:historyPage,tess:tessPage,lab:researchPage,workspace:workspacePage,automation:automationPage,discovery:discoveryPage,autonomy:autonomy.html,
+  main.innerHTML=({overview,scan:scanPage,archive,history:historyPage,tess:tessPage,lab:researchPage,workspace:workspacePage,automation:automationPage,discovery:discoveryPage,autonomy:autonomy.html,science3:science3.html,
     sky:()=>state.research?skyHTML(skyTargets()):'<div class="notice">Gökyüzü verileri yükleniyor…</div>'}[state.view])();
   if(state.view==='overview'){
     drawPlanet();drawChart();
@@ -727,7 +730,14 @@ function navigate(view){
   state.view=view;closeModal();render();window.scrollTo(0,0);
   if(['workspace','automation','discovery'].includes(view))loadWorkspace();
   if(view==='autonomy')autonomy.refresh().then(()=>{if(!autoConfigLoaded){autonomy.syncConfig();autoConfigLoaded=true;}if(state.view==='autonomy')render();});
+  if(view==='science3')science3.refresh().then(()=>{if(state.view==='science3')render();});
 }
+const science3Poll=setInterval(async()=>{
+  if(state.view!=='science3'||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
+  const changed=await science3.refresh();
+  if(state.view==='science3'&&changed)render();
+},5000);
+science3Poll.unref?.();
 let autoConfigLoaded=false;
 let autoNeedsRender=false;
 const autoPoll=setInterval(async()=>{
@@ -813,6 +823,7 @@ document.addEventListener('click',e=>{
   }
   if(b.dataset.discoveryOpen!==undefined){openSaved(Number(b.dataset.discoveryOpen),'discovery');return;}
   if(b.dataset.action?.startsWith('auto-')){autonomy.action(b.dataset.action.slice(5),current());return;}
+  if(b.dataset.action?.startsWith('s3-')){science3.action(b.dataset.action.slice(3),b);return;}
   if(b.dataset.history!==undefined){
     const h=state.history[Number(b.dataset.history)];pending=null;
     if(h)resultModal(h.result,h.label);return;
@@ -866,6 +877,7 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('input',e=>{
   autonomy.update(e.target);
+  science3.update(e.target);
   if(e.target.id==='archiveSearch'){state.search=e.target.value;$('#archiveTable').innerHTML=tableHTML(filtered());}
   if(e.target.dataset?.draft&&state.view==='discovery')editDiscovery(e.target.dataset.draft,e.target.value);
 });
