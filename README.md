@@ -4,6 +4,8 @@ NASA Kepler ve TESS ışık eğrilerinde ötegezegen geçiş adaylarını araşt
 
 **[Canlı demo ve deney sonuçları](https://emirhansaral1903.github.io/OrbitScope/)** · [Kaynak kod](https://github.com/EmirhanSaral1903/OrbitScope) · [Yayın rehberi](docs/hosting.md)
 
+**English:** OrbitScope is a web application for searching Kepler and TESS light curves for transiting-exoplanet candidates (box least squares with red-noise scaling, multi-sector duo-transit search, pixel and statistical vetting). Methods, validation results and limitations are described in the [technical report](docs/report-en.md).
+
 ## Canlı demo
 
 GitHub Pages üzerinde gerçek bir TESS eğrisini faz katlayabilir ve uzun periyot deneyinin sonuçlarını inceleyebilirsiniz. Yeni NASA sorguları ve bilimsel taramalar için aşağıdaki uygulamayı çalıştırın veya operatör sunucusuna erişin.
