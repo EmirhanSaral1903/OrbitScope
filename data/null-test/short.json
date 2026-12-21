@@ -1,0 +1,563 @@
+{
+ "method": "Inverted, biweight-detrended real curves (>5 sigma upward points clipped, i.e. the inverted real transits) searched with searchTransits (0.5-20 d). Descriptive only.",
+ "curves": 69,
+ "thresholds": {
+  "median": 6.917037679032128,
+  "fap10": 17.427807703410487,
+  "max": 59.8630358156833
+ },
+ "rows": [
+  {
+   "file": "data/curves/002307199.json",
+   "points": 3721,
+   "clipped": 14,
+   "snr": 5.849278076194607,
+   "period": 5.395431388114832,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/003335816.json",
+   "points": 3664,
+   "clipped": 131,
+   "snr": 8.867202714622008,
+   "period": 15.06824364189539,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/003554031.json",
+   "points": 2347,
+   "clipped": 0,
+   "snr": 5.9461002965959295,
+   "period": 11.070465987653481,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/003847907.json",
+   "points": 3744,
+   "clipped": 108,
+   "snr": 5.945111598833278,
+   "period": 0.9879681469415584,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/004274548.json",
+   "points": 3857,
+   "clipped": 0,
+   "snr": 5.7081728054635885,
+   "period": 5.311673858456222,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/004570949.json",
+   "points": 3708,
+   "clipped": 147,
+   "snr": 6.917037679032128,
+   "period": 1.5414367831473106,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/005263802.json",
+   "points": 3634,
+   "clipped": 161,
+   "snr": 14.554342509012534,
+   "period": 3.346082078428856,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/005384802.json",
+   "points": 3472,
+   "clipped": 147,
+   "snr": 13.91632586169004,
+   "period": 0.9071133570070465,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/005531953.json",
+   "points": 3892,
+   "clipped": 0,
+   "snr": 8.299394697002173,
+   "period": 15.367965166483708,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/005651104.json",
+   "points": 3750,
+   "clipped": 92,
+   "snr": 6.025191515024591,
+   "period": 0.9388249044072358,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/005780885.json",
+   "points": 3637,
+   "clipped": 164,
+   "snr": 6.603211553148811,
+   "period": 10.378804652685476,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/005961350.json",
+   "points": 3754,
+   "clipped": 87,
+   "snr": 10.89396462977907,
+   "period": 2.6292981013302787,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/006060580.json",
+   "points": 3718,
+   "clipped": 274,
+   "snr": 28.02470080914446,
+   "period": 2.301645307601407,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/006705142.json",
+   "points": 4148,
+   "clipped": 0,
+   "snr": 7.490550722431726,
+   "period": 3.145501501901965,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/006719086.json",
+   "points": 3952,
+   "clipped": 0,
+   "snr": 5.935805661099649,
+   "period": 15.749228789592458,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/007943535.json",
+   "points": 3650,
+   "clipped": 191,
+   "snr": 17.427807703410487,
+   "period": 4.618999316504157,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/007947631.json",
+   "points": 3919,
+   "clipped": 210,
+   "snr": 17.399649891001655,
+   "period": 16.380920039720706,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/008013419.json",
+   "points": 3889,
+   "clipped": 23,
+   "snr": 5.769478052280915,
+   "period": 3.8794389218189966,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/008359498.json",
+   "points": 3731,
+   "clipped": 132,
+   "snr": 6.527134172321977,
+   "period": 18.59492643024828,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/008396405.json",
+   "points": 3862,
+   "clipped": 0,
+   "snr": 5.873255580107194,
+   "period": 3.5377730401505705,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/008453324.json",
+   "points": 3531,
+   "clipped": 302,
+   "snr": 14.29494829157553,
+   "period": 1.2565621030756198,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/008456679.json",
+   "points": 3747,
+   "clipped": 176,
+   "snr": 5.620377300860957,
+   "period": 2.23669934057625,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/008552202.json",
+   "points": 3895,
+   "clipped": 0,
+   "snr": 5.779432158541299,
+   "period": 2.330741341774357,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/008878681.json",
+   "points": 2497,
+   "clipped": 88,
+   "snr": 21.152795225285814,
+   "period": 1.2489796806263556,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/009100484.json",
+   "points": 4109,
+   "clipped": 0,
+   "snr": 6.348421544708566,
+   "period": 16.16351913129679,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/009166862.json",
+   "points": 3879,
+   "clipped": 140,
+   "snr": 6.34421856978574,
+   "period": 15.2357550561238,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/009427402.json",
+   "points": 4058,
+   "clipped": 1,
+   "snr": 6.447133294444615,
+   "period": 0.9887958180920657,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/009595827.json",
+   "points": 3837,
+   "clipped": 124,
+   "snr": 7.489073426573494,
+   "period": 8.178052803262105,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/009651668.json",
+   "points": 3630,
+   "clipped": 154,
+   "snr": 6.4090087156372,
+   "period": 6.570096483970853,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/010091110.json",
+   "points": 4017,
+   "clipped": 194,
+   "snr": 12.988659014875862,
+   "period": 2.1251995375562776,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/010748390.json",
+   "points": 3248,
+   "clipped": 83,
+   "snr": 20.152880603750553,
+   "period": 14.433098525807074,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/011026304.json",
+   "points": 4083,
+   "clipped": 17,
+   "snr": 5.685333887262795,
+   "period": 2.4588157452528034,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/011391667.json",
+   "points": 3703,
+   "clipped": 360,
+   "snr": 22.953279130967374,
+   "period": 1.0838551443169333,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/011502867.json",
+   "points": 3053,
+   "clipped": 92,
+   "snr": 6.610605533840019,
+   "period": 9.271271727315295,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/011804465.json",
+   "points": 3665,
+   "clipped": 168,
+   "snr": 6.179843349817924,
+   "period": 19.346310863998543,
+   "undersampled": false
+  },
+  {
+   "file": "data/curves/012645761.json",
+   "points": 3673,
+   "clipped": 233,
+   "snr": 12.483383316062865,
+   "period": 5.508402168953674,
+   "undersampled": false
+  },
+  {
+   "file": "data/tess/107782586-s34.json",
+   "points": 16809,
+   "clipped": 0,
+   "snr": 18.64611695764997,
+   "period": 1.9720909836596872,
+   "undersampled": false
+  },
+  {
+   "file": "data/tess/261136679-s27.json",
+   "points": 16155,
+   "clipped": 1,
+   "snr": 12.383353577972649,
+   "period": 6.012553755028609,
+   "undersampled": false
+  },
+  {
+   "file": "data/tess/65212867-s34.json",
+   "points": 16770,
+   "clipped": 20,
+   "snr": 14.053186577959817,
+   "period": 1.6901473219918304,
+   "undersampled": false
+  },
+  {
+   "file": "data/tess/88863718-s34.json",
+   "points": 16772,
+   "clipped": 0,
+   "snr": 11.267270842680842,
+   "period": 1.9271112938290642,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/149349867-s27.json",
+   "points": 16781,
+   "clipped": 0,
+   "snr": 5.577315327750047,
+   "period": 8.76010636008486,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/149349867-s64.json",
+   "points": 18852,
+   "clipped": 0,
+   "snr": 5.407576409731513,
+   "period": 2.978438036039397,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/149349867-s98.json",
+   "points": 27868,
+   "clipped": 0,
+   "snr": 5.9300856821626295,
+   "period": 14.470146981566028,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/150428135-s1.json",
+   "points": 18279,
+   "clipped": 0,
+   "snr": 4.961680825520142,
+   "period": 0.5729422043474803,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/150428135-s37.json",
+   "points": 14747,
+   "clipped": 0,
+   "snr": 4.944129523640948,
+   "period": 1.0905785525592113,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/150428135-s97.json",
+   "points": 29075,
+   "clipped": 0,
+   "snr": 6.105571368260613,
+   "period": 3.6379701449146773,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/167009792-s1.json",
+   "points": 18276,
+   "clipped": 0,
+   "snr": 6.096105464517453,
+   "period": 10.06383917897555,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/167009792-s30.json",
+   "points": 15886,
+   "clipped": 0,
+   "snr": 8.690070413870469,
+   "period": 0.7305638191782065,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/167009792-s96.json",
+   "points": 14982,
+   "clipped": 8,
+   "snr": 7.055503872094451,
+   "period": 5.839396597290733,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/219821826-s24.json",
+   "points": 17421,
+   "clipped": 3,
+   "snr": 10.348037758037297,
+   "period": 4.577022557852143,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/219821826-s55.json",
+   "points": 16385,
+   "clipped": 15,
+   "snr": 7.505234916129474,
+   "period": 2.289581135493864,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/219821826-s86.json",
+   "points": 11422,
+   "clipped": 10,
+   "snr": 10.62373377764647,
+   "period": 6.761711500752409,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/261136679-s1.json",
+   "points": 18264,
+   "clipped": 7,
+   "snr": 9.790334405402646,
+   "period": 6.293333350854394,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/261136679-s4.json",
+   "points": 14642,
+   "clipped": 76,
+   "snr": 59.8630358156833,
+   "period": 8.905906672279613,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/277103955-s1.json",
+   "points": 18276,
+   "clipped": 0,
+   "snr": 7.780898111423513,
+   "period": 10.124711350701116,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/277103955-s31.json",
+   "points": 16738,
+   "clipped": 0,
+   "snr": 5.26059947725588,
+   "period": 10.01441230641054,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/277103955-s96.json",
+   "points": 15383,
+   "clipped": 0,
+   "snr": 5.1967639632030345,
+   "period": 2.8495112341296385,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/374829238-s2.json",
+   "points": 18299,
+   "clipped": 0,
+   "snr": 4.7864473426707805,
+   "period": 2.7867452761777587,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/374829238-s37.json",
+   "points": 14174,
+   "clipped": 0,
+   "snr": 4.846813120223017,
+   "period": 3.1113563768933243,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/374829238-s98.json",
+   "points": 25655,
+   "clipped": 0,
+   "snr": 7.201198368116023,
+   "period": 12.779472947794929,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/389371332-s34.json",
+   "points": 16714,
+   "clipped": 0,
+   "snr": 5.194533856058332,
+   "period": 1.8288299744701195,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/389371332-s39.json",
+   "points": 19335,
+   "clipped": 0,
+   "snr": 6.006367179649228,
+   "period": 11.087058217654818,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/389371332-s7.json",
+   "points": 16183,
+   "clipped": 0,
+   "snr": 4.542042067703889,
+   "period": 5.831916537701474,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/41227743-s1.json",
+   "points": 18276,
+   "clipped": 0,
+   "snr": 6.9608937044977806,
+   "period": 0.5394531826771269,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/41227743-s36.json",
+   "points": 15231,
+   "clipped": 1,
+   "snr": 6.247455130932958,
+   "period": 0.5403768799680787,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/41227743-s97.json",
+   "points": 28299,
+   "clipped": 0,
+   "snr": 9.20844130967724,
+   "period": 0.540418384283804,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/88863718-s61.json",
+   "points": 15772,
+   "clipped": 0,
+   "snr": 10.641886343019628,
+   "period": 1.9289151248079097,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/88863718-s88.json",
+   "points": 17282,
+   "clipped": 0,
+   "snr": 11.943927142970207,
+   "period": 0.5510799800387732,
+   "undersampled": false
+  },
+  {
+   "file": ".cache/tess/88863718-s99.json",
+   "points": 11580,
+   "clipped": 0,
+   "snr": 11.491715463234831,
+   "period": 1.9208540531321419,
+   "undersampled": false
+  }
+ ]
+}

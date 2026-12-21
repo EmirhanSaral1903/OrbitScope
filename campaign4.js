@@ -6,7 +6,7 @@ import {scienceProcess,pixelAnalysis} from './science-service.js';
 import {catalogCheck,gaiaCheck,knownEphemerides} from './discovery-service.js';
 import {prepare,fold} from './public/science.js';
 import {vet} from './public/research.js';
-import {observationWindows,singlePosterior,bestPixelSector,vetSummary,maskKnownPoints} from './science4.js';
+import {observationWindows,singlePosterior,bestPixelSector,vetSummary,maskKnownPoints,decimate} from './science4.js';
 const root=path.dirname(fileURLToPath(import.meta.url));
 const folder=process.env.ORBITSCOPE_CAMPAIGN4_DIR||path.join(root,'.cache','campaign4');
 const file=path.join(folder,'state.json');
@@ -72,8 +72,7 @@ export async function analyzeLongTarget(target,config,deps,progress=()=>{}){
       try{
         const curve=await deps.loadTess(target.tic,String(sector));
         if(curve.points.length<100)throw Error('Ölçüm yetersiz.');
-        const stride=Math.max(1,Math.ceil(curve.points.length/8000));
-        sectors.push({...curve,sector,points:curve.points.filter((_,i)=>i%stride===0)});
+        sectors.push({...curve,sector,points:decimate(curve.points,8000)});
       }catch(e){errors.push({sector,error:e.message});}
       progress('Sektörler '+(++done)+' / '+requested.length);
     }
@@ -94,7 +93,7 @@ export async function analyzeLongTarget(target,config,deps,progress=()=>{}){
   const ra=target.ra??rows.find(r=>r.s_ra!=null)?.s_ra,dec=target.dec??rows.find(r=>r.s_dec!=null)?.s_dec;
   if(found&&config.vet){
     progress('Piksel, Gaia ve katalog kontrolleri');
-    const points=maskKnownPoints(sectors.flatMap(s=>prepare(s.points)).sort((a,b)=>a[0]-b[0]),known);
+    const points=maskKnownPoints(sectors.flatMap(s=>prepare(s.points,{window:Math.max(1,found.duration/24*3)})).sort((a,b)=>a[0]-b[0]),known);
     const v=vet(points,found.period,found.epoch,found.duration);
     const selected=bestPixelSector(sectors,found),issues=[];
     const safe=async(name,fn)=>{try{return await fn();}catch(e){issues.push({name,error:e.message});return null;}};
