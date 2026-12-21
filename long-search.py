@@ -10,6 +10,26 @@ import numpy as np
 def mad(x):
     return 1.4826 * np.median(np.abs(x - np.median(x))) if len(x) else 0.0
 
+def decimate(a, limit=8000):
+    """Average consecutive points so at most `limit` remain.
+
+    Averaging keeps the information of all measurements; taking every k-th point
+    (used before 4.2) discarded (k-1)/k of the photons and lowered SNR by ~sqrt(k).
+    Groups never span gaps longer than 10x the median cadence.
+    """
+    a=np.asarray(a,dtype=float)
+    k=max(1,math.ceil(len(a)/limit))
+    if k==1: return a
+    t=a[:,0]
+    cad=np.median(np.diff(t)) if len(t)>1 else 0
+    gap=np.r_[False,np.diff(t)>10*cad] if cad>0 else np.zeros(len(t),bool)
+    seg=np.cumsum(gap)
+    idx=np.zeros(len(t),int);start=0;g=0
+    for s_ in np.split(np.arange(len(t)),np.flatnonzero(np.diff(seg))+1):
+        idx[s_]=g+np.arange(len(s_))//k;g=idx[s_[-1]]+1
+    counts=np.bincount(idx)
+    return np.column_stack([np.bincount(idx,weights=a[:,j])/counts for j in range(a.shape[1])])
+
 def remove_known(a, known):
     keep=np.ones(len(a),dtype=bool)
     for ep in known:
@@ -19,7 +39,44 @@ def remove_known(a, known):
         keep &= phase>max(d/24*1.5,.08)
     return a[keep]
 
-def binned(sectors, width=.02, known=None):
+def biweight_location(y, c=5.0, iterations=5):
+    """Tukey biweight location estimate (wotan default tuning constant c=5)."""
+    m = np.median(y)
+    for _ in range(iterations):
+        s = mad(y)
+        if s <= 0:
+            return m
+        u = (y - m) / (c * s)
+        w = np.where(np.abs(u) < 1, (1 - u * u) ** 2, 0.0)
+        if w.sum() <= 0:
+            return m
+        m_new = float((w * y).sum() / w.sum())
+        if abs(m_new - m) < 1e-9:
+            return m_new
+        m = m_new
+    return m
+
+def biweight_trend(t, y, window):
+    """Sliding biweight trend evaluated on knots spaced window/6 and interpolated.
+
+    The window should be >= ~3 transit durations to preserve transit depth
+    (Hippke et al. 2019, AJ 158, 143). Knots with fewer than 10 points are skipped.
+    """
+    if window <= 0 or len(t) < 10:
+        return np.full(len(t), np.median(y))
+    knots = np.arange(t[0], t[-1] + window / 6, window / 6)
+    lo = np.searchsorted(t, knots - window / 2)
+    hi = np.searchsorted(t, knots + window / 2, side="right")
+    kt, kv = [], []
+    for k, a, b in zip(knots, lo, hi):
+        if b - a >= 10:
+            kt.append(k)
+            kv.append(biweight_location(y[a:b]))
+    if not kt:
+        return np.full(len(t), np.median(y))
+    return np.interp(t, kt, kv)
+
+def binned(sectors, width=.02, known=None, window=2.0):
     ts, ys, ws = [], [], []
     for sector in sectors:
         a = np.asarray(sector["points"], dtype=float)
@@ -29,7 +86,7 @@ def binned(sectors, width=.02, known=None):
             continue
         a = a[np.argsort(a[:, 0])]
         t, y = a.T
-        y = y / np.median(y) - 1
+        y = y / biweight_trend(t, y, window) - 1 if window > 0 else y / np.median(y) - 1
         k = np.floor((t - t[0]) / width).astype(int)
         starts = np.r_[0, np.flatnonzero(np.diff(k)) + 1, len(k)]
         bt = np.array([np.median(t[l:r]) for l,r in zip(starts[:-1],starts[1:])])
@@ -45,17 +102,45 @@ def binned(sectors, width=.02, known=None):
     order = np.argsort(ts)
     return np.asarray(ts)[order], np.asarray(ys)[order], np.asarray(ws)[order]
 
-def events(t, y, w, limit=80):
+DURATIONS=[.06,.12,.24,.48,.96]
+
+def red_noise(t, y, w):
+    """Noise inflation factor beta per box duration (Pont et al. 2006 style).
+
+    beta compares the robust scatter of box-averaged flux with the white-noise
+    expectation from the per-bin weights; beta >= 1.
+    """
+    wy = w*y
+    sw, sy = np.r_[0,np.cumsum(w)], np.r_[0,np.cumsum(wy)]
+    beta = {}
+    for d in DURATIONS:
+        left = np.searchsorted(t,t-d/2)
+        right = np.searchsorted(t,t+d/2,side="right")
+        weight = sw[right]-sw[left]
+        ok = (right-left >= 3) & (weight > 0)
+        if ok.sum() < 20:
+            beta[d] = 1.0
+            continue
+        mean = (sy[right]-sy[left])[ok]/weight[ok]
+        expected = np.median(1/np.sqrt(weight[ok]))
+        beta[d] = float(max(1.0, mad(mean)/expected)) if expected > 0 else 1.0
+    return beta
+
+def beta_for(beta, d):
+    keys = np.array(sorted(beta))
+    return float(np.interp(np.log(d), np.log(keys), [beta[k] for k in keys]))
+
+def events(t, y, w, limit=80, beta=None):
     # Evaluate boxes only where measurements exist, using prefix sums.
     wy = w*y
     sw, sy = np.r_[0,np.cumsum(w)], np.r_[0,np.cumsum(wy)]
     found = []
-    for d in [.06,.12,.24,.48,.96]:
+    for d in DURATIONS:
         left = np.searchsorted(t,t-d/2)
         right = np.searchsorted(t,t+d/2,side="right")
         weight = sw[right]-sw[left]
         depth = -(sy[right]-sy[left])/np.maximum(weight,1e-30)
-        snr = depth*np.sqrt(np.maximum(weight,0))
+        snr = depth*np.sqrt(np.maximum(weight,0))/((beta or {}).get(d,1.0))
         valid = (right-left >= 3) & (snr >= 5)
         for i in np.flatnonzero(valid):
             found.append((float(snr[i]),float(t[i]),d,float(depth[i])))
@@ -68,12 +153,65 @@ def events(t, y, w, limit=80):
         if len(result)>=limit: break
     return result
 
+def period_aliases(t,y,w,beta,best,lo,hi,max_n=5000):
+    """Periods consistent with the detected events when coverage is sparse.
+
+    With few observed transits separated by gaps, every P_obs * m / n that keeps
+    the detected events and predicts no transit inside covered data is allowed
+    (the duo-transit alias problem; cf. Osborn et al. 2022, A&A 664, A156).
+    Each candidate period is rejected if a predicted epoch with >= 3 bins of
+    coverage is significantly (> 3 sigma) shallower than the measured depth.
+    """
+    p,e,dur=best["period"],best["epoch"],best["duration"]/24
+    b=beta_for(beta,dur)
+    phase=np.abs((t-e+p/2)%p-p/2)
+    inside=phase<=dur/2
+    cyc=np.rint((t[inside]-e)/p).astype(int)
+    epochs=[]
+    ti,yi,wi=t[inside],y[inside],w[inside]
+    for c in np.unique(cyc):
+        m=cyc==c
+        if m.sum()<3: continue
+        wt=wi[m].sum()
+        if -(wi[m]*yi[m]).sum()/wt > 3*b/math.sqrt(wt): epochs.append(e+c*p)
+    if len(epochs)<2: return dict(periods=[float(p)],ambiguous=False)
+    first,last=min(epochs),max(epochs)
+    delta=last-first
+    depth=best["depth"]
+    allowed=[]
+    det=np.asarray(epochs)-first
+    for n in range(1,min(max_n,int(delta/lo))+1):
+        q=delta/n
+        if q>hi: continue
+        # every detected event must fall on a predicted epoch of the alias
+        off=np.abs(det/q-np.rint(det/q))*q
+        if np.any(off>dur/2): continue
+        ok=True
+        k0=math.floor((t[0]-first)/q)-1;k1=math.ceil((t[-1]-first)/q)+1
+        for k in range(k0,k1+1):
+            ep=first+k*q
+            # detected events are the evidence itself; only test the other predictions
+            if np.any(np.abs(np.asarray(epochs)-ep)<dur): continue
+            m=np.abs(t-ep)<=dur/2
+            if m.sum()<3: continue
+            wt=w[m].sum()
+            d=float(-(w[m]*y[m]).sum()/wt); err=b/math.sqrt(wt)
+            if d<depth-3*err: ok=False;break
+        if ok: allowed.append(float(q))
+    if not allowed: allowed=[float(p)]
+    return dict(periods=allowed,ambiguous=len(allowed)>1,baseline=float(delta),
+                note="Periods not excluded by coverage; equal-likelihood aliases of the detected events.")
+
 def search(req):
     lo=max(2.,float(req.get("minPeriod",10)))
     hi=min(300.,float(req.get("maxPeriod",300)))
     if not lo<hi: raise ValueError("Geçersiz periyot aralığı.")
-    t,y,w=binned(req["sectors"],known=req.get("known",[]))
-    ev=events(t,y,w)
+    window=float(req.get("detrendWindow",2.0))
+    if window!=0 and not .5<=window<=10: raise ValueError("Trend penceresi 0 veya 0,5-10 gün olmalı.")
+    t,y,w=binned(req["sectors"],known=req.get("known",[]),window=window)
+    redNoise=bool(req.get("redNoise",True))
+    beta=red_noise(t,y,w) if redNoise else {d:1.0 for d in DURATIONS}
+    ev=events(t,y,w,beta=beta)
     span=float(t[-1]-t[0])
     seeds=[]
     for i,a in enumerate(ev):
@@ -100,13 +238,13 @@ def search(req):
             if weight<=0: continue
             depth=float(-(w[mask]*y[mask]).sum()/weight)
             if depth<=0: continue
-            snr=depth*math.sqrt(weight)
+            snr=depth*math.sqrt(weight)/beta_for(beta,duration)
             cycles=np.rint((t[mask]-epoch)/p).astype(int)
             _,inverse=np.unique(cycles,return_inverse=True)
             cw=np.bincount(inverse,weights=w[mask])
             cy=np.bincount(inverse,weights=-w[mask]*y[mask])
             count=np.bincount(inverse)
-            support=int(np.sum((count>=3)&(cy/np.sqrt(cw)>=3)))
+            support=int(np.sum((count>=3)&(cy/np.sqrt(cw)/beta_for(beta,duration)>=3)))
             if support<2: continue
             candidate=dict(period=float(p),epoch=float(epoch),duration=float(duration*24),
                            depth=depth,snr=snr,events=int(support))
@@ -136,9 +274,14 @@ def search(req):
         if any(abs(r["period"]/a["period"]-1)*span < .08 for a in alternatives): continue
         alternatives.append(r)
         if len(alternatives)==8: break
-    return dict(found=alternatives[0] if alternatives else None,alternatives=alternatives,
+    found=alternatives[0] if alternatives else None
+    if found: found["aliases"]=period_aliases(t,y,w,beta,found,lo,hi)
+    return dict(found=found,alternatives=alternatives,
                 events=ev,span=span,binDays=.02,seedsTested=len(unique),
-                method="Sector-binned event-pair search; two-event minimum; uncalibrated SNR")
+                detrendWindow=window,redNoiseBeta={str(k):round(v,3) for k,v in beta.items()},
+                method=("Per-sector biweight detrending (%.2f d window); " % window if window else "Per-sector median normalisation; ")+
+                       ("red-noise scaled SNR; " if redNoise else "white-noise SNR; ")+
+                       "sector-binned event-pair search; two-event minimum; uncalibrated SNR")
 
 if __name__=="__main__":
     try:

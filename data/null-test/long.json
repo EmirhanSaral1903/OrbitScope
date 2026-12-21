@@ -1,0 +1,1741 @@
+{
+ "method": "Empirical false-alarm calibration for the long-period search.\n\nNull realisations are built from real multi-sector TESS curves that contain no\ninjected signal:\n  * inverted: flux -> 2*median - flux, so true dips become bumps and only\n    noise/systematics can produce a dip detection;\n  * shifted: each sector's flux is circularly shifted in time by a random\n    fraction of the sector, which destroys any cross-sector periodicity while\n    keeping the noise properties of each sector.\nKnown TOI transits are masked first. The distribution of the top SNR across\nnull realisations gives an empirical threshold for a chosen false-alarm rate\nper star. Realisations on the same star are correlated, so the thresholds are\ndescriptive, not a population-level calibration.",
+ "searchOptions": {
+  "detrendWindow": 2.0,
+  "redNoise": true
+ },
+ "hosts": 10,
+ "realisations": 210,
+ "errors": 0,
+ "thresholds": {
+  "fap10": 9.36514247127172,
+  "fap5": 10.646485160328686,
+  "fap1": 28.04393210604411,
+  "max": 33.33795875398843
+ },
+ "perHost": {
+  "389371332": {
+   "max": 7.281369108862483,
+   "inverted": 0.0
+  },
+  "167009792": {
+   "max": 0.0,
+   "inverted": 0.0
+  },
+  "277103955": {
+   "max": 0.0,
+   "inverted": 0.0
+  },
+  "374829238": {
+   "max": 15.834855046635857,
+   "inverted": 5.932927007499748
+  },
+  "41227743": {
+   "max": 0.0,
+   "inverted": 0.0
+  },
+  "150428135": {
+   "max": 0.0,
+   "inverted": 0.0
+  },
+  "149349867": {
+   "max": 9.121108770529156,
+   "inverted": 0.0
+  },
+  "219821826": {
+   "max": 0.0,
+   "inverted": 0.0
+  },
+  "88863718": {
+   "max": 10.373448247556366,
+   "inverted": 0.0
+  },
+  "261136679": {
+   "max": 33.33795875398843,
+   "inverted": 28.866716940023995
+  }
+ },
+ "note": "fapX = top-SNR quantile over null star-realisations. Null SNR is strongly host dependent; use perHost maxima for a given star rather than the pooled quantiles. fap1 needs >=100 realisations per host to be meaningful.",
+ "rows": [
+  {
+   "tic": "389371332",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "374829238",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 5.932927007499748,
+   "period": 28.924567808361978,
+   "events": 2
+  },
+  {
+   "tic": "41227743",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "88863718",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "inverted",
+   "seed": 0,
+   "snr": 28.866716940023995,
+   "period": 12.057914946610554,
+   "events": 2
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 7.281369108862483,
+   "period": 14.921396781449248,
+   "events": 2
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 6.274083265534594,
+   "period": 14.742584354873205,
+   "events": 2
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "389371332",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 9.49227776689792,
+   "period": 26.222899173350726,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 9.363426010528528,
+   "period": 19.643406813080944,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 15.834855046635857,
+   "period": 26.218708244138643,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 10.487061466743667,
+   "period": 21.6999747328598,
+   "events": 3
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 7.223035435068744,
+   "period": 24.100495958060037,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 10.574978047773781,
+   "period": 39.23884294406025,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 8.09492700333207,
+   "period": 35.71936063585052,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 8.37011725583265,
+   "period": 30.42566990228298,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 6.474628446433102,
+   "period": 46.90459809974594,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 10.862245456709573,
+   "period": 43.519389785486055,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 15.788440481654845,
+   "period": 49.9918544971378,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 10.704990979691793,
+   "period": 26.30135293951571,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 8.793452219068776,
+   "period": 25.959457862696457,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 9.085922530188503,
+   "period": 19.637940210085123,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 9.652770610075178,
+   "period": 26.07818094433251,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 7.974746727654403,
+   "period": 41.61493602807347,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 9.531136057380564,
+   "period": 36.50395236163799,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 10.123986648170298,
+   "period": 43.48752313429797,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 11.147184056835945,
+   "period": 36.06086011407438,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 10.925213670267572,
+   "period": 25.80103662925021,
+   "events": 2
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "41227743",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "150428135",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 3.0105191061219196,
+   "period": 15.60004828803008,
+   "events": 2
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 4.7063417392246505,
+   "period": 14.48049505150857,
+   "events": 2
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 9.121108770529156,
+   "period": 14.583555880933373,
+   "events": 3
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 7.769643724562569,
+   "period": 13.92045727737782,
+   "events": 2
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 4.577075085788572,
+   "period": 15.078848174382868,
+   "events": 2
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 6.6413240260209685,
+   "period": 14.62006451942716,
+   "events": 2
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 6.214573053604021,
+   "period": 29.04915916832379,
+   "events": 2
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 6.232274205102054,
+   "period": 15.097885404796308,
+   "events": 2
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 6.4799569924582,
+   "period": 14.244331281978956,
+   "events": 2
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "219821826",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 6.670430026865581,
+   "period": 268.3072677118077,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 8.064156164809388,
+   "period": 276.01940015669385,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 5.677821695499608,
+   "period": 269.1630318913322,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 8.94331884916671,
+   "period": 270.8435946781864,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 5.099306297266032,
+   "period": 12.259402101901141,
+   "events": 3
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 10.373448247556366,
+   "period": 271.06853476121057,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 8.849562803203373,
+   "period": 275.3736965817841,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 9.380590617960465,
+   "period": 271.6453896271818,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 8.175226383054573,
+   "period": 272.26815144979275,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 8.19369068269643,
+   "period": 266.16705704294395,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 8.035954940264618,
+   "period": 272.7180134954171,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 9.242683856867874,
+   "period": 270.393086557933,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 7.9169327899501845,
+   "period": 271.434026341796,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 8.690477110608551,
+   "period": 273.0638823393068,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 9.506304021613534,
+   "period": 272.907955441982,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 9.297589698627272,
+   "period": 267.49870876678636,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 9.720298199653689,
+   "period": 270.8478698868448,
+   "events": 2
+  },
+  {
+   "tic": "88863718",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 8.725897871298525,
+   "period": 271.65019748552044,
+   "events": 2
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 32.604750623209505,
+   "period": 19.96115552600448,
+   "events": 2
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 19.72466322913674,
+   "period": 16.19686386500377,
+   "events": 2
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 14.402898143491003,
+   "period": 10.902995730833245,
+   "events": 2
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 33.33795875398843,
+   "period": 25.459219912098206,
+   "events": 2
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1018,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  },
+  {
+   "tic": "261136679",
+   "kind": "shifted",
+   "seed": 1019,
+   "snr": 0.0,
+   "period": null,
+   "events": 0
+  }
+ ]
+}

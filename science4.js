@@ -11,6 +11,21 @@ export function observationWindows(sectors,gap=.25){
   }
   return out.filter(([a,b])=>b>a);
 }
+// Average consecutive measurements so that at most `limit` points remain.
+// Unlike keeping every k-th point, this preserves the photometric precision
+// (SNR) of the full light curve. Groups never cross gaps > 10 cadences.
+export function decimate(points,limit=8000){
+  const k=Math.max(1,Math.ceil(points.length/limit));
+  if(k===1)return points;
+  const dt=points.slice(1).map((p,i)=>p[0]-points[i][0]).sort((a,b)=>a-b)[Math.floor((points.length-1)/2)]||0;
+  const out=[];let st=0,sf=0,c=0,last=null;
+  for(const [t,f] of points){
+    if(c&&(c===k||(dt>0&&t-last>10*dt))){out.push([st/c,sf/c]);st=sf=c=0;}
+    st+=t;sf+=f;c++;last=t;
+  }
+  if(c)out.push([st/c,sf/c]);
+  return out;
+}
 export function maskKnownPoints(points,known){
   return points.filter(([t])=>known.every(({period,epoch,duration})=>
     !(period>0&&duration>0)||Math.abs(fold(t,period,epoch))>Math.max(duration/24*1.5,.08)));

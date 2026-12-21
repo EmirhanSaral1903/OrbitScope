@@ -3,22 +3,47 @@ export const median = a => {
   const s=[...a].sort((x,y)=>x-y), n=s.length;
   return n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2;
 };
-export function prepare(raw) {
+// Tukey biweight location (c=5, as in wotan; Hippke et al. 2019, AJ 158, 143).
+function biweight(values){
+  let m=median(values);
+  for(let it=0;it<5;it++){
+    const s=1.4826*median(values.map(v=>Math.abs(v-m)));
+    if(!(s>0))return m;
+    let sw=0,swy=0;
+    for(const v of values){const u=(v-m)/(5*s);if(Math.abs(u)<1){const w=(1-u*u)**2;sw+=w;swy+=w*v;}}
+    if(!(sw>0))return m;
+    const next=swy/sw;
+    if(Math.abs(next-m)<1e-12*Math.abs(m||1))return next;
+    m=next;
+  }
+  return m;
+}
+// Normalise by a sliding biweight trend. The window should be >= ~3 transit
+// durations; the default 1 d preserves transits up to ~8 h (Sun-like hosts
+// out to P ~ 85 d) while removing rotation on time scales of a few days. A
+// 1.5 d window left enough 4.7 d rotation for 16 h boxes to win in tests. The trend is
+// evaluated on knots every window/6 and linearly interpolated, so cost is
+// independent of cadence.
+export function prepare(raw, options={}) {
   const p=raw.filter(v=>Array.isArray(v)&&Number.isFinite(v[0])&&Number.isFinite(v[1])&&v[1]>0).sort((a,b)=>a[0]-b[0]);
   if(p.length<20) throw Error('En az 20 geçerli zaman ve akı ölçümü gerekli.');
   const origin=p[0][0], span=p.at(-1)[0]-origin;
   if(span<=0) throw Error('Zaman aralığı sıfır olamaz.');
-  const step=Math.max(0.5,span/600), groups=new Map();
-  for(const [t,f] of p) {
-    const k=Math.floor((t-origin)/step);
-    if(!groups.has(k)) groups.set(k,[]);
-    groups.get(k).push(f);
+  const window=Number(options.window)||1, minCount=Math.min(10,Math.max(3,Math.floor(p.length/20)));
+  const knots=[];
+  let lo=0,hi=0;
+  for(let k=origin;k<=p.at(-1)[0]+window/6;k+=window/6){
+    while(lo<p.length&&p[lo][0]<k-window/2)lo++;
+    while(hi<p.length&&p[hi][0]<=k+window/2)hi++;
+    if(hi-lo>=minCount)knots.push([k,biweight(p.slice(lo,hi).map(v=>v[1]))]);
   }
-  const keys=[...groups.keys()], med=new Map(keys.map(k=>[k,median(groups.get(k))]));
-  const smooth=new Map(keys.map(k=>[k,median(keys.filter(j=>Math.abs(j-k)<=4).map(j=>med.get(j)))]));
+  if(!knots.length){const m=median(p.map(v=>v[1]));return p.map(([t,f])=>[t,f/m]);}
+  let j=0;
   return p.map(([t,f])=>{
-    const x=(t-origin)/step-0.5, k=Math.floor(x), a=smooth.get(k)??smooth.get(k+1)??median([f]), b=smooth.get(k+1)??a;
-    return [t,f/(a+(b-a)*(x-k))];
+    while(j<knots.length-2&&knots[j+1][0]<t)j++;
+    const [ta,a]=knots[j],[tb,b]=knots[Math.min(j+1,knots.length-1)];
+    const trend=tb>ta?a+(b-a)*Math.min(1,Math.max(0,(t-ta)/(tb-ta))):a;
+    return [t,f/trend];
   });
 }
 export function fold(t,period,epoch) {
@@ -36,36 +61,82 @@ export function parseLightCurve(text) {
   if(points.length>100000) throw Error('En fazla 100.000 ölçüm yüklenebilir.');
   return points;
 }
-// A coarse, circular box search. Scores are screening heuristics, not false-alarm probabilities.
+// Optimal frequency sampling for transit searches (Ofir 2014, A&A 561, A138).
+// Sampling is uniform in f^(1/3), the step shrinks with the observing baseline,
+// and the transit drifts by at most ~1/oversample durations across the baseline
+// between neighbouring frequencies (Sun-like host assumed for the duration scale).
+export function periodGrid(minPeriod,maxPeriod,baseline,oversample=2){
+  const G=6.674e-11,R=6.957e8,M=1.989e30,day=86400;
+  if(!(minPeriod>0&&maxPeriod>minPeriod&&baseline>0&&oversample>0))throw Error('Geçersiz periyot ızgarası.');
+  const A=(2*Math.PI)**(2/3)/Math.PI*R/Math.cbrt(G*M)/(baseline*day*oversample);
+  const fmin=1/(maxPeriod*day),fmax=1/(minPeriod*day),C=Math.cbrt(fmin)-A/3;
+  const count=Math.ceil((Math.cbrt(fmax)-Math.cbrt(fmin)+A/3)*3/A);
+  return {count,frequency:i=>(A/3*i+C)**3*day};
+}
+// Average neighbouring measurements onto a cadence no finer than `cadence` days.
+// Transit durations below ~30 minutes are not searched, so this loses no signal.
+function packPoints(points,cadence){
+  const t=[],f=[];let st=0,sf=0,c=0,anchor=null;
+  for(const [x,y] of points){
+    if(anchor!==null&&x-anchor>=cadence){t.push(st/c);f.push(sf/c);st=sf=c=0;anchor=null;}
+    if(anchor===null)anchor=x;
+    st+=x;sf+=y;c++;
+  }
+  if(c){t.push(st/c);f.push(sf/c);}
+  return {t:Float64Array.from(t),f:Float64Array.from(f)};
+}
+const DURATIONS_H=[.75,1,1.5,2,3,4,6,8,12,16];
+// Box least squares search with an Ofir frequency grid, a compute budget and
+// explicit harmonic tests. SNR values are screening statistics computed with a
+// white-noise model; they are not calibrated false-alarm probabilities.
 export function searchTransits(points, options={}) {
-  const p=points, t0=p[0][0], span=p.at(-1)[0]-t0;
+  if(!Array.isArray(points)||points.length<20)throw Error('En az 20 ölçüm gerekli.');
+  const span=points.at(-1)[0]-points[0][0];
   const min=Math.max(0.3,Number(options.minPeriod)||0.5);
   const max=Math.min(span/2.5,Number(options.maxPeriod)||20);
   if(max<=min) throw Error('Tarama için daha uzun bir zaman aralığı gerekli.');
-  const n=p.length, mean=p.reduce((s,v)=>s+v[1],0)/n;
-  const center=median(p.map(v=>v[1]));
-  const noise=Math.max(1e-8,1.4826*median(p.map(v=>Math.abs(v[1]-center))));
-  let best=null;
-  const steps=1200, low=1/max, high=1/min, delta=(high-low)/steps;
-  function evaluate(freq,fine=false) {
-    if(freq<low||freq>high)return null;
-    const period=1/freq, bins=fine?240:80;
-    const sums=new Float64Array(bins), counts=new Uint32Array(bins);
-    for(const [t,f] of p) {
-      const k=Math.floor((((t-t0)/period)%1+1)%1*bins)%bins;
-      sums[k]+=f;counts[k]++;
+  const {t,f}=packPoints(points,Number(options.cadence)||10/1440);
+  const n=t.length,t0=t[0];
+  let sumAll=0;for(let i=0;i<n;i++)sumAll+=f[i];
+  const mean=sumAll/n;
+  const center=median(Array.from(f));
+  const noise=Math.max(1e-8,1.4826*median(Array.from(f,v=>Math.abs(v-center))));
+  const budget=Number(options.budget)||3e9;
+  let oversample=Number(options.oversample)||2;
+  let grid=periodGrid(min,max,span,oversample);
+  const minOversample=oversample;
+  if(grid.count*n>budget){
+    oversample*=budget/(grid.count*n);
+    grid=periodGrid(min,max,span,oversample);
+  }
+  const undersampled=oversample<1;
+  function evaluate(freq,fine=false){
+    if(!(freq>0))return null;
+    const period=1/freq;
+    const bins=Math.max(48,Math.min(fine?1200:600,Math.ceil(period*24/(fine?.25:.5))));
+    const sums=new Float64Array(bins),counts=new Uint32Array(bins);
+    for(let i=0;i<n;i++){
+      const x=(t[i]-t0)*freq,k=((x-Math.floor(x))*bins)|0;
+      sums[k]+=f[i];counts[k]++;
     }
+    // Physical cap: 3x the central-transit duration of a Sun-like star,
+    // 13 h (P/365.25 d)^(1/3), which still admits evolved hosts down to ~rho_sun/27.
+    const maxHours=Math.min(16,24*.15*period,3*13*Math.cbrt(period/365.25));
+    const widths=[...new Set(DURATIONS_H.filter(d=>d<=Math.max(maxHours,.75))
+      .map(d=>Math.max(1,Math.round(d/24/period*bins))))].filter(w=>w<bins/2);
     let local=null;
-    for(const width of (fine?[1,2,3,4,6,9,13,21]:[1,2,4,7])) {
+    for(const width of widths){
       let sum=0,count=0;
       for(let k=0;k<width;k++){sum+=sums[k];count+=counts[k];}
-      for(let k=0;k<bins;k++) {
-        if(count>=5&&n-count>=5) {
-          const depth=(n*mean-sum)/(n-count)-sum/count;
-          const snr=depth/(noise*Math.sqrt(1/count+1/(n-count)));
-          if(depth>0&&(!local||snr>local.snr)) {
-            const epoch=t0+((k+width/2)/bins)*period;
-            local={period,epoch,depth:depth/mean,snr,duration:width/bins*period*24,count};
+      for(let k=0;k<bins;k++){
+        if(count>=5&&n-count>=5){
+          const depth=(sumAll-sum)/(n-count)-sum/count;
+          if(depth>0){
+            const snr=depth/(noise*Math.sqrt(1/count+1/(n-count)));
+            if(!local||snr>local.snr){
+              const epoch=t0+((k+width/2)/bins)*period;
+              local={period,epoch,depth:depth/mean,snr,duration:width/bins*period*24,count};
+            }
           }
         }
         const next=(k+width)%bins;
@@ -74,32 +145,69 @@ export function searchTransits(points, options={}) {
     }
     return local;
   }
-  const coarse=[];
-  for(let j=0;j<=steps;j++){
-    const candidate=evaluate(low+j*delta);
-    if(candidate)coarse.push(candidate);
+  // Coarse pass over the full grid, keeping well separated local maxima.
+  const peaks=[];
+  for(let i=0;i<grid.count;i++){
+    const c=evaluate(grid.frequency(i));
+    if(c)peaks.push({i,c});
   }
-  coarse.sort((a,b)=>b.snr-a.snr);
+  peaks.sort((a,b)=>b.c.snr-a.c.snr);
   const seeds=[];
-  for(const c of coarse){
-    const f=1/c.period;
-    if(seeds.every(s=>Math.abs(s-f)>2*delta))seeds.push(f);
-    if(seeds.length===12)break;
+  for(const p of peaks){
+    if(seeds.every(s=>Math.abs(s.i-p.i)>3))seeds.push(p);
+    if(seeds.length===10)break;
   }
-  const trial=[...seeds];
-  for(const f of seeds.slice(0,5))for(const factor of [.5,2,1/3,3])trial.push(f*factor);
-  for(const f of trial){
-    let centerFreq=f,localBest=null;
+  if(!seeds.length)throw Error('Uygun geçiş sinyali bulunamadı.');
+  const stepAt=i=>Math.abs(grid.frequency(i+1)-grid.frequency(i));
+  function refine(freq,step){
+    let best=evaluate(freq,true),c0=freq;
     for(let round=0;round<3;round++){
-      const radius=delta/Math.pow(12,round);
-      for(let k=-12;k<=12;k++){
-        const candidate=evaluate(centerFreq+radius*k/12,true);
-        if(candidate&&(!localBest||candidate.snr>localBest.snr))localBest=candidate;
+      const radius=step*1.5/Math.pow(6,round);
+      for(let k=-6;k<=6;k++){
+        const c=evaluate(c0+radius*k/6,true);
+        if(c&&(!best||c.snr>best.snr))best=c;
       }
-      if(localBest)centerFreq=1/localBest.period;
+      if(best)c0=1/best.period;
     }
-    if(localBest&&(!best||localBest.snr>best.snr))best=localBest;
+    return best;
   }
-  if(!best) throw Error('Uygun geçiş sinyali bulunamadı.');
-  return best;
+  const refined=seeds.map(s=>refine(grid.frequency(s.i),stepAt(s.i))).filter(Boolean);
+  refined.sort((a,b)=>b.snr-a.snr);
+  // Harmonic tests: a coarse grid can favour P/k or kP over the true period,
+  // so the best seeds are re-evaluated at simple period ratios.
+  const ratios=[1/3,1/2,2,3],tested=[];
+  let best=refined[0];
+  for(const c of refined.slice(0,3)){
+    for(const r of ratios){
+      const period=c.period*r;
+      if(period<min||period>max)continue;
+      const step=Math.abs(1/period-1/(period*(1+1/(span*grid.count))));
+      const h=refine(1/period,Math.max(step,stepAt(0)/Math.max(1,r)));
+      if(!h)continue;
+      tested.push({ratio:r,period:h.period,snr:h.snr});
+      if(h.snr>best.snr)best=h;
+    }
+  }
+  // Events at phase j/k of the selected period that match the primary depth imply
+  // that the true period is P/k (the "2P with every other transit" alias).
+  for(const k of [2,3]){
+    const sub=best.period/k;
+    if(sub<min)continue;
+    const half=best.duration/48,phaseDepths=[];
+    for(let j=0;j<k;j++){
+      const ep=best.epoch+j*sub;let s=0,c=0;
+      for(let i=0;i<n;i++){
+        const ph=((t[i]-ep)/best.period%1+1.5)%1-.5;
+        if(Math.abs(ph*best.period)<half){s+=f[i];c++;}
+      }
+      phaseDepths.push(c>=3?{depth:mean-s/c,err:noise/Math.sqrt(c)}:null);
+    }
+    if(phaseDepths.every(Boolean)&&phaseDepths.slice(1).every(d=>
+      d.depth>3*d.err&&Math.abs(d.depth-phaseDepths[0].depth)<3*Math.hypot(d.err,phaseDepths[0].err))){
+      const h=refine(1/sub,stepAt(0)*k);
+      if(h){best={...h,harmonicCorrection:k};break;}
+    }
+  }
+  return {...best,grid:{size:grid.count,oversample:+oversample.toFixed(3),requested:minOversample,undersampled,
+    method:'Ofir (2014) frequency grid; BLS box model; white-noise SNR'},harmonics:tested};
 }
