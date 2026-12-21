@@ -2,13 +2,16 @@
 
 Scores are ranking statistics, not calibrated false-alarm probabilities.
 """
+
 import json
 import math
 import sys
 import numpy as np
 
+
 def mad(x):
     return 1.4826 * np.median(np.abs(x - np.median(x))) if len(x) else 0.0
+
 
 def decimate(a, limit=8000):
     """Average consecutive points so at most `limit` remain.
@@ -17,27 +20,34 @@ def decimate(a, limit=8000):
     (used before 4.2) discarded (k-1)/k of the photons and lowered SNR by ~sqrt(k).
     Groups never span gaps longer than 10x the median cadence.
     """
-    a=np.asarray(a,dtype=float)
-    k=max(1,math.ceil(len(a)/limit))
-    if k==1: return a
-    t=a[:,0]
-    cad=np.median(np.diff(t)) if len(t)>1 else 0
-    gap=np.r_[False,np.diff(t)>10*cad] if cad>0 else np.zeros(len(t),bool)
-    seg=np.cumsum(gap)
-    idx=np.zeros(len(t),int);start=0;g=0
-    for s_ in np.split(np.arange(len(t)),np.flatnonzero(np.diff(seg))+1):
-        idx[s_]=g+np.arange(len(s_))//k;g=idx[s_[-1]]+1
-    counts=np.bincount(idx)
-    return np.column_stack([np.bincount(idx,weights=a[:,j])/counts for j in range(a.shape[1])])
+    a = np.asarray(a, dtype=float)
+    k = max(1, math.ceil(len(a) / limit))
+    if k == 1:
+        return a
+    t = a[:, 0]
+    cad = np.median(np.diff(t)) if len(t) > 1 else 0
+    gap = np.r_[False, np.diff(t) > 10 * cad] if cad > 0 else np.zeros(len(t), bool)
+    seg = np.cumsum(gap)
+    idx = np.zeros(len(t), int)
+    start = 0
+    g = 0
+    for s_ in np.split(np.arange(len(t)), np.flatnonzero(np.diff(seg)) + 1):
+        idx[s_] = g + np.arange(len(s_)) // k
+        g = idx[s_[-1]] + 1
+    counts = np.bincount(idx)
+    return np.column_stack([np.bincount(idx, weights=a[:, j]) / counts for j in range(a.shape[1])])
+
 
 def remove_known(a, known):
-    keep=np.ones(len(a),dtype=bool)
+    keep = np.ones(len(a), dtype=bool)
     for ep in known:
-        p,e,d=float(ep["period"]),float(ep["epoch"]),float(ep["duration"])
-        if p<=0 or d<=0: continue
-        phase=np.abs((a[:,0]-e+p/2)%p-p/2)
-        keep &= phase>max(d/24*1.5,.08)
+        p, e, d = float(ep["period"]), float(ep["epoch"]), float(ep["duration"])
+        if p <= 0 or d <= 0:
+            continue
+        phase = np.abs((a[:, 0] - e + p / 2) % p - p / 2)
+        keep &= phase > max(d / 24 * 1.5, 0.08)
     return a[keep]
+
 
 def biweight_location(y, c=5.0, iterations=5):
     """Tukey biweight location estimate (wotan default tuning constant c=5)."""
@@ -55,6 +65,7 @@ def biweight_location(y, c=5.0, iterations=5):
             return m_new
         m = m_new
     return m
+
 
 def biweight_trend(t, y, window):
     """Sliding biweight trend evaluated on knots spaced window/6 and interpolated.
@@ -76,12 +87,13 @@ def biweight_trend(t, y, window):
         return np.full(len(t), np.median(y))
     return np.interp(t, kt, kv)
 
-def binned(sectors, width=.02, known=None, window=2.0):
+
+def binned(sectors, width=0.02, known=None, window=2.0):
     ts, ys, ws = [], [], []
     for sector in sectors:
         a = np.asarray(sector["points"], dtype=float)
         a = a[np.isfinite(a).all(axis=1)]
-        a = remove_known(a,known or [])
+        a = remove_known(a, known or [])
         if len(a) < 30:
             continue
         a = a[np.argsort(a[:, 0])]
@@ -89,20 +101,24 @@ def binned(sectors, width=.02, known=None, window=2.0):
         y = y / biweight_trend(t, y, window) - 1 if window > 0 else y / np.median(y) - 1
         k = np.floor((t - t[0]) / width).astype(int)
         starts = np.r_[0, np.flatnonzero(np.diff(k)) + 1, len(k)]
-        bt = np.array([np.median(t[l:r]) for l,r in zip(starts[:-1],starts[1:])])
-        by = np.array([np.median(y[l:r]) for l,r in zip(starts[:-1],starts[1:])])
+        bt = np.array([np.median(t[l:r]) for l, r in zip(starts[:-1], starts[1:])])
+        by = np.array([np.median(y[l:r]) for l, r in zip(starts[:-1], starts[1:])])
         if len(by) < 10:
             continue
         # Estimate the scatter of neighbouring bins within a sector.
         close = np.diff(bt) < 2.5 * width
         noise = max(2e-6, mad(np.diff(by)[close]) / np.sqrt(2))
-        ts.extend(bt); ys.extend(by); ws.extend(np.full(len(by), 1 / noise**2))
+        ts.extend(bt)
+        ys.extend(by)
+        ws.extend(np.full(len(by), 1 / noise**2))
     if not ts:
         raise ValueError("Yeterli sektör ölçümü yok.")
     order = np.argsort(ts)
     return np.asarray(ts)[order], np.asarray(ys)[order], np.asarray(ws)[order]
 
-DURATIONS=[.06,.12,.24,.48,.96]
+
+DURATIONS = [0.06, 0.12, 0.24, 0.48, 0.96]
+
 
 def red_noise(t, y, w):
     """Noise inflation factor beta per box duration (Pont et al. 2006 style).
@@ -110,50 +126,54 @@ def red_noise(t, y, w):
     beta compares the robust scatter of box-averaged flux with the white-noise
     expectation from the per-bin weights; beta >= 1.
     """
-    wy = w*y
-    sw, sy = np.r_[0,np.cumsum(w)], np.r_[0,np.cumsum(wy)]
+    wy = w * y
+    sw, sy = np.r_[0, np.cumsum(w)], np.r_[0, np.cumsum(wy)]
     beta = {}
     for d in DURATIONS:
-        left = np.searchsorted(t,t-d/2)
-        right = np.searchsorted(t,t+d/2,side="right")
-        weight = sw[right]-sw[left]
-        ok = (right-left >= 3) & (weight > 0)
+        left = np.searchsorted(t, t - d / 2)
+        right = np.searchsorted(t, t + d / 2, side="right")
+        weight = sw[right] - sw[left]
+        ok = (right - left >= 3) & (weight > 0)
         if ok.sum() < 20:
             beta[d] = 1.0
             continue
-        mean = (sy[right]-sy[left])[ok]/weight[ok]
-        expected = np.median(1/np.sqrt(weight[ok]))
-        beta[d] = float(max(1.0, mad(mean)/expected)) if expected > 0 else 1.0
+        mean = (sy[right] - sy[left])[ok] / weight[ok]
+        expected = np.median(1 / np.sqrt(weight[ok]))
+        beta[d] = float(max(1.0, mad(mean) / expected)) if expected > 0 else 1.0
     return beta
+
 
 def beta_for(beta, d):
     keys = np.array(sorted(beta))
     return float(np.interp(np.log(d), np.log(keys), [beta[k] for k in keys]))
 
+
 def events(t, y, w, limit=80, beta=None):
     # Evaluate boxes only where measurements exist, using prefix sums.
-    wy = w*y
-    sw, sy = np.r_[0,np.cumsum(w)], np.r_[0,np.cumsum(wy)]
+    wy = w * y
+    sw, sy = np.r_[0, np.cumsum(w)], np.r_[0, np.cumsum(wy)]
     found = []
     for d in DURATIONS:
-        left = np.searchsorted(t,t-d/2)
-        right = np.searchsorted(t,t+d/2,side="right")
-        weight = sw[right]-sw[left]
-        depth = -(sy[right]-sy[left])/np.maximum(weight,1e-30)
-        snr = depth*np.sqrt(np.maximum(weight,0))/((beta or {}).get(d,1.0))
-        valid = (right-left >= 3) & (snr >= 5)
+        left = np.searchsorted(t, t - d / 2)
+        right = np.searchsorted(t, t + d / 2, side="right")
+        weight = sw[right] - sw[left]
+        depth = -(sy[right] - sy[left]) / np.maximum(weight, 1e-30)
+        snr = depth * np.sqrt(np.maximum(weight, 0)) / ((beta or {}).get(d, 1.0))
+        valid = (right - left >= 3) & (snr >= 5)
         for i in np.flatnonzero(valid):
-            found.append((float(snr[i]),float(t[i]),d,float(depth[i])))
+            found.append((float(snr[i]), float(t[i]), d, float(depth[i])))
     found.sort(reverse=True)
-    result=[]
-    for snr,epoch,d,depth in found:
-        if any(abs(epoch-e["epoch"]) < max(.4,(d+e["duration"])/2) for e in result):
+    result = []
+    for snr, epoch, d, depth in found:
+        if any(abs(epoch - e["epoch"]) < max(0.4, (d + e["duration"]) / 2) for e in result):
             continue
-        result.append(dict(epoch=epoch,duration=d,depth=depth,snr=snr))
-        if len(result)>=limit: break
+        result.append(dict(epoch=epoch, duration=d, depth=depth, snr=snr))
+        if len(result) >= limit:
+            break
     return result
 
-def period_aliases(t,y,w,beta,best,lo,hi,max_n=5000):
+
+def period_aliases(t, y, w, beta, best, lo, hi, max_n=5000):
     """Periods consistent with the detected events when coverage is sparse.
 
     With few observed transits separated by gaps, every P_obs * m / n that keeps
@@ -162,129 +182,182 @@ def period_aliases(t,y,w,beta,best,lo,hi,max_n=5000):
     Each candidate period is rejected if a predicted epoch with >= 3 bins of
     coverage is significantly (> 3 sigma) shallower than the measured depth.
     """
-    p,e,dur=best["period"],best["epoch"],best["duration"]/24
-    b=beta_for(beta,dur)
-    phase=np.abs((t-e+p/2)%p-p/2)
-    inside=phase<=dur/2
-    cyc=np.rint((t[inside]-e)/p).astype(int)
-    epochs=[]
-    ti,yi,wi=t[inside],y[inside],w[inside]
+    p, e, dur = best["period"], best["epoch"], best["duration"] / 24
+    b = beta_for(beta, dur)
+    phase = np.abs((t - e + p / 2) % p - p / 2)
+    inside = phase <= dur / 2
+    cyc = np.rint((t[inside] - e) / p).astype(int)
+    epochs = []
+    ti, yi, wi = t[inside], y[inside], w[inside]
     for c in np.unique(cyc):
-        m=cyc==c
-        if m.sum()<3: continue
-        wt=wi[m].sum()
-        if -(wi[m]*yi[m]).sum()/wt > 3*b/math.sqrt(wt): epochs.append(e+c*p)
-    if len(epochs)<2: return dict(periods=[float(p)],ambiguous=False)
-    first,last=min(epochs),max(epochs)
-    delta=last-first
-    depth=best["depth"]
-    allowed=[]
-    det=np.asarray(epochs)-first
-    for n in range(1,min(max_n,int(delta/lo))+1):
-        q=delta/n
-        if q>hi: continue
+        m = cyc == c
+        if m.sum() < 3:
+            continue
+        wt = wi[m].sum()
+        if -(wi[m] * yi[m]).sum() / wt > 3 * b / math.sqrt(wt):
+            epochs.append(e + c * p)
+    if len(epochs) < 2:
+        return dict(periods=[float(p)], ambiguous=False)
+    first, last = min(epochs), max(epochs)
+    delta = last - first
+    depth = best["depth"]
+    allowed = []
+    det = np.asarray(epochs) - first
+    for n in range(1, min(max_n, int(delta / lo)) + 1):
+        q = delta / n
+        if q > hi:
+            continue
         # every detected event must fall on a predicted epoch of the alias
-        off=np.abs(det/q-np.rint(det/q))*q
-        if np.any(off>dur/2): continue
-        ok=True
-        k0=math.floor((t[0]-first)/q)-1;k1=math.ceil((t[-1]-first)/q)+1
-        for k in range(k0,k1+1):
-            ep=first+k*q
+        off = np.abs(det / q - np.rint(det / q)) * q
+        if np.any(off > dur / 2):
+            continue
+        ok = True
+        k0 = math.floor((t[0] - first) / q) - 1
+        k1 = math.ceil((t[-1] - first) / q) + 1
+        for k in range(k0, k1 + 1):
+            ep = first + k * q
             # detected events are the evidence itself; only test the other predictions
-            if np.any(np.abs(np.asarray(epochs)-ep)<dur): continue
-            m=np.abs(t-ep)<=dur/2
-            if m.sum()<3: continue
-            wt=w[m].sum()
-            d=float(-(w[m]*y[m]).sum()/wt); err=b/math.sqrt(wt)
-            if d<depth-3*err: ok=False;break
-        if ok: allowed.append(float(q))
-    if not allowed: allowed=[float(p)]
-    return dict(periods=allowed,ambiguous=len(allowed)>1,baseline=float(delta),
-                note="Periods not excluded by coverage; equal-likelihood aliases of the detected events.")
+            if np.any(np.abs(np.asarray(epochs) - ep) < dur):
+                continue
+            m = np.abs(t - ep) <= dur / 2
+            if m.sum() < 3:
+                continue
+            wt = w[m].sum()
+            d = float(-(w[m] * y[m]).sum() / wt)
+            err = b / math.sqrt(wt)
+            if d < depth - 3 * err:
+                ok = False
+                break
+        if ok:
+            allowed.append(float(q))
+    if not allowed:
+        allowed = [float(p)]
+    return dict(
+        periods=allowed,
+        ambiguous=len(allowed) > 1,
+        baseline=float(delta),
+        note="Periods not excluded by coverage; equal-likelihood aliases of the detected events.",
+    )
+
 
 def search(req):
-    lo=max(2.,float(req.get("minPeriod",10)))
-    hi=min(300.,float(req.get("maxPeriod",300)))
-    if not lo<hi: raise ValueError("Geçersiz periyot aralığı.")
-    window=float(req.get("detrendWindow",2.0))
-    if window!=0 and not .5<=window<=10: raise ValueError("Trend penceresi 0 veya 0,5-10 gün olmalı.")
-    t,y,w=binned(req["sectors"],known=req.get("known",[]),window=window)
-    redNoise=bool(req.get("redNoise",True))
-    beta=red_noise(t,y,w) if redNoise else {d:1.0 for d in DURATIONS}
-    ev=events(t,y,w,beta=beta)
-    span=float(t[-1]-t[0])
-    seeds=[]
-    for i,a in enumerate(ev):
-        for b in ev[i+1:]:
-            delta=abs(a["epoch"]-b["epoch"])
-            if delta<lo: continue
-            for k in range(max(1,math.ceil(delta/hi)), min(100,math.floor(delta/lo))+1):
-                p=delta/k
-                seeds.append((min(a["snr"],b["snr"]),p,a["epoch"],(a["duration"]+b["duration"])/2))
+    lo = max(2.0, float(req.get("minPeriod", 10)))
+    hi = min(300.0, float(req.get("maxPeriod", 300)))
+    if not lo < hi:
+        raise ValueError("Geçersiz periyot aralığı.")
+    window = float(req.get("detrendWindow", 2.0))
+    if window != 0 and not 0.5 <= window <= 10:
+        raise ValueError("Trend penceresi 0 veya 0,5-10 gün olmalı.")
+    t, y, w = binned(req["sectors"], known=req.get("known", []), window=window)
+    redNoise = bool(req.get("redNoise", True))
+    beta = red_noise(t, y, w) if redNoise else {d: 1.0 for d in DURATIONS}
+    ev = events(t, y, w, beta=beta)
+    span = float(t[-1] - t[0])
+    seeds = []
+    for i, a in enumerate(ev):
+        for b in ev[i + 1 :]:
+            delta = abs(a["epoch"] - b["epoch"])
+            if delta < lo:
+                continue
+            for k in range(max(1, math.ceil(delta / hi)), min(100, math.floor(delta / lo)) + 1):
+                p = delta / k
+                seeds.append((min(a["snr"], b["snr"]), p, a["epoch"], (a["duration"] + b["duration"]) / 2))
     seeds.sort(reverse=True)
-    unique=[]
+    unique = []
     # Deduplicate ephemerides by their drift across the observed baseline.
-    for strength,p,epoch,d in seeds:
-        if any(abs(p/q-1)*span < .04 and abs((epoch-e+p/2)%p-p/2)<.08 for _,q,e,_ in unique):
+    for strength, p, epoch, d in seeds:
+        if any(abs(p / q - 1) * span < 0.04 and abs((epoch - e + p / 2) % p - p / 2) < 0.08 for _, q, e, _ in unique):
             continue
-        unique.append((strength,p,epoch,d))
-        if len(unique)>=1000: break
-    def score(p,epoch,d):
-        phase=np.abs((t-epoch+p/2)%p-p/2)
-        best=None
-        for duration in sorted(set([max(.06,d*.75),d,min(1.2,d*1.5)])):
-            mask=phase<=duration/2
-            weight=float(w[mask].sum())
-            if weight<=0: continue
-            depth=float(-(w[mask]*y[mask]).sum()/weight)
-            if depth<=0: continue
-            snr=depth*math.sqrt(weight)/beta_for(beta,duration)
-            cycles=np.rint((t[mask]-epoch)/p).astype(int)
-            _,inverse=np.unique(cycles,return_inverse=True)
-            cw=np.bincount(inverse,weights=w[mask])
-            cy=np.bincount(inverse,weights=-w[mask]*y[mask])
-            count=np.bincount(inverse)
-            support=int(np.sum((count>=3)&(cy/np.sqrt(cw)/beta_for(beta,duration)>=3)))
-            if support<2: continue
-            candidate=dict(period=float(p),epoch=float(epoch),duration=float(duration*24),
-                           depth=depth,snr=snr,events=int(support))
-            if best is None or snr>best["snr"]: best=candidate
-        return best
-    ranked=[]
-    for _,p,epoch,d in unique:
-        best=score(p,epoch,d)
-        if best: ranked.append(best)
-    ranked.sort(key=lambda r:(r["snr"],r["events"]),reverse=True)
-    # Refine the strongest aliases on the time scale of a transit.
-    refined=[]
-    for r in ranked[:12]:
-        p,e,d=r["period"],r["epoch"],r["duration"]/24
-        width=min(p*.002, d*p/max(span,p)*.8)
-        best=r
-        for dp in np.linspace(-width,width,7):
-            for de in np.linspace(-d*.3,d*.3,5):
-                if not lo<=p+dp<=hi: continue
-                candidate=score(p+dp,e+de,d)
-                if candidate and candidate["snr"]>best["snr"]: best=candidate
-        refined.append(best)
-    ranked=refined+ranked[12:]
-    ranked.sort(key=lambda r:(r["snr"],r["events"]),reverse=True)
-    alternatives=[]
-    for r in ranked:
-        if any(abs(r["period"]/a["period"]-1)*span < .08 for a in alternatives): continue
-        alternatives.append(r)
-        if len(alternatives)==8: break
-    found=alternatives[0] if alternatives else None
-    if found: found["aliases"]=period_aliases(t,y,w,beta,found,lo,hi)
-    return dict(found=found,alternatives=alternatives,
-                events=ev,span=span,binDays=.02,seedsTested=len(unique),
-                detrendWindow=window,redNoiseBeta={str(k):round(v,3) for k,v in beta.items()},
-                method=("Per-sector biweight detrending (%.2f d window); " % window if window else "Per-sector median normalisation; ")+
-                       ("red-noise scaled SNR; " if redNoise else "white-noise SNR; ")+
-                       "sector-binned event-pair search; two-event minimum; uncalibrated SNR")
+        unique.append((strength, p, epoch, d))
+        if len(unique) >= 1000:
+            break
 
-if __name__=="__main__":
+    def score(p, epoch, d):
+        phase = np.abs((t - epoch + p / 2) % p - p / 2)
+        best = None
+        for duration in sorted(set([max(0.06, d * 0.75), d, min(1.2, d * 1.5)])):
+            mask = phase <= duration / 2
+            weight = float(w[mask].sum())
+            if weight <= 0:
+                continue
+            depth = float(-(w[mask] * y[mask]).sum() / weight)
+            if depth <= 0:
+                continue
+            snr = depth * math.sqrt(weight) / beta_for(beta, duration)
+            cycles = np.rint((t[mask] - epoch) / p).astype(int)
+            _, inverse = np.unique(cycles, return_inverse=True)
+            cw = np.bincount(inverse, weights=w[mask])
+            cy = np.bincount(inverse, weights=-w[mask] * y[mask])
+            count = np.bincount(inverse)
+            support = int(np.sum((count >= 3) & (cy / np.sqrt(cw) / beta_for(beta, duration) >= 3)))
+            if support < 2:
+                continue
+            candidate = dict(
+                period=float(p),
+                epoch=float(epoch),
+                duration=float(duration * 24),
+                depth=depth,
+                snr=snr,
+                events=int(support),
+            )
+            if best is None or snr > best["snr"]:
+                best = candidate
+        return best
+
+    ranked = []
+    for _, p, epoch, d in unique:
+        best = score(p, epoch, d)
+        if best:
+            ranked.append(best)
+    ranked.sort(key=lambda r: (r["snr"], r["events"]), reverse=True)
+    # Refine the strongest aliases on the time scale of a transit.
+    refined = []
+    for r in ranked[:12]:
+        p, e, d = r["period"], r["epoch"], r["duration"] / 24
+        width = min(p * 0.002, d * p / max(span, p) * 0.8)
+        best = r
+        for dp in np.linspace(-width, width, 7):
+            for de in np.linspace(-d * 0.3, d * 0.3, 5):
+                if not lo <= p + dp <= hi:
+                    continue
+                candidate = score(p + dp, e + de, d)
+                if candidate and candidate["snr"] > best["snr"]:
+                    best = candidate
+        refined.append(best)
+    ranked = refined + ranked[12:]
+    ranked.sort(key=lambda r: (r["snr"], r["events"]), reverse=True)
+    alternatives = []
+    for r in ranked:
+        if any(abs(r["period"] / a["period"] - 1) * span < 0.08 for a in alternatives):
+            continue
+        alternatives.append(r)
+        if len(alternatives) == 8:
+            break
+    found = alternatives[0] if alternatives else None
+    if found:
+        found["aliases"] = period_aliases(t, y, w, beta, found, lo, hi)
+    return dict(
+        found=found,
+        alternatives=alternatives,
+        events=ev,
+        span=span,
+        binDays=0.02,
+        seedsTested=len(unique),
+        detrendWindow=window,
+        redNoiseBeta={str(k): round(v, 3) for k, v in beta.items()},
+        method=(
+            "Per-sector biweight detrending (%.2f d window); " % window
+            if window
+            else "Per-sector median normalisation; "
+        )
+        + ("red-noise scaled SNR; " if redNoise else "white-noise SNR; ")
+        + "sector-binned event-pair search; two-event minimum; uncalibrated SNR",
+    )
+
+
+if __name__ == "__main__":
     try:
-        print(json.dumps(search(json.load(sys.stdin)),allow_nan=False,separators=(",",":")))
+        print(json.dumps(search(json.load(sys.stdin)), allow_nan=False, separators=(",", ":")))
     except Exception as exc:
-        print(json.dumps({"error":str(exc)}));sys.exit(1)
+        print(json.dumps({"error": str(exc)}))
+        sys.exit(1)

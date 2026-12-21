@@ -1,4 +1,5 @@
 """Synthetic-signal tests for analysis-backend.py (TLS, MCMC, TTV, ModShift)."""
+
 import importlib.util
 import math
 import unittest
@@ -43,18 +44,34 @@ class AnalysisTests(unittest.TestCase):
         self.assertLess(r["metrics"]["MS1"], 0)
         self.assertAlmostEqual(abs(r["secondaryPhase"]), 0.5, delta=0.02)
         self.assertTrue(any("ikincil" in f for f in r["flags"]))
-        planet = A.modshift({"points": self.points(box(self.t, 4.0, 1.0, 0.15, 0.01)),
-                             "period": 4.0, "epoch": 1.0, "duration": 0.15 * 24})
+        planet = A.modshift(
+            {
+                "points": self.points(box(self.t, 4.0, 1.0, 0.15, 0.01)),
+                "period": 4.0,
+                "epoch": 1.0,
+                "duration": 0.15 * 24,
+            }
+        )
         self.assertFalse(any("ikincil" in f for f in planet["flags"]))
 
     def test_mcmc_recovers_radius_ratio(self):
         import batman
+
         params = batman.TransitParams()
         params.t0, params.per, params.rp, params.a, params.inc = 1.0, 3.5, 0.1, 10.5, 88.0
         params.ecc, params.w, params.u, params.limb_dark = 0.0, 90.0, [0.4, 0.25], "quadratic"
         y = batman.TransitModel(params, self.t).light_curve(params)
-        r = A.mcmc({"points": self.points(y, 1e-3), "period": 3.5, "epoch": 1.0, "duration": 3.0,
-                    "steps": 1500, "walkers": 24, "seed": 1})
+        r = A.mcmc(
+            {
+                "points": self.points(y, 1e-3),
+                "period": 3.5,
+                "epoch": 1.0,
+                "duration": 3.0,
+                "steps": 1500,
+                "walkers": 24,
+                "seed": 1,
+            }
+        )
         rp = r["posterior"]["rpRs"]
         self.assertLess(abs(rp["median"] - 0.1), 3 * max(rp["minus"], rp["plus"]) + 0.005)
         self.assertAlmostEqual(r["posterior"]["period"]["median"], 3.5, delta=5e-3)
