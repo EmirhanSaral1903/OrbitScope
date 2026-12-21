@@ -14,6 +14,68 @@ OrbitScope, ışık eğrilerindeki geçiş sinyallerini inceler. Bir sinyalin ad
 
 ## Sonuçları nasıl okumalı?
 
+### OrbitScope 4.2: yöntem düzeltmeleri ve yeniden ölçüm
+
+4.2'de arama kodu değişti. Önceki deneylerin hepsi aynı veri ve tohum değerleriyle yeniden çalıştırıldı. Eski ayarlarla tekrar çalıştırılan deneyler önceki sonuçları birebir verdi: 159/973 ve 13/189.
+
+| Değişiklik | Neden |
+| --- | --- |
+| Kısa periyot araması Ofir (2014) frekans ızgarası kullanır | Eski 1200 adımlı eşit aralıklı ızgara, uzun taban çizgilerinde gerçek tepeyi atlıyordu. Sonuç P/2, 2P veya P/3 olabiliyordu. |
+| Harmonik denetimi (P/3, P/2, 2P, 3P ve faz j/k derinlik testi) | Yanlış harmonik seçimini azaltır. |
+| Ölçümler 10 dakikalık kadansa ortalanır | 2 dakikalık TESS verisinde arama yaklaşık 10 kat hızlanır. Bilgi kaybı olmaz. |
+| Seyreltme, nokta atmak yerine grup ortalaması alır | Önceki `i % k` seyreltmesi 2 dakikalık veride ölçümlerin %55–75'ini atıyordu. SNR yaklaşık √k azalıyordu. |
+| Biweight trend giderme (kısa: 1 gün, uzun: 2 gün pencere) | Önceki kısa periyot penceresi en az 4,5 gündü. Uzun periyot araması yalnızca medyana bölüyordu. |
+| Uzun periyotta kırmızı gürültü katsayısı β | SNR, her kutu süresinde ölçülen β ile ölçeklenir (Pont ve diğerleri, 2006). |
+| İki olaylı (duo) adaylarda alias listesi | Kapsamla dışlanamayan bütün Δ/n periyotları raporlanır. |
+| Kutu süresine fiziksel üst sınır | Güneş benzeri merkezi geçiş süresinin 3 katı. Dönme artıklarının uzun kutularla yakalanmasını önler. |
+
+**Sentetik kısa periyot testi.** `compare-search.js`; 30 dakikalık kadans, 300 ppm beyaz gürültü ve 80 ppm, 4,7 günlük dönme, 200–800 ppm derinlik, P = 1–15 gün. İki arama aynı enjeksiyonları ve 4.2 trend gidermesini kullanır; fark yalnızca arama kodundandır.
+
+| Taban çizgisi | 4.1 araması | 4.2 araması |
+| --- | --- | --- |
+| 27 gün | 34/40 | 37/40 |
+| 360 gün | 22/30 (6 harmonik) | 30/30 |
+| 1400 gün | 10/16 (4 harmonik) | 16/16 |
+
+Kepler boyutunda bir eğride (67.000 nokta, 1400 gün) 4.2 araması yaklaşık 11 saniye sürer. Hesap bütçesi aşıldığında ızgara seyrekleşir ve sonuç `grid.undersampled` ile işaretlenir.
+
+**Gerçek TESS eğrileri.**
+
+| Deney | Önce | 4.2 |
+| --- | --- | --- |
+| TESS 3.0 test kümesi, periyot geri bulma | 72/200 | 85/200 |
+| TESS 3.0, kural tabanlı eleme duyarlılığı / yanlış pozitif oranı | %41 / %27 | %52 / %35 |
+| Uzun periyot, doğru periyot | 159/973 | 192/973 |
+| Uzun periyot, gerçek periyot alias listesinde | — | 309/973 |
+| Ek hedef deneyi, doğru periyot | 13/189 | 20/190 |
+| Ek hedef deneyi, gerçek periyot alias listesinde | — | 76/190 |
+
+Kural tabanlı elemede duyarlılık ve yanlış pozitif oranı birlikte arttı. Bu bir iyileşme değil, bir ödünleşimdir. Arama, yanlış pozitif TOI'lerdeki gerçek tutulmaları da daha sık buluyor. 3.0 lojistik modeli yalnızca 50 geliştirme hedefiyle eğitilir. Yeni tespitlerle bu modelin eşiği neredeyse her hedefi işaretledi: duyarlılık %86, yanlış pozitif oranı %49. Bu sonuç modelin daha iyi olduğunu göstermez.
+
+**Trend giderme hipotezi büyük ölçüde çürüdü.** Ek hedef deneyinde doğru periyot sayısı şöyle değişti (eski 13):
+
+| Varyant | Doğru periyot |
+| --- | --- |
+| Yalnızca trend giderme | 13 |
+| Yalnızca kırmızı gürültü | 13 |
+| Trend giderme ve kırmızı gürültü birlikte | 14 |
+| Yalnızca ortalamalı seyreltme | 15 |
+| Üçü birlikte | 20 |
+
+Asıl kazanç, nokta atan seyreltmenin kaldırılmasından geldi. Düşük geri bulmanın başlıca kalan nedenleri şunlardır:
+
+1. Gürültülü yıldızlar. Örneğin TIC 389371332'nin 6 dakikalık saçılımı yaklaşık 4000 ppm'dir. Bu yıldızda 1000 ppm'lik tek geçişin SNR'ı yaklaşık 1,6'dır.
+2. İki olaylı tespitlerde periyot dejenereliği. 60 gün deneyinde yanlış raporlanan periyotların çoğu 180 veya 240 gündü, yani 60'ın katları. İki olay arasındaki Δ için Δ/n periyotlarının hepsi veriyle uyumludur. 60 ve 100 gün sonuçlarının monoton olmamasının nedeni budur. Bu nedenle "alias listesinde" ölçütü ayrıca raporlanır.
+
+**Null testleri** (`null-test.py`, `null-test-short.js`). Ters çevrilmiş ve sektörleri zamanda kaydırılmış gerçek eğrilerde en yüksek SNR ölçüldü. Bilinen geçişler maskelendi.
+
+| Arama | Gerçekleme | Medyan | %10 eşiği | En büyük |
+| --- | --- | --- | --- | --- |
+| Kısa periyot (beyaz gürültü SNR) | 69 eğri | 6,9 | 17,4 | 59,9 |
+| Uzun periyot (β ölçekli SNR) | 10 yıldız, 210 gerçekleme | — | 9,4 | 33,3 |
+
+Null SNR yıldıza güçlü biçimde bağlıdır. TIC 261136679 ters çevrilmiş veride bile uzun periyotta SNR 28,9, kısa periyotta 59,9 üretir. Bu yıldızda bu düzeyin altındaki bir aday sistematik kaynaklı olabilir. Sabit bir SNR eşiği yanlış alarm olasılığı yerine geçmez. Ayrıntılar [data/null-test](../data/null-test/) dizinindedir.
+
 ### OrbitScope 4.0
 
 İki yıldızın yedi SPOC sektöründe 2.400 enjeksiyon yapıldı. Bunların 973'ünde en az iki geçiş gözlenebilirdi. Doğru periyot 159 denemede geri bulundu.
@@ -77,7 +139,13 @@ Kepler başlangıç testi `node run-benchmark.js` ile çalışır. Canlı entegr
 - TRICERATOPS, senaryo öncüllerine ve Monte Carlo örneklemesine bağlı FPP ve NFPP tahminleri sağlar. Başlangıçtaki 10.000 örneklik çalışma keşif amaçlıdır.
 - Geçiş bazlı bootstrap en az dört ölçülebilir geçiş gerektirir. Yarıçap aralığı yıldız yarıçapı belirsizliğini içermez.
 - Önceki lojistik model 3.000 KOI kaydıyla eğitildi. Yıldız bazlı test AUC değeri 0,772 oldu. İki görünümlü sinir ağının yaklaşık 0,942 AUC değeri sentetik testten gelir. Bu skorlar yeni bir TESS adayının kalibre edilmiş gezegen olasılığı değildir.
-- Gözlem planı yaklaşık UTC dönüşümü ve yıldız/Güneş yüksekliği kullanır. Yerel hava, ufuk ve teleskop koşulları ayrıca değerlendirilmelidir.
+- Gözlem planı BJD TDB zamanını ışık yolu düzeltmesiyle UTC'ye çevirir. Efemeris belirsizliği σ² = σ_T0² + n²σ_P² ile yayılır. Pencere ±3σ genişletilir. Yerel hava, ufuk ve teleskop koşulları ayrıca değerlendirilmelidir.
+- **TLS** (Hippke ve Heller, 2019) kenar kararmalı şablon kullanır. Raporlanan FAP, beyaz gürültü simülasyonlarına dayanır ve kırmızı gürültülü yıldızlarda iyimserdir.
+- **MCMC uydurma** batman ve emcee kullanır. Varsayımlar: dairesel yörünge, Kipping (2013) q1 ve q2 için düzgün öncül, düzgün b, log-düzgün ρ★, beyaz gürültü ve jitter. Uzun kadansta model pozlama süresi boyunca integre edilir. Zincir otokorelasyon süresinin 50 katından kısaysa uyarı verilir.
+- **TTV**, katlanmış geçişe uydurulan ve pozlamayla integre edilen yamuk şablonla her geçişin merkezini ölçer. Hatalar χ²/sd ile büyütülür. İlk sürüm sabit şablon kullanıyordu ve bir Kepler hedefinde sahte bir TTV (p = 3e-25) üretti. Şablon uydurulunca sonuç p = 0,86 oldu. Anlamlı bir p değeri tek başına TTV kanıtı değildir.
+- **ModShift**, Coughlin ve diğerleri (2016) ölçütlerinin bir yeniden uygulamasıdır: MS1–MS6, σ_FA1 Kepler DR25 TCE sayısıyla. Kepler hattıyla birebir aynı sonuç beklenmemelidir. Ghost/halo testi piksel arka plan verisi gerektirdiği için uygulanmadı.
+- **ExoFOP** özeti, topluluk takip kayıtlarının sayısını gösterir. Kayıt olmaması gözlem yapılmadığını kanıtlamaz.
+- Kepler KOI ile eğitilen lojistik skor TESS hedeflerinde gösterilmez, çünkü TESS'te doğrulanmadı.
 
 ## Kaynaklar ve sınırlar
 

@@ -63,14 +63,18 @@ Linux ve macOS üzerinde ortamı `python3.10 -m venv .venv-triceratops` ile olu�
 | OrbitScope 2.0 | FFI, TRICERATOPS ve otonom tarama |
 | OrbitScope 3.0 | TESS doğrulaması ve pilot karşılaştırması |
 | OrbitScope 4.0 | 2–300 gün aralığında çok sektörlü arama |
+| OrbitScope 4.2 | TLS, MCMC geçiş uydurma, TTV/O−C, ModShift, ExoFOP özeti, efemeris belirsizlikli gözlem planı |
 
 ## Bilimsel sonuçlar
 
 | Deney | Sonuç |
 | --- | --- |
-| TESS doğrulaması | 250 hedef, 200 test hedefi |
-| İlk uzun periyot deneyi | 2.400 deneme, 973 gözlenebilir, 159 doğru periyot |
-| Ek hedef deneyi | 8 yıldız, 720 deneme, 189 gözlenebilir, 13 doğru periyot |
+| TESS doğrulaması | 250 hedef, 200 test hedefi; 85 doğru periyot (4.1: 72) |
+| İlk uzun periyot deneyi | 2.400 deneme, 973 gözlenebilir, 192 doğru periyot (4.1: 159), 309'unda gerçek periyot alias listesinde |
+| Ek hedef deneyi | 8 yıldız, 720 deneme, 190 gözlenebilir, 20 doğru periyot (4.1: 13), 76'sında gerçek periyot alias listesinde |
+| Null testleri | Yanlış alarm SNR düzeyi yıldıza bağlı; bir yıldızda ters çevrilmiş veride SNR 29–60 |
+
+4.2 değişiklikleri ve önce/sonra karşılaştırması [araştırma belgesinde](docs/research.md#orbitscope-42-yöntem-düzeltmeleri-ve-yeniden-ölçüm) bulunur.
 
 İlk uzun periyot deneyi iki yıldız içerir. Ek deney önceki örneklerden ayrı, yüksek ekliptik enlemdeki sekiz yıldızı kullanır. Aynı yıldızdaki denemeler ilişkilidir. Sonuçlar tüm TESS yıldızlarına genellenemez ve skorlar gezegen olasılığı değildir.
 
@@ -85,10 +89,11 @@ Docker imajı Node.js, Python ve bilimsel bağımlılıkları içerir. Genel sun
 ```sh
 npm test
 node build-site.js
-python -m unittest discover -s tests -p test_long_search.py -v
+python -m unittest discover -s tests -p "test_*.py" -v
+npm run format:check
 ```
 
-Python testleri NumPy gerektirir. [GitHub Actions](https://github.com/EmirhanSaral1903/OrbitScope/actions) Node, Python, statik site ve Docker kontrollerini çalıştırır.
+Python testleri bilimsel ortamı gerektirir: `requirements-science.txt`. Biçim denetimi için önce `npm ci` çalıştırın. Kod Prettier ve Black ile biçimlendirilir; `npm run format` iki aracı birlikte çalıştırır. [GitHub Actions](https://github.com/EmirhanSaral1903/OrbitScope/actions) Node, Python, statik site ve Docker kontrollerini çalıştırır.
 
 ## Veri kaynakları
 
