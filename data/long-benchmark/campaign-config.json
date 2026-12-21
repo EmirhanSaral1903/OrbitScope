@@ -1,0 +1,8 @@
+{
+  "targets": [
+    {"tic": "88863718", "ra": 122.580465, "dec": -5.513852}
+  ],
+  "minPeriod": 10,
+  "maxPeriod": 300,
+  "vet": true
+}

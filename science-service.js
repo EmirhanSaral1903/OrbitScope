@@ -9,12 +9,12 @@ const root=path.dirname(fileURLToPath(import.meta.url)),exec=promisify(execFile)
 const localPython=path.join(root,'.venv',process.platform==='win32'?'Scripts/python.exe':'bin/python');
 const python=process.env.ORBITSCOPE_PYTHON||(existsSync(localPython)?localPython:process.platform==='win32'?'python':'python3');
 export function scienceProcess(mode,request){
-  if(!['bls','pixels','fit','plan','ffi','multi','field'].includes(mode))throw Error('Geçersiz bilimsel işlem.');
+  if(!['bls','pixels','fit','plan','ffi','multi','field','long'].includes(mode))throw Error('Geçersiz bilimsel işlem.');
   return new Promise((resolve,reject)=>{
-    const script=mode==='field'?'ffi-field-backend.py':mode==='ffi'?'ffi-backend.py':mode==='multi'?'multi-backend.py':['fit','plan'].includes(mode)?'discovery-backend.py':'science-backend.py';
+    const script=mode==='long'?'long-search.py':mode==='field'?'ffi-field-backend.py':mode==='ffi'?'ffi-backend.py':mode==='multi'?'multi-backend.py':['fit','plan'].includes(mode)?'discovery-backend.py':'science-backend.py';
     const child=spawn(python,[path.join(root,script),mode],{windowsHide:true,stdio:['pipe','pipe','pipe']});
     let out='',err='',done=false;
-    const timer=setTimeout(()=>{child.kill();finish(Error('Bilimsel işlem zaman aşımına uğradı.'));},180000);
+    const timer=setTimeout(()=>{child.kill();finish(Error('Bilimsel işlem zaman aşımına uğradı.'));},mode==='long'?600000:180000);
     function finish(error,value){if(done)return;done=true;clearTimeout(timer);error?reject(error):resolve(value);}
     child.stdout.on('data',d=>{out+=d;if(out.length>8*1024*1024){child.kill();finish(Error('Çıktı sınırı aşıldı.'));}});
     child.stderr.on('data',d=>{if(err.length<4000)err+=d;});

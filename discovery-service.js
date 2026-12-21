@@ -31,6 +31,13 @@ function coord(ra,dec){
   return [+ra,+dec];
 }
 function nasaURL(query){return 'https://exoplanetarchive.ipac.caltech.edu/TAP/sync?'+new URLSearchParams({query,format:'csv'});}
+export async function knownEphemerides(tic,fetchRows=cached){
+  if(!/^\d{1,12}$/.test(String(tic)))throw Error('Geçersiz TIC.');
+  const rows=await fetchRows(nasaURL('select toi,pl_orbper,pl_tranmid,pl_trandurh from toi where tid='+tic));
+  return rows.filter(r=>r.pl_orbper!==''&&r.pl_tranmid!==''&&r.pl_trandurh!==''&&+r.pl_orbper>0&&+r.pl_trandurh>0)
+    .map(r=>({toi:r.toi,period:+r.pl_orbper,epoch:+r.pl_tranmid-2457000,duration:+r.pl_trandurh}))
+    .filter(r=>[r.period,r.epoch,r.duration].every(Number.isFinite));
+}
 function bounds(ra,dec,arcsec){
   const d=arcsec/3600,spread=Math.min(180,d/Math.max(.000001,Math.cos(dec*Math.PI/180)));
   const lo=(ra-spread+360)%360,hi=(ra+spread)%360;

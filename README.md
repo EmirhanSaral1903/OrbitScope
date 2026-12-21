@@ -1,5 +1,29 @@
 # OrbitScope
 
+## OrbitScope 4.0
+
+**OrbitScope 4.0** menüsü çok sektörlü uzun periyot aramasını, tek geçiş aralıklarını, birleşik kontrolleri ve araştırma paketini sunar. Kampanya hedeflerine sektör listesi verilmezse MAST sorgulanır. SPOC eğrisi bulunamayan sektörler ve sorgu hataları sonuçta gösterilir. Bilinen NASA TOI geçişleri maskelenir. Katalog kontrolü eksik hedefler inceleme sırasına alınmaz.
+
+Arama 2–300 gün aralığında olay çiftlerini eşleştirir ve en az iki ölçülebilir olayı arar. Sektörler ayrı normalize edilir, zaman boşlukları korunur. En fazla 80 olay ve 1.000 başlangıç ephemerisi incelenir. Skor bir yanlış alarm olasılığı sağlamaz. Piksel merkezi, Gaia komşuları ve tek/çift geçiş kontrolleri adaylara uyarı ekler. Tek geçiş aralıkları yıldız yoğunluğu, dışmerkezlik, geçiş geometrisi ve yaklaşık gözlem verimine bağlıdır.
+
+### Gerçek deney sonuçları
+
+İki yıldızın yedi SPOC sektörüyle 2.400 enjeksiyon denemesi yapıldı. 973 denemede en az iki geçiş gözlenebilirdi. 159 doğru periyot geri bulundu. Periyot bazında geri bulma sayıları 400 denemede 14 gün için 118, 30 gün için 31, 60 gün için 2, 100 gün için 8, 200 ve 280 gün için 0 oldu. 280 günlük denemelerin hiçbirinde iki geçiş gözlenemedi. Bu küçük, tekrar kullanılan yıldız örneklemi genel TESS bulunabilirliğini ölçmez.
+
+Otomatik kampanyada TIC 88863718 için MAST altı sektör bildirdi. Dört sektörde SPOC eğrisi bulundu. İki sektör eksik olarak kaydedildi. Katalogda bilinen hedef elendi ve yeni doğrulanmış gezegen bulunmadı. İki hedefli karşılaştırma kampanyası da `data/long-benchmark/campaign.json` dosyasındadır.
+
+### Yeniden üretme
+
+```powershell
+npm test
+python -m unittest discover -s tests -p test_long_search.py -v
+node prepare-long-hosts.js
+python long-injections.py --repeats 100 --workers 6
+node run-campaign4.js data/long-benchmark/campaign-config.json data/long-benchmark/campaign-auto.json
+```
+
+Bilimsel Python ortamı için `requirements-science.txt` kurulumuna bakın. Hazırlama ve kampanya işlemleri internet gerektirir. Ham eğriler yerel önbellekte tutulur. Enjeksiyonlar kesilirse aynı tasarımla kaldığı yerden devam eder. Kaynak adresleri ve ayrıntılı sonuçlar `data/long-benchmark` içindedir. ZIP paketi CSV, SVG, kampanya ve SHA-256 özetlerini içerir.
+
 ## OrbitScope 3.0
 
 **OrbitScope 3.0** menüsünde TESS doğrulaması, yöntem karşılaştırması, enjeksiyon sonuçları, keşif pilotu, inceleme panosu ve araştırma paketi bulunur. GitHub Actions her push ve pull request için Node testlerini ve Python sözdizimi kontrolünü çalıştırır.

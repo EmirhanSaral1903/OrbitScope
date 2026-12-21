@@ -1,0 +1,71 @@
+{
+  "created": "2026-12-21T05:04:53.320Z",
+  "hosts": [
+    {
+      "tic": "88863718",
+      "sectors": [
+        34,
+        61,
+        88,
+        99
+      ],
+      "sources": [
+        {
+          "sector": 34,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0000/8886/3718/tess2021014023720-s0034-0000000088863718-0204-s_lc.fits"
+        },
+        {
+          "sector": 61,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0061/0000/0000/8886/3718/tess2023018032328-s0061-0000000088863718-0250-s_lc.fits"
+        },
+        {
+          "sector": 88,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0088/0000/0000/8886/3718/tess2025014115807-s0088-0000000088863718-0285-s_lc.fits"
+        },
+        {
+          "sector": 99,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0099/0000/0000/8886/3718/tess2026005125623-s0099-0000000088863718-0300-s_lc.fits"
+        }
+      ],
+      "known": [
+        {
+          "toi": "1001.01",
+          "period": 1.9316462,
+          "epoch": 2987.948873,
+          "duration": 3.166
+        }
+      ]
+    },
+    {
+      "tic": "261136679",
+      "sectors": [
+        1,
+        4,
+        27
+      ],
+      "sources": [
+        {
+          "sector": 1,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0002/6113/6679/tess2018206045859-s0001-0000000261136679-0120-s_lc.fits"
+        },
+        {
+          "sector": 4,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0004/0000/0002/6113/6679/tess2018292075959-s0004-0000000261136679-0124-s_lc.fits"
+        },
+        {
+          "sector": 27,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0002/6113/6679/tess2020186164531-s0027-0000000261136679-0189-s_lc.fits"
+        }
+      ],
+      "known": [
+        {
+          "toi": "144.01",
+          "period": 6.2678139,
+          "epoch": 3901.578202,
+          "duration": 2.789
+        }
+      ]
+    }
+  ],
+  "selection": "Convenience sample of pinned TESS targets and spread-out SPOC sectors. Known ephemerides from NASA Exoplanet Archive TOI."
+}

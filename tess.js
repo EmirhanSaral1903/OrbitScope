@@ -22,6 +22,28 @@ export async function tessObservations(tic) {
     {paramName:'dataproduct_type',values:['timeseries']}]});
   return obs.map(o=>({obsid:String(o.obsid),id:o.obs_id,sector:o.sequence_number,exptime:o.t_exptime,ra:o.s_ra,dec:o.s_dec}));
 }
+export async function tessObservationsAll(tic) {
+  if(!/^\d{1,12}$/.test(String(tic)))throw Error('Geçersiz TIC kimliği.');
+  const rows=[];
+  for(let page=1;page<=20;page++){
+    const request={service:'Mast.Caom.Filtered',params:{columns:'obsid,obs_id,sequence_number,t_exptime,target_name,s_ra,s_dec',filters:[
+      {paramName:'obs_collection',values:['TESS']},{paramName:'target_name',values:[String(tic)]},
+      {paramName:'dataproduct_type',values:['timeseries']}]},format:'json',pagesize:500,page};
+    const url='https://mast.stsci.edu/api/v0/invoke?'+new URLSearchParams({request:JSON.stringify(request)});
+    let data;
+    try{data=JSON.parse((await download(url)).toString());}
+    catch(e){
+      if(page!==1)throw e;
+      const fallback=await tessObservations(tic);
+      return {rows:fallback.map(r=>({sequence_number:r.sector,t_exptime:r.exptime,s_ra:r.ra,s_dec:r.dec})),
+        truncated:fallback.length>=500};
+    }
+    if(data.status==='ERROR')throw Error(data.msg||'MAST sorgusu başarısız.');
+    const batch=data.data||[];rows.push(...batch);
+    if(batch.length<500)return {rows,truncated:false};
+  }
+  return {rows,truncated:true};
+}
 export async function tessFiles(tic,sector,kind='lc') {
   if(!/^\d{1,12}$/.test(String(tic))||!/^\d{1,4}$/.test(String(sector)))throw Error('Geçersiz TIC veya sektör.');
   const groups=String(tic).padStart(16,'0').match(/.{4}/g).join('/');

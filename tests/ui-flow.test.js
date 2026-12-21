@@ -40,6 +40,7 @@ test('application views load real data and open a TESS target',async()=>{
     else if(url==='/api/discovery/plan')data={events:[{utc:'2026-12-21T00:00:00Z',minAltitude:40,visible:true}],note:'Test'};
     else if(url==='/api/autonomy')data={state:{config:{targets:[],hour:2,enabled:false},job:null},benchmark:null,benchmarkStatus:{status:'idle'}};
     else if(url==='/api/science3')data={manifestCount:250,validation:{counts:{test:200,development:50},methods:{},recovery:{periodRecovered:72,test:200}},pilot:{status:'idle',results:[]},candidates:[]};
+    else if(url==='/api/science4')data={campaign:{status:'idle',results:[]},injection:{trials:2400,hosts:2,grid:[]}};
     else if(url==='/api/autonomy/field')data={stars:[{ra:122,dec:-5,found:{period:3},assessment:{candidate:true}}],source:'https://mast.stsci.edu/'};
     else throw Error('Unexpected URL '+url);
     return {ok:true,json:async()=>data};
@@ -99,4 +100,7 @@ test('application views load real data and open a TESS target',async()=>{
   assert.match(element('#main').innerHTML,/OrbitScope 3.0/);
   assert.match(element('#main').innerHTML,/200 test/);
   assert.match(element('#main').innerHTML,/Araştırma panosu/);
+  click({nav:'science4'});await flush();
+  assert.match(element('#main').innerHTML,/Uzun periyot araştırması/);
+  assert.match(element('#main').innerHTML,/2400 deneme/);
 });

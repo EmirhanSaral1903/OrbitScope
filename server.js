@@ -17,6 +17,9 @@ import {publication} from './publication.js';
 import {combineSectors} from './autonomy-science.js';
 import {startPilot} from './discovery3.js';
 import {science3State,science3Model,science3Package} from './science3-service.js';
+import {startCampaign4} from './campaign4.js';
+import {singlePosterior} from './science4.js';
+import {science4State,science4Package} from './science4-service.js';
 const exec = promisify(execFile);
 const root = path.dirname(fileURLToPath(import.meta.url));
 let autonomyDepsPromise;
@@ -85,8 +88,12 @@ function csvRows(text) {
 const columns=['kepoi_name','kepid','koi_disposition','koi_period','koi_duration','koi_depth','koi_prad','koi_model_snr','koi_time0bk','ra','dec','koi_srad','koi_smass','koi_steff'];
 const query="select top 12 "+columns.join(',')+" from cumulative where koi_disposition='CANDIDATE' and koi_prad between 1 and 6 and koi_depth between 500 and 7000 and koi_period between 3 and 20 and koi_duration between 1 and 6 order by koi_model_snr desc";
 const tessCache=path.join(root,'data','tess');
+const downloadedTess=path.join(root,'.cache','tess');
 async function cachedTess(tic,sector) {
-  try{return JSON.parse(await readFile(path.join(tessCache,tic+'-s'+sector+'.json'),'utf8'));}catch{return null;}
+  for(const dir of [tessCache,downloadedTess]){
+    try{return JSON.parse(await readFile(path.join(dir,tic+'-s'+sector+'.json'),'utf8'));}catch{}
+  }
+  return null;
 }
 async function tessSearch(tic,live=false) {
   if(!/^\d{1,12}$/.test(tic))throw Error('Geçersiz TIC kimliği.');
@@ -104,8 +111,8 @@ export async function loadTess(tic,sector) {
   const f=files[0],raw=await download(f.source);
   const points=readFits(f.filename.endsWith('.gz')?gunzipSync(raw):raw);
   const data={tic,sector:Number(sector),source:f.source,filename:f.filename,points};
-  await mkdir(tessCache,{recursive:true});
-  await writeFile(path.join(tessCache,tic+'-s'+sector+'.json'),JSON.stringify(data));
+  await mkdir(downloadedTess,{recursive:true});
+  await writeFile(path.join(downloadedTess,tic+'-s'+sector+'.json'),JSON.stringify(data));
   return data;
 }
 export async function curve(kic) {
@@ -131,6 +138,13 @@ export const server=http.createServer(async(req,res)=>{
   try {
     const url=new URL(req.url,'http://localhost');
     const json=(obj,status=200)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(obj));};
+    if(req.method==='GET'&&url.pathname==='/api/science4')return json(await science4State());
+    if(req.method==='POST'&&url.pathname==='/api/science4/campaign')return json(await startCampaign4(await readJSON(req),{loadTess}));
+    if(req.method==='POST'&&url.pathname==='/api/science4/single')return json(singlePosterior(await readJSON(req)));
+    if(req.method==='GET'&&url.pathname==='/api/science4/package'){
+      const data=await science4Package();
+      res.writeHead(200,{'Content-Type':'application/zip','Content-Disposition':'attachment; filename="orbitscope-4-research.zip"'});return res.end(data);
+    }
     if(req.method==='GET'&&url.pathname==='/api/science3')return json(await science3State());
     if(req.method==='POST'&&url.pathname==='/api/science3/pilot'){
       const b=await readJSON(req),{model,cut}=await science3Model();
@@ -249,7 +263,7 @@ export const server=http.createServer(async(req,res)=>{
       period:Number(url.searchParams.get('period')),epoch:Number(url.searchParams.get('epoch')),duration:Number(url.searchParams.get('duration'))
     }));
     const name=url.pathname==='/'?'index.html':url.pathname.slice(1);
-    if(!['index.html','app.js','science.js','research.js','validation.js','advanced.js','discovery-core.js','discovery-ui.js','autonomy-ui.js','autonomy-core.js','science3-ui.js','lab-ui.js','worker.js','style.css'].includes(name)) return json({error:'Bulunamadı'},404);
+    if(!['index.html','app.js','science.js','research.js','validation.js','advanced.js','discovery-core.js','discovery-ui.js','autonomy-ui.js','autonomy-core.js','science3-ui.js','science4-ui.js','lab-ui.js','worker.js','style.css'].includes(name)) return json({error:'Bulunamadı'},404);
     const content=await readFile(path.join(root,'public',name));
     res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream'});res.end(content);
   } catch(e) {

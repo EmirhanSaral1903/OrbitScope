@@ -4,6 +4,7 @@ import {analyze,labHTML,drawPeriod,orbitController,skyHTML,drawSky,reportHTML,dr
 import {discoveryHTML} from './discovery-ui.js';
 import {autonomyController} from './autonomy-ui.js';
 import {science3Controller} from './science3-ui.js';
+import {science4Controller} from './science4-ui.js';
 const paths={
   grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   radar:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l7-7M12 3v2M3 12h2M12 19v2"/>',
@@ -34,10 +35,12 @@ navs.push(['workspace','archive','Aday yönetimi'],['automation','history','Otom
 navs.push(['discovery','spark','Keşif merkezi']);
 navs.push(['autonomy','radar','OrbitScope 2.0']);
 navs.push(['science3','radar','OrbitScope 3.0']);
+navs.push(['science4','radar','OrbitScope 4.0']);
 Object.assign(state,{validation:null,workspace:null,workspaceError:''});
 state.discoveries=new WeakMap();
 const autonomy=autonomyController({api,render:()=>{if(state.view==='autonomy')render();},toast});
 const science3=science3Controller({api,render:()=>{if(state.view==='science3')render();},toast});
+const science4=science4Controller({api,render:()=>{if(state.view==='science4')render();},toast});
 try{state.history=JSON.parse(localStorage.getItem('orbitscope-history')||'[]');if(!Array.isArray(state.history))state.history=[];}catch{}
 const current=()=>state.custom||state.rows[state.selected];
 const selectedIndex=()=>state.custom?-1:state.selected;
@@ -514,7 +517,7 @@ function render(){
   chartObserver?.disconnect();planetObserver?.disconnect();stopOrbit?.();stopOrbit=null;nav();
   const main=$('#main');
   if(!state.rows.length){main.innerHTML='<div class="empty">Katalog yükleniyor…</div>';return;}
-  main.innerHTML=({overview,scan:scanPage,archive,history:historyPage,tess:tessPage,lab:researchPage,workspace:workspacePage,automation:automationPage,discovery:discoveryPage,autonomy:autonomy.html,science3:science3.html,
+  main.innerHTML=({overview,scan:scanPage,archive,history:historyPage,tess:tessPage,lab:researchPage,workspace:workspacePage,automation:automationPage,discovery:discoveryPage,autonomy:autonomy.html,science3:science3.html,science4:science4.html,
     sky:()=>state.research?skyHTML(skyTargets()):'<div class="notice">Gökyüzü verileri yükleniyor…</div>'}[state.view])();
   if(state.view==='overview'){
     drawPlanet();drawChart();
@@ -731,7 +734,13 @@ function navigate(view){
   if(['workspace','automation','discovery'].includes(view))loadWorkspace();
   if(view==='autonomy')autonomy.refresh().then(()=>{if(!autoConfigLoaded){autonomy.syncConfig();autoConfigLoaded=true;}if(state.view==='autonomy')render();});
   if(view==='science3')science3.refresh().then(()=>{if(state.view==='science3')render();});
+  if(view==='science4')science4.refresh().then(()=>{if(state.view==='science4')render();});
 }
+const science4Poll=setInterval(async()=>{
+  if(state.view!=='science4'||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
+  if(await science4.refresh()&&state.view==='science4')render();
+},5000);
+science4Poll.unref?.();
 const science3Poll=setInterval(async()=>{
   if(state.view!=='science3'||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
   const changed=await science3.refresh();
@@ -824,6 +833,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.discoveryOpen!==undefined){openSaved(Number(b.dataset.discoveryOpen),'discovery');return;}
   if(b.dataset.action?.startsWith('auto-')){autonomy.action(b.dataset.action.slice(5),current());return;}
   if(b.dataset.action?.startsWith('s3-')){science3.action(b.dataset.action.slice(3),b);return;}
+  if(b.dataset.action?.startsWith('s4-')){science4.action(b.dataset.action.slice(3),b);return;}
   if(b.dataset.history!==undefined){
     const h=state.history[Number(b.dataset.history)];pending=null;
     if(h)resultModal(h.result,h.label);return;
@@ -878,6 +888,7 @@ document.addEventListener('change',e=>{
 document.addEventListener('input',e=>{
   autonomy.update(e.target);
   science3.update(e.target);
+  science4.update(e.target);
   if(e.target.id==='archiveSearch'){state.search=e.target.value;$('#archiveTable').innerHTML=tableHTML(filtered());}
   if(e.target.dataset?.draft&&state.view==='discovery')editDiscovery(e.target.dataset.draft,e.target.value);
 });
