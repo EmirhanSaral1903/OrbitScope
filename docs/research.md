@@ -74,7 +74,7 @@ Asıl kazanç, nokta atan seyreltmenin kaldırılmasından geldi. Düşük geri 
 | Kısa periyot (beyaz gürültü SNR) | 69 eğri | 6,9 | 17,4 | 59,9 |
 | Uzun periyot (β ölçekli SNR) | 10 yıldız, 210 gerçekleme | — | 9,4 | 33,3 |
 
-Null SNR yıldıza güçlü biçimde bağlıdır. TIC 261136679 ters çevrilmiş veride bile uzun periyotta SNR 28,9, kısa periyotta 59,9 üretir. Bu yıldızda bu düzeyin altındaki bir aday sistematik kaynaklı olabilir. Sabit bir SNR eşiği yanlış alarm olasılığı yerine geçmez. Ayrıntılar [data/null-test](../data/null-test/) dizinindedir.
+Null SNR yıldıza güçlü biçimde bağlıdır. TIC 261136679 ters çevrilmiş veride bile uzun periyotta SNR 28,9, kısa periyotta 59,9 üretir. Bu yıldız pi Mensae'dir (HD 39091, V ≈ 5,7). Çok parlak yıldızlarda fotometri sistematikleri daha belirgin olabilir. Ancak bu nedenin bu yıldız için doğrulanması piksel düzeyinde inceleme gerektirir. Bu yıldızda bu düzeyin altındaki bir aday sistematik kaynaklı olabilir. Sabit bir SNR eşiği yanlış alarm olasılığı yerine geçmez. Ayrıntılar [data/null-test](../data/null-test/) dizinindedir.
 
 ### OrbitScope 4.0
 
@@ -144,7 +144,7 @@ Kepler başlangıç testi `node run-benchmark.js` ile çalışır. Canlı entegr
 - **MCMC uydurma** batman ve emcee kullanır. Varsayımlar: dairesel yörünge, Kipping (2013) q1 ve q2 için düzgün öncül, düzgün b, log-düzgün ρ★, beyaz gürültü ve jitter. Uzun kadansta model pozlama süresi boyunca integre edilir. Zincir otokorelasyon süresinin 50 katından kısaysa uyarı verilir.
 - **TTV**, katlanmış geçişe uydurulan ve pozlamayla integre edilen yamuk şablonla her geçişin merkezini ölçer. Hatalar χ²/sd ile büyütülür. İlk sürüm sabit şablon kullanıyordu ve bir Kepler hedefinde sahte bir TTV (p = 3e-25) üretti. Şablon uydurulunca sonuç p = 0,86 oldu. Anlamlı bir p değeri tek başına TTV kanıtı değildir.
 - **ModShift**, Coughlin ve diğerleri (2016) ölçütlerinin bir yeniden uygulamasıdır: MS1–MS6, σ_FA1 Kepler DR25 TCE sayısıyla. Kepler hattıyla birebir aynı sonuç beklenmemelidir. Ghost/halo testi piksel arka plan verisi gerektirdiği için uygulanmadı.
-- **ExoFOP** özeti, topluluk takip kayıtlarının sayısını gösterir. Kayıt olmaması gözlem yapılmadığını kanıtlamaz.
+- **ExoFOP** özeti, `target.php?json` yanıtındaki topluluk takip kayıtlarını sayar: görüntüleme, spektroskopi, zaman serisi ve yakın yıldız eşleri. TFOPWG sınıflandırmasını da gösterir. Yanıt biçimi 2026-12-21'de gerçek veriyle doğrulandı, ancak resmi olarak sürümlenmiyor. Kayıt olmaması gözlem yapılmadığını kanıtlamaz.
 - Kepler KOI ile eğitilen lojistik skor TESS hedeflerinde gösterilmez, çünkü TESS'te doğrulanmadı.
 
 ## Kaynaklar ve sınırlar
