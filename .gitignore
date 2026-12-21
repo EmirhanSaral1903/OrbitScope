@@ -6,3 +6,4 @@ __pycache__/
 data/workspace.json
 data/automation.json
 _site/
+node_modules/

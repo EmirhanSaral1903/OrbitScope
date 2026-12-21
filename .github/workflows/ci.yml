@@ -16,10 +16,16 @@ jobs:
         with:
           python-version: '3.11'
       - run: npm test
-      - name: Test long-period search
+      - name: Install scientific Python dependencies
+        run: python -m pip install -r requirements-science.txt
+      - name: Python tests (long-period search, TLS, MCMC, TTV, ModShift)
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Check formatting
         run: |
-          python -m pip install "numpy>=1.23,<3"
-          python -m unittest discover -s tests -p 'test_long_search.py' -v
+          npm ci
+          npx prettier --check .
+          python -m pip install "black>=24,<27"
+          python -m black --check .
       - name: Check Python syntax
         run: python -m compileall -q -x '(\.venv|\.cache|node_modules)' .
       - name: Build static site
