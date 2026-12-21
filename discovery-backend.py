@@ -142,6 +142,9 @@ def plan(req):
     if not (0<=ra<360 and -90<=dec<=90 and -90<=lat<=90 and -180<=lon<=180 and
             0<p<=5000 and 0<hours<p*24/2 and 1<=days<=30 and 0<=min_alt<90 and -90<=sun_alt<=0):
         raise ValueError("Geçersiz gözlem parametreleri.")
+    perr=float(req.get("periodError") or 0); eerr=float(req.get("epochError") or 0)
+    if perr<0 or eerr<0 or not (math.isfinite(perr) and math.isfinite(eerr)):
+        raise ValueError("Geçersiz efemeris belirsizliği.")
     loc=EarthLocation.from_geodetic(lon*u.deg,lat*u.deg,0*u.m)
     target=SkyCoord(ra*u.deg,dec*u.deg)
     start=Time(str(req["start"])+"T00:00:00",scale="utc")
@@ -160,15 +163,19 @@ def plan(req):
             for _ in range(2): obs=bary-obs.light_travel_time(target,kind="barycentric")
             utc=obs.utc
             if utc < start or utc >= start+days*u.day: continue
-            times=utc+np.array([-hours/2-.5,0,hours/2+.5])*u.hour
+            # Linear ephemeris propagation: sigma_T(n)^2 = sigma_T0^2 + n^2 sigma_P^2 (days).
+            sigma=math.hypot(eerr,cycle*perr)
+            pad=.5+3*sigma*24
+            times=utc+np.array([-hours/2-pad,0,hours/2+pad])*u.hour
             frame=AltAz(obstime=times,location=loc)
             alts=target.transform_to(frame).alt.deg
             suns=get_sun(times).transform_to(frame).alt.deg
             events.append({"utc":utc.isot.split(".")[0]+"Z","startUtc":times[0].utc.isot.split(".")[0]+"Z",
                 "endUtc":times[-1].utc.isot.split(".")[0]+"Z","minAltitude":float(np.min(alts)),
                 "maxSunAltitude":float(np.max(suns)),"visible":bool(np.min(alts)>=min_alt and np.max(suns)<=sun_alt),
-                "telescopeOk":telescope_ok,"estimatedSnr":snr})
-    return {"events":events,"note":"BJD TDB ışık zamanı düzeltmeli yaklaşık plan. Geçiş öncesi ve sonrası 30 dakika eklenir. SNR bağımsız ölçüm gürültüsü varsayar. Hava ve yerel ufuk dahil değildir."}
+                "telescopeOk":telescope_ok,"estimatedSnr":snr,"timingSigmaMinutes":sigma*1440,
+                "cyclesFromEpoch":int(cycle)})
+    return {"events":events,"note":"BJD TDB ışık zamanı düzeltmeli yaklaşık plan. Geçiş öncesi ve sonrası 30 dakika ile efemeris belirsizliğinin 3σ değeri eklenir (σ² = σ_T0² + n²σ_P²). SNR bağımsız ölçüm gürültüsü varsayar. Hava ve yerel ufuk dahil değildir."}
 
 if __name__=="__main__":
     try:

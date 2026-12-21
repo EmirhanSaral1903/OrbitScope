@@ -14,6 +14,33 @@ function curvePlot(f){
     f.bins.map(([x,y])=>'<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="2.7" fill="#65d5e7"/>').join('')+
     '<text x="245" y="170" text-anchor="middle" fill="#aab4c9" font-size="11">Geçiş merkezine göre saat</text></svg>';
 }
+const pm=v=>v?fmt(v.median,4)+' <small>−'+fmt(v.minus,4)+' / +'+fmt(v.plus,4)+'</small>':'—';
+function advancedCard(d,r,busy,input,status){
+  const {tls,mcmc,ttv,modshift,exofop}=r;
+  return card('6b','İleri analiz','TLS araması, MCMC geçiş uydurma, geçiş zamanlaması (TTV) ve ModShift benzersizlik testi.',
+    '<div class="toolbar">'+button('tls','TLS araması',busy)+button('mcmc','MCMC uydur',busy)+button('ttv','TTV / O−C',busy)+button('modshift','ModShift',busy)+
+    (d.mission==='TESS'?button('exofop','ExoFOP kayıtları',busy):'')+'</div>'+
+    '<div class="discovery-fields">'+input('mcmcSteps','MCMC adım sayısı','number','min="500" max="20000" step="500"')+'</div>'+
+    ['tls','mcmc','ttv','modshift','exofop'].map(status).join('')+
+    (tls?'<h3>TLS</h3><p>Periyot '+fmt(tls.period,5)+' ± '+fmt(tls.periodError,5)+' gün · SDE '+fmt(tls.sde,1)+' · FAP '+(tls.fap==null?'—':tls.fap.toExponential(1))+
+      ' · SNR '+fmt(tls.snr,1)+' · Tek/çift uyumsuzluğu '+fmt(tls.oddEvenMismatch,1)+' σ · '+tls.distinctTransits+' geçiş</p><p class="lab-note">'+esc(tls.note)+'</p>':'')+
+    (mcmc?'<h3>MCMC</h3>'+table(['Parametre','Medyan ve %68 aralık'],[
+      ['Rp/R★',pm(mcmc.posterior.rpRs)],['b',pm(mcmc.posterior.impact)],['a/R★',pm(mcmc.posterior.aRs)],
+      ['ρ★ (g/cm³)',pm(mcmc.posterior.stellarDensity)],['T14 (saat)',pm(mcmc.posterior.t14Hours)],['Periyot (gün)',pm(mcmc.posterior.period)],
+      ['u1, u2',fmt(mcmc.posterior.u1.median,2)+', '+fmt(mcmc.posterior.u2.median,2)]].concat(mcmc.posterior.radiusEarth?[['Rp (R⊕)',pm(mcmc.posterior.radiusEarth)]]:[]))+
+      '<p class="lab-note">Kabul oranı '+fmt(mcmc.acceptance,2)+' · otokorelasyon '+fmt(mcmc.autocorrTime,0)+' adım · sıyırma (b+Rp/R★>1) olasılığı '+fmt(mcmc.grazing*100,0)+' %'+
+      (mcmc.densityTension!=null?' · ρ★ gerilimi '+fmt(mcmc.densityTension,1)+' σ':'')+'</p>'+
+      (mcmc.warning?'<div class="notice">'+esc(mcmc.warning)+'</div>':'')+'<p class="lab-note">'+esc(mcmc.method)+'</p>':'')+
+    (ttv?'<h3>Geçiş zamanlaması</h3>'+(ttv.warning?'<div class="notice">'+esc(ttv.warning)+'</div>':
+      '<p>P = '+fmt(ttv.period,6)+' ± '+fmt(ttv.periodError,6)+' gün · O−C rms '+fmt(ttv.rmsMinutes,1)+' dk · χ²/sd '+fmt(ttv.reducedChi2,2)+' · doğrusal efemeris p = '+(ttv.pValueLinear==null?'—':ttv.pValueLinear.toExponential(1))+'</p>'+
+      table(['Döngü','O−C (dk)','σ (dk)'],ttv.transits.map(v=>[v.cycle,fmt(v.ocMinutes,1),fmt(v.errorMinutes,1)]))+'<p class="lab-note">'+esc(ttv.note)+'</p>'):'')+
+    (modshift?'<h3>ModShift</h3><p>Birincil '+fmt(modshift.primarySigma,1)+' σ · İkincil '+fmt(modshift.secondarySigma,1)+' σ (faz '+fmt(modshift.secondaryPhase,3)+') · Üçüncül '+fmt(modshift.tertiarySigma,1)+
+      ' σ · Pozitif '+fmt(modshift.positiveSigma,1)+' σ · F_red '+fmt(modshift.fRed,2)+'</p>'+
+      '<div class="notice">'+(modshift.flags.length?modshift.flags.map(esc).join('<br>'):'ModShift ölçütlerinde uyarı yok.')+'</div><p class="lab-note">'+esc(modshift.note)+'</p>':'')+
+    (exofop?'<h3>ExoFOP</h3><p>Görüntüleme '+(exofop.counts.imaging??'—')+' · Spektroskopi '+(exofop.counts.spectroscopy??'—')+' · Yer fotometrisi '+(exofop.counts.photometry??'—')+
+      ' · Not '+(exofop.counts.notes??'—')+'</p>'+(exofop.tois.length?'<p>TOI: '+exofop.tois.map(t=>esc(t.toi)+(t.disposition?' ('+esc(t.disposition)+')':'')).join(', ')+'</p>':'')+
+      '<p class="lab-note"><a href="'+esc(exofop.url)+'" target="_blank" rel="noopener">ExoFOP sayfası</a> · '+esc(exofop.note)+'</p>':''));
+}
 export function discoveryHTML(d,{label,options,selected,workspace,busy}){
   const r=d.results,active=priority({...r,vet:d.vet}),rows=workspace?.candidates||[];
   const input=(k,l,t,e)=>field(d,k,l,t,e);
@@ -62,9 +89,12 @@ export function discoveryHTML(d,{label,options,selected,workspace,busy}){
       '<p class="lab-note">İsteğe bağlı teleskop ölçütleri. Parlaklıkları aynı fotometrik bantta girin.</p>'+
       '<div class="discovery-fields">'+input('targetMag','Hedef kadri','number','step="any"')+input('limitMag','Sınır kadri','number','step="any"')+
       input('precisionPpm','Ölçüm hassasiyeti (ppm)','number','min="1"')+input('cadenceMinutes','Kadans (dk)','number','min="1"')+'</div>'+
+      '<p class="lab-note">Efemeris belirsizliği (gün). TTV analizi çalıştırılırsa doğrusal efemeris hatalarıyla doldurulur.</p>'+
+      '<div class="discovery-fields">'+input('periodError','Periyot hatası σP','number','step="any" min="0"')+input('epochError','Epok hatası σT0','number','step="any" min="0"')+'</div>'+
       button('plan','Planı hesapla',busy)+status('plan')+
-      (plan?'<p class="lab-note">'+esc(plan.note)+'</p>'+table(['UTC merkez','En az yükseklik','Gökyüzü uygun','Teleskop uygunluğu','SNR'],plan.events.map(v=>[esc(v.utc),fmt(v.minAltitude,1)+'°',v.visible?'Evet':'Hayır',v.telescopeOk==null?'Belirsiz':v.telescopeOk?'Evet':'Hayır',fmt(v.estimatedSnr,1)])):'')+
+      (plan?'<p class="lab-note">'+esc(plan.note)+'</p>'+table(['UTC merkez','±σ (dk)','En az yükseklik','Gökyüzü uygun','Teleskop uygunluğu','SNR'],plan.events.map(v=>[esc(v.utc),fmt(v.timingSigmaMinutes,1),fmt(v.minAltitude,1)+'°',v.visible?'Evet':'Hayır',v.telescopeOk==null?'Belirsiz':v.telescopeOk?'Evet':'Hayır',fmt(v.estimatedSnr,1)])):'')+
       (d.mission==='LOCAL'?'<p class="lab-note">Yerel CSV zaman sistemi bilinmediğinden planlama yapılamaz.</p>':''))+
+    advancedCard(d,r,busy,input,status)+
     card(7,'Keşif panosu','İnceleme önceliği açıklanabilir kurallarla hesaplanır.',
       '<div class="model-score">'+active.score+' <small>/ 100</small></div><p>'+active.reasons.map(esc).join(' · ')+'</p>'+
       button('save','İncelemeyi kaydet',busy)+status('save')+

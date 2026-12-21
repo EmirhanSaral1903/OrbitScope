@@ -33,8 +33,10 @@ export function labHTML(r,a,multi=[],validation={}){
       metric('Yörünge uzaklığı',a.star?.mass>0?fmt(Math.cbrt(a.star.mass*(p/365.25)**2),3)+' AB':'—')+metric('Yıldız sıcaklığı',a.star?.teff?fmt(a.star.teff,0)+' K':'—')+'</div>'+
       '<p class="lab-note">Yarıçap, √derinlik × yıldız yarıçapı yaklaşımıdır. Yörünge uzaklığı Kepler yasası ve katalog yıldız kütlesini kullanır.</p>')+
     card('Model ile sıralama','NASA KOI etiketleriyle eğitilmiş lojistik regresyon.',
+      (r.mission==='TESS'?'<div class="model-score">— <small>/ 100</small></div>'+
+      '<p class="lab-note">TESS adayları için gösterilmez. Bu model yalnızca Kepler KOI verisiyle eğitildi ve TESS verisinde doğrulanmadı. TESS sınıflandırma sonuçları için OrbitScope 3.0 deneyine bakın.</p>':
       '<div class="model-score">'+(a.score===null?'—':fmt(a.score*100,1))+' <small>/ 100</small></div><div class="score-bar"><i style="width:'+Math.round((a.score||0)*100)+'%"></i></div>'+
-      '<p class="lab-note">Arşivdeki CONFIRMED / FALSE POSITIVE ayrımına benzerlik. Gezegen olasılığı olarak yorumlanmamalıdır.'+(r.mission==='TESS'?' Model yalnızca Kepler verisiyle eğitildi.':'')+'</p>'+
+      '<p class="lab-note">Arşivdeki CONFIRMED / FALSE POSITIVE ayrımına benzerlik. Gezegen olasılığı olarak yorumlanmamalıdır.</p>')+
       '<p class="lab-note">Yıldız bazlı test · '+model.test+' kayıt · AUC '+fmt(model.auc,3)+' · '+model.train+' eğitim kaydı</p>')+
     card('İki görünümlü sınıflandırma','Katlanmış eğri ve tek geçiş profilini kullanan sinir ağı.',
       '<div class="model-score">'+(a.advanced===null?'—':fmt(a.advanced*100,1))+' <small>/ 100</small></div>'+

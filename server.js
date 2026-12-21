@@ -7,6 +7,7 @@ import { promisify } from 'node:util';
 import {tessObservations,tessFiles,download} from './tess.js';
 import {gunzipSync} from 'node:zlib';
 import {scienceProcess,pixelAnalysis,readJSON} from './science-service.js';
+import {exofopCheck} from './exofop.js';
 import {workspace,saveCandidate,saveAssessment,updateCandidate,configureAutomation,startAutomation,stopAutomation,startScheduler} from './research-store.js';
 import {catalogCheck,gaiaCheck} from './discovery-service.js';
 import {ffiSectors,ffiCurve} from './ffi-service.js';
@@ -243,6 +244,12 @@ export const server=http.createServer(async(req,res)=>{
         return json(await scienceProcess('fit',b));
       }
       if(action==='plan')return json(await scienceProcess('plan',b));
+      if(['tls','mcmc','ttv','modshift'].includes(action)){
+        if(!Array.isArray(b.points)||b.points.length<30||b.points.length>60000)throw Error('Geçersiz ölçüm dizisi.');
+        if(action==='mcmc'&&b.steps!=null&&!(Number(b.steps)>=500&&Number(b.steps)<=20000))throw Error('MCMC adım sayısı 500–20000 olmalı.');
+        return json(await scienceProcess(action,b));
+      }
+      if(action==='exofop')return json(await exofopCheck(b.tic));
       throw Error('Bilinmeyen keşif işlemi.');
     }
     if(req.method!=='GET') return json({error:'Yöntem desteklenmiyor'},405);
