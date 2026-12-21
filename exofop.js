@@ -1,15 +1,18 @@
 // ExoFOP-TESS follow-up summary for a TIC. ExoFOP collects the community
 // follow-up record (imaging, spectroscopy, ground photometry, notes) for TESS
 // targets: https://exofop.ipac.caltech.edu/tess/
-// The JSON layout of target.php is not formally versioned, so parsing is
-// defensive: unknown sections are listed by name and counted, never guessed.
+// target.php?json layout (checked 2026-12-21): basic_info, coordinates, tois,
+// ctois, planet_parameters, stellar_parameters, stellar_companions, imaging,
+// spectroscopy, time_series, files, plus *_units tables. The layout is not
+// formally versioned, so parsing is defensive: unknown sections are listed.
 import { download } from './tess.js';
 const SECTIONS = {
   imaging: ['imaging', 'imaging_obs'],
   spectroscopy: ['spectroscopy', 'spectroscopy_obs', 'spectra'],
   photometry: ['time_series', 'timeseries', 'photometry', 'tseries'],
-  notes: ['obsnotes', 'observing_notes', 'notes'],
+  companions: ['stellar_companions'],
   tois: ['tois', 'toi'],
+  ctois: ['ctois'],
   files: ['files']
 };
 const asArray = v => (Array.isArray(v) ? v : v && typeof v === 'object' ? Object.values(v) : []);
@@ -28,9 +31,10 @@ export function summarizeExofop(data, tic) {
   }
   const tois = asArray(data[lower.get('tois') ?? lower.get('toi')])
     .map(t => ({
-      toi: t.toi ?? t.TOI ?? t.toi_name ?? null,
-      disposition: t.tfopwg_disposition ?? t.tfopwg_disp ?? t.disposition ?? t['TFOPWG Disposition'] ?? null,
-      period: Number(t.period ?? t.orbital_period ?? t['Period (days)']) || null
+      toi: t.toi ?? t.TOI ?? null,
+      // TFOPWG (community) disposition, falling back to the TESS project disposition.
+      disposition: t.disp_tfop || t.disp_tess || t.tfopwg_disposition || null,
+      tessDisposition: t.disp_tess || null
     }))
     .filter(t => t.toi != null);
   return {
@@ -38,7 +42,9 @@ export function summarizeExofop(data, tic) {
     url: 'https://exofop.ipac.caltech.edu/tess/target.php?id=' + tic,
     counts,
     tois,
-    otherSections: keys.filter(k => !used.has(k)),
+    confirmedPlanets: data.basic_info?.confirmed_planets || null,
+    contaminationRatio: Number(data.basic_info?.tic_contamination_ratio) || null,
+    otherSections: keys.filter(k => !used.has(k) && !k.endsWith('_units')),
     note: 'ExoFOP topluluk kayıtlarının sayısını gösterir. Kayıt olmaması gözlem yapılmadığını kanıtlamaz; ayrıntılar için bağlantıyı açın.'
   };
 }

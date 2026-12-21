@@ -176,9 +176,10 @@ function advancedCard(d, r, busy, input, status) {
           (exofop.counts.spectroscopy ?? '—') +
           ' · Yer fotometrisi ' +
           (exofop.counts.photometry ?? '—') +
-          ' · Not ' +
-          (exofop.counts.notes ?? '—') +
+          ' · Yakın yıldız eşi ' +
+          (exofop.counts.companions ?? '—') +
           '</p>' +
+          (exofop.confirmedPlanets ? '<p>Doğrulanmış gezegenler: ' + esc(exofop.confirmedPlanets) + '</p>' : '') +
           (exofop.tois.length
             ? '<p>TOI: ' +
               exofop.tois.map(t => esc(t.toi) + (t.disposition ? ' (' + esc(t.disposition) + ')' : '')).join(', ') +

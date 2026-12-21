@@ -88,20 +88,29 @@ test('decimate averages groups and keeps gaps', () => {
   assert.ok(d.every(([, f]) => Math.abs(f - 1) < 1e-3));
   assert.ok(d.some(([t], i) => i && t - d[i - 1][0] > 10));
 });
-test('ExoFOP summary counts known sections and lists the rest', () => {
+test('ExoFOP summary follows the target.php JSON layout', () => {
+  // Trimmed from a real response for TIC 261136679 (pi Men), 2026-12-21.
   const s = summarizeExofop(
     {
-      imaging: [{}, {}],
-      Spectroscopy: { a: {} },
-      tois: [{ toi: '101.01', tfopwg_disposition: 'KP', period: '1.43' }],
-      stellar_parameters: []
+      basic_info: { tic_id: '261136679', confirmed_planets: 'pi Men c, pi Men d', tic_contamination_ratio: '0.000375' },
+      coordinates: { ra: '84.29' },
+      tois: [{ toi: 'TOI 144.01', disp_tess: 'CP', disp_tfop: 'CP' }],
+      ctois: [],
+      imaging: [{}, {}, {}, {}],
+      imaging_units: {},
+      spectroscopy: [{}, {}],
+      time_series: [],
+      stellar_companions: [],
+      files: [{}]
     },
-    '231663901'
+    '261136679'
   );
-  assert.equal(s.counts.imaging, 2);
-  assert.equal(s.counts.spectroscopy, 1);
-  assert.equal(s.counts.photometry, null);
-  assert.deepEqual(s.tois, [{ toi: '101.01', disposition: 'KP', period: 1.43 }]);
-  assert.deepEqual(s.otherSections, ['stellar_parameters']);
+  assert.equal(s.counts.imaging, 4);
+  assert.equal(s.counts.spectroscopy, 2);
+  assert.equal(s.counts.photometry, 0);
+  assert.equal(s.counts.companions, 0);
+  assert.deepEqual(s.tois, [{ toi: 'TOI 144.01', disposition: 'CP', tessDisposition: 'CP' }]);
+  assert.equal(s.confirmedPlanets, 'pi Men c, pi Men d');
+  assert.deepEqual(s.otherSections, ['basic_info', 'coordinates']);
   assert.throws(() => summarizeExofop([], '1'));
 });
