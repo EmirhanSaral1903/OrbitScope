@@ -158,6 +158,30 @@ export function science4Controller({ api, render, toast }) {
                       r.search.alternatives.map(a => [num(a.period, 5), num(a.duration), num(a.snr, 1), a.events])
                     )
                   : '<p>Tekrarlanan sinyal bulunamadı.</p>') +
+                (r.search?.signals?.length
+                  ? '<p>Sinyaller (her biri bulunduktan sonra maskelenip arama tekrarlandı)</p>' +
+                    table(
+                      ['Sıra', 'Periyot (gün)', 'Süre (sa)', 'SNR', 'Null SNR', 'Olay kontrolü'],
+                      r.search.signals.map((s, i) => [
+                        i + 1,
+                        num(s.period, 5),
+                        num(s.duration),
+                        num(s.snr, 1),
+                        num(s.nullSnr, 1),
+                        esc(
+                          s.systematics?.error
+                            ? 'yapılamadı'
+                            : s.systematics
+                              ? (s.systematics.systematic ? 'sistematik şüphesi ' : 'temiz ') +
+                                s.systematics.flagged +
+                                '/' +
+                                s.systematics.events.length
+                              : '—'
+                        )
+                      ])
+                    ) +
+                    '<p class="lab-note">Bilinen 30 gezegenlik testte 2. ve 3. sinyallerin çoğu bilinen bir gezegene karşılık gelmedi. SNR, null değerinin 1,5 katından düşükse veya olay kontrolü sistematik şüphesi veriyorsa sinyali güvenilir saymayın.</p>'
+                  : '') +
                 '<p class="lab-note">' +
                 esc(r.checks?.summary?.flags?.join(' · ') || 'Kontrol sonucu yok veya uyarı yok.') +
                 '</p>' +

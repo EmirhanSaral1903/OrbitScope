@@ -11,6 +11,17 @@ import numpy as np
 spec = importlib.util.spec_from_file_location("longsearch", Path(__file__).with_name("long-search.py"))
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
+spec = importlib.util.spec_from_file_location("eventsys", Path(__file__).with_name("event-systematics.py"))
+eventsys = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(eventsys)
+
+
+def sector_spans(target):
+    out = []
+    for s in target["sectors"]:
+        data = json.loads(Path(f".cache/tess/{target['tic']}-s{s}.json").read_text(encoding="utf8"))
+        out.append(dict(sector=s, source=data["source"], start=data["points"][0][0], end=data["points"][-1][0]))
+    return out
 
 
 def load(target, mask):
@@ -31,19 +42,16 @@ def near(p, q, tol=0.01):
     return abs(p / q - 1) < tol
 
 
-def run(job):
-    target, mask = job
-    req = {"sectors": load(target, mask), "minPeriod": 10, "maxPeriod": 300}
-    # Archive densities outside 0.01-50 g/cm3 are treated as unreliable (e.g. Kepler-1731: 102.9).
-    if target.get("stellarDensity") and 0.01 < float(target["stellarDensity"]) < 50:
-        rho = float(target["stellarDensity"])
-        err = float(target.get("stellarDensityError") or 0.3 * rho)
-        req.update(stellarDensity=rho, densityFraction=max(0.1, err / rho))
+def systematics(target, signal):
     try:
-        res = module.search(req)
+        r = eventsys.check(sector_spans(target), signal)
+        return dict(systematic=r["systematic"], flagged=r["flagged"], events=len(r["events"]), detail=r["events"])
     except Exception as exc:
-        return dict(tic=target["tic"], masked=mask, match="error", error=str(exc))
-    found, period = res["found"], target["period"]
+        return dict(error=str(exc))
+
+
+def judge(target, found):
+    period = target["period"]
     match, rank, inset, other, phase = "missed", None, False, None, None
     if found:
         aliases = found.get("aliases") or {}
@@ -67,6 +75,27 @@ def run(job):
             for p in target["planets"]:
                 if not near(p["period"], period) and any(near(found["period"], p["period"] * k) for k in [1, 2, 3]):
                     match, other = "otherPlanet", p["name"]
+    return match, rank, inset, other, phase
+
+
+def run(job):
+    target, mask, signals, check = job
+    check = check and not mask
+    req = {"sectors": load(target, mask), "minPeriod": 10, "maxPeriod": 300, "maxSignals": signals, "nullTest": True}
+    # Archive densities outside 0.01-50 g/cm3 are treated as unreliable (e.g. Kepler-1731: 102.9).
+    if target.get("stellarDensity") and 0.01 < float(target["stellarDensity"]) < 50:
+        rho = float(target["stellarDensity"])
+        err = float(target.get("stellarDensityError") or 0.3 * rho)
+        req.update(stellarDensity=rho, densityFraction=max(0.1, err / rho))
+    try:
+        res = module.search(req)
+    except Exception as exc:
+        return dict(tic=target["tic"], masked=mask, match="error", error=str(exc))
+    found, period = res["found"], target["period"]
+    match, rank, inset, other, phase = judge(target, found)
+    later = [judge(target, s) for s in res.get("signals", [])]
+    signal = next((i + 1 for i, j in enumerate(later) if j[0] == "recovered"), None)
+    signalRank1 = next((i + 1 for i, j in enumerate(later) if j[1] == 1), None)
     alternatives = [a["period"] for a in res["alternatives"]]
     return dict(
         tic=target["tic"],
@@ -80,6 +109,18 @@ def run(job):
         epochOffsetDays=phase,
         inAliasSet=inset,
         aliasRank=rank,
+        recoveredInSignal=signal,
+        aliasRank1InSignal=signalRank1,
+        nullSnr=res.get("nullSnr"),
+        signals=[
+            dict(
+                period=s["period"],
+                epoch=s["epoch"],
+                snr=s["snr"],
+                systematics=systematics(target, s) if check else None,
+            )
+            for s in res.get("signals", [])
+        ],
         inAlternatives=any(near(q, period) for q in alternatives),
         found=(
             dict(period=found["period"], epoch=found["epoch"], snr=found["snr"], durationHours=found["duration"])
@@ -95,9 +136,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--out", default="data/real-long/results.json")
+    parser.add_argument(
+        "--systematics", action="store_true", help="event-level centroid/gap check (downloads LC files)"
+    )
+    parser.add_argument("--signals", type=int, default=3, help="search again after masking each signal")
     args = parser.parse_args()
     targets = json.loads(Path("data/real-long/targets.json").read_text(encoding="utf8"))["targets"]
-    jobs = [(t, m) for m in (False, True) for t in targets]
+    jobs = [(t, m, args.signals, args.systematics) for m in (False, True) for t in targets]
     with ProcessPoolExecutor(args.workers) as pool:
         rows = list(pool.map(run, jobs))
 
@@ -113,13 +158,15 @@ def main():
             aliasTop1=count(lambda x: x["aliasRank"] == 1),
             aliasTop3=count(lambda x: x["aliasRank"] is not None and x["aliasRank"] <= 3),
             inAlternatives=count(lambda x: x["inAlternatives"]),
+            recoveredAnySignal=count(lambda x: x.get("recoveredInSignal")),
+            aliasTop1AnySignal=count(lambda x: x.get("aliasRank1InSignal")),
             errors=count(lambda x: x["match"] == "error"),
         )
 
     out = dict(
         method="Blind long-search.py (10-300 d, defaults) on SPOC curves of confirmed planets. "
         "'blind': nothing masked. 'siblingsMasked': other known planets of the system masked. "
-        "Host density from the archive feeds the alias ranking only. Recovered: period within 1% and epoch within max(0.5 d, 3 x propagated archive timing error).",
+        "Host density from the archive feeds the alias ranking only. With --signals N the strongest signal is masked and the search repeated; 'AnySignal' counts use all N. Recovered: period within 1% and epoch within max(0.5 d, 3 x propagated archive timing error).",
         blind=summary(False),
         siblingsMasked=summary(True),
         rows=rows,
