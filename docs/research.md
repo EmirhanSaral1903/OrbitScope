@@ -14,6 +14,49 @@ OrbitScope, ışık eğrilerindeki geçiş sinyallerini inceler. Bir sinyalin ad
 
 ## Sonuçları nasıl okumalı?
 
+### OrbitScope 4.4: gerçek gezegenler, daha büyük TESS kümesi ve pi Men
+
+**Bilinen uzun periyotlu gezegenlerde kör arama** (`prepare-real-long.js`, `real-long.py`, [data/real-long](../data/real-long/)). NASA Exoplanet Archive `pscomppars` tablosundan geçiş yapan, P = 20–300 gün, derinliği %0,1'den büyük, Tmag < 12 olan doğrulanmış gezegenler seçildi. Her yıldızdan bir gezegen alındı. İlk 14 SPOC sektöründe en az iki geçişi bulunan ilk 30 hedef kullanıldı. Efemeris yalnızca seçimde ve puanlamada kullanılır, aramaya verilmez. Arşivdeki yıldız yoğunluğu yalnızca alias sıralamasına girer (0,01–50 g/cm³ dışındaki değerler yok sayılır; Kepler-1731 için arşiv 102,9 veriyor). Doğru sayılma koşulu: periyot %1 içinde ve epoch farkı max(0,5 gün, arşiv periyot hatasının yayılımının 3σ'sı) içinde.
+
+| Durum | Doğru periyot | Diğer gezegen | 1. sırada | Alias listesinde |
+| --- | --- | --- | --- | --- |
+| Kör (hiçbir şey maskelenmedi) | 10/30 | 4/30 | 11/30 | 12/30 |
+| Sistemdeki diğer gezegenler maskelendi | 13/30 | — | 14/30 | 16/30 |
+
+Kardeşler maskelendiğinde periyoda göre doğru / 1. sırada: 20–40 gün 10/17 ve 11/17, 40–100 gün 3/10 ve 3/10, 100–300 gün 0/3 ve 0/3. Başarısızlıkların nedenleri:
+
+- Hiç aday yok (5): Kepler alanındaki Tmag 11,6–11,9 yıldızlarda %0,12–0,18 derinlikler TESS'te tespit sınırının altındadır.
+- Daha güçlü başka sinyal (4 kör durumda): kısa periyotlu kardeş gezegen bulunur (HD 191939 b, HIP 9618 b, KOI-94 d, TOI-1246 d). Arama "en güçlü iki olaylı sinyal"i raporlar.
+- TOI-1338 b çift yıldız çevresindedir. Arama 14,6 günlük tutulan çifti bulur, yani bu doğru davranıştır.
+- Yanlış eşleşme: GJ 143 b (Tmag ≈ 6,7) için en güçlü çift 289,6 günlük sistematik bir olay çiftidir (SNR 48,5). Parlak yıldızlarda sistematikler baskın olabilir (aşağıdaki pi Men incelemesine bakın).
+- Kepler-1515 b: bulunan 213,34 gün gerçek 214,31 güne %0,5 yakındır ama epoch 24 gün farklıdır, yani başka bir olay çiftidir. Puanlama bunu doğru saymaz.
+- Kepler-1656 b: arşiv efemerisinin TESS zamanındaki belirsizliği yaklaşık 1,5 gündür. Bulunan epoch 1,26 gün farklıdır. Puanlama bunu doğru sayar, ancak geçişlerin veride olduğu varsayımı da bu belirsizliği taşır.
+
+Bu küçük bir örneklemdir (30 hedef, %95 aralığı geniş). Seçim; parlaklık, derinlik ve alfabetik sıraya bağlıdır ve TESS ile keşfedilmiş gezegenleri içerir. Enjeksiyon sonuçlarıyla aynı eğilimi gösterir: 40 günün üstünde geri bulma hızla düşer.
+
+**TESS kümesi 250'den 500 hedefe** (`TESS_BENCH_PER_CLASS=250`; 100 geliştirme, 400 test). Bu deney TFOPWG etiketlerini (CP ve FP) sınıflandırır. Bir gezegen olasılığı ölçmez.
+
+| Yöntem | Duyarlılık (%95 aralığı) | Yanlış pozitif oranı (%95 aralığı) | Kesinlik |
+| --- | --- | --- | --- |
+| Kurallar | 0,46 (0,39–0,53) | 0,345 (0,28–0,41) | 0,57 |
+| Kurallar ve SNR ≥ 1,5 × null | 0,45 (0,38–0,52) | 0,335 (0,27–0,40) | 0,57 |
+| Lojistik model | 0,425 (0,36–0,49) | 0,225 (0,17–0,29) | 0,65 |
+| Lojistik model ve log(SNR/null) | 0,42 (0,35–0,49) | 0,22 (0,17–0,28) | 0,66 |
+
+Periyot geri bulma 167/400. Null oranı CP ve FP ayrımına katkı vermez. Test kümesinde medyan SNR/null oranı CP'lerde 2,19, FP'lerde 2,36'dır. Oranı 1,5'in üstünde olanlar CP'lerde %69, FP'lerde %76'dır. FP etiketlerinin bir kısmı gerçek astrofiziksel sinyallerdir (tutulan çiftler ve yakın komşulardaki çiftler), bu yüzden null düzeyinin üstünde kalır. Null oranı yalnızca periyodun güvenilirliğini ayırır. 1,5 kat eşiği doğru periyotların 147/167'sini (%88) tutar, yanlışların 91/233'ünü (%39) eler; 200 hedefteki sonuçla tutarlıdır. 100 geliştirme hedefiyle model, kurallardan daha düşük yanlış pozitif oranı verir; aralıklar yalnızca az örtüşür. 4.2'deki 50 hedefle eğitilen modelin %86/%49 sonucu kararsızdı. ModShift özellikleri bu kümeye eklenmedi: hedef başına piksel ve MCMC olmayan ek hesap gerektiriyor ve henüz ölçülmedi.
+
+**pi Mensae null tespitinin piksel incelemesi** (`pimen-pixels.py`, [data/pimen/sector4.json](../data/pimen/sector4.json)). Kısa periyot null testindeki en büyük değer (SNR 20,1, sektör 4, P = 9,087 gün) tek bir olaydan gelir. Üç olaydan 1421,42 BTJD'deki 2059 ppm'dir. Diğer ikisi 94 ve 220 ppm'dir. Bu olay, sektör 4'teki cihaz kesintisinden (1418,49–1421,21 BTJD) 0,21 gün sonradır. PDCSAP akısı yeniden başlamadan sonraki 0,15 günde yaklaşık 6000 ppm yükselir ve yaklaşık 1 günde söner.
+
+Hedef piksel dosyasındaki bulgular:
+
+- En parlak piksel 1,11 × 10⁵ e⁻/s'dir. 10 piksel 10⁵ e⁻/s'nin üstündedir, yani yıldız doymuştur. Diyafram 8 sütun × 8 satır, 43 pikseldir.
+- Kesinti sonrası 1,2 günde diyafram akısı ile centroid ve POS_CORR arasındaki korelasyon r = 0,77–0,80'dir. Centroid 0,4–0,5 piksel kayar.
+- Fark görüntüsü diyafram içinde +37,7k ve −36,1k e⁻/s'lik bir dipoldür. Bu, gerçek bir parlaklık değişimi değil, PSF kaymasıdır.
+
+Sonuç: bu null tespiti, cihaz yeniden başladıktan sonraki ısıl ve yönelim oturmasının doymuş bir yıldızda yarattığı sistematiktir. Yıldız kaynaklı değildir.
+
+Kesintiden sonra 1 gün maskelemek bu eğrinin null SNR'ını 20,1'den 8,2'ye indirir. Ancak 69 eğrinin tamamında aynı maske en büyük değeri yalnızca 20,1'den 18,0'a indirdi; bu kez en büyük değer bir Kepler eğrisinden (KIC 7947631) geldi. %10 eşiği 9,7'den 8,8'e indi. Bu yüzden maske varsayılan yapılmadı. Yıldıza özgü null SNR, bu tür sistematikleri sabit bir maskeden daha genel yakalar.
+
 ### OrbitScope 4.3: kırmızı gürültü, yıldıza özgü null ve alias sıralaması
 
 **Kısa periyotta β.** Kısa periyot araması da artık SNR'ı her kutu süresinde ölçülen kırmızı gürültü katsayısıyla (β, Pont ve diğerleri 2006) böler. β, kutu ortalamalarının saçılımının beyaz gürültü beklentisine oranıdır ve en az 1'dir. Ters çevrilmiş 69 eğride null SNR:
@@ -150,6 +193,19 @@ node prepare-long-hosts.js
 python long-injections.py --repeats 100 --workers 6
 node run-campaign4.js data/long-benchmark/campaign-config.json data/long-benchmark/campaign-auto.json
 ```
+
+4.3 ve 4.4 deneyleri:
+
+```sh
+node null-test-short.js
+TESS_BENCH_PER_CLASS=250 node prepare-tess-benchmark.js
+node evaluate-tess.js
+node prepare-real-long.js
+python real-long.py
+python pimen-pixels.py
+```
+
+`pimen-pixels.py`, sektör 4 hedef piksel dosyasının `.cache/pixels` altında olmasını bekler. Dosya sunucudaki piksel analizi veya `pixelProduct('261136679', '4')` ile indirilir.
 
 Kesilen enjeksiyonlar aynı deney tasarımıyla yeniden başlatıldığında önbellekten devam eder. Farklı bir deney için önce mevcut önbelleği ve sonuçları yedekleyin. Windows'ta etkinleştirme yapmadıysanız `python` yerine `.venv\\Scripts\\python.exe` kullanın.
 

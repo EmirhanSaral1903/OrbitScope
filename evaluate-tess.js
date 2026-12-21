@@ -77,12 +77,36 @@ for (const r of records) {
   r.modelScore = predict(model, r.features);
   r.model = model ? r.modelScore >= cut : false;
 }
+// Same model plus the target's own null level: log(SNR / null SNR) as an extra feature.
+const nullFeature = r => [
+  ...r.features,
+  r.found && r.nullSnr > 0 ? Math.log(Math.max(r.found.snr, 1e-3) / r.nullSnr) : NaN
+];
+const devNull = dev.filter(r => nullFeature(r).every(Number.isFinite)).map(r => ({ ...r, features: nullFeature(r) })),
+  modelNull = train(devNull),
+  cutNull = threshold(devNull, modelNull);
+for (const r of records) {
+  const score = predict(modelNull, nullFeature(r));
+  r.modelNull = score != null && score >= cutNull;
+  r.rulesNull = r.rules && !!r.found && r.nullSnr > 0 && r.found.snr >= 1.5 * r.nullSnr;
+}
 const test = records.filter(r => r.split === 'test');
-const methods = Object.fromEntries(['baseline', 'rules', 'model'].map(k => [k, evaluate(test, k)]));
+const methods = Object.fromEntries(
+  ['baseline', 'rules', 'rulesNull', 'model', 'modelNull'].map(k => [k, evaluate(test, k)])
+);
+const nullRatio = [1, 1.5, 2, 3].map(k => {
+  const kept = test.filter(r => r.found && r.nullSnr > 0 && r.found.snr > k * r.nullSnr);
+  return {
+    factor: k,
+    kept: kept.length,
+    recoveredKept: kept.filter(r => r.match === 'recovered').length,
+    otherKept: kept.filter(r => r.match !== 'recovered').length
+  };
+});
 const report = {
   created: new Date().toISOString(),
   method:
-    'TESS TOI CP/FP, one SPOC sector per TIC. Host-hash split. Threshold fitted on development only. Metrics classify catalog labels; period recovery reported separately.',
+    'TESS TOI CP/FP, one SPOC sector per TIC. Host-hash split. Thresholds fitted on development only. rulesNull: rules and SNR >= 1.5 x the target null SNR. modelNull: logistic model with log(SNR/null SNR) added. Metrics classify TFOPWG catalog labels (CP vs FP), not planet probability; period recovery reported separately.',
   counts: { total: records.length, development: dev.length, test: test.length, errors: errors.length },
   recovery: {
     test: test.length,
@@ -90,11 +114,14 @@ const report = {
     confirmedRecovered: test.filter(r => r.positive && r.match === 'recovered').length
   },
   methods,
+  nullRatio,
   model,
   threshold: cut,
+  modelNull,
+  thresholdNull: cutNull,
   errors,
   records
 };
 await mkdir('data/tess-benchmark', { recursive: true });
 await writeFile('data/tess-benchmark/results.json', JSON.stringify(report, null, 2));
-console.log(JSON.stringify({ counts: report.counts, recovery: report.recovery, methods }, null, 2));
+console.log(JSON.stringify({ counts: report.counts, recovery: report.recovery, methods, nullRatio }, null, 2));
