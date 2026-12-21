@@ -1,0 +1,138 @@
+{
+  "created": "2026-12-21T04:15:21.771Z",
+  "selection": "Training KIC values excluded; high-SNR short-period sample",
+  "records": [
+    {
+      "kepoi_name": "K00931.01",
+      "kepid": "9166862",
+      "koi_disposition": "CONFIRMED",
+      "koi_period": "3.855603916",
+      "koi_duration": "3.2179",
+      "koi_depth": "16652.7",
+      "koi_time0bk": "170.6787843",
+      "curve": "data/curves/009166862.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0091/009166862/kplr009166862-2009350155506_llc.fits"
+    },
+    {
+      "kepoi_name": "K01658.01",
+      "kepid": "4570949",
+      "koi_disposition": "CONFIRMED",
+      "koi_period": "1.544928892",
+      "koi_duration": "1.43586",
+      "koi_depth": "5817.3",
+      "koi_time0bk": "133.5487914",
+      "curve": "data/curves/004570949.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0045/004570949/kplr004570949-2009350155506_llc.fits"
+    },
+    {
+      "kepoi_name": "K00003.01",
+      "kepid": "10748390",
+      "koi_disposition": "CONFIRMED",
+      "koi_period": "4.887803076",
+      "koi_duration": "2.36255",
+      "koi_depth": "4315.8",
+      "koi_time0bk": "124.8130808",
+      "curve": "data/curves/010748390.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0107/010748390/kplr010748390-2009259160929_llc.fits"
+    },
+    {
+      "kepoi_name": "K00840.01",
+      "kepid": "5651104",
+      "koi_disposition": "CONFIRMED",
+      "koi_period": "3.04033046",
+      "koi_duration": "1.8411",
+      "koi_depth": "10858.8",
+      "koi_time0bk": "169.9490106",
+      "curve": "data/curves/005651104.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0056/005651104/kplr005651104-2009350155506_llc.fits"
+    },
+    {
+      "kepoi_name": "K00102.01",
+      "kepid": "8456679",
+      "koi_disposition": "CONFIRMED",
+      "koi_period": "1.73513619",
+      "koi_duration": "2.2741",
+      "koi_depth": "952.6",
+      "koi_time0bk": "135.060047",
+      "curve": "data/curves/008456679.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0084/008456679/kplr008456679-2009350155506_llc.fits"
+    },
+    {
+      "kepoi_name": "K00229.01",
+      "kepid": "3847907",
+      "koi_disposition": "CONFIRMED",
+      "koi_period": "3.573202801",
+      "koi_duration": "2.88",
+      "koi_depth": "2975",
+      "koi_time0bk": "134.934397",
+      "curve": "data/curves/003847907.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003847907/kplr003847907-2009350155506_llc.fits"
+    },
+    {
+      "kepoi_name": "K06323.01",
+      "kepid": "3335816",
+      "koi_disposition": "FALSE POSITIVE",
+      "koi_period": "3.711013336",
+      "koi_duration": "3.31024",
+      "koi_depth": "24989.1",
+      "koi_time0bk": "132.4882537",
+      "curve": "data/curves/003335816.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0033/003335816/kplr003335816-2009259160929_llc.fits"
+    },
+    {
+      "kepoi_name": "K06658.01",
+      "kepid": "6060580",
+      "koi_disposition": "FALSE POSITIVE",
+      "koi_period": "2.313367981",
+      "koi_duration": "2.42645",
+      "koi_depth": "13437.5",
+      "koi_time0bk": "133.1999763",
+      "curve": "data/curves/006060580.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0060/006060580/kplr006060580-2009259160929_llc.fits"
+    },
+    {
+      "kepoi_name": "K03627.01",
+      "kepid": "10091110",
+      "koi_disposition": "FALSE POSITIVE",
+      "koi_period": "4.218512654",
+      "koi_duration": "3.62939",
+      "koi_depth": "23416.8",
+      "koi_time0bk": "133.506768",
+      "curve": "data/curves/010091110.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010091110/kplr010091110-2010265121752_llc.fits"
+    },
+    {
+      "kepoi_name": "K05145.01",
+      "kepid": "5263802",
+      "koi_disposition": "FALSE POSITIVE",
+      "koi_period": "3.350209754",
+      "koi_duration": "4.43333",
+      "koi_depth": "28325.4",
+      "koi_time0bk": "131.838052",
+      "curve": "data/curves/005263802.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0052/005263802/kplr005263802-2009259160929_llc.fits"
+    },
+    {
+      "kepoi_name": "K06936.01",
+      "kepid": "7947631",
+      "koi_disposition": "FALSE POSITIVE",
+      "koi_period": "1.258274109",
+      "koi_duration": "1.92467",
+      "koi_depth": "14159.9",
+      "koi_time0bk": "132.7042523",
+      "curve": "data/curves/007947631.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007947631/kplr007947631-2009350155506_llc.fits"
+    },
+    {
+      "kepoi_name": "K06935.01",
+      "kepid": "7943535",
+      "koi_disposition": "FALSE POSITIVE",
+      "koi_period": "4.719336335",
+      "koi_duration": "2.83787",
+      "koi_depth": "12367.1",
+      "koi_time0bk": "133.514832",
+      "curve": "data/curves/007943535.json",
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007943535/kplr007943535-2009259160929_llc.fits"
+    }
+  ]
+}

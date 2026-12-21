@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d17">
+  <title>OrbitScope — Ötegezegen Gözlem Laboratuvarı</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="OrbitScope ana sayfa">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="14" fill="#282044" stroke="#7259c5"/>
+          <circle cx="24" cy="24" r="8" fill="#ad98ff"/>
+          <ellipse cx="24" cy="24" rx="19" ry="8" transform="rotate(-38 24 24)" stroke="#d2c5ff" stroke-width="2"/>
+          <circle cx="38" cy="13" r="3" fill="#e1d9ff"/>
+        </svg>
+        <span><strong>OrbitScope</strong><small>EXOPLANET LAB</small></span>
+      </a>
+      <div class="side-label">ÇALIŞMA ALANI</div>
+      <nav id="navigation" aria-label="Ana menü"></nav>
+      <div class="side-bottom">
+        <div class="source-card">
+          <div class="source-top"><span class="source-icon" id="sourceIcon"></span><span>Veri kaynağı</span></div>
+          <strong>NASA Exoplanet Archive</strong>
+          <p>Kepler açık gözlem verileri</p>
+          <a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noreferrer">Arşivi aç <span>↗</span></a>
+        </div>
+        <div class="side-footer"><span class="tiny-orbit">◉</span> OrbitScope <span>v1.0</span></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumbs"><span id="crumbIcon"></span><span>Çalışma alanı</span><span class="crumb-sep">/</span><strong id="crumbCurrent">Genel bakış</strong></div>
+        <div class="top-status"><span class="status-dot"></span> NASA arşiv verisi</div>
+      </header>
+      <main id="main"></main>
+    </div>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

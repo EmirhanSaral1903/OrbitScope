@@ -1,0 +1,30 @@
+{
+  "type": "logistic-regression",
+  "features": [
+    "log10(period_days)",
+    "log10(depth_fraction)",
+    "log10(duration_hours/(24*period_days))"
+  ],
+  "weights": [
+    1.0608066522585655,
+    -0.25980849976845316,
+    -0.6478032551732469,
+    -1.227804101141179
+  ],
+  "mean": [
+    0.9511241442723233,
+    -3.2252232685499655,
+    -1.7906920616726107
+  ],
+  "scale": [
+    0.5868259024497254,
+    0.6355453748735944,
+    0.45700434678807467
+  ],
+  "train": 2411,
+  "test": 589,
+  "auc": 0.7718264675900941,
+  "accuracy": 0.8217317487266553,
+  "label": "NASA KOI CONFIRMED vs FALSE POSITIVE",
+  "source": "NASA Exoplanet Archive cumulative, first 3000 by kepid; host-star split"
+}

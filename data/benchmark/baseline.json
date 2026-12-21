@@ -1,0 +1,251 @@
+{
+  "created": "2026-12-21T04:19:25.895Z",
+  "metrics": {
+    "tp": 3,
+    "fp": 2,
+    "tn": 4,
+    "fn": 3,
+    "accuracy": 0.5833333333333334,
+    "precision": 0.6,
+    "recall": 0.5,
+    "falsePositiveRate": 0.3333333333333333,
+    "intervals": {
+      "accuracy": [
+        0.3195073356553728,
+        0.8067425380947535
+      ],
+      "recall": [
+        0.18761280689940868,
+        0.8123871931005913
+      ],
+      "falsePositiveRate": [
+        0.09676933255921683,
+        0.7000116786584712
+      ]
+    },
+    "periodRecovered": 12,
+    "total": 12
+  },
+  "results": [
+    {
+      "id": "K00931.01",
+      "label": "CONFIRMED",
+      "found": {
+        "period": 3.8554876366321897,
+        "epoch": 263.21740920202524,
+        "depth": 0.015095808981937844,
+        "snr": 375.7786843587727,
+        "duration": 2.313292581979314,
+        "count": 102
+      },
+      "match": "recovered",
+      "predicted": false,
+      "score": 0.3283800152808002,
+      "flags": [
+        "Tek/çift geçiş farkı yüksek"
+      ],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0091/009166862/kplr009166862-2009350155506_llc.fits"
+    },
+    {
+      "id": "K01658.01",
+      "label": "CONFIRMED",
+      "found": {
+        "period": 1.5449660675204413,
+        "epoch": 261.7777108751435,
+        "depth": 0.004719273213604153,
+        "snr": 243.92062193248788,
+        "duration": 0.9269796405122648,
+        "count": 98
+      },
+      "match": "recovered",
+      "predicted": false,
+      "score": 0.49375948994842944,
+      "flags": [
+        "İkincil tutulma işareti",
+        "Üçten az ölçülebilir geçiş"
+      ],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0045/004570949/kplr004570949-2009350155506_llc.fits"
+    },
+    {
+      "id": "K00003.01",
+      "label": "CONFIRMED",
+      "found": {
+        "period": 4.887369651876262,
+        "epoch": 173.69517373249968,
+        "depth": 0.0038311638819509444,
+        "snr": 256.90823842823403,
+        "duration": 1.9549478607505046,
+        "count": 53
+      },
+      "match": "recovered",
+      "predicted": true,
+      "score": 0.5790765375532245,
+      "flags": [],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0107/010748390/kplr010748390-2009259160929_llc.fits"
+    },
+    {
+      "id": "K00840.01",
+      "label": "CONFIRMED",
+      "found": {
+        "period": 3.040328782468259,
+        "epoch": 261.15797518436716,
+        "depth": 0.009992891801324861,
+        "snr": 155.57008178857012,
+        "duration": 1.2161315129873036,
+        "count": 69
+      },
+      "match": "recovered",
+      "predicted": false,
+      "score": 0.4964662299932308,
+      "flags": [
+        "Tek/çift geçiş farkı yüksek"
+      ],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0056/005651104/kplr005651104-2009350155506_llc.fits"
+    },
+    {
+      "id": "K00102.01",
+      "label": "CONFIRMED",
+      "found": {
+        "period": 1.735017567722247,
+        "epoch": 261.7300826578104,
+        "depth": 0.000818956836260465,
+        "snr": 105.7509563771114,
+        "duration": 2.255522838038921,
+        "count": 198
+      },
+      "match": "recovered",
+      "predicted": true,
+      "score": 0.45657535552126133,
+      "flags": [],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0084/008456679/kplr008456679-2009350155506_llc.fits"
+    },
+    {
+      "id": "K00229.01",
+      "label": "CONFIRMED",
+      "found": {
+        "period": 3.5734423747951,
+        "epoch": 263.565750975527,
+        "depth": 0.0028103447363150265,
+        "snr": 76.36414090949589,
+        "duration": 2.14406542487706,
+        "count": 102
+      },
+      "match": "recovered",
+      "predicted": true,
+      "score": 0.5108143385255304,
+      "flags": [],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0038/003847907/kplr003847907-2009350155506_llc.fits"
+    },
+    {
+      "id": "K06323.01",
+      "label": "FALSE POSITIVE",
+      "found": {
+        "period": 3.711229278477681,
+        "epoch": 173.3070368565924,
+        "depth": 0.014656399053227452,
+        "snr": 387.5397132588952,
+        "duration": 2.2267375670866087,
+        "count": 86
+      },
+      "match": "recovered",
+      "predicted": false,
+      "score": 0.33289679649548004,
+      "flags": [
+        "Tek/çift geçiş farkı yüksek"
+      ],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0033/003335816/kplr003335816-2009259160929_llc.fits"
+    },
+    {
+      "id": "K06658.01",
+      "label": "FALSE POSITIVE",
+      "found": {
+        "period": 2.3135425920111827,
+        "epoch": 170.20998196643973,
+        "depth": 0.010754239559074367,
+        "snr": 142.55688452692596,
+        "duration": 1.3881255552067098,
+        "count": 96
+      },
+      "match": "recovered",
+      "predicted": false,
+      "score": 0.3852781269143924,
+      "flags": [
+        "İkincil tutulma işareti"
+      ],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0060/006060580/kplr006060580-2009259160929_llc.fits"
+    },
+    {
+      "id": "K03627.01",
+      "label": "FALSE POSITIVE",
+      "found": {
+        "period": 4.218373236928099,
+        "epoch": 542.7040253086396,
+        "depth": 0.020367490228294198,
+        "snr": 163.55606963742883,
+        "duration": 2.5310239421568594,
+        "count": 102
+      },
+      "match": "recovered",
+      "predicted": true,
+      "score": 0.2962109200777733,
+      "flags": [],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0100/010091110/kplr010091110-2010265121752_llc.fits"
+    },
+    {
+      "id": "K05145.01",
+      "label": "FALSE POSITIVE",
+      "found": {
+        "period": 3.3493911137759214,
+        "epoch": 172.04755531858927,
+        "depth": 0.022111717389738685,
+        "snr": 546.5594380081011,
+        "duration": 3.014452002398329,
+        "count": 127
+      },
+      "match": "recovered",
+      "predicted": false,
+      "score": 0.20907330546307237,
+      "flags": [
+        "Tek/çift geçiş farkı yüksek"
+      ],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0052/005263802/kplr005263802-2009259160929_llc.fits"
+    },
+    {
+      "id": "K06936.01",
+      "label": "FALSE POSITIVE",
+      "found": {
+        "period": 1.2582445631559465,
+        "epoch": 261.0497215356645,
+        "depth": 0.011213185105534826,
+        "snr": 179.29853392563186,
+        "duration": 1.1324201068403517,
+        "count": 147
+      },
+      "match": "recovered",
+      "predicted": false,
+      "score": 0.30117942603434983,
+      "flags": [
+        "Tek/çift geçiş farkı yüksek"
+      ],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007947631/kplr007947631-2009350155506_llc.fits"
+    },
+    {
+      "id": "K06935.01",
+      "label": "FALSE POSITIVE",
+      "found": {
+        "period": 4.720064828050879,
+        "epoch": 171.26024223616923,
+        "depth": 0.010308463763032549,
+        "snr": 110.89743210470388,
+        "duration": 1.8880259312203516,
+        "count": 65
+      },
+      "match": "recovered",
+      "predicted": true,
+      "score": 0.471911335777183,
+      "flags": [],
+      "source": "https://archive.stsci.edu/missions/kepler/lightcurves/0079/007943535/kplr007943535-2009259160929_llc.fits"
+    }
+  ],
+  "method": "Etiketler yalnızca tarama ve sabit eşiklerle değerlendirme tamamlandıktan sonra karşılaştırılır. Yüksek SNR seçkisi temsilî değildir."
+}

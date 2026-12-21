@@ -1,0 +1,7 @@
+.venv/
+.venv-triceratops/
+.cache/
+__pycache__/
+*.pyc
+data/workspace.json
+data/automation.json

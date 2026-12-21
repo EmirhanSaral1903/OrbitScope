@@ -1,0 +1,35 @@
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+const exec=promisify(execFile);
+const curl=process.platform==='win32'?'curl.exe':'curl';
+export async function download(url) {
+  const {stdout}=await exec(curl,['--fail','--silent','--show-error','--location','--max-time','55',url],
+    {encoding:'buffer',maxBuffer:64*1024*1024,windowsHide:true});
+  return stdout;
+}
+export async function mast(service,params) {
+  const request={service,params,format:'json',pagesize:500,page:1};
+  const url='https://mast.stsci.edu/api/v0/invoke?'+new URLSearchParams({request:JSON.stringify(request)});
+  const data=JSON.parse((await download(url)).toString());
+  if(data.status==='ERROR')throw Error(data.msg||'MAST sorgusu başarısız.');
+  return data.data||[];
+}
+export async function tessObservations(tic) {
+  if(!/^\d{1,12}$/.test(String(tic)))throw Error('Geçersiz TIC kimliği.');
+  const obs=await mast('Mast.Caom.Filtered',{columns:'*',filters:[
+    {paramName:'obs_collection',values:['TESS']},
+    {paramName:'target_name',values:[String(tic)]},
+    {paramName:'dataproduct_type',values:['timeseries']}]});
+  return obs.map(o=>({obsid:String(o.obsid),id:o.obs_id,sector:o.sequence_number,exptime:o.t_exptime,ra:o.s_ra,dec:o.s_dec}));
+}
+export async function tessFiles(tic,sector,kind='lc') {
+  if(!/^\d{1,12}$/.test(String(tic))||!/^\d{1,4}$/.test(String(sector)))throw Error('Geçersiz TIC veya sektör.');
+  const groups=String(tic).padStart(16,'0').match(/.{4}/g).join('/');
+  const prefix='tess/public/tid/s'+String(sector).padStart(4,'0')+'/'+groups+'/';
+  const url='https://stpubdata.s3.amazonaws.com/?'+new URLSearchParams({'list-type':'2',prefix,'max-keys':'1000'});
+  const xml=(await download(url)).toString();
+  if(!['lc','tp'].includes(kind))throw Error('Geçersiz ürün türü.');
+  return [...xml.matchAll(new RegExp('<Key>([^<]+_'+kind+'\\.fits(?:\\.gz)?)</Key>','g'))].map(m=>({
+    key:m[1],filename:m[1].split('/').at(-1),source:'https://stpubdata.s3.amazonaws.com/'+m[1]
+  }));
+}
