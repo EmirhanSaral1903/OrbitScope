@@ -139,6 +139,34 @@ function packPoints(points, cadence) {
   }
   return { t: Float64Array.from(t), f: Float64Array.from(f) };
 }
+// Noise inflation factor beta per box duration (Pont et al. 2006, MNRAS 373, 231):
+// robust scatter of box-averaged flux divided by the white-noise expectation.
+// Values >= 1; correlated noise (granulation, systematics) gives beta > 1.
+export function redNoiseBeta(t, f, noise) {
+  const n = t.length,
+    prefix = new Float64Array(n + 1);
+  for (let i = 0; i < n; i++) prefix[i + 1] = prefix[i] + f[i];
+  return DURATIONS_H.map(hours => {
+    const half = hours / 48,
+      means = [],
+      expected = [];
+    let lo = 0,
+      hi = 0;
+    const step = Math.max(1, Math.floor(n / 20000));
+    for (let i = 0; i < n; i += step) {
+      while (t[lo] < t[i] - half) lo++;
+      while (hi < n && t[hi] <= t[i] + half) hi++;
+      const c = hi - lo;
+      if (c < 3) continue;
+      means.push((prefix[hi] - prefix[lo]) / c);
+      expected.push(noise / Math.sqrt(c));
+    }
+    if (means.length < 20) return 1;
+    const m = median(means),
+      scatter = 1.4826 * median(means.map(v => Math.abs(v - m)));
+    return Math.max(1, scatter / median(expected));
+  });
+}
 const DURATIONS_H = [0.75, 1, 1.5, 2, 3, 4, 6, 8, 12, 16];
 // Box least squares search with an Ofir frequency grid, a compute budget and
 // explicit harmonic tests. SNR values are screening statistics computed with a
@@ -166,6 +194,17 @@ export function searchTransits(points, options = {}) {
     grid = periodGrid(min, max, span, oversample);
   }
   const undersampled = oversample < 1;
+  const beta = options.redNoise === false ? null : redNoiseBeta(t, f, noise);
+  const betaAt = hours => {
+    if (!beta) return 1;
+    const x = Math.log(hours);
+    let j = 0;
+    while (j < DURATIONS_H.length - 2 && Math.log(DURATIONS_H[j + 1]) < x) j++;
+    const a = Math.log(DURATIONS_H[j]),
+      b = Math.log(DURATIONS_H[j + 1]),
+      u = Math.min(1, Math.max(0, (x - a) / (b - a)));
+    return beta[j] + (beta[j + 1] - beta[j]) * u;
+  };
   function evaluate(freq, fine = false) {
     if (!(freq > 0)) return null;
     const period = 1 / freq;
@@ -190,6 +229,7 @@ export function searchTransits(points, options = {}) {
     ].filter(w => w < bins / 2);
     let local = null;
     for (const width of widths) {
+      const scale = betaAt((width / bins) * period * 24);
       let sum = 0,
         count = 0;
       for (let k = 0; k < width; k++) {
@@ -200,7 +240,7 @@ export function searchTransits(points, options = {}) {
         if (count >= 5 && n - count >= 5) {
           const depth = (sumAll - sum) / (n - count) - sum / count;
           if (depth > 0) {
-            const snr = depth / (noise * Math.sqrt(1 / count + 1 / (n - count)));
+            const snr = depth / (noise * Math.sqrt(1 / count + 1 / (n - count))) / scale;
             if (!local || snr > local.snr) {
               const epoch = t0 + ((k + width / 2) / bins) * period;
               local = { period, epoch, depth: depth / mean, snr, duration: (width / bins) * period * 24, count };
@@ -302,8 +342,19 @@ export function searchTransits(points, options = {}) {
       oversample: +oversample.toFixed(3),
       requested: minOversample,
       undersampled,
-      method: 'Ofir (2014) frequency grid; BLS box model; white-noise SNR'
+      method: 'Ofir (2014) frequency grid; BLS box model; ' + (beta ? 'red-noise (beta) scaled SNR' : 'white-noise SNR')
     },
-    harmonics: tested
+    harmonics: tested,
+    redNoise: beta ? Object.fromEntries(DURATIONS_H.map((h, i) => [h, +beta[i].toFixed(3)])) : null
   };
+}
+// Per-target null: search the inverted light curve (f -> 2m - f) after clipping
+// > 5 sigma upward points (real transits become bumps and are removed). The
+// best "dip" SNR found there is what noise and systematics of this star alone
+// produce; a candidate is only meaningful well above it. Descriptive, one draw.
+export function nullSearch(points, options = {}) {
+  const m = median(points.map(v => v[1])),
+    s = 1.4826 * median(points.map(v => Math.abs(v[1] - m)));
+  const inverted = points.map(([t, f]) => [t, 2 * m - f]).filter(v => v[1] < m + 5 * s);
+  return searchTransits(inverted, options);
 }

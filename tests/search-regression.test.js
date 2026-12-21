@@ -4,7 +4,7 @@
 // guard the Ofir grid and harmonic checks.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { prepare, searchTransits, periodGrid, fold } from '../public/science.js';
+import { prepare, searchTransits, periodGrid, fold, redNoiseBeta, nullSearch } from '../public/science.js';
 import { decimate } from '../science4.js';
 import { summarizeExofop } from '../exofop.js';
 function rng(seed) {
@@ -113,4 +113,37 @@ test('ExoFOP summary follows the target.php JSON layout', () => {
   assert.equal(s.confirmedPlanets, 'pi Men c, pi Men d');
   assert.deepEqual(s.otherSections, ['basic_info', 'coordinates']);
   assert.throws(() => summarizeExofop([], '1'));
+});
+test('red-noise beta is ~1 for white noise and > 1 for correlated noise', () => {
+  const r = rng(21),
+    g = () => Math.sqrt(-2 * Math.log(r() + 1e-12)) * Math.cos(2 * Math.PI * r());
+  const t = Float64Array.from({ length: 4000 }, (_, i) => i / 144);
+  const white = Float64Array.from(t, () => 1 + 1e-3 * g());
+  let walk = 0;
+  const red = Float64Array.from(t, () => {
+    walk = 0.97 * walk + 3e-4 * g();
+    return 1 + 1e-3 * g() + walk;
+  });
+  const noise = a => {
+    const m = [...a].sort((x, y) => x - y)[a.length >> 1];
+    return 1.4826 * [...a].map(v => Math.abs(v - m)).sort((x, y) => x - y)[a.length >> 1];
+  };
+  assert.ok(redNoiseBeta(t, white, noise(white)).every(b => b < 1.3));
+  assert.ok(redNoiseBeta(t, red, noise(red)).at(-1) > 2);
+});
+test('nullSearch finds no strong signal where only a transit exists', () => {
+  const pts = curve({
+    span: 27,
+    period: 3,
+    epoch: 1,
+    hours: 2.5,
+    depth: 3000e-6,
+    noise: 5e-4,
+    cadence: 10 / 1440,
+    seed: 4
+  });
+  const flat = prepare(pts);
+  const real = searchTransits(flat, { minPeriod: 0.5, maxPeriod: 10 }),
+    nul = nullSearch(flat, { minPeriod: 0.5, maxPeriod: 10 });
+  assert.ok(real.snr > 3 * nul.snr, real.snr + ' vs ' + nul.snr);
 });

@@ -1903,6 +1903,16 @@ function resultModal(result, label) {
       esc(label) +
       ' için bulunan en güçlü kutu geçiş eşleşmesi.</p>' +
       metrics(row) +
+      (result.nullSnr != null
+        ? '<p>Bu yıldızın null SNR değeri (ters çevrilmiş eğri) ' +
+          fmt(result.nullSnr, 1) +
+          ' · oran ' +
+          fmt(result.snr / result.nullSnr, 2) +
+          '</p>' +
+          (result.snr < 1.5 * result.nullSnr
+            ? '<div class="notice">SNR, bu yıldızın null değerinin 1,5 katından düşük. TESS deneyinde bu eşiğin altındaki tespitlerin çoğu yanlış periyottu.</div>'
+            : '')
+        : '') +
       '<div class="notice">Bu değer kaba arama skorudur. Yanlış alarm olasılığı hesaplanmadı. Periyot katları ve yıldız etkinliği kontrol edilmelidir.</div>',
     '<button class="btn ghost" data-action="close">Kapat</button>' +
       (pending

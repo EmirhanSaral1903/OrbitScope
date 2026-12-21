@@ -73,6 +73,10 @@ class LongSearchTests(unittest.TestCase):
         aliases = found["aliases"]["periods"]
         self.assertTrue(found["aliases"]["ambiguous"])
         self.assertTrue(any(abs(q / period - 1) < 0.01 for q in aliases), aliases)
+        ranked = found["aliases"]["ranked"]
+        self.assertAlmostEqual(sum(a["weight"] for a in ranked), 1.0, places=6)
+        self.assertEqual(sorted(a["period"] for a in ranked), sorted(aliases))
+        self.assertAlmostEqual(found["aliases"]["durationHours"], duration * 24, delta=duration * 24 * 0.35)
 
 
 if __name__ == "__main__":

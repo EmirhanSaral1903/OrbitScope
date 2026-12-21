@@ -59,6 +59,7 @@ for (const [index, row] of manifest.records.entries()) {
       positive: row.tfopwg_disp === 'CP',
       source: row.source,
       found: detection.found,
+      nullSnr: detection.nullSnr ?? null,
       match,
       baseline: detection.diagnostic.baseline,
       rules: detection.diagnostic.rules,
