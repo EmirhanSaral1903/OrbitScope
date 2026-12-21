@@ -22,3 +22,17 @@ jobs:
           python -m unittest discover -s tests -p 'test_long_search.py' -v
       - name: Check Python syntax
         run: python -m compileall -q -x '(\.venv|\.cache|node_modules)' .
+      - name: Build static site
+        run: node build-site.js
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build container
+        run: docker build -t orbitscope-ci .
+      - name: Check container health
+        run: |
+          docker run -d --name orbitscope -p 3000:3000 -e ORBITSCOPE_PUBLIC_ORIGIN=https://example.test -e ORBITSCOPE_ACCESS_TOKEN=ci-test-token-0123456789-abcdef012345 orbitscope-ci
+          for attempt in $(seq 1 30); do curl -fsS http://localhost:3000/healthz && exit 0; sleep 2; done
+          docker logs orbitscope
+          exit 1

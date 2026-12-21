@@ -1,0 +1,41 @@
+name: Publish OrbitScope site
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'build-site.js'
+      - 'public/science.js'
+      - 'data/tess/88863718-s34.json'
+      - 'data/validation5/results.json'
+      - 'data/tess-benchmark/results.json'
+      - 'data/long-benchmark/injections.json'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node build-site.js
+        env:
+          ORBITSCOPE_LIVE_URL: ${{ vars.ORBITSCOPE_LIVE_URL }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

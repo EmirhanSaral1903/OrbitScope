@@ -5,6 +5,7 @@ import {mkdir,rename,unlink} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {tessFiles} from './tess.js';
+import {publicOrigin} from './security.js';
 const root=path.dirname(fileURLToPath(import.meta.url)),exec=promisify(execFile);
 const localPython=path.join(root,'.venv',process.platform==='win32'?'Scripts/python.exe':'bin/python');
 const python=process.env.ORBITSCOPE_PYTHON||(existsSync(localPython)?localPython:process.platform==='win32'?'python':'python3');
@@ -49,7 +50,8 @@ export async function pixelAnalysis({tic,sector,period,epoch,duration}){
 }
 export async function readJSON(req,limit=4*1024*1024){
   if(!String(req.headers['content-type']||'').startsWith('application/json'))throw Error('JSON içerik gerekli.');
-  if(req.headers.origin&&req.headers.origin!=='http://'+req.headers.host)throw Error('Geçersiz kaynak.');
+  const origin=process.env.ORBITSCOPE_PUBLIC==='1'?publicOrigin():'http://'+req.headers.host;
+  if(req.headers.origin&&req.headers.origin!==origin)throw Error('Geçersiz kaynak.');
   let size=0;const chunks=[];
   for await(const chunk of req){size+=chunk.length;if(size>limit)throw Error('İstek boyutu sınırı aşıldı.');chunks.push(chunk);}
   return JSON.parse(Buffer.concat(chunks).toString('utf8'));

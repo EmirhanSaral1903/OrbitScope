@@ -1,0 +1,12 @@
+.git
+.github
+.venv*
+.cache
+node_modules
+__pycache__
+**/__pycache__
+*.pyc
+data/workspace.json
+data/automation.json
+_site
+*.log

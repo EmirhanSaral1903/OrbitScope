@@ -20,6 +20,22 @@ import {science3State,science3Model,science3Package} from './science3-service.js
 import {startCampaign4} from './campaign4.js';
 import {singlePosterior} from './science4.js';
 import {science4State,science4Package} from './science4-service.js';
+import {securityConfig,createSecurity} from './security.js';
+import {campaignState} from './campaign4.js';
+import {pilotState} from './discovery3.js';
+const security=createSecurity(securityConfig());
+let launchQueue=Promise.resolve();
+function launchJob(start){
+  if(!security.config.enabled)return start();
+  const result=launchQueue.then(async()=>{
+    const [campaign,pilot,autonomy,triceratops,work]=await Promise.all([
+      campaignState(),pilotState(),autonomyState(),triceratopsState(),workspace()]);
+    if([campaign,pilot,autonomy.job,triceratops,work.automation?.job,benchmarkState()].some(j=>j?.status==='running'))
+      throw Error('Bir araştırma işi zaten çalışıyor. Tamamlanmasını bekleyin.');
+    return start();
+  });
+  launchQueue=result.catch(()=>{});return result;
+}
 const exec = promisify(execFile);
 const root = path.dirname(fileURLToPath(import.meta.url));
 let autonomyDepsPromise;
@@ -137,9 +153,10 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
 export const server=http.createServer(async(req,res)=>{
   try {
     const url=new URL(req.url,'http://localhost');
+    if(await security.guard(req,res,url))return;
     const json=(obj,status=200)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(obj));};
     if(req.method==='GET'&&url.pathname==='/api/science4')return json(await science4State());
-    if(req.method==='POST'&&url.pathname==='/api/science4/campaign')return json(await startCampaign4(await readJSON(req),{loadTess}));
+    if(req.method==='POST'&&url.pathname==='/api/science4/campaign'){const b=await readJSON(req);return json(await launchJob(()=>startCampaign4(b,{loadTess})));}
     if(req.method==='POST'&&url.pathname==='/api/science4/single')return json(singlePosterior(await readJSON(req)));
     if(req.method==='GET'&&url.pathname==='/api/science4/package'){
       const data=await science4Package();
@@ -148,7 +165,8 @@ export const server=http.createServer(async(req,res)=>{
     if(req.method==='GET'&&url.pathname==='/api/science3')return json(await science3State());
     if(req.method==='POST'&&url.pathname==='/api/science3/pilot'){
       const b=await readJSON(req),{model,cut}=await science3Model();
-      return json(await startPilot(b.fields,(await autonomyDeps()).model,model,cut));
+      const base=(await autonomyDeps()).model;
+      return json(await launchJob(()=>startPilot(b.fields,base,model,cut)));
     }
     if(req.method==='GET'&&url.pathname==='/api/science3/package'){
       const data=await science3Package();
@@ -156,9 +174,9 @@ export const server=http.createServer(async(req,res)=>{
     }
     if(req.method==='POST'&&url.pathname.startsWith('/api/autonomy/')){
       const b=await readJSON(req),action=url.pathname.slice('/api/autonomy/'.length);
-      if(action==='benchmark')return json(startBenchmark());
-      if(action==='configure')return json(await configureAutonomy(b));
-      if(action==='start')return json(await startAutonomy(!!b.resume));
+      if(action==='benchmark')return json(await launchJob(()=>startBenchmark()));
+      if(action==='configure'){if(security.config.enabled) return json({error:'Genel erişimde zamanlama kapalı.'},403);return json(await configureAutonomy(b));}
+      if(action==='start')return json(await launchJob(()=>startAutonomy(!!b.resume)));
       if(action==='stop')return json(await stopAutonomy());
       if(action==='ffi-sectors')return json({sectors:await ffiSectors(b.ra,b.dec)});
       if(action==='ffi'){
@@ -174,7 +192,7 @@ export const server=http.createServer(async(req,res)=>{
         return json({singles:result.singles,isolated:result.isolated,sectors:sectors.map(s=>({sector:s.sector,source:s.source})),
           points:result.points.filter((_,i)=>i%Math.max(1,Math.ceil(result.points.length/6000))===0)});
       }
-      if(action==='triceratops')return json(await startTriceratops(b,loadTess));
+      if(action==='triceratops')return json(await launchJob(()=>startTriceratops(b,loadTess)));
       if(action==='report'){
         const snapshot=b.snapshot||{};
         if(snapshot.ephemeris?.tic&&!snapshot.points){
@@ -200,8 +218,8 @@ export const server=http.createServer(async(req,res)=>{
     }
     if(req.method==='POST'&&url.pathname==='/api/automation'){
       const b=await readJSON(req);
-      if(b.action==='configure')return json({automation:await configureAutomation(b.config)});
-      if(b.action==='start')return json({job:await startAutomation()});
+      if(b.action==='configure'){if(security.config.enabled)return json({error:'Genel erişimde zamanlama kapalı.'},403);return json({automation:await configureAutomation(b.config)});}
+      if(b.action==='start')return json({job:await launchJob(()=>startAutomation())});
       if(b.action==='stop')return json({job:await stopAutomation()});
       throw Error('Geçersiz tarama işlemi.');
     }
@@ -268,12 +286,13 @@ export const server=http.createServer(async(req,res)=>{
     res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream'});res.end(content);
   } catch(e) {
     res.writeHead(502,{'Content-Type':'application/json; charset=utf-8'});
-    res.end(JSON.stringify({error:e.message||'Veri alınamadı.',detail:e.message}));
+    res.end(JSON.stringify(security.config.enabled?{error:'İşlem tamamlanamadı. Girdi ve sunucu durumunu kontrol edin.'}:{error:e.message||'Veri alınamadı.',detail:e.message}));
   }
 });
 if(process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  server.listen(Number(process.env.PORT||3000),'127.0.0.1',async()=>{
-    console.log('OrbitScope http://127.0.0.1:'+ (process.env.PORT||3000));
+  server.listen(Number(process.env.PORT||3000),security.config.host,async()=>{
+    console.log('OrbitScope port '+ (process.env.PORT||3000));
+    if(security.config.enabled)return;
     const model=JSON.parse(await readFile(path.join(root,'data','advanced-model.json'),'utf8'));
     await startScheduler({tessSearch,loadTess,model});
     await startAutonomyScheduler(await autonomyDeps());

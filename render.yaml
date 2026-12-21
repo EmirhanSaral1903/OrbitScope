@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: orbitscope
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: ORBITSCOPE_PUBLIC
+        value: '1'
+      - key: ORBITSCOPE_ACCESS_TOKEN
+        generateValue: true

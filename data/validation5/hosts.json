@@ -1,0 +1,292 @@
+{
+  "created": "2026-12-21T05:26:47.856Z",
+  "selection": "Convenience sample of high absolute ecliptic latitude TOI CP/FP hosts; excludes previous validation hosts. At least two available SPOC sectors. Known TOI ephemerides from NASA Archive.",
+  "hosts": [
+    {
+      "tic": "389371332",
+      "ra": 86.01889,
+      "dec": -66.359097,
+      "known": [
+        {
+          "toi": "4346.01",
+          "period": 3.9077116,
+          "epoch": 1494.060523999855,
+          "duration": 9.5278364
+        }
+      ],
+      "sectors": [
+        7,
+        34,
+        39
+      ],
+      "sources": [
+        {
+          "sector": 7,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0003/8937/1332/tess2019006130736-s0007-0000000389371332-0131-s_lc.fits"
+        },
+        {
+          "sector": 34,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0003/8937/1332/tess2021014023720-s0034-0000000389371332-0204-s_lc.fits"
+        },
+        {
+          "sector": 39,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0039/0000/0003/8937/1332/tess2021146024351-s0039-0000000389371332-0210-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": "167009792",
+      "ra": 95.102051,
+      "dec": -66.400466,
+      "known": [
+        {
+          "toi": "1941.01",
+          "period": 1.133052,
+          "epoch": 3932.5310439998284,
+          "duration": 1.3601919
+        }
+      ],
+      "sectors": [
+        1,
+        30,
+        96
+      ],
+      "sources": [
+        {
+          "sector": 1,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0001/6700/9792/tess2018206045859-s0001-0000000167009792-0120-s_lc.fits"
+        },
+        {
+          "sector": 30,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0030/0000/0001/6700/9792/tess2020266004630-s0030-0000000167009792-0195-s_lc.fits"
+        },
+        {
+          "sector": 96,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0096/0000/0001/6700/9792/tess2025232030459-s0096-0000000167009792-0293-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": "277103955",
+      "ra": 84.254356,
+      "dec": -66.790853,
+      "known": [
+        {
+          "toi": "284.01",
+          "period": 1.3090665,
+          "epoch": 3206.2390129999258,
+          "duration": 2.844
+        }
+      ],
+      "sectors": [
+        1,
+        31,
+        96
+      ],
+      "sources": [
+        {
+          "sector": 1,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0002/7710/3955/tess2018206045859-s0001-0000000277103955-0120-s_lc.fits"
+        },
+        {
+          "sector": 31,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0031/0000/0002/7710/3955/tess2020294194027-s0031-0000000277103955-0198-s_lc.fits"
+        },
+        {
+          "sector": 96,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0096/0000/0002/7710/3955/tess2025232030459-s0096-0000000277103955-0293-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": "374829238",
+      "ra": 88.33729,
+      "dec": -65.6335,
+      "known": [
+        {
+          "toi": "785.01",
+          "period": 18.6286102,
+          "epoch": 1363.8563870000653,
+          "duration": 30.0156194
+        }
+      ],
+      "sectors": [
+        2,
+        37,
+        98
+      ],
+      "sources": [
+        {
+          "sector": 2,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0003/7482/9238/tess2018234235059-s0002-0000000374829238-0121-s_lc.fits"
+        },
+        {
+          "sector": 37,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0003/7482/9238/tess2021091135823-s0037-0000000374829238-0208-s_lc.fits"
+        },
+        {
+          "sector": 98,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0098/0000/0003/7482/9238/tess2025312202959-s0098-0000000374829238-0298-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": "41227743",
+      "ra": 91.519783,
+      "dec": -69.420238,
+      "known": [
+        {
+          "toi": "804.01",
+          "period": 1.4188153,
+          "epoch": 1326.2439390001819,
+          "duration": 4.5754288
+        }
+      ],
+      "sectors": [
+        1,
+        36,
+        97
+      ],
+      "sources": [
+        {
+          "sector": 1,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0000/4122/7743/tess2018206045859-s0001-0000000041227743-0120-s_lc.fits"
+        },
+        {
+          "sector": 36,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0000/4122/7743/tess2021065132309-s0036-0000000041227743-0207-s_lc.fits"
+        },
+        {
+          "sector": 97,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0097/0000/0000/4122/7743/tess2025258001959-s0097-0000000041227743-0294-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": "150428135",
+      "ra": 97.095717,
+      "dec": -65.578615,
+      "known": [
+        {
+          "toi": "700.01",
+          "period": 16.051106,
+          "epoch": 2303.1570620001294,
+          "duration": 1.3968229
+        },
+        {
+          "toi": "700.02",
+          "period": 37.4236838,
+          "epoch": 1330.4861550000496,
+          "duration": 3.3650101
+        },
+        {
+          "toi": "700.03",
+          "period": 9.977273,
+          "epoch": 1331.3496449999511,
+          "duration": 2.2583631
+        },
+        {
+          "toi": "700.04",
+          "period": 27.8096898,
+          "epoch": 1352.9995200000703,
+          "duration": 2.9558823
+        }
+      ],
+      "sectors": [
+        1,
+        37,
+        97
+      ],
+      "sources": [
+        {
+          "sector": 1,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0001/5042/8135/tess2018206045859-s0001-0000000150428135-0120-s_lc.fits"
+        },
+        {
+          "sector": 37,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0001/5042/8135/tess2021091135823-s0037-0000000150428135-0208-s_lc.fits"
+        },
+        {
+          "sector": 97,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0097/0000/0001/5042/8135/tess2025258001959-s0097-0000000150428135-0294-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": "149349867",
+      "ra": 83.783703,
+      "dec": -64.11662,
+      "known": [
+        {
+          "toi": "2392.01",
+          "period": 5.9123565,
+          "epoch": 3977.1214950000867,
+          "duration": 4.783267
+        },
+        {
+          "toi": "2392.02",
+          "period": 3.4072162,
+          "epoch": 3984.9467859999277,
+          "duration": 3.8583776
+        },
+        {
+          "toi": "2392.03",
+          "period": 9.1696498,
+          "epoch": 2038.6137549998239,
+          "duration": 4.9227951
+        }
+      ],
+      "sectors": [
+        27,
+        64,
+        98
+      ],
+      "sources": [
+        {
+          "sector": 27,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0001/4934/9867/tess2020186164531-s0027-0000000149349867-0189-s_lc.fits"
+        },
+        {
+          "sector": 64,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0064/0000/0001/4934/9867/tess2023096110322-s0064-0000000149349867-0257-s_lc.fits"
+        },
+        {
+          "sector": 98,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0098/0000/0001/4934/9867/tess2025312202959-s0098-0000000149349867-0298-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": "219821826",
+      "ra": 268.029535,
+      "dec": 62.79094,
+      "known": [
+        {
+          "toi": "2258.01",
+          "period": 9.6799809,
+          "epoch": 2659.7325630001724,
+          "duration": 1.806
+        }
+      ],
+      "sectors": [
+        24,
+        55,
+        86
+      ],
+      "sources": [
+        {
+          "sector": 24,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0024/0000/0002/1982/1826/tess2020106103520-s0024-0000000219821826-0180-s_lc.fits"
+        },
+        {
+          "sector": 55,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0055/0000/0002/1982/1826/tess2022217014003-s0055-0000000219821826-0242-s_lc.fits"
+        },
+        {
+          "sector": 86,
+          "source": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0086/0000/0002/1982/1826/tess2024326142117-s0086-0000000219821826-0283-s_lc.fits"
+        }
+      ]
+    }
+  ]
+}
