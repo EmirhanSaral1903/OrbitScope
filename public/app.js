@@ -290,7 +290,7 @@ function discoveryFor(r=current()){
     state.discoveries.set(r,{tic:r.tic,mission:r.mission||(r.kepid?'Kepler':'LOCAL'),
       draft:{ra:coord(star?.ra),dec:coord(star?.dec),aperture:'21',periods:'1, 3, 8',depths:'500, 1500, 5000',repeats:'2',
         lat:'',lon:'',start:new Date().toISOString().slice(0,10),days:'7',minAlt:'30',sunAlt:'-12',
-        targetMag:'',limitMag:'',precisionPpm:'',cadenceMinutes:''},
+        targetMag:'',limitMag:'',precisionPpm:'',cadenceMinutes:'',periodError:'',epochError:'',mcmcSteps:'2000'},
       results:{},errors:{},vet:null,initialized:false});
   }
   return state.discoveries.get(r);
@@ -314,7 +314,7 @@ function cancelDiscovery(){
 function editDiscovery(key,value){
   const d=discoveryFor();if(d.draft[key]===value)return;
   d.draft[key]=value;d.saved=false;
-  const invalidate=['ra','dec'].includes(key)?['catalog','gaia','plan']:key==='aperture'?['gaia']:['lat','lon','start','days','minAlt','sunAlt','targetMag','limitMag','precisionPpm','cadenceMinutes'].includes(key)?['plan']:[];
+  const invalidate=['ra','dec'].includes(key)?['catalog','gaia','plan']:key==='aperture'?['gaia']:['lat','lon','start','days','minAlt','sunAlt','targetMag','limitMag','precisionPpm','cadenceMinutes','periodError','epochError'].includes(key)?['plan']:key==='mcmcSteps'?['mcmc']:[];
   for(const k of invalidate)delete d.results[k];
   const dirty=$('#discoveryDirty');if(invalidate.length&&dirty)dirty.hidden=false;
 }
@@ -368,7 +368,27 @@ async function runDiscovery(kind){
       const optional=k=>draft[k]===''?null:Number(draft[k]);
       d.results.plan=await call('plan',{...c,lat:+draft.lat,lon:+draft.lon,start:draft.start,days:+draft.days,minAlt:+draft.minAlt,sunAlt:+draft.sunAlt,
         period:m.period,epoch:m.epoch,duration:m.duration,mission:d.mission,depth:m.depth,
-        targetMag:optional('targetMag'),limitMag:optional('limitMag'),precisionPpm:optional('precisionPpm'),cadenceMinutes:optional('cadenceMinutes')});
+        targetMag:optional('targetMag'),limitMag:optional('limitMag'),precisionPpm:optional('precisionPpm'),cadenceMinutes:optional('cadenceMinutes'),
+        periodError:optional('periodError'),epochError:optional('epochError')});
+    }else if(['tls','mcmc','ttv','modshift'].includes(kind)){
+      const points=await getCurve(r),stride=Math.max(1,Math.ceil(points.length/25000));
+      // Average groups instead of dropping points, so no photometry is discarded.
+      const sample=stride===1?points:Array.from({length:Math.ceil(points.length/stride)},(_,i)=>{
+        const g=points.slice(i*stride,(i+1)*stride);return [g.reduce((s,v)=>s+v[0],0)/g.length,g.reduce((s,v)=>s+v[1],0)/g.length];});
+      const star=starFor(r)||{};
+      const body={points:sample,period:m.period,epoch:m.epoch,duration:m.duration,depth:m.depth};
+      if(kind==='tls')Object.assign(body,{minPeriod:.5,maxPeriod:Math.min(20,(sample.at(-1)[0]-sample[0][0])/2),radius:star.radius??null,mass:star.mass??null});
+      const exposureMinutes=d.mission==='Kepler'?29.4:2;
+      if(kind==='mcmc')Object.assign(body,{steps:Number(draft.mcmcSteps)||2000,radius:star.radius??null,exposureMinutes});
+      if(kind==='ttv')body.exposureMinutes=exposureMinutes;
+      d.results[kind]=await call(kind,body);
+      if(kind==='ttv'&&d.results.ttv.periodError!=null){
+        // Linear-ephemeris errors from timing feed the observation planner.
+        draft.periodError=String(d.results.ttv.periodError);draft.epochError=String(d.results.ttv.epochError);delete d.results.plan;
+      }
+    }else if(kind==='exofop'){
+      if(!d.tic)throw Error('ExoFOP yalnızca TIC kimliği olan TESS hedefleri için kullanılabilir.');
+      d.results.exofop=await call('exofop',{tic:d.tic});
     }else if(kind==='save'){
       const candidate={label:name(r),mission:d.mission,tic:r.tic,sector:r.sector,kepid:r.kepid,period:m.period,epoch:m.epoch,duration:m.duration,depth:m.depth,
         score:state.labCache.get(r)?.advanced??null};
@@ -866,7 +886,8 @@ document.addEventListener('click',e=>{
     case 'automation-start':case 'automation-stop':controlJob(b.dataset.action.slice(11));break;
     case 'discover-cancel':cancelDiscovery();break;
     case 'discover-coordinates':case 'discover-catalog':case 'discover-gaia':case 'discover-fit':
-    case 'discover-grid':case 'discover-plan':case 'discover-save':runDiscovery(b.dataset.action.slice(9));break;
+    case 'discover-grid':case 'discover-plan':case 'discover-save':
+    case 'discover-tls':case 'discover-mcmc':case 'discover-ttv':case 'discover-modshift':case 'discover-exofop':runDiscovery(b.dataset.action.slice(9));break;
   }
 });
 document.addEventListener('change',e=>{
