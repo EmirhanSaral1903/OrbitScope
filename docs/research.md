@@ -14,6 +14,39 @@ OrbitScope, ışık eğrilerindeki geçiş sinyallerini inceler. Bir sinyalin ad
 
 ## Sonuçları nasıl okumalı?
 
+### OrbitScope 4.3: kırmızı gürültü, yıldıza özgü null ve alias sıralaması
+
+**Kısa periyotta β.** Kısa periyot araması da artık SNR'ı her kutu süresinde ölçülen kırmızı gürültü katsayısıyla (β, Pont ve diğerleri 2006) böler. β, kutu ortalamalarının saçılımının beyaz gürültü beklentisine oranıdır ve en az 1'dir. Ters çevrilmiş 69 eğride null SNR:
+
+| Arama | Medyan | %10 eşiği | En büyük |
+| --- | --- | --- | --- |
+| 4.2 (beyaz gürültü SNR) | 6,9 | 17,4 | 59,9 |
+| 4.3 (β ölçekli SNR) | 6,1 | 9,7 | 20,1 |
+
+Sentetik testte kayıp yok (27 gün 37/37, 360 gün 30/30). TESS 3.0 test kümesinde periyot geri bulma 85 → 89/200. Kural tabanlı eleme: duyarlılık %52 → %48, yanlış pozitif oranı %35 → %32 (%95 aralıkları sırasıyla %38–58 ve %24–42; fark bu örneklemde anlamlı değil). 3.0 lojistik modeli %86/%49'dan %39/%25'e oynadı. Model aramadaki küçük değişikliklere bu kadar duyarlıysa kararlı değildir.
+
+**Yıldıza özgü null SNR.** Her aramada eğri ters çevrilir (>5σ yukarı noktalar kırpılır) ve aynı arama tekrar çalıştırılır. Sonuç penceresi tespit SNR'ının bu null değerine oranını gösterir. TESS test kümesinde oran eşiğinin etkisi:
+
+| Filtre | Kalan hedef | Kalan doğru periyot (89) | Kalan yanlış periyot (111) |
+| --- | --- | --- | --- |
+| SNR > 1 × null | 182 | 86 | 96 |
+| SNR > 1,5 × null | 148 | 79 | 69 |
+| SNR > 2 × null | 104 | 63 | 41 |
+| SNR > 3 × null | 67 | 45 | 22 |
+
+1,5 kat eşiği doğru periyotların %89'unu tutarken yanlış periyotların %38'ini eler. Arayüz bu eşiğin altında uyarı gösterir. Bu bir yanlış alarm olasılığı değildir: tek bir ters çevrilmiş gerçekleme yalnızca kabaca bir ölçektir.
+
+**Duo-transit alias ağırlıkları.** İki olaylı tespitte her Δ/n periyodu için olay süresi ölçülür. Ağırlık, bu sürenin yıldız yoğunluğu önseli (log-normal), b ~ U(0, 1), e = 0,6u² ve düzgün ω ile üretilen süre dağılımındaki olabilirliği ile P^α önselinin çarpımıdır (varsayılan α = −5/3).
+
+| Deney | Doğru periyot (4.2) | Ağırlıkça 1. sırada | İlk 3'te | Alias listesinde |
+| --- | --- | --- | --- | --- |
+| Uzun periyot enjeksiyonu (973) | 192 | 211 | 246 | 309 |
+| Ek hedef deneyi (190) | 20 | 33 | 40 | 76 |
+
+Uzun periyot deneyinde periyoda göre (1. sıra / ilk 3 / listede): 14 gün 146/146/146, 30 gün 63/89/101, 60 gün 2/3/39, 100 gün 0/8/21.
+
+Dürüst yorum: etki küçüktür ve neredeyse tamamen kısa periyotlardan gelir. Sıralama α = 0, −2/3 ve −5/3 için aynı çıktı. Bilinmeyen b ile süre olabilirliği zaten P arttıkça azalıyor, bu yüzden ağırlıklandırma pratikte "izin verilen en kısa alias" seçimine indirgeniyor. 60 ve 100 günlük gerçek periyotlar neredeyse hiç 1. sıraya çıkmaz. Ağırlıklar olasılık değil, sıralamadır. Yalnızca en büyük ağırlık 2/N'yi aşınca `informative` işaretlenir.
+
 ### OrbitScope 4.2: yöntem düzeltmeleri ve yeniden ölçüm
 
 4.2'de arama kodu değişti. Önceki deneylerin hepsi aynı veri ve tohum değerleriyle yeniden çalıştırıldı. Eski ayarlarla tekrar çalıştırılan deneyler önceki sonuçları birebir verdi: 159/973 ve 13/189.

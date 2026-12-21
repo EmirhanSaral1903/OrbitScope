@@ -173,7 +173,7 @@ def events(t, y, w, limit=80, beta=None):
     return result
 
 
-def period_aliases(t, y, w, beta, best, lo, hi, max_n=5000):
+def period_aliases(t, y, w, beta, best, lo, hi, max_n=5000, density=None):
     """Periods consistent with the detected events when coverage is sparse.
 
     With few observed transits separated by gaps, every P_obs * m / n that keeps
@@ -232,12 +232,86 @@ def period_aliases(t, y, w, beta, best, lo, hi, max_n=5000):
             allowed.append(float(q))
     if not allowed:
         allowed = [float(p)]
-    return dict(
+    out = dict(
         periods=allowed,
         ambiguous=len(allowed) > 1,
         baseline=float(delta),
-        note="Periods not excluded by coverage; equal-likelihood aliases of the detected events.",
+        note="Periods not excluded by coverage.",
     )
+    if density is not None:
+        dmeas, derr = event_duration(t, y, w, epochs, dur)
+        weights = alias_weights(allowed, dmeas, derr, math.sqrt(max(depth, 1e-8)), **density)
+        order = np.argsort(weights)[::-1]
+        out.update(
+            ranked=[dict(period=allowed[i], weight=float(weights[i])) for i in order],
+            mostProbable=allowed[int(order[0])],
+            durationHours=dmeas * 24,
+            durationErrorHours=derr * 24,
+            informative=bool(weights.max() > 2 / len(weights)),
+            note="Periods not excluded by coverage, weighted by the duration likelihood under the stellar density "
+            "prior (circular-to-eccentric orbits, uniform b) and a P^-5/3 prior (log-uniform occurrence x geometric "
+            "transit probability). With unknown impact parameter the duration constrains the period only weakly: "
+            "in injection tests the ranking was the same for P^0, P^-2/3 and P^-5/3 priors and favoured the shortest "
+            "allowed alias. Treat weights as a ranking, not as probabilities.",
+        )
+    return out
+
+
+def event_duration(t, y, w, epochs, dur):
+    """Box duration that maximises the joint SNR of the detected events.
+
+    Independent of the period, so it can constrain the aliases. Returns
+    (duration, sigma) in days; sigma from the SNR^2 - 1 interval, floored at 10 %.
+    """
+    grid = np.exp(np.linspace(np.log(0.02), np.log(1.5), 60))
+    shifts = np.linspace(-0.4, 0.4, 17) * dur
+    best = (-np.inf, dur, 0.0)
+    table = []
+    for d in grid:
+        row = -np.inf
+        for s in shifts:
+            m = np.zeros(len(t), bool)
+            for e in epochs:
+                m |= np.abs(t - e - s) <= d / 2
+            if m.sum() < 3:
+                continue
+            wt = w[m].sum()
+            snr = float(-(w[m] * y[m]).sum() / math.sqrt(wt))
+            row = max(row, snr)
+            if snr > best[0]:
+                best = (snr, d, s)
+        table.append(row)
+    table = np.asarray(table)
+    ok = table**2 >= best[0] ** 2 - 1
+    lo, hi = grid[ok].min(), grid[ok].max()
+    return float(best[1]), float(max(0.1 * best[1], (hi - lo) / 2, 0.01))
+
+
+def alias_weights(periods, dmeas, derr, k, rho=1.41, fraction=0.3, eccentric=True, draws=400, seed=11, prior=-5 / 3):
+    """Relative posterior weight of each alias period.
+
+    The measured box duration is compared with the mid-depth duration
+    (T14 + T23) / 2 of a transit with stellar density rho (g/cm^3, log-normal
+    with the given fractional width), impact parameter b ~ U(0, 1) and, if
+    eccentric, e = 0.6 u^2 with uniform argument of periastron.
+    """
+    rng = np.random.default_rng(seed)
+    r = rho * np.exp(rng.standard_normal(draws) * math.sqrt(math.log1p(fraction**2)))
+    b = rng.random(draws)
+    e = 0.6 * rng.random(draws) ** 2 if eccentric else np.zeros(draws)
+    om = 2 * math.pi * rng.random(draws)
+    factor = np.sqrt(1 - e**2) / (1 + e * np.sin(om))
+    out = []
+    for P in periods:
+        a = (6.6743e-8 * r * (P * 86400) ** 2 / (3 * math.pi)) ** (1 / 3)
+        sini = np.sqrt(np.clip(1 - (b / a) ** 2, 1e-12, 1))
+        t14 = P / math.pi * np.arcsin(np.clip(np.sqrt(np.clip((1 + k) ** 2 - b**2, 0, None)) / (a * sini), 0, 1))
+        t23 = P / math.pi * np.arcsin(np.clip(np.sqrt(np.clip((1 - k) ** 2 - b**2, 0, None)) / (a * sini), 0, 1))
+        dm = 0.5 * (t14 + t23) * factor
+        like = np.mean(np.exp(-0.5 * ((dmeas - dm) / derr) ** 2))
+        out.append(like * P**prior)
+    out = np.asarray(out)
+    return out / out.sum() if out.sum() > 0 else np.full(len(out), 1 / len(out))
 
 
 def search(req):
@@ -335,7 +409,17 @@ def search(req):
             break
     found = alternatives[0] if alternatives else None
     if found:
-        found["aliases"] = period_aliases(t, y, w, beta, found, lo, hi)
+        if req.get("stellarDensity") is not None:
+            density = dict(rho=float(req["stellarDensity"]), fraction=float(req.get("densityFraction", 0.3)))
+            if req.get("periodPrior") is not None:
+                density["prior"] = float(req["periodPrior"])
+            source = "request"
+        else:
+            # No host density: a broad Sun-centred prior (factor ~2.7 at 1 sigma).
+            density = dict(rho=1.41, fraction=1.3)
+            source = "assumed solar, broad"
+        found["aliases"] = period_aliases(t, y, w, beta, found, lo, hi, density=density)
+        found["aliases"]["densityPrior"] = dict(density, source=source)
     return dict(
         found=found,
         alternatives=alternatives,

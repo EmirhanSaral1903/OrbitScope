@@ -1,4 +1,4 @@
-import { searchTransits } from './science.js';
+import { searchTransits, nullSearch } from './science.js';
 import { inject, recovery, random } from './validation.js';
 import { wilson } from './discovery-core.js';
 self.onmessage = ({ data }) => {
@@ -55,7 +55,15 @@ self.onmessage = ({ data }) => {
         self.postMessage({ progress: i + 1, total: data.count });
       }
       self.postMessage({ result: results });
-    } else self.postMessage({ result: searchTransits(data.points, data.options) });
+    } else {
+      const result = searchTransits(data.points, data.options);
+      // Same search on the inverted curve: what this star's noise alone produces.
+      let nullSnr = null;
+      try {
+        nullSnr = nullSearch(data.points, data.options).snr;
+      } catch {}
+      self.postMessage({ result: { ...result, nullSnr } });
+    }
   } catch (e) {
     self.postMessage({ error: e.message || 'Tarama tamamlanamadı.' });
   }

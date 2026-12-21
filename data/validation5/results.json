@@ -5,13 +5,17 @@
   "searchOptions": {
     "detrendWindow": 2.0,
     "redNoise": true,
-    "decimate": "mean"
+    "decimate": "mean",
+    "stellarDensity": 1.41,
+    "densityFraction": 0.3
   },
   "summary": {
     "n": 720,
     "observable": 190,
     "recovered": 20,
     "inAliasSet": 76,
+    "aliasTop1": 33,
+    "aliasTop3": 40,
     "rate": 0.027777777777777776,
     "conditionalRate": 0.10526315789473684,
     "descriptiveInterval": [
@@ -28,6 +32,8 @@
       "observable": 39,
       "recovered": 0,
       "inAliasSet": 6,
+      "aliasTop1": 6,
+      "aliasTop3": 6,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -43,6 +49,8 @@
       "observable": 39,
       "recovered": 3,
       "inAliasSet": 20,
+      "aliasTop1": 11,
+      "aliasTop3": 13,
       "rate": 0.0625,
       "conditionalRate": 0.07692307692307693,
       "descriptiveInterval": [
@@ -58,6 +66,8 @@
       "observable": 38,
       "recovered": 14,
       "inAliasSet": 27,
+      "aliasTop1": 16,
+      "aliasTop3": 19,
       "rate": 0.2916666666666667,
       "conditionalRate": 0.3684210526315789,
       "descriptiveInterval": [
@@ -73,6 +83,8 @@
       "observable": 18,
       "recovered": 0,
       "inAliasSet": 1,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -88,6 +100,8 @@
       "observable": 15,
       "recovered": 1,
       "inAliasSet": 5,
+      "aliasTop1": 0,
+      "aliasTop3": 1,
       "rate": 0.020833333333333332,
       "conditionalRate": 0.06666666666666667,
       "descriptiveInterval": [
@@ -103,6 +117,8 @@
       "observable": 15,
       "recovered": 1,
       "inAliasSet": 7,
+      "aliasTop1": 0,
+      "aliasTop3": 1,
       "rate": 0.020833333333333332,
       "conditionalRate": 0.06666666666666667,
       "descriptiveInterval": [
@@ -118,6 +134,8 @@
       "observable": 4,
       "recovered": 0,
       "inAliasSet": 0,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -133,6 +151,8 @@
       "observable": 5,
       "recovered": 0,
       "inAliasSet": 2,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -148,6 +168,8 @@
       "observable": 6,
       "recovered": 0,
       "inAliasSet": 6,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -163,6 +185,8 @@
       "observable": 3,
       "recovered": 0,
       "inAliasSet": 0,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -178,6 +202,8 @@
       "observable": 1,
       "recovered": 0,
       "inAliasSet": 1,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -193,6 +219,8 @@
       "observable": 1,
       "recovered": 0,
       "inAliasSet": 0,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -208,6 +236,8 @@
       "observable": 2,
       "recovered": 0,
       "inAliasSet": 0,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -223,6 +253,8 @@
       "observable": 3,
       "recovered": 0,
       "inAliasSet": 0,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -238,6 +270,8 @@
       "observable": 1,
       "recovered": 1,
       "inAliasSet": 1,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.020833333333333332,
       "conditionalRate": 1.0,
       "descriptiveInterval": [
@@ -254,6 +288,8 @@
       "observable": 12,
       "recovered": 1,
       "inAliasSet": 1,
+      "aliasTop1": 1,
+      "aliasTop3": 1,
       "rate": 0.011111111111111112,
       "conditionalRate": 0.08333333333333333,
       "descriptiveInterval": [
@@ -268,6 +304,8 @@
       "observable": 29,
       "recovered": 3,
       "inAliasSet": 19,
+      "aliasTop1": 2,
+      "aliasTop3": 4,
       "rate": 0.03333333333333333,
       "conditionalRate": 0.10344827586206896,
       "descriptiveInterval": [
@@ -282,6 +320,8 @@
       "observable": 22,
       "recovered": 5,
       "inAliasSet": 17,
+      "aliasTop1": 5,
+      "aliasTop3": 5,
       "rate": 0.05555555555555555,
       "conditionalRate": 0.22727272727272727,
       "descriptiveInterval": [
@@ -296,6 +336,8 @@
       "observable": 25,
       "recovered": 1,
       "inAliasSet": 14,
+      "aliasTop1": 12,
+      "aliasTop3": 14,
       "rate": 0.011111111111111112,
       "conditionalRate": 0.04,
       "descriptiveInterval": [
@@ -310,6 +352,8 @@
       "observable": 23,
       "recovered": 2,
       "inAliasSet": 7,
+      "aliasTop1": 3,
+      "aliasTop3": 4,
       "rate": 0.022222222222222223,
       "conditionalRate": 0.08695652173913043,
       "descriptiveInterval": [
@@ -324,6 +368,8 @@
       "observable": 27,
       "recovered": 5,
       "inAliasSet": 14,
+      "aliasTop1": 7,
+      "aliasTop3": 9,
       "rate": 0.05555555555555555,
       "conditionalRate": 0.18518518518518517,
       "descriptiveInterval": [
@@ -338,6 +384,8 @@
       "observable": 31,
       "recovered": 3,
       "inAliasSet": 4,
+      "aliasTop1": 3,
+      "aliasTop3": 3,
       "rate": 0.03333333333333333,
       "conditionalRate": 0.0967741935483871,
       "descriptiveInterval": [
@@ -352,6 +400,8 @@
       "observable": 21,
       "recovered": 0,
       "inAliasSet": 0,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [

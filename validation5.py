@@ -26,13 +26,15 @@ def main():
     parser.add_argument("--detrend-window", type=float, default=2.0)
     parser.add_argument("--white-noise", action="store_true")
     parser.add_argument("--stride", action="store_true")
-    parser.add_argument("--tag", default="v2")
+    parser.add_argument("--tag", default="v3")
     parser.add_argument("--out", default="data/validation5/results.json")
     args = parser.parse_args()
     options = {
         "detrendWindow": args.detrend_window,
         "redNoise": not args.white_noise,
         "decimate": "stride" if args.stride else "mean",
+        "stellarDensity": 1.41,
+        "densityFraction": 0.3,
     }
     hosts = json.loads(Path("data/validation5/hosts.json").read_text(encoding="utf8"))["hosts"]
     if not hosts or any(len(h["sectors"]) < 2 for h in hosts):
@@ -77,11 +79,15 @@ def main():
         observable = sum(r.get("observedEvents", 0) >= 2 for r in cell)
         recovered = sum(r["match"] == "recovered" for r in cell)
         aliasSet = sum(bool(r.get("inAliasSet")) for r in cell)
+        top1 = sum(r.get("aliasRank") == 1 for r in cell)
+        top3 = sum((r.get("aliasRank") or 99) <= 3 for r in cell)
         return dict(
             n=n,
             observable=observable,
             recovered=recovered,
             inAliasSet=aliasSet,
+            aliasTop1=top1,
+            aliasTop3=top3,
             rate=recovered / n if n else None,
             conditionalRate=recovered / observable if observable else None,
             descriptiveInterval=injections.wilson(recovered, n),

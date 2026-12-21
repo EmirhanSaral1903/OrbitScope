@@ -61,6 +61,7 @@ def trial(job):
     match = "unobservable"
     found = None
     inAliases = False
+    aliasRank = None
     if len(observed) >= 2:
         try:
             found = module.search({"sectors": injected, "minPeriod": 10, "maxPeriod": 300, **SEARCH})["found"]
@@ -75,6 +76,8 @@ def trial(job):
                     match = "harmonic"
                 aliases = (found.get("aliases") or {}).get("periods", [])
                 inAliases = any(abs(q / period - 1) < 0.01 for q in aliases)
+                ranked = (found.get("aliases") or {}).get("ranked") or []
+                aliasRank = next((j + 1 for j, a in enumerate(ranked) if abs(a["period"] / period - 1) < 0.01), None)
         except Exception as exc:
             return dict(id=ident, tic=tic, period=period, depth=depth, match="error", error=str(exc))
     return dict(
@@ -89,6 +92,7 @@ def trial(job):
         found=found,
         inAliasSet=bool(found and match != "unobservable" and inAliases),
         aliasCount=len((found or {}).get("aliases", {}).get("periods", [])) if found else 0,
+        aliasRank=aliasRank if match != "unobservable" else None,
     )
 
 
@@ -115,13 +119,18 @@ if __name__ == "__main__":
     )
     parser.add_argument("--white-noise", action="store_true", help="disable red-noise SNR scaling (pre-4.2 behaviour)")
     parser.add_argument("--stride", action="store_true", help="decimate by taking every k-th point (pre-4.2 behaviour)")
-    parser.add_argument("--tag", default="v3", help="cache/output tag, keeps experiments separate")
+    parser.add_argument("--period-prior", type=float, default=-5 / 3, help="alias prior exponent, P^x")
+    parser.add_argument("--tag", default="v4", help="cache/output tag, keeps experiments separate")
     parser.add_argument("--out", default="data/long-benchmark/injections.json")
     args = parser.parse_args()
     options = {
         "detrendWindow": args.detrend_window,
         "redNoise": not args.white_noise,
         "decimate": "stride" if args.stride else "mean",
+        # Injected durations follow a Sun-like scaling, so the alias prior uses rho_sun.
+        "stellarDensity": 1.41,
+        "densityFraction": 0.3,
+        "periodPrior": args.period_prior,
     }
     manifest = json.loads(Path("data/long-benchmark/hosts.json").read_text(encoding="utf8"))
     hosts = [h for h in manifest["hosts"] if len(h["sectors"]) >= 2]
@@ -169,6 +178,8 @@ if __name__ == "__main__":
             observable = sum(r.get("observedEvents", 0) >= 2 for r in cell)
             recovered = sum(r["match"] == "recovered" for r in cell)
             aliasSet = sum(bool(r.get("inAliasSet")) for r in cell)
+            top1 = sum(r.get("aliasRank") == 1 for r in cell)
+            top3 = sum((r.get("aliasRank") or 99) <= 3 for r in cell)
             grid.append(
                 dict(
                     period=p,
@@ -177,6 +188,8 @@ if __name__ == "__main__":
                     observable=observable,
                     recovered=recovered,
                     inAliasSet=aliasSet,
+                    aliasTop1=top1,
+                    aliasTop3=top3,
                     rate=recovered / n,
                     interval=wilson(recovered, n),
                     conditionalRate=recovered / observable if observable else None,

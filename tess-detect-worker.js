@@ -1,6 +1,6 @@
 import { parentPort } from 'node:worker_threads';
 import { readFile, writeFile } from 'node:fs/promises';
-import { prepare, searchTransits } from './public/science.js';
+import { prepare, searchTransits, nullSearch } from './public/science.js';
 import { diagnostics } from './science3.js';
 parentPort.on('message', async row => {
   try {
@@ -10,7 +10,7 @@ parentPort.on('message', async row => {
       !Number.isInteger(row.sector)
     )
       throw Error('Geçersiz kayıt');
-    const file = '.cache/tess-benchmark/' + row.tid + '-s' + row.sector + '-detection-v3.json';
+    const file = '.cache/tess-benchmark/' + row.tid + '-s' + row.sector + '-detection-v4.json';
     let result;
     try {
       result = JSON.parse(await readFile(file, 'utf8'));
@@ -19,7 +19,8 @@ parentPort.on('message', async row => {
       // searchTransits averages onto a 10-minute cadence itself; dropping points
       // (the pre-4.2 stride) discarded up to 75% of the photometry.
       const found = searchTransits(points, { minPeriod: 0.5, maxPeriod: 20 });
-      result = { found, diagnostic: diagnostics(points, found), span: points.at(-1)[0] - points[0][0] };
+      const nullSnr = nullSearch(points, { minPeriod: 0.5, maxPeriod: 20 }).snr;
+      result = { found, nullSnr, diagnostic: diagnostics(points, found), span: points.at(-1)[0] - points[0][0] };
       await writeFile(file, JSON.stringify(result));
     }
     parentPort.postMessage({ result });
