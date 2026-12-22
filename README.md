@@ -109,3 +109,7 @@ Python testleri bilimsel ortamı gerektirir: `requirements-science.txt`. Biçim 
 - [Gaia arşivi](https://gea.esac.esa.int/archive/)
 
 Yöntemlerin kaynakları [araştırma belgesinde](docs/research.md#kaynaklar-ve-sınırlar) bulunur.
+
+## Lisans
+
+Kod [MIT lisansı](LICENSE) ile dağıtılır. Atıf bilgisi `CITATION.cff` dosyasındadır. `data/` altındaki katalog ve ışık eğrisi türevleri kendi kaynaklarının (NASA Exoplanet Archive, MAST, Gaia) kullanım koşullarına tabidir.
