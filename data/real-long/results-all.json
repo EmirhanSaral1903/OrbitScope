@@ -1,0 +1,2383 @@
+{
+ "method": "Blind long-search.py (10-300 d, defaults) on SPOC curves of confirmed planets. 'blind': nothing masked. 'siblingsMasked': other known planets of the system masked. Host density from the archive feeds the alias ranking only. With --signals N the strongest signal is masked and the search repeated; 'AnySignal' counts use all N. Recovered: period within 1% and epoch within max(0.5 d, 3 x propagated archive timing error).",
+ "blind": {
+  "targets": 30,
+  "recovered": 12,
+  "harmonic": 0,
+  "otherPlanet": 4,
+  "inAliasSet": 14,
+  "aliasTop1": 13,
+  "aliasTop3": 14,
+  "inAlternatives": 15,
+  "recoveredAnySignal": 15,
+  "aliasTop1AnySignal": 16,
+  "errors": 0
+ },
+ "siblingsMasked": {
+  "targets": 30,
+  "recovered": 15,
+  "harmonic": 0,
+  "otherPlanet": 0,
+  "inAliasSet": 18,
+  "aliasTop1": 16,
+  "aliasTop3": 17,
+  "inAlternatives": 17,
+  "recoveredAnySignal": 16,
+  "aliasTop1AnySignal": 17,
+  "errors": 0
+ },
+ "rows": [
+  {
+   "tic": "279741379",
+   "name": "GJ 143 b",
+   "period": 35.613442,
+   "transitsCovered": 12,
+   "depthPercent": 0.13976487,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 31.06645788435648,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": 2,
+   "aliasRank1InSignal": 2,
+   "nullSnr": 48.16391080052018,
+   "signals": [
+    {
+     "period": 289.6440576417612,
+     "epoch": 3154.856423734802,
+     "snr": 49.558728241630085,
+     "systematics": null
+    },
+    {
+     "period": 35.612696754876794,
+     "epoch": 1421.5750995674575,
+     "snr": 39.52867516820443,
+     "systematics": null
+    },
+    {
+     "period": 277.7711716196804,
+     "epoch": 1436.4273800129085,
+     "snr": 24.529475391164663,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 289.6440576417612,
+    "epoch": 3154.856423734802,
+    "snr": 49.558728241630085,
+    "durationHours": 1.44
+   },
+   "aliasCount": 2,
+   "mostProbable": 193.0960384278408
+  },
+  {
+   "tic": "56815340",
+   "name": "HD 106315 c",
+   "period": 21.05704,
+   "transitsCovered": 2,
+   "depthPercent": 0.10069865,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 33.00173845549703,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 245.92102787580572,
+     "epoch": 2569.3872614618913,
+     "snr": 13.919332148525113,
+     "systematics": null
+    },
+    {
+     "period": 244.68438717533482,
+     "epoch": 3790.6470648442014,
+     "snr": 9.835694575236579,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 245.92102787580572,
+    "epoch": 2569.3872614618913,
+    "snr": 13.919332148525113,
+    "durationHours": 3.24
+   },
+   "aliasCount": 59,
+   "mostProbable": 16.179014991829323
+  },
+  {
+   "tic": "4646810",
+   "name": "HD 15906 c",
+   "period": 21.583298,
+   "transitsCovered": 2,
+   "depthPercent": 0.1243,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.2726890312622876,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 8.439346642479222,
+   "signals": [
+    {
+     "period": 13.547320745853705,
+     "epoch": 4305.09064428272,
+     "snr": 7.509062826808229,
+     "systematics": null
+    },
+    {
+     "period": 14.077645495692867,
+     "epoch": 4304.82474529054,
+     "snr": 7.663538264353753,
+     "systematics": null
+    },
+    {
+     "period": 31.505312526258454,
+     "epoch": 1433.4656876288348,
+     "snr": 7.4077323748606325,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 13.547320745853705,
+    "epoch": 4305.09064428272,
+    "snr": 7.509062826808229,
+    "durationHours": 2.88
+   },
+   "aliasCount": 1,
+   "mostProbable": 13.547320745853705
+  },
+  {
+   "tic": "302773669",
+   "name": "HD 17156 b",
+   "period": 21.2164294,
+   "transitsCovered": 9,
+   "depthPercent": 0.5493,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.007381566958457597,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 8.354535945337378,
+   "signals": [
+    {
+     "period": 21.21654056025389,
+     "epoch": 1830.2795289931512,
+     "snr": 268.616455819793,
+     "systematics": null
+    },
+    {
+     "period": 251.31327008321094,
+     "epoch": 3299.4726517550816,
+     "snr": 8.98360568338492,
+     "systematics": null
+    },
+    {
+     "period": 180.24452144265703,
+     "epoch": 2911.7415917996245,
+     "snr": 8.109310844290432,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 21.21654056025389,
+    "epoch": 1830.2795289931512,
+    "snr": 268.616455819793,
+    "durationHours": 2.88
+   },
+   "aliasCount": 1,
+   "mostProbable": 21.21654056025389
+  },
+  {
+   "tic": "269701147",
+   "name": "HD 191939 d",
+   "period": 38.353037,
+   "transitsCovered": 17,
+   "depthPercent": 0.10290917,
+   "masked": false,
+   "match": "otherPlanet",
+   "otherPlanet": "HD 191939 b",
+   "epochOffsetDays": 8.125646929798537,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 14.198940888997528,
+   "signals": [
+    {
+     "period": 17.760685565668634,
+     "epoch": 3633.5069715356276,
+     "snr": 90.22179255962214,
+     "systematics": null
+    },
+    {
+     "period": 17.760804001434938,
+     "epoch": 2843.1563469238163,
+     "snr": 83.99454460885832,
+     "systematics": null
+    },
+    {
+     "period": 28.58021339061084,
+     "epoch": 3469.4421339550586,
+     "snr": 73.88586584288247,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 17.760685565668634,
+    "epoch": 3633.5069715356276,
+    "snr": 90.22179255962214,
+    "durationHours": 2.88
+   },
+   "aliasCount": 1,
+   "mostProbable": 17.760685565668634
+  },
+  {
+   "tic": "304142124",
+   "name": "HD 95338 b",
+   "period": 55.082694,
+   "transitsCovered": 4,
+   "depthPercent": 0.2509,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.02322003409746287,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 11.720019689828517,
+   "signals": [
+    {
+     "period": 55.083278249903145,
+     "epoch": 3017.422884463285,
+     "snr": 77.74854227167191,
+     "systematics": null
+    },
+    {
+     "period": 75.59993079925925,
+     "epoch": 1578.3315207411622,
+     "snr": 8.986616982064682,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 55.083278249903145,
+    "epoch": 3017.422884463285,
+    "snr": 77.74854227167191,
+    "durationHours": 5.76
+   },
+   "aliasCount": 1,
+   "mostProbable": 55.083278249903145
+  },
+  {
+   "tic": "306263608",
+   "name": "HIP 9618 c",
+   "period": 52.56363,
+   "transitsCovered": 4,
+   "depthPercent": 0.1193,
+   "masked": false,
+   "match": "otherPlanet",
+   "otherPlanet": "HIP 9618 b",
+   "epochOffsetDays": 8.99727199782917,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": 2,
+   "aliasRank1InSignal": 2,
+   "nullSnr": 10.907669347047019,
+   "signals": [
+    {
+     "period": 20.773109760091124,
+     "epoch": 3242.305355204404,
+     "snr": 41.72082412200128,
+     "systematics": null
+    },
+    {
+     "period": 52.56271698710852,
+     "epoch": 3250.9650735780756,
+     "snr": 30.464747501295268,
+     "systematics": null
+    },
+    {
+     "period": 182.09995238521407,
+     "epoch": 3259.4532728923537,
+     "snr": 6.691137888866081,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 20.773109760091124,
+    "epoch": 3242.305355204404,
+    "snr": 41.72082412200128,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 20.773109760091124
+  },
+  {
+   "tic": "388804061",
+   "name": "K2-18 b",
+   "period": 32.939623,
+   "transitsCovered": 2,
+   "depthPercent": 0.3098,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0008955210098520183,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 7.279933940487294,
+   "signals": [
+    {
+     "period": 32.94002089016021,
+     "epoch": 2570.192006790124,
+     "snr": 10.589217523199723,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 32.94002089016021,
+    "epoch": 2570.192006790124,
+    "snr": 10.589217523199723,
+    "durationHours": 2.16
+   },
+   "aliasCount": 1,
+   "mostProbable": 32.94002089016021
+  },
+  {
+   "tic": "121865656",
+   "name": "Kepler-103 c",
+   "period": 179.60978,
+   "transitsCovered": 4,
+   "depthPercent": 0.12788,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 63.263978001244425,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 11.836948986193503,
+   "signals": [
+    {
+     "period": 191.00071196023725,
+     "epoch": 3505.441507007132,
+     "snr": 12.819225448074373,
+     "systematics": null
+    },
+    {
+     "period": 27.533210716067895,
+     "epoch": 3491.8061663000217,
+     "snr": 7.95034082480679,
+     "systematics": null
+    },
+    {
+     "period": 16.843203438896968,
+     "epoch": 3502.703979255192,
+     "snr": 4.862045688110946,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 191.00071196023725,
+    "epoch": 3505.441507007132,
+    "snr": 12.819225448074373,
+    "durationHours": 23.04
+   },
+   "aliasCount": 1,
+   "mostProbable": 191.00071196023737
+  },
+  {
+   "tic": "137685450",
+   "name": "Kepler-1514 b",
+   "period": 217.83184,
+   "transitsCovered": 2,
+   "depthPercent": 0.7805,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.35780670430298755,
+   "inAliasSet": true,
+   "aliasRank": 2,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 26.45810311417032,
+   "signals": [
+    {
+     "period": 272.3104780809966,
+     "epoch": 2428.4239525917947,
+     "snr": 47.15025604432678,
+     "systematics": null
+    },
+    {
+     "period": 204.2553734661028,
+     "epoch": 3327.5321849590914,
+     "snr": 9.03709792157473,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 272.3104780809966,
+    "epoch": 2428.4239525917947,
+    "snr": 47.15025604432678,
+    "durationHours": 17.28
+   },
+   "aliasCount": 4,
+   "mostProbable": 272.3104780809965
+  },
+  {
+   "tic": "417660218",
+   "name": "Kepler-1515 b",
+   "period": 214.3114164,
+   "transitsCovered": 2,
+   "depthPercent": 0.45354,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 24.455432464032597,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 10.095569913782493,
+   "signals": [
+    {
+     "period": 213.33354270505194,
+     "epoch": 3527.125329090514,
+     "snr": 16.943260930675564,
+     "systematics": null
+    },
+    {
+     "period": 216.45134244203018,
+     "epoch": 3532.3443193758494,
+     "snr": 9.174581335423417,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 213.33354270505194,
+    "epoch": 3527.125329090514,
+    "snr": 16.943260930675564,
+    "durationHours": 9.72
+   },
+   "aliasCount": 1,
+   "mostProbable": 213.33354270505197
+  },
+  {
+   "tic": "120255950",
+   "name": "Kepler-1656 b",
+   "period": 31.562,
+   "transitsCovered": 4,
+   "depthPercent": 0.21254,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 1.255380564678779,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 7.600415848852057,
+   "signals": [
+    {
+     "period": 31.578591524065278,
+     "epoch": 2747.0033480453176,
+     "snr": 19.577328813566513,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 31.578591524065278,
+    "epoch": 2747.0033480453176,
+    "snr": 19.577328813566513,
+    "durationHours": 1.62
+   },
+   "aliasCount": 1,
+   "mostProbable": 31.57859152406528
+  },
+  {
+   "tic": "137099260",
+   "name": "Kepler-1731 b",
+   "period": 21.76129913,
+   "transitsCovered": 7,
+   "depthPercent": 0.12358,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 84.0681745246149,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 14.200912927266062,
+   "signals": [
+    {
+     "period": 271.81002591487993,
+     "epoch": 2432.5691201628165,
+     "snr": 9.077202510870984,
+     "systematics": null
+    },
+    {
+     "period": 14.72240003085426,
+     "epoch": 3354.5884812101967,
+     "snr": 5.420470212986775,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 271.81002591487993,
+    "epoch": 2432.5691201628165,
+    "snr": 9.077202510870984,
+    "durationHours": 1.44
+   },
+   "aliasCount": 7,
+   "mostProbable": 63.955300215265865
+  },
+  {
+   "tic": "27769688",
+   "name": "Kepler-396 c",
+   "period": 88.505,
+   "transitsCovered": 4,
+   "depthPercent": 0.26364,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 79.09275275191953,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 12.520477652341947,
+   "signals": [
+    {
+     "period": 275.36043364333864,
+     "epoch": 3326.593581975424,
+     "snr": 8.848167636225622,
+     "systematics": null
+    },
+    {
+     "period": 198.0060510743122,
+     "epoch": 3319.1527366992455,
+     "snr": 8.773185687112893,
+     "systematics": null
+    },
+    {
+     "period": 141.28706609437498,
+     "epoch": 3571.628689495963,
+     "snr": 8.234998493846296,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 275.36043364333864,
+    "epoch": 3326.593581975424,
+    "snr": 8.848167636225622,
+    "durationHours": 5.76
+   },
+   "aliasCount": 2,
+   "mostProbable": 137.68021682166932
+  },
+  {
+   "tic": "399954349",
+   "name": "Kepler-411 d",
+   "period": 58.02035,
+   "transitsCovered": 6,
+   "depthPercent": 0.12968,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": null,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 10.115288972668889,
+   "signals": [],
+   "inAlternatives": false,
+   "found": null,
+   "aliasCount": 0,
+   "mostProbable": null
+  },
+  {
+   "tic": "27534138",
+   "name": "Kepler-450 b",
+   "period": 28.454851,
+   "transitsCovered": 9,
+   "depthPercent": 0.14298,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.014991974880098624,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 28.455229330833067,
+     "epoch": 3387.7295315527817,
+     "snr": 13.799253303942875,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 28.455229330833067,
+    "epoch": 3387.7295315527817,
+    "snr": 13.799253303942875,
+    "durationHours": 6.48
+   },
+   "aliasCount": 1,
+   "mostProbable": 28.455229330833067
+  },
+  {
+   "tic": "158657354",
+   "name": "Kepler-522 b",
+   "period": 38.58422849,
+   "transitsCovered": 6,
+   "depthPercent": 0.1244,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": null,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": null,
+   "signals": [],
+   "inAlternatives": false,
+   "found": null,
+   "aliasCount": 0,
+   "mostProbable": null
+  },
+  {
+   "tic": "299089652",
+   "name": "Kepler-858 b",
+   "period": 76.13602028,
+   "transitsCovered": 4,
+   "depthPercent": 0.29495,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 25.2830331465816,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 14.187886515580583,
+   "signals": [
+    {
+     "period": 187.17625140905784,
+     "epoch": 3485.8733730092163,
+     "snr": 15.978415035438381,
+     "systematics": null
+    },
+    {
+     "period": 103.19536559319197,
+     "epoch": 3492.1217614258344,
+     "snr": 12.14004655586604,
+     "systematics": null
+    },
+    {
+     "period": 278.75719215585417,
+     "epoch": 3505.7211257828494,
+     "snr": 11.955425427056914,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 187.17625140905784,
+    "epoch": 3485.8733730092163,
+    "snr": 15.978415035438381,
+    "durationHours": 8.1
+   },
+   "aliasCount": 1,
+   "mostProbable": 187.17625140905784
+  },
+  {
+   "tic": "158933249",
+   "name": "Kepler-953 b",
+   "period": 88.40655258,
+   "transitsCovered": 2,
+   "depthPercent": 0.17244,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 10.582466073004262,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 122.49219204467208,
+     "epoch": 2429.576951681271,
+     "snr": 9.929675156268397,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 122.49219204467208,
+    "epoch": 2429.576951681271,
+    "snr": 9.929675156268397,
+    "durationHours": 8.64
+   },
+   "aliasCount": 3,
+   "mostProbable": 40.83073068155737
+  },
+  {
+   "tic": "159303995",
+   "name": "KOI-319 b",
+   "period": 46.14827,
+   "transitsCovered": 7,
+   "depthPercent": 0.18173,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.05424209712880668,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 46.151540080817796,
+     "epoch": 2393.9682545805354,
+     "snr": 13.006168344787888,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 46.151540080817796,
+    "epoch": 2393.9682545805354,
+    "snr": 13.006168344787888,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 46.1515400808178
+  },
+  {
+   "tic": "273231214",
+   "name": "KOI-94 e",
+   "period": 54.32031,
+   "transitsCovered": 4,
+   "depthPercent": 0.19962,
+   "masked": false,
+   "match": "otherPlanet",
+   "otherPlanet": "KOI-94 d",
+   "epochOffsetDays": 6.061397114619183,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 20.31487712566376,
+   "signals": [
+    {
+     "period": 22.342576473364375,
+     "epoch": 3350.3948564928965,
+     "snr": 20.304446184606466,
+     "systematics": null
+    },
+    {
+     "period": 265.21282420064136,
+     "epoch": 1721.6874124545404,
+     "snr": 9.90036602377416,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 22.342576473364375,
+    "epoch": 3350.3948564928965,
+    "snr": 20.304446184606466,
+    "durationHours": 5.76
+   },
+   "aliasCount": 1,
+   "mostProbable": 22.34257647336437
+  },
+  {
+   "tic": "92226327",
+   "name": "LHS 1140 b",
+   "period": 24.73723,
+   "transitsCovered": 3,
+   "depthPercent": 0.538,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0029891787226006272,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 239.1258505978417,
+     "epoch": 1399.9329891788902,
+     "snr": 23.01572956149952,
+     "systematics": null
+    },
+    {
+     "period": 11.333801884966398,
+     "epoch": 1404.4134343668036,
+     "snr": 12.26165569597238,
+     "systematics": null
+    },
+    {
+     "period": 11.333760056512533,
+     "epoch": 2122.2299668948554,
+     "snr": 10.876414275749811,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 239.1258505978417,
+    "epoch": 1399.9329891788902,
+    "snr": 23.01572956149952,
+    "durationHours": 2.16
+   },
+   "aliasCount": 27,
+   "mostProbable": 24.737156958397417
+  },
+  {
+   "tic": "54002556",
+   "name": "NGTS-11 b",
+   "period": 35.45533,
+   "transitsCovered": 5,
+   "depthPercent": 0.989,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0005612055945221073,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 35.456132693549044,
+     "epoch": 1390.703738794272,
+     "snr": 56.1860840885204,
+     "systematics": null
+    },
+    {
+     "period": 25.545408029828344,
+     "epoch": 3957.112200356647,
+     "snr": 16.214656847065346,
+     "systematics": null
+    },
+    {
+     "period": 187.52071428433948,
+     "epoch": 3936.5404772704333,
+     "snr": 13.28757973654067,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 35.456132693549044,
+    "epoch": 1390.703738794272,
+    "snr": 56.1860840885204,
+    "durationHours": 2.16
+   },
+   "aliasCount": 1,
+   "mostProbable": 35.456132693549044
+  },
+  {
+   "tic": "245076932",
+   "name": "TIC 245076932 b",
+   "period": 21.61389,
+   "transitsCovered": 5,
+   "depthPercent": 0.599,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.02580158304921021,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 9.677332411233742,
+   "signals": [
+    {
+     "period": 21.61389103441194,
+     "epoch": 2336.022007382594,
+     "snr": 48.11843109274906,
+     "systematics": null
+    },
+    {
+     "period": 53.14158825639515,
+     "epoch": 4074.194370591227,
+     "snr": 18.456446137823356,
+     "systematics": null
+    },
+    {
+     "period": 13.17170217277877,
+     "epoch": 4086.0623903355054,
+     "snr": 17.02349767776576,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 21.61389103441194,
+    "epoch": 2336.022007382594,
+    "snr": 48.11843109274906,
+    "durationHours": 8.64
+   },
+   "aliasCount": 1,
+   "mostProbable": 21.61389103441194
+  },
+  {
+   "tic": "447061717",
+   "name": "TOI-1231 b",
+   "period": 24.245586,
+   "transitsCovered": 5,
+   "depthPercent": 0.492,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.014364718944275268,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 9.339751685623904,
+   "signals": [
+    {
+     "period": 24.245305878263984,
+     "epoch": 1588.1494412057662,
+     "snr": 64.06540098428805,
+     "systematics": null
+    },
+    {
+     "period": 64.38707096534851,
+     "epoch": 3773.9529989282455,
+     "snr": 8.130057720321863,
+     "systematics": null
+    },
+    {
+     "period": 188.0932539926738,
+     "epoch": 1544.109577641094,
+     "snr": 7.9981375998766655,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 24.245305878263984,
+    "epoch": 1588.1494412057662,
+    "snr": 64.06540098428805,
+    "durationHours": 2.88
+   },
+   "aliasCount": 1,
+   "mostProbable": 24.245305878263984
+  },
+  {
+   "tic": "230127302",
+   "name": "TOI-1246 e",
+   "period": 37.92548,
+   "transitsCovered": 22,
+   "depthPercent": 0.13707889,
+   "masked": false,
+   "match": "otherPlanet",
+   "otherPlanet": "TOI-1246 d",
+   "epochOffsetDays": 6.9117066348341645,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": 2,
+   "aliasRank1InSignal": 2,
+   "nullSnr": 6.677061420208551,
+   "signals": [
+    {
+     "period": 18.65556046145364,
+     "epoch": 3461.2301900113466,
+     "snr": 27.243689355970695,
+     "systematics": null
+    },
+    {
+     "period": 37.92493153412983,
+     "epoch": 2724.6506231098892,
+     "snr": 17.945019897177037,
+     "systematics": null
+    },
+    {
+     "period": 12.922072156128923,
+     "epoch": 2776.3510901254076,
+     "snr": 14.225318711306292,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 18.65556046145364,
+    "epoch": 3461.2301900113466,
+    "snr": 27.243689355970695,
+    "durationHours": 2.88
+   },
+   "aliasCount": 1,
+   "mostProbable": 18.655560461453636
+  },
+  {
+   "tic": "260128333",
+   "name": "TOI-1338 b",
+   "period": 95.4001,
+   "transitsCovered": 10,
+   "depthPercent": 0.26000616,
+   "masked": false,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 4.331765991032124,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 24.642571141093995,
+   "signals": [
+    {
+     "period": 14.60852918660195,
+     "epoch": 3893.3150540770994,
+     "snr": 1043.3569333910993,
+     "systematics": null
+    },
+    {
+     "period": 14.608601390055336,
+     "epoch": 2234.564059945023,
+     "snr": 76.22313823758712,
+     "systematics": null
+    },
+    {
+     "period": 203.685148586627,
+     "epoch": 1463.5998394287492,
+     "snr": 16.810394968570627,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 14.60852918660195,
+    "epoch": 3893.3150540770994,
+    "snr": 1043.3569333910993,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 14.60852918660195
+  },
+  {
+   "tic": "343019899",
+   "name": "TOI-1386 b",
+   "period": 25.8401,
+   "transitsCovered": 7,
+   "depthPercent": 0.1806,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.003444311790159915,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 25.838460635299402,
+     "epoch": 3380.1474643356487,
+     "snr": 48.6637874256126,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 25.838460635299402,
+    "epoch": 3380.1474643356487,
+    "snr": 48.6637874256126,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 25.8384606352994
+  },
+  {
+   "tic": "441739020",
+   "name": "TOI-1670 c",
+   "period": 40.74976,
+   "transitsCovered": 21,
+   "depthPercent": 0.6026,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.011549754820748603,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 12.44189185719961,
+   "signals": [
+    {
+     "period": 40.74995792461846,
+     "epoch": 2891.8932316439173,
+     "snr": 197.14638867552492,
+     "systematics": null
+    },
+    {
+     "period": 297.7392610520211,
+     "epoch": 2837.593544637713,
+     "snr": 9.622241157939957,
+     "systematics": null
+    },
+    {
+     "period": 123.02287119603072,
+     "epoch": 2930.162237940703,
+     "snr": 9.57352749173955,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 40.74995792461846,
+    "epoch": 2891.8932316439173,
+    "snr": 197.14638867552492,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 40.74995792461845
+  },
+  {
+   "tic": "445805961",
+   "name": "TOI-1710 b",
+   "period": 24.28336,
+   "transitsCovered": 8,
+   "depthPercent": 0.2844,
+   "masked": false,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.012413079120326742,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 9.215748378865968,
+   "signals": [
+    {
+     "period": 24.28301795102993,
+     "epoch": 2929.7109388267086,
+     "snr": 80.30202401413143,
+     "systematics": null
+    },
+    {
+     "period": 230.99511505800496,
+     "epoch": 3473.3866502778696,
+     "snr": 11.202302542242261,
+     "systematics": null
+    },
+    {
+     "period": 213.70959694765622,
+     "epoch": 3459.3551461253273,
+     "snr": 8.619673633182074,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 24.28301795102993,
+    "epoch": 2929.7109388267086,
+    "snr": 80.30202401413143,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 24.28301795102993
+  },
+  {
+   "tic": "279741379",
+   "name": "GJ 143 b",
+   "period": 35.613442,
+   "transitsCovered": 12,
+   "depthPercent": 0.13976487,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 31.075457884356496,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": 2,
+   "aliasRank1InSignal": 2,
+   "nullSnr": 41.98138603597427,
+   "signals": [
+    {
+     "period": 289.6440576417612,
+     "epoch": 3154.865423734802,
+     "snr": 53.04439792705815,
+     "systematics": null
+    },
+    {
+     "period": 35.612696754876794,
+     "epoch": 1421.5750995674575,
+     "snr": 39.93479210099768,
+     "systematics": null
+    },
+    {
+     "period": 278.4258254979534,
+     "epoch": 1430.4088861344053,
+     "snr": 25.1219062584045,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 289.6440576417612,
+    "epoch": 3154.865423734802,
+    "snr": 53.04439792705815,
+    "durationHours": 1.44
+   },
+   "aliasCount": 2,
+   "mostProbable": 193.0960384278408
+  },
+  {
+   "tic": "56815340",
+   "name": "HD 106315 c",
+   "period": 21.05704,
+   "transitsCovered": 2,
+   "depthPercent": 0.10069865,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 46.301626050246256,
+   "inAliasSet": true,
+   "aliasRank": 19,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 244.25601067646204,
+     "epoch": 2569.3670114618913,
+     "snr": 14.199911971734602,
+     "systematics": null
+    },
+    {
+     "period": 19.86750742034716,
+     "epoch": 3798.986856414335,
+     "snr": 10.620254538349096,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 244.25601067646204,
+    "epoch": 2569.3670114618913,
+    "snr": 14.199911971734602,
+    "durationHours": 4.32
+   },
+   "aliasCount": 72,
+   "mostProbable": 16.069474386609343
+  },
+  {
+   "tic": "4646810",
+   "name": "HD 15906 c",
+   "period": 21.583298,
+   "transitsCovered": 2,
+   "depthPercent": 0.1243,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 3.8651354095749575,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 8.7235677762482,
+   "signals": [
+    {
+     "period": 13.607321771754435,
+     "epoch": 4305.051169540262,
+     "snr": 5.850270714344881,
+     "systematics": null
+    },
+    {
+     "period": 27.20004714156092,
+     "epoch": 2155.9324761856647,
+     "snr": 8.280439505324253,
+     "systematics": null
+    },
+    {
+     "period": 290.2916547233184,
+     "epoch": 4339.1942590938625,
+     "snr": 7.413043526859734,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 13.607321771754435,
+    "epoch": 4305.051169540262,
+    "snr": 5.850270714344881,
+    "durationHours": 4.86
+   },
+   "aliasCount": 1,
+   "mostProbable": 13.607321771754435
+  },
+  {
+   "tic": "302773669",
+   "name": "HD 17156 b",
+   "period": 21.2164294,
+   "transitsCovered": 9,
+   "depthPercent": 0.5493,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.007381566958457597,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 8.354535945337378,
+   "signals": [
+    {
+     "period": 21.21654056025389,
+     "epoch": 1830.2795289931512,
+     "snr": 268.616455819793,
+     "systematics": null
+    },
+    {
+     "period": 251.31327008321094,
+     "epoch": 3299.4726517550816,
+     "snr": 8.98360568338492,
+     "systematics": null
+    },
+    {
+     "period": 180.24452144265703,
+     "epoch": 2911.7415917996245,
+     "snr": 8.109310844290432,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 21.21654056025389,
+    "epoch": 1830.2795289931512,
+    "snr": 268.616455819793,
+    "durationHours": 2.88
+   },
+   "aliasCount": 1,
+   "mostProbable": 21.21654056025389
+  },
+  {
+   "tic": "269701147",
+   "name": "HD 191939 d",
+   "period": 38.353037,
+   "transitsCovered": 17,
+   "depthPercent": 0.10290917,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0234134347499797,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 12.894565451092777,
+   "signals": [
+    {
+     "period": 38.35143979664729,
+     "epoch": 3392.6685814813914,
+     "snr": 59.58387799683887,
+     "systematics": null
+    },
+    {
+     "period": 168.2213359685544,
+     "epoch": 2912.512445555217,
+     "snr": 7.310626359767379,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 38.35143979664729,
+    "epoch": 3392.6685814813914,
+    "snr": 59.58387799683887,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 38.35143979664729
+  },
+  {
+   "tic": "304142124",
+   "name": "HD 95338 b",
+   "period": 55.082694,
+   "transitsCovered": 4,
+   "depthPercent": 0.2509,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.02322003409746287,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 11.720019689828517,
+   "signals": [
+    {
+     "period": 55.083278249903145,
+     "epoch": 3017.422884463285,
+     "snr": 77.74854227167191,
+     "systematics": null
+    },
+    {
+     "period": 75.59993079925925,
+     "epoch": 1578.3315207411622,
+     "snr": 8.986616982064682,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 55.083278249903145,
+    "epoch": 3017.422884463285,
+    "snr": 77.74854227167191,
+    "durationHours": 5.76
+   },
+   "aliasCount": 1,
+   "mostProbable": 55.083278249903145
+  },
+  {
+   "tic": "306263608",
+   "name": "HIP 9618 c",
+   "period": 52.56363,
+   "transitsCovered": 4,
+   "depthPercent": 0.1193,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0185979388409514,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 11.339160010612265,
+   "signals": [
+    {
+     "period": 52.56271698710852,
+     "epoch": 3250.9650735780756,
+     "snr": 30.58765465803976,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 52.56271698710852,
+    "epoch": 3250.9650735780756,
+    "snr": 30.58765465803976,
+    "durationHours": 5.76
+   },
+   "aliasCount": 1,
+   "mostProbable": 52.56271698710853
+  },
+  {
+   "tic": "388804061",
+   "name": "K2-18 b",
+   "period": 32.939623,
+   "transitsCovered": 2,
+   "depthPercent": 0.3098,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0008955210098520183,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 7.279933940487294,
+   "signals": [
+    {
+     "period": 32.94002089016021,
+     "epoch": 2570.192006790124,
+     "snr": 10.589217523199723,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 32.94002089016021,
+    "epoch": 2570.192006790124,
+    "snr": 10.589217523199723,
+    "durationHours": 2.16
+   },
+   "aliasCount": 1,
+   "mostProbable": 32.94002089016021
+  },
+  {
+   "tic": "121865656",
+   "name": "Kepler-103 c",
+   "period": 179.60978,
+   "transitsCovered": 4,
+   "depthPercent": 0.12788,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 63.263978001244425,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 12.354154174262169,
+   "signals": [
+    {
+     "period": 191.00071196023725,
+     "epoch": 3505.441507007132,
+     "snr": 12.82524878169396,
+     "systematics": null
+    },
+    {
+     "period": 27.533210716067895,
+     "epoch": 3491.8061663000217,
+     "snr": 7.634891949116083,
+     "systematics": null
+    },
+    {
+     "period": 12.581632570262622,
+     "epoch": 3502.6634792551918,
+     "snr": 5.320587321295332,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 191.00071196023725,
+    "epoch": 3505.441507007132,
+    "snr": 12.82524878169396,
+    "durationHours": 23.04
+   },
+   "aliasCount": 1,
+   "mostProbable": 191.00071196023737
+  },
+  {
+   "tic": "137685450",
+   "name": "Kepler-1514 b",
+   "period": 217.83184,
+   "transitsCovered": 2,
+   "depthPercent": 0.7805,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.35780670430298755,
+   "inAliasSet": true,
+   "aliasRank": 2,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 26.525961006014196,
+   "signals": [
+    {
+     "period": 272.3104780809966,
+     "epoch": 2428.4239525917947,
+     "snr": 47.45225277189165,
+     "systematics": null
+    },
+    {
+     "period": 204.2553734661028,
+     "epoch": 3327.5321849590914,
+     "snr": 9.079476874716724,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 272.3104780809966,
+    "epoch": 2428.4239525917947,
+    "snr": 47.45225277189165,
+    "durationHours": 17.28
+   },
+   "aliasCount": 4,
+   "mostProbable": 272.3104780809965
+  },
+  {
+   "tic": "417660218",
+   "name": "Kepler-1515 b",
+   "period": 214.3114164,
+   "transitsCovered": 2,
+   "depthPercent": 0.45354,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 24.455432464032597,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 10.095569913782493,
+   "signals": [
+    {
+     "period": 213.33354270505194,
+     "epoch": 3527.125329090514,
+     "snr": 16.943260930675564,
+     "systematics": null
+    },
+    {
+     "period": 216.45134244203018,
+     "epoch": 3532.3443193758494,
+     "snr": 9.174581335423417,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 213.33354270505194,
+    "epoch": 3527.125329090514,
+    "snr": 16.943260930675564,
+    "durationHours": 9.72
+   },
+   "aliasCount": 1,
+   "mostProbable": 213.33354270505197
+  },
+  {
+   "tic": "120255950",
+   "name": "Kepler-1656 b",
+   "period": 31.562,
+   "transitsCovered": 4,
+   "depthPercent": 0.21254,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 1.255380564678779,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 7.600415848852057,
+   "signals": [
+    {
+     "period": 31.578591524065278,
+     "epoch": 2747.0033480453176,
+     "snr": 19.577328813566513,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 31.578591524065278,
+    "epoch": 2747.0033480453176,
+    "snr": 19.577328813566513,
+    "durationHours": 1.62
+   },
+   "aliasCount": 1,
+   "mostProbable": 31.57859152406528
+  },
+  {
+   "tic": "137099260",
+   "name": "Kepler-1731 b",
+   "period": 21.76129913,
+   "transitsCovered": 7,
+   "depthPercent": 0.12358,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 84.0681745246149,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 14.200912927266062,
+   "signals": [
+    {
+     "period": 271.81002591487993,
+     "epoch": 2432.5691201628165,
+     "snr": 9.077202510870984,
+     "systematics": null
+    },
+    {
+     "period": 14.72240003085426,
+     "epoch": 3354.5884812101967,
+     "snr": 5.420470212986775,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 271.81002591487993,
+    "epoch": 2432.5691201628165,
+    "snr": 9.077202510870984,
+    "durationHours": 1.44
+   },
+   "aliasCount": 7,
+   "mostProbable": 63.955300215265865
+  },
+  {
+   "tic": "27769688",
+   "name": "Kepler-396 c",
+   "period": 88.505,
+   "transitsCovered": 4,
+   "depthPercent": 0.26364,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 42.66323230725496,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 12.463003057612447,
+   "signals": [
+    {
+     "period": 198.0060510743122,
+     "epoch": 3319.1527366992455,
+     "snr": 8.7001435329381,
+     "systematics": null
+    },
+    {
+     "period": 141.28706609437498,
+     "epoch": 3571.628689495963,
+     "snr": 8.17311927753162,
+     "systematics": null
+    },
+    {
+     "period": 285.3506088630563,
+     "epoch": 2775.872714688747,
+     "snr": 7.816367440022047,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 198.0060510743122,
+    "epoch": 3319.1527366992455,
+    "snr": 8.7001435329381,
+    "durationHours": 1.44
+   },
+   "aliasCount": 3,
+   "mostProbable": 144.00440078131797
+  },
+  {
+   "tic": "399954349",
+   "name": "Kepler-411 d",
+   "period": 58.02035,
+   "transitsCovered": 6,
+   "depthPercent": 0.12968,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": null,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 9.990294474340349,
+   "signals": [],
+   "inAlternatives": false,
+   "found": null,
+   "aliasCount": 0,
+   "mostProbable": null
+  },
+  {
+   "tic": "27534138",
+   "name": "Kepler-450 b",
+   "period": 28.454851,
+   "transitsCovered": 9,
+   "depthPercent": 0.14298,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0005722642399419442,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 28.455087724602876,
+     "epoch": 1708.8670119343458,
+     "snr": 13.7753302743387,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 28.455087724602876,
+    "epoch": 1708.8670119343458,
+    "snr": 13.7753302743387,
+    "durationHours": 6.48
+   },
+   "aliasCount": 1,
+   "mostProbable": 28.45508772460288
+  },
+  {
+   "tic": "158657354",
+   "name": "Kepler-522 b",
+   "period": 38.58422849,
+   "transitsCovered": 6,
+   "depthPercent": 0.1244,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": null,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": null,
+   "signals": [],
+   "inAlternatives": false,
+   "found": null,
+   "aliasCount": 0,
+   "mostProbable": null
+  },
+  {
+   "tic": "299089652",
+   "name": "Kepler-858 b",
+   "period": 76.13602028,
+   "transitsCovered": 4,
+   "depthPercent": 0.29495,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 25.2830331465816,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 14.187886515580583,
+   "signals": [
+    {
+     "period": 187.17625140905784,
+     "epoch": 3485.8733730092163,
+     "snr": 15.978415035438381,
+     "systematics": null
+    },
+    {
+     "period": 103.19536559319197,
+     "epoch": 3492.1217614258344,
+     "snr": 12.14004655586604,
+     "systematics": null
+    },
+    {
+     "period": 278.75719215585417,
+     "epoch": 3505.7211257828494,
+     "snr": 11.955425427056914,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 187.17625140905784,
+    "epoch": 3485.8733730092163,
+    "snr": 15.978415035438381,
+    "durationHours": 8.1
+   },
+   "aliasCount": 1,
+   "mostProbable": 187.17625140905784
+  },
+  {
+   "tic": "158933249",
+   "name": "Kepler-953 b",
+   "period": 88.40655258,
+   "transitsCovered": 2,
+   "depthPercent": 0.17244,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 8.465033460145186,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 122.54910145293952,
+     "epoch": 2429.508257766039,
+     "snr": 7.056514972093427,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 122.54910145293952,
+    "epoch": 2429.508257766039,
+    "snr": 7.056514972093427,
+    "durationHours": 4.86
+   },
+   "aliasCount": 3,
+   "mostProbable": 40.84970048431316
+  },
+  {
+   "tic": "159303995",
+   "name": "KOI-319 b",
+   "period": 46.14827,
+   "transitsCovered": 7,
+   "depthPercent": 0.18173,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.05424209712880668,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 46.151540080817796,
+     "epoch": 2393.9682545805354,
+     "snr": 13.006168344787888,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 46.151540080817796,
+    "epoch": 2393.9682545805354,
+    "snr": 13.006168344787888,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 46.1515400808178
+  },
+  {
+   "tic": "273231214",
+   "name": "KOI-94 e",
+   "period": 54.32031,
+   "transitsCovered": 4,
+   "depthPercent": 0.19962,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 14.446825793222928,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 5.993716963333127,
+   "signals": [
+    {
+     "period": 265.213981593255,
+     "epoch": 1721.6804680988587,
+     "snr": 10.302756854789067,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 265.213981593255,
+    "epoch": 1721.6804680988587,
+    "snr": 10.302756854789067,
+    "durationHours": 1.44
+   },
+   "aliasCount": 11,
+   "mostProbable": 61.20322652152038
+  },
+  {
+   "tic": "92226327",
+   "name": "LHS 1140 b",
+   "period": 24.73723,
+   "transitsCovered": 3,
+   "depthPercent": 0.538,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0029891787226006272,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 239.1258505978417,
+     "epoch": 1399.9329891788902,
+     "snr": 24.429500777823662,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 239.1258505978417,
+    "epoch": 1399.9329891788902,
+    "snr": 24.429500777823662,
+    "durationHours": 2.16
+   },
+   "aliasCount": 27,
+   "mostProbable": 24.737156958397417
+  },
+  {
+   "tic": "54002556",
+   "name": "NGTS-11 b",
+   "period": 35.45533,
+   "transitsCovered": 5,
+   "depthPercent": 0.989,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0005612055945221073,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 35.456132693549044,
+     "epoch": 1390.703738794272,
+     "snr": 56.1860840885204,
+     "systematics": null
+    },
+    {
+     "period": 25.545408029828344,
+     "epoch": 3957.112200356647,
+     "snr": 16.214656847065346,
+     "systematics": null
+    },
+    {
+     "period": 187.52071428433948,
+     "epoch": 3936.5404772704333,
+     "snr": 13.28757973654067,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 35.456132693549044,
+    "epoch": 1390.703738794272,
+    "snr": 56.1860840885204,
+    "durationHours": 2.16
+   },
+   "aliasCount": 1,
+   "mostProbable": 35.456132693549044
+  },
+  {
+   "tic": "245076932",
+   "name": "TIC 245076932 b",
+   "period": 21.61389,
+   "transitsCovered": 5,
+   "depthPercent": 0.599,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.02580158304921021,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 9.677332411233742,
+   "signals": [
+    {
+     "period": 21.61389103441194,
+     "epoch": 2336.022007382594,
+     "snr": 48.11843109274906,
+     "systematics": null
+    },
+    {
+     "period": 53.14158825639515,
+     "epoch": 4074.194370591227,
+     "snr": 18.456446137823356,
+     "systematics": null
+    },
+    {
+     "period": 13.17170217277877,
+     "epoch": 4086.0623903355054,
+     "snr": 17.02349767776576,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 21.61389103441194,
+    "epoch": 2336.022007382594,
+    "snr": 48.11843109274906,
+    "durationHours": 8.64
+   },
+   "aliasCount": 1,
+   "mostProbable": 21.61389103441194
+  },
+  {
+   "tic": "447061717",
+   "name": "TOI-1231 b",
+   "period": 24.245586,
+   "transitsCovered": 5,
+   "depthPercent": 0.492,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.014364718944275268,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 9.339751685623904,
+   "signals": [
+    {
+     "period": 24.245305878263984,
+     "epoch": 1588.1494412057662,
+     "snr": 64.06540098428805,
+     "systematics": null
+    },
+    {
+     "period": 64.38707096534851,
+     "epoch": 3773.9529989282455,
+     "snr": 8.130057720321863,
+     "systematics": null
+    },
+    {
+     "period": 188.0932539926738,
+     "epoch": 1544.109577641094,
+     "snr": 7.9981375998766655,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 24.245305878263984,
+    "epoch": 1588.1494412057662,
+    "snr": 64.06540098428805,
+    "durationHours": 2.88
+   },
+   "aliasCount": 1,
+   "mostProbable": 24.245305878263984
+  },
+  {
+   "tic": "230127302",
+   "name": "TOI-1246 e",
+   "period": 37.92548,
+   "transitsCovered": 22,
+   "depthPercent": 0.13707889,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.021404739231211778,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 8.006879657390856,
+   "signals": [
+    {
+     "period": 37.92400834459827,
+     "epoch": 1890.337246462093,
+     "snr": 17.71077119638967,
+     "systematics": null
+    },
+    {
+     "period": 292.62260827303766,
+     "epoch": 3375.7115153784334,
+     "snr": 8.145831849257114,
+     "systematics": null
+    },
+    {
+     "period": 141.81290571060865,
+     "epoch": 3384.311236029356,
+     "snr": 6.865454007966176,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 37.92400834459827,
+    "epoch": 1890.337246462093,
+    "snr": 17.71077119638967,
+    "durationHours": 2.16
+   },
+   "aliasCount": 1,
+   "mostProbable": 37.92400834459828
+  },
+  {
+   "tic": "260128333",
+   "name": "TOI-1338 b",
+   "period": 95.4001,
+   "transitsCovered": 10,
+   "depthPercent": 0.26000616,
+   "masked": true,
+   "match": "missed",
+   "otherPlanet": null,
+   "epochOffsetDays": 4.331765991032124,
+   "inAliasSet": false,
+   "aliasRank": null,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 24.642571141093995,
+   "signals": [
+    {
+     "period": 14.60852918660195,
+     "epoch": 3893.3150540770994,
+     "snr": 1043.3569333910993,
+     "systematics": null
+    },
+    {
+     "period": 14.608601390055336,
+     "epoch": 2234.564059945023,
+     "snr": 76.22313823758712,
+     "systematics": null
+    },
+    {
+     "period": 203.685148586627,
+     "epoch": 1463.5998394287492,
+     "snr": 16.810394968570627,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": false,
+   "found": {
+    "period": 14.60852918660195,
+    "epoch": 3893.3150540770994,
+    "snr": 1043.3569333910993,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 14.60852918660195
+  },
+  {
+   "tic": "343019899",
+   "name": "TOI-1386 b",
+   "period": 25.8401,
+   "transitsCovered": 7,
+   "depthPercent": 0.1806,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.003444311790159915,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 25.838460635299402,
+     "epoch": 3380.1474643356487,
+     "snr": 48.6637874256126,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 25.838460635299402,
+    "epoch": 3380.1474643356487,
+    "snr": 48.6637874256126,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 25.8384606352994
+  },
+  {
+   "tic": "441739020",
+   "name": "TOI-1670 c",
+   "period": 40.74976,
+   "transitsCovered": 21,
+   "depthPercent": 0.6026,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.0034378094102187617,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 12.568333008327423,
+   "signals": [
+    {
+     "period": 40.7501767510989,
+     "epoch": 2932.641423591058,
+     "snr": 194.65927998052055,
+     "systematics": null
+    },
+    {
+     "period": 297.7392610520211,
+     "epoch": 2837.593544637713,
+     "snr": 9.67571775520449,
+     "systematics": null
+    },
+    {
+     "period": 123.05287531514594,
+     "epoch": 1822.9203971764266,
+     "snr": 10.694686846941996,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 40.7501767510989,
+    "epoch": 2932.641423591058,
+    "snr": 194.65927998052055,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 40.7501767510989
+  },
+  {
+   "tic": "445805961",
+   "name": "TOI-1710 b",
+   "period": 24.28336,
+   "transitsCovered": 8,
+   "depthPercent": 0.2844,
+   "masked": true,
+   "match": "recovered",
+   "otherPlanet": null,
+   "epochOffsetDays": 0.012413079120326742,
+   "inAliasSet": true,
+   "aliasRank": 1,
+   "recoveredInSignal": 1,
+   "aliasRank1InSignal": 1,
+   "nullSnr": 9.215748378865968,
+   "signals": [
+    {
+     "period": 24.28301795102993,
+     "epoch": 2929.7109388267086,
+     "snr": 80.30202401413143,
+     "systematics": null
+    },
+    {
+     "period": 230.99511505800496,
+     "epoch": 3473.3866502778696,
+     "snr": 11.202302542242261,
+     "systematics": null
+    },
+    {
+     "period": 213.70959694765622,
+     "epoch": 3459.3551461253273,
+     "snr": 8.619673633182074,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 24.28301795102993,
+    "epoch": 2929.7109388267086,
+    "snr": 80.30202401413143,
+    "durationHours": 4.32
+   },
+   "aliasCount": 1,
+   "mostProbable": 24.28301795102993
+  }
+ ]
+}
