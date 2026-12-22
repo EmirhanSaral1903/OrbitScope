@@ -51,10 +51,19 @@
       "systematic": true,
       "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.005379065075284952,
+       "chi2": 72.13611934358055,
+       "dof": 1,
+       "p": 2.0085356217831998e-17,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1416.9920778842347,
         "dip": 0.003922643448207147,
+        "dipError": 0.000177047470390976,
         "centroidDip": -0.00016057846617644934,
         "explained": -0.04093628908583116,
         "qualityFraction": 0.36363636363636365,
@@ -65,10 +74,11 @@
        {
         "epoch": 3154.856423734802,
         "dip": 0.005475191704958434,
+        "dipError": 4.548498168732514e-05,
         "centroidDip": 0.0014640721090950271,
         "explained": 0.26740106794235835,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.24931126353840227,
+        "gapEdgeDays": 0.03125072664806794,
         "flag": true,
         "sector": 68
        }
@@ -80,13 +90,22 @@
      "epoch": 1421.5818495674575,
      "snr": 29.806758609166497,
      "systematics": {
-      "systematic": false,
-      "flagged": 2,
+      "systematic": true,
+      "flagged": 4,
       "events": 8,
+      "consistency": {
+       "meanDip": 0.001162011225644827,
+       "chi2": 2098.9490529650957,
+       "dof": 7,
+       "p": 0.0,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1350.3580473267275,
         "dip": 0.0009048753949816168,
+        "dipError": 4.170015052386586e-05,
         "centroidDip": 1.067704714640441e-06,
         "explained": 0.0011799466761521704,
         "qualityFraction": 0.012345679012345678,
@@ -97,56 +116,62 @@
        {
         "epoch": 1385.9699484470925,
         "dip": 0.000469240971195156,
+        "dipError": 3.7217757730944185e-05,
         "centroidDip": 2.9997831197807862e-05,
         "explained": 0.06392841426741454,
         "qualityFraction": 0.16666666666666666,
-        "gapEdgeDays": 3.933751444886184,
-        "flag": false,
+        "gapEdgeDays": 0.019874652005455573,
+        "flag": true,
         "sector": 3
        },
        {
         "epoch": 1421.5818495674575,
         "dip": 0.007865454749043443,
+        "dipError": 0.00016922429510966424,
         "centroidDip": 0.005433629775773264,
         "explained": 0.6908220756637211,
         "qualityFraction": 0.012345679012345678,
-        "gapEdgeDays": 0.3683249277764844,
+        "gapEdgeDays": 0.36693606774292675,
         "flag": true,
         "sector": 4
        },
        {
         "epoch": 2062.596069734028,
         "dip": 0.0013153637021917491,
+        "dipError": 2.9938570930696963e-05,
         "centroidDip": 0.00014562174323171187,
         "explained": 0.11070834856478626,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.7495074535968342,
+        "gapEdgeDays": 0.7439517749917286,
         "flag": false,
         "sector": 28
        },
        {
         "epoch": 2098.2079708543934,
         "dip": 0.0010375041894650563,
+        "dipError": 4.67985438888298e-05,
         "centroidDip": -6.7483355121960054e-06,
         "explained": -0.006504393505799229,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.1681844160993933,
-        "flag": false,
+        "gapEdgeDays": 0.4626224031426318,
+        "flag": true,
         "sector": 29
        },
        {
         "epoch": 2133.819871974758,
         "dip": 0.0013128408583435195,
+        "dipError": 3.2268388310350695e-05,
         "centroidDip": 1.305984951722873e-05,
         "explained": 0.009947778083100666,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.614677386513449,
+        "gapEdgeDays": 3.6091218742976707,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 2240.6555753358534,
         "dip": 0.0015723542508310543,
+        "dipError": 4.446201816121372e-05,
         "centroidDip": 0.000196930103711854,
         "explained": 0.12524537877375172,
         "qualityFraction": 0.0,
@@ -157,6 +182,7 @@
        {
         "epoch": 3059.7293011042493,
         "dip": 0.0010684547805382665,
+        "dipError": 4.211654729291622e-05,
         "centroidDip": -3.534728544201351e-05,
         "explained": -0.033082621825330075,
         "qualityFraction": 0.0,
@@ -175,14 +201,16 @@
       "systematic": false,
       "flagged": 0,
       "events": 1,
+      "consistency": null,
       "detail": [
        {
         "epoch": 1430.4055111344053,
         "dip": 0.0038307524122429726,
+        "dipError": 3.744101593621068e-05,
         "centroidDip": 0.00011684011581977096,
         "explained": 0.0305005657495257,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.854558647473823,
+        "gapEdgeDays": 5.849003204750716,
         "flag": false,
         "sector": 4
        }
@@ -221,28 +249,38 @@
      "epoch": 2569.3872614618913,
      "snr": 13.919332148525113,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0009270696920625967,
+       "chi2": 15.86750633823102,
+       "dof": 1,
+       "p": 6.79351606962343e-05,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2569.3872614618913,
         "dip": 0.0010709942687187057,
+        "dipError": 5.373480452709706e-05,
         "centroidDip": -2.7807253599875325e-06,
         "explained": -0.0025963961163996516,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.3761402427758185,
+        "gapEdgeDays": 2.2301948165845715,
         "flag": false,
         "sector": 46
        },
        {
         "epoch": 3798.99240084092,
         "dip": 0.0007526587733127752,
+        "dipError": 5.9152762019660736e-05,
         "centroidDip": 7.087340695925399e-05,
         "explained": 0.0941640614209672,
         "qualityFraction": 0.23469387755102042,
-        "gapEdgeDays": 3.7685285093871244,
-        "flag": false,
+        "gapEdgeDays": 0.0354252685560823,
+        "flag": true,
         "sector": 91
        }
       ]
@@ -253,27 +291,37 @@
      "epoch": 3790.6470648442014,
      "snr": 9.835694575236579,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0005926660544186452,
+       "chi2": 59.456339177858446,
+       "dof": 1,
+       "p": 1.250376654277281e-14,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2567.2251289675273,
         "dip": 0.00024393530086015046,
+        "dipError": 5.9656977864682666e-05,
         "centroidDip": -4.971580159752832e-05,
         "explained": -0.20380732686996655,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.2140077484118592,
-        "flag": false,
+        "gapEdgeDays": 0.06806232222061226,
+        "flag": true,
         "sector": 46
        },
        {
         "epoch": 3790.6470648442014,
         "dip": 0.0008507141235249992,
+        "dipError": 5.131761114594958e-05,
         "centroidDip": -2.799806836832384e-05,
         "explained": -0.03291125372682388,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.2088392805917465,
+        "gapEdgeDays": 2.1617035764493266,
         "flag": false,
         "sector": 91
        }
@@ -315,30 +363,41 @@
       "systematic": true,
       "flagged": 4,
       "events": 6,
+      "consistency": {
+       "meanDip": 0.00050052751033217,
+       "chi2": 854.1692457674268,
+       "dof": 5,
+       "p": 2.2037590360726526e-182,
+       "missing": 4,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1433.0586461617345,
         "dip": 0.00025244595473774173,
+        "dipError": 7.270052047668778e-05,
         "centroidDip": 9.16671027320434e-07,
         "explained": 0.0036311575215088516,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.7961306341544514,
+        "gapEdgeDays": 3.4586413275685572,
         "flag": false,
         "sector": 4
        },
        {
         "epoch": 2151.0666456919807,
         "dip": -4.976888171553504e-06,
+        "dipError": 6.183559890504025e-05,
         "centroidDip": 3.3527630459285027e-06,
         "explained": null,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 6.392193896970184,
+        "gapEdgeDays": 4.8824968822659685,
         "flag": true,
         "sector": 31
        },
        {
         "epoch": 2164.6139664378347,
         "dip": 0.0002228635549683396,
+        "dipError": 6.804309913977085e-05,
         "centroidDip": 2.911373193632798e-06,
         "explained": 0.013063478207759868,
         "qualityFraction": 0.0,
@@ -349,30 +408,33 @@
        {
         "epoch": 4305.09064428272,
         "dip": 0.0027488977235496756,
+        "dipError": 8.37438157538679e-05,
         "centroidDip": 0.00243540792710892,
         "explained": 0.8859579991808705,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 7.105242799248117,
+        "gapEdgeDays": 0.06597500533553102,
         "flag": true,
         "sector": 108
        },
        {
         "epoch": 4318.6379650285735,
         "dip": 0.0002210747789724565,
+        "dipError": 0.00010530358275150884,
         "centroidDip": 0.0008757271184428218,
         "explained": 3.9612258011210217,
         "qualityFraction": 0.011494252873563218,
-        "gapEdgeDays": 0.07525301202895207,
+        "gapEdgeDays": 0.06969732371999271,
         "flag": true,
         "sector": 109
        },
        {
         "epoch": 4332.185285774427,
         "dip": -5.335992521999729e-05,
+        "dipError": 9.920232837323965e-05,
         "centroidDip": -0.000935364351767471,
         "explained": null,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 13.099914452788653,
+        "gapEdgeDays": 0.6082556092142113,
         "flag": true,
         "sector": 109
        }
@@ -387,30 +449,41 @@
       "systematic": true,
       "flagged": 3,
       "events": 5,
+      "consistency": {
+       "meanDip": 0.00045657736836152103,
+       "chi2": 609.1655360452788,
+       "dof": 4,
+       "p": 1.6088421116187604e-130,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1432.985064169195,
         "dip": 0.00037226375710503704,
+        "dipError": 5.8620689526080755e-05,
         "centroidDip": -3.829950207856467e-07,
         "explained": -0.0010288270439326752,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.869712626693854,
+        "gapEdgeDays": 3.53222332010796,
         "flag": false,
         "sector": 4
        },
        {
         "epoch": 2150.944984449531,
         "dip": -2.8732568145131177e-05,
+        "dipError": 5.2452905461462765e-05,
         "centroidDip": -1.0734470104474513e-06,
         "explained": null,
         "qualityFraction": 0.06201550387596899,
-        "gapEdgeDays": 6.430494944403563,
+        "gapEdgeDays": 5.004158124715559,
         "flag": true,
         "sector": 31
        },
        {
         "epoch": 2165.0226299452243,
         "dip": 0.00011881039105285818,
+        "dipError": 5.9336185755168716e-05,
         "centroidDip": -5.055613078963833e-06,
         "explained": -0.0425519437665567,
         "qualityFraction": 0.023255813953488372,
@@ -421,20 +494,22 @@
        {
         "epoch": 4304.82474529054,
         "dip": 0.002024549615084237,
+        "dipError": 7.10007516184992e-05,
         "centroidDip": 0.001900110092427899,
         "explained": 0.9385347132373635,
         "qualityFraction": 0.007751937984496124,
-        "gapEdgeDays": 6.839343807067962,
+        "gapEdgeDays": 0.3318739975156859,
         "flag": true,
         "sector": 108
        },
        {
         "epoch": 4318.902390786233,
         "dip": 0.000358494853497484,
+        "dipError": 8.318565409181004e-05,
         "centroidDip": 0.00014406546953235966,
         "explained": 0.40186202989207137,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.3396787696883621,
+        "gapEdgeDays": 0.3341230813794027,
         "flag": true,
         "sector": 109
        }
@@ -449,34 +524,45 @@
       "systematic": false,
       "flagged": 0,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.0008684848538740559,
+       "chi2": 47.15424590691764,
+       "dof": 2,
+       "p": 5.762163832199591e-11,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1433.4656876288348,
         "dip": 0.0006413779446508224,
+        "dipError": 8.960652123233883e-05,
         "centroidDip": 1.04800573532912e-05,
         "explained": 0.016339909160731636,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.3890891670541805,
+        "gapEdgeDays": 3.0515998604682864,
         "flag": false,
         "sector": 4
        },
        {
         "epoch": 4300.449127518354,
         "dip": 0.0006883237517612791,
+        "dipError": 0.00010910619910087361,
         "centroidDip": -1.0896092917812445e-05,
         "explained": -0.015829895292631676,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.4637260348818018,
+        "gapEdgeDays": 2.45817014583281,
         "flag": false,
         "sector": 108
        },
        {
         "epoch": 4331.954440044612,
         "dip": 0.0017437703793435886,
+        "dipError": 0.00014198260640058217,
         "centroidDip": 0.0006859355818692571,
         "explained": 0.3933634783539937,
         "qualityFraction": 0.061224489795918366,
-        "gapEdgeDays": 13.330760182603626,
+        "gapEdgeDays": 0.8391013390291846,
         "flag": false,
         "sector": 109
        }
@@ -518,50 +604,63 @@
       "systematic": false,
       "flagged": 1,
       "events": 9,
+      "consistency": {
+       "meanDip": 0.005414724778682145,
+       "chi2": 55.720501081156776,
+       "dof": 8,
+       "p": 3.1973737545563206e-09,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1809.0629884328973,
         "dip": 0.00522569322053848,
+        "dipError": 3.69363540065393e-05,
         "centroidDip": -1.1504120128559812e-06,
         "explained": -0.00022014534039896,
         "qualityFraction": 0.011494252873563218,
-        "gapEdgeDays": 5.61680742070007,
+        "gapEdgeDays": 5.045785629942429,
         "flag": false,
         "sector": 18
        },
        {
         "epoch": 1830.2795289931512,
         "dip": 0.005304797066621572,
+        "dipError": 3.8088952873554466e-05,
         "centroidDip": -1.2992704380616e-06,
         "explained": -0.0002449236835536589,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.3166519198625792,
+        "gapEdgeDays": 1.3097075346777274,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 2000.0118534751823,
         "dip": 0.005498578020104938,
+        "dipError": 4.3549986523293285e-05,
         "centroidDip": 1.2420704682086945e-06,
         "explained": 0.00022588939607062083,
         "qualityFraction": 0.05813953488372093,
-        "gapEdgeDays": 3.103330216081986,
+        "gapEdgeDays": 3.0977746637547625,
         "flag": false,
         "sector": 25
        },
        {
         "epoch": 2721.3742325238145,
         "dip": 0.0054800333546451835,
+        "dipError": 4.142430440536481e-05,
         "centroidDip": 3.4169049973438217e-07,
         "explained": 6.235190146146576e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.747939696218509,
+        "gapEdgeDays": 2.7423842142384274,
         "flag": false,
         "sector": 52
        },
        {
         "epoch": 2742.5907730840686,
         "dip": 0.005461086447143423,
+        "dipError": 3.760053918024526e-05,
         "centroidDip": -1.0244650503014725e-06,
         "explained": -0.00018759363365092823,
         "qualityFraction": 0.0,
@@ -572,16 +671,18 @@
        {
         "epoch": 2912.3230975660995,
         "dip": 0.005417400962229122,
+        "dipError": 3.642221620405561e-05,
         "centroidDip": 2.6827447987297666e-06,
         "explained": 0.0004952088312152338,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.060673809330183,
+        "gapEdgeDays": 0.6120613738571592,
         "flag": false,
         "sector": 59
        },
        {
         "epoch": 2933.5396381263536,
         "dip": 0.0055106726640987225,
+        "dipError": 3.487688719705896e-05,
         "centroidDip": -9.579087120965234e-07,
         "explained": -0.00017382791003667618,
         "qualityFraction": 0.0,
@@ -592,20 +693,22 @@
        {
         "epoch": 3294.22082765067,
         "dip": 0.005477628083403971,
+        "dipError": 3.327807071266071e-05,
         "centroidDip": 5.3719717280095235e-06,
         "explained": 0.0009807112944169095,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 8.423882064297231,
+        "gapEdgeDays": 5.17253050971749,
         "flag": false,
         "sector": 73
        },
        {
         "epoch": 3463.953152132701,
         "dip": 0.005353847844049905,
+        "dipError": 3.979934436500583e-05,
         "centroidDip": -3.976189820890688e-07,
         "explained": -7.42678898749373e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 11.423534325082528,
+        "gapEdgeDays": 11.417978841110198,
         "flag": false,
         "sector": 79
        }
@@ -620,24 +723,34 @@
       "systematic": true,
       "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.00031089104180618063,
+       "chi2": 20.158124875063457,
+       "dof": 1,
+       "p": 7.129675588337709e-06,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1791.593031255816,
         "dip": 0.0004273024868543111,
+        "dipError": 3.768694206643828e-05,
         "centroidDip": -3.539155371171427e-05,
         "explained": -0.08282552711606621,
         "qualityFraction": 0.010309278350515464,
-        "gapEdgeDays": 0.938789202631142,
+        "gapEdgeDays": 0.9332334794521557,
         "flag": false,
         "sector": 18
        },
        {
         "epoch": 3299.4726517550816,
         "dip": 0.00018135847610465723,
+        "dipError": 3.975415656962999e-05,
         "centroidDip": 0.00011931594706744735,
         "explained": 0.6579011338769369,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.34619431914507,
+        "gapEdgeDays": 0.10046843546433593,
         "flag": true,
         "sector": 73
        }
@@ -652,34 +765,45 @@
       "systematic": true,
       "flagged": 2,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.0022428854884740594,
+       "chi2": 10246.322107377127,
+       "dof": 2,
+       "p": 0.0,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1830.2744631436824,
         "dip": 0.005514048305120835,
+        "dipError": 4.152058584612739e-05,
         "centroidDip": -1.5777227064333301e-06,
         "explained": -0.0002861278355084624,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.311586070393787,
+        "gapEdgeDays": 1.304641685208935,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 2731.4970703569675,
         "dip": 0.0002712381755805139,
+        "dipError": 3.9763260045721114e-05,
         "centroidDip": 9.111964722070105e-06,
         "explained": 0.033593961110261646,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.05834615463663795,
+        "gapEdgeDays": 0.052790599548188766,
         "flag": true,
         "sector": 52
        },
        {
         "epoch": 2911.7415917996245,
         "dip": -0.0001872582927649263,
+        "dipError": 6.1122453044408e-05,
         "centroidDip": -0.00035649595265195474,
         "explained": null,
         "qualityFraction": 0.1917808219178082,
-        "gapEdgeDays": 1.4791680428552354,
+        "gapEdgeDays": 0.030555607382211747,
         "flag": true,
         "sector": 59
        }
@@ -721,90 +845,107 @@
       "systematic": false,
       "flagged": 1,
       "events": 17,
+      "consistency": {
+       "meanDip": 0.0010491361927084928,
+       "chi2": 52.844393560461135,
+       "dof": 16,
+       "p": 7.996984749631247e-06,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1715.3454044216567,
         "dip": 0.000983403983397372,
+        "dipError": 4.832957120107127e-05,
         "centroidDip": -6.519764668815103e-07,
         "explained": -0.0006629792820536714,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.9851863332962694,
+        "gapEdgeDays": 3.979630688015277,
         "flag": false,
         "sector": 15
        },
        {
         "epoch": 1733.1063024574846,
         "dip": 0.0010733048633938592,
+        "dipError": 4.796774314207676e-05,
         "centroidDip": -1.0951770458727499e-06,
         "explained": -0.0010203783502943696,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.304257320749002,
+        "gapEdgeDays": 1.0361632322487822,
         "flag": false,
         "sector": 15
        },
        {
         "epoch": 1768.6280985291405,
         "dip": 0.0009034639615499468,
+        "dipError": 5.05355022602887e-05,
         "centroidDip": 2.562504442435354e-06,
         "explained": 0.002836310634946881,
         "qualityFraction": 0.09302325581395349,
-        "gapEdgeDays": 3.9479732375125423,
+        "gapEdgeDays": 3.9424176825064023,
         "flag": false,
         "sector": 17
        },
        {
         "epoch": 1786.3889965649685,
         "dip": 0.0010810134010093887,
+        "dipError": 5.1392435889596036e-05,
         "centroidDip": -1.2603517398409053e-06,
         "explained": -0.001165898349330416,
         "qualityFraction": 0.023255813953488372,
-        "gapEdgeDays": 3.306285336359906,
+        "gapEdgeDays": 1.8715711786774136,
         "flag": false,
         "sector": 17
        },
        {
         "epoch": 1804.1498946007964,
         "dip": 0.000976719025854159,
+        "dipError": 4.34005996861274e-05,
         "centroidDip": -5.589031616800569e-06,
         "explained": -0.005722251199020985,
         "qualityFraction": 0.011627906976744186,
-        "gapEdgeDays": 0.7061539063972759,
+        "gapEdgeDays": 0.7005984314162106,
         "flag": false,
         "sector": 18
        },
        {
         "epoch": 1821.9107926366244,
         "dip": 0.0011033193856976517,
+        "dipError": 4.761849697313767e-05,
         "centroidDip": 9.760617749088427e-08,
         "explained": 8.846593176568348e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.83252635130566,
+        "gapEdgeDays": 5.626978536100069,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1839.6716906724523,
         "dip": 0.0009077221145614029,
+        "dipError": 5.525825994469303e-05,
         "centroidDip": -2.543506681175768e-07,
         "explained": -0.0002802076362769624,
         "qualityFraction": 0.011627906976744186,
-        "gapEdgeDays": 1.4769101873887394,
+        "gapEdgeDays": 1.2491366024403305,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1875.193486744108,
         "dip": 0.0011211577155596283,
+        "dipError": 4.77051409823908e-05,
         "centroidDip": 1.235375194910102e-06,
         "explained": 0.0011018745871034406,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.764973913055655,
+        "gapEdgeDays": 4.553867635981533,
         "flag": false,
         "sector": 21
        },
        {
         "epoch": 1892.954384779936,
         "dip": 0.0010804509778716304,
+        "dipError": 5.0495657808372616e-05,
         "centroidDip": 3.7619069786007167e-06,
         "explained": 0.003481793302655211,
         "qualityFraction": 0.011494252873563218,
@@ -815,6 +956,7 @@
        {
         "epoch": 1910.7152828157639,
         "dip": 0.0011279102357658625,
+        "dipError": 4.432097457731117e-05,
         "centroidDip": 7.61802561374466e-07,
         "explained": 0.0006754106286279017,
         "qualityFraction": 0.0,
@@ -825,16 +967,18 @@
        {
         "epoch": 1963.9979769232477,
         "dip": 0.0011383412141322113,
+        "dipError": 5.277991308368339e-05,
         "centroidDip": -2.7939491675202017e-06,
         "explained": -0.002454403945701031,
         "qualityFraction": 0.05813953488372093,
-        "gapEdgeDays": 4.3476950048823255,
+        "gapEdgeDays": 4.346306101477467,
         "flag": false,
         "sector": 24
        },
        {
         "epoch": 1981.7588749590755,
         "dip": 0.0010317557477165795,
+        "dipError": 5.120033779851223e-05,
         "centroidDip": 4.024131476441163e-07,
         "explained": 0.000390027531743548,
         "qualityFraction": 0.03488372093023256,
@@ -845,26 +989,29 @@
        {
         "epoch": 1999.5197729949034,
         "dip": 0.0011236479885805234,
+        "dipError": 4.826412978530195e-05,
         "centroidDip": -1.300567125532935e-06,
         "explained": -0.0011574506773922226,
         "qualityFraction": 0.04597701149425287,
-        "gapEdgeDays": 2.608481358282461,
+        "gapEdgeDays": 2.6029257219033752,
         "flag": false,
         "sector": 25
        },
        {
         "epoch": 2425.7813258547735,
         "dip": 0.0008363613676604009,
+        "dipError": 5.645571015016871e-05,
         "centroidDip": 1.2324579638726937e-06,
         "explained": 0.0014735950410052002,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.796843603287471,
+        "gapEdgeDays": 5.791287948849003,
         "flag": false,
         "sector": 41
        },
        {
         "epoch": 2443.5422238906012,
         "dip": 0.0010515472302272475,
+        "dipError": 4.748947125021113e-05,
         "centroidDip": 5.328164485945766e-07,
         "explained": 0.0005066975912051339,
         "qualityFraction": 0.0,
@@ -875,6 +1022,7 @@
        {
         "epoch": 2621.1512042488807,
         "dip": 0.0011627597919415017,
+        "dipError": 4.6462844776297164e-05,
         "centroidDip": 2.642509175795672e-07,
         "explained": 0.0002272618294947557,
         "qualityFraction": 0.0,
@@ -885,10 +1033,11 @@
        {
         "epoch": 2656.6730003205366,
         "dip": 0.001038230938415727,
+        "dipError": 4.7267306546655735e-05,
         "centroidDip": 2.9988726305794385e-06,
         "explained": 0.002888444679904765,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.2623264766675675,
+        "gapEdgeDays": 0.5470954940369666,
         "flag": false,
         "sector": 49
        }
@@ -903,90 +1052,107 @@
       "systematic": false,
       "flagged": 0,
       "events": 14,
+      "consistency": {
+       "meanDip": 0.0010823845372644162,
+       "chi2": 16.628356151247427,
+       "dof": 13,
+       "p": 0.21685509013899476,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1742.0042913156096,
         "dip": 0.0011247121967535951,
+        "dipError": 5.168413217828349e-05,
         "centroidDip": 1.3806617613673525e-07,
         "explained": 0.00012275689419502503,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.3562177344751944,
+        "gapEdgeDays": 3.349273232388441,
         "flag": false,
         "sector": 16
        },
        {
         "epoch": 1759.764699269668,
         "dip": 0.0010556737945366882,
+        "dipError": 5.186781541944763e-05,
         "centroidDip": -1.1818840567770467e-06,
         "explained": -0.0011195542248879536,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.5557098902959297,
+        "gapEdgeDays": 0.99181490539695,
         "flag": false,
         "sector": 16
        },
        {
         "epoch": 1795.2855151777849,
         "dip": 0.0009570686747148059,
+        "dipError": 4.780116516359904e-05,
         "centroidDip": -2.7830741838557605e-06,
         "explained": -0.002907914820934956,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.633291239765413,
+        "gapEdgeDays": 4.6277357419664895,
         "flag": false,
         "sector": 18
        },
        {
         "epoch": 1813.0459231318432,
         "dip": 0.0011595514731086568,
+        "dipError": 4.686271057607058e-05,
         "centroidDip": 1.1356181961400649e-06,
         "explained": 0.000979359883952,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.985135841024885,
+        "gapEdgeDays": 0.961538878185138,
         "flag": false,
         "sector": 18
        },
        {
         "epoch": 1830.8063310859018,
         "dip": 0.0010453689615293723,
+        "dipError": 4.423232650915956e-05,
         "centroidDip": 4.926022416685776e-07,
         "explained": 0.00047122332860151286,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.8463609781915693,
+        "gapEdgeDays": 1.8394166701900758,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1901.8479629021354,
         "dip": 0.0010854418483603736,
+        "dipError": 4.703565671078248e-05,
         "centroidDip": -2.390030919302112e-08,
         "explained": -2.2018967878494824e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.5477856675979638,
+        "gapEdgeDays": 1.3464178723418172,
         "flag": false,
         "sector": 22
        },
        {
         "epoch": 1919.608370856194,
         "dip": 0.0010836709877950629,
+        "dipError": 4.554228177207235e-05,
         "centroidDip": -1.5551144415815023e-07,
         "explained": -0.00014350429780773976,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 6.041728921962658,
+        "gapEdgeDays": 3.7681473785746675,
         "flag": false,
         "sector": 22
        },
        {
         "epoch": 1972.8895947183692,
         "dip": 0.001119602624975848,
+        "dipError": 5.672076325979643e-05,
         "centroidDip": 3.360060625585027e-06,
         "explained": 0.003001118924366143,
         "qualityFraction": 0.023255813953488372,
-        "gapEdgeDays": 3.624468559190518,
+        "gapEdgeDays": 3.6189129504593893,
         "flag": false,
         "sector": 24
        },
        {
         "epoch": 1990.6500026724275,
         "dip": 0.0011398148253755815,
+        "dipError": 4.8830622458087215e-05,
         "centroidDip": 2.2070659545631017e-08,
         "explained": 1.9363372939423288e-05,
         "qualityFraction": 0.011494252873563218,
@@ -997,6 +1163,7 @@
        {
         "epoch": 2008.4104106264858,
         "dip": 0.0010785190948163106,
+        "dipError": 5.12926486363136e-05,
         "centroidDip": -1.7374860094672467e-06,
         "explained": -0.0016109923485065128,
         "qualityFraction": 0.023255813953488372,
@@ -1007,36 +1174,40 @@
        {
         "epoch": 2434.660201523888,
         "dip": 0.0010834507789989351,
+        "dipError": 5.228093652802361e-05,
         "centroidDip": -1.3401477165770318e-05,
         "explained": -0.012369253338995929,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.9462899821219253,
+        "gapEdgeDays": 0.9407343376656172,
         "flag": false,
         "sector": 41
        },
        {
         "epoch": 2612.2642810644725,
         "dip": 0.0009949375143406272,
+        "dipError": 5.2585074343633204e-05,
         "centroidDip": -2.835024909798769e-06,
         "explained": -0.0028494502106271658,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.336248524628445,
+        "gapEdgeDays": 1.3404817253504007,
         "flag": false,
         "sector": 48
        },
        {
         "epoch": 2630.024689018531,
         "dip": 0.0011127720196232144,
+        "dipError": 4.916673735357185e-05,
         "centroidDip": -5.09816941739688e-07,
         "explained": -0.0004581503962620415,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.959783937116299,
+        "gapEdgeDays": 4.0664513746246485,
         "flag": false,
         "sector": 48
        },
        {
         "epoch": 2647.785096972589,
         "dip": 0.0011110629628807557,
+        "dipError": 4.3457760768266953e-05,
         "centroidDip": 1.7256741887136163e-07,
         "explained": 0.00015531740741670492,
         "qualityFraction": 0.0,
@@ -1055,60 +1226,74 @@
       "systematic": false,
       "flagged": 2,
       "events": 9,
+      "consistency": {
+       "meanDip": 0.0009546922176774932,
+       "chi2": 29.486872241501242,
+       "dof": 8,
+       "p": 0.00026037501953110636,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1726.0550327417463,
         "dip": 0.000969281985826318,
+        "dipError": 3.919448322649747e-05,
         "centroidDip": 4.636907227473866e-06,
         "explained": 0.004783857840420792,
         "qualityFraction": 0.015503875968992248,
-        "gapEdgeDays": 1.118222952401311,
+        "gapEdgeDays": 1.1126673251080774,
         "flag": false,
         "sector": 15
        },
        {
         "epoch": 1754.6355280132848,
         "dip": 0.001081660001218499,
+        "dipError": 4.1185644114142766e-05,
         "centroidDip": -4.0155290712961637e-07,
         "explained": -0.0003712376409197564,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.983198633242637,
+        "gapEdgeDays": 2.977643053296788,
         "flag": false,
         "sector": 16
        },
        {
         "epoch": 1783.2160232848232,
         "dip": 0.0009637653028515948,
+        "dipError": 3.955045115501275e-05,
         "centroidDip": 8.336640787616424e-07,
         "explained": 0.000865007358425326,
         "qualityFraction": 0.007751937984496124,
-        "gapEdgeDays": 5.491487236607554,
+        "gapEdgeDays": 5.0445444588226565,
         "flag": false,
         "sector": 17
        },
        {
         "epoch": 1811.7965185563617,
         "dip": 0.0009807152838954179,
+        "dipError": 3.592950270091695e-05,
         "centroidDip": -1.0551081139765944e-06,
         "explained": -0.0010758556854398016,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.2345404165064338,
+        "gapEdgeDays": 2.2109434536666868,
         "flag": false,
         "sector": 18
        },
        {
         "epoch": 1840.3770138279,
         "dip": 0.0008335796932107262,
+        "dipError": 4.8906106928782786e-05,
         "centroidDip": 2.320519867800549e-05,
         "explained": 0.027838008611540507,
         "qualityFraction": 0.007692307692307693,
-        "gapEdgeDays": 0.7715870319409532,
+        "gapEdgeDays": 0.5438134469925444,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1897.5380043709772,
         "dip": 0.0008414034350951351,
+        "dipError": 5.4022957321850636e-05,
         "centroidDip": -1.4395228095480174e-06,
         "explained": -0.0017108592020250721,
         "qualityFraction": 0.007692307692307693,
@@ -1119,6 +1304,7 @@
        {
         "epoch": 1926.1184996425156,
         "dip": 0.0009859756282684685,
+        "dipError": 3.606977294827657e-05,
         "centroidDip": 1.948925437725187e-06,
         "explained": 0.001976646665341833,
         "qualityFraction": 0.0,
@@ -1129,6 +1315,7 @@
        {
         "epoch": 2440.567414530208,
         "dip": 0.000989512864219893,
+        "dipError": 4.255747283399383e-05,
         "centroidDip": -8.437117457368756e-07,
         "explained": -0.0008526536402354269,
         "qualityFraction": 0.0,
@@ -1139,10 +1326,11 @@
        {
         "epoch": 2612.050386159439,
         "dip": 0.0008406117944518649,
+        "dipError": 4.217872316650109e-05,
         "centroidDip": -1.2445809650754077e-06,
         "explained": -0.0014805656704911662,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.122353619594833,
+        "gapEdgeDays": 1.1265868203167884,
         "flag": false,
         "sector": 48
        }
@@ -1184,34 +1372,45 @@
       "systematic": false,
       "flagged": 0,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.001861786117057629,
+       "chi2": 51.39742964416388,
+       "dof": 2,
+       "p": 6.905417813374049e-12,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1585.257649965803,
         "dip": 0.0017098709016232394,
+        "dipError": 2.897874096026127e-05,
         "centroidDip": 2.572249493146947e-06,
         "explained": 0.0015043530425045669,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.492090477697957,
+        "gapEdgeDays": 0.5295908084478924,
         "flag": false,
         "sector": 10
        },
        {
         "epoch": 3017.422884463285,
         "dip": 0.0018660696719203136,
+        "dipError": 2.5840266979258024e-05,
         "centroidDip": 5.283729424319925e-06,
         "explained": 0.002831474892833238,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.057031526745959,
+        "gapEdgeDays": 3.051475805386417,
         "flag": false,
         "sector": 63
        },
        {
         "epoch": 4064.0051712114446,
         "dip": 0.001998692281269945,
+        "dipError": 2.8011140733984437e-05,
         "centroidDip": -7.242522920426952e-06,
         "explained": -0.003623630805150826,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.9924176774279658,
+        "gapEdgeDays": 0.9910287087368488,
         "flag": false,
         "sector": 99
        }
@@ -1226,10 +1425,19 @@
       "systematic": true,
       "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.00031321830396779986,
+       "chi2": 0.37865150059620917,
+       "dof": 1,
+       "p": 0.538325815364115,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1579.9445865729915,
         "dip": 0.0003040016155915983,
+        "dipError": 3.8583751995973975e-05,
         "centroidDip": -8.214317792604071e-07,
         "explained": -0.002702063861278733,
         "qualityFraction": 0.0,
@@ -1240,6 +1448,7 @@
        {
         "epoch": 4073.3368285733977,
         "dip": 0.0003651624910406987,
+        "dipError": 9.159789270785684e-05,
         "centroidDip": -7.197292487122156e-07,
         "explained": -0.0019709835110967053,
         "qualityFraction": 0.7520661157024794,
@@ -1285,54 +1494,67 @@
       "systematic": false,
       "flagged": 0,
       "events": 5,
+      "consistency": {
+       "meanDip": 0.001483210663290805,
+       "chi2": 0.6455455272318721,
+       "dof": 4,
+       "p": 0.9578705344359676,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1767.414562237934,
         "dip": 0.0014938873097402425,
+        "dipError": 4.639239931184815e-05,
         "centroidDip": -4.773174305540436e-06,
         "explained": -0.0031951367913891694,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.7303759494081987,
+        "gapEdgeDays": 2.724820164365383,
         "flag": false,
         "sector": 17
        },
        {
         "epoch": 2452.9271843209413,
         "dip": 0.0014553732039612743,
+        "dipError": 4.5335304543182134e-05,
         "centroidDip": 1.4770826731279417e-06,
         "explained": 0.0010149167712498609,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.239529063855571,
+        "gapEdgeDays": 2.5611468201168464,
         "flag": false,
         "sector": 42
        },
        {
         "epoch": 2494.4734038411234,
         "dip": 0.001480677358588783,
+        "dipError": 4.395207737750986e-05,
         "centroidDip": -8.056413313027816e-06,
         "explained": -0.005441032285862933,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.420272349348579,
+        "gapEdgeDays": 3.9341475474852814,
         "flag": false,
         "sector": 43
        },
        {
         "epoch": 3242.305355204404,
         "dip": 0.0014848223590419828,
+        "dipError": 4.162824317020085e-05,
         "centroidDip": 1.122051497101336e-05,
         "explained": 0.007556806309310233,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 8.270267957311717,
+        "gapEdgeDays": 3.8562543650814405,
         "flag": false,
         "sector": 71
        },
        {
         "epoch": 3616.221330886044,
         "dip": 0.0015067157814087355,
+        "dipError": 5.120440663180935e-05,
         "centroidDip": 3.181437407444655e-07,
         "explained": 0.0002111504669095656,
         "qualityFraction": 0.13846153846153847,
-        "gapEdgeDays": 5.665902045444,
+        "gapEdgeDays": 3.590903012909621,
         "flag": false,
         "sector": 85
        }
@@ -1347,44 +1569,56 @@
       "systematic": false,
       "flagged": 0,
       "events": 4,
+      "consistency": {
+       "meanDip": 0.0011164652164296373,
+       "chi2": 1.0949675126821505,
+       "dof": 3,
+       "p": 0.7782890829666832,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1779.2089979390369,
         "dip": 0.0011298650135436808,
+        "dipError": 4.156198780079009e-05,
         "centroidDip": 9.325558376379827e-07,
         "explained": 0.0008253692489451794,
         "qualityFraction": 0.017341040462427744,
-        "gapEdgeDays": 1.480053418867783,
+        "gapEdgeDays": 1.4731088428607109,
         "flag": false,
         "sector": 17
        },
        {
         "epoch": 2462.5243187714477,
         "dip": 0.001142714871181704,
+        "dipError": 3.8814310912849446e-05,
         "centroidDip": -1.6164451258553406e-05,
         "explained": -0.014145655811617667,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.286910367436576,
+        "gapEdgeDays": 1.281354345782347,
         "flag": false,
         "sector": 42
        },
        {
         "epoch": 3250.9650735780756,
         "dip": 0.0011062604020868518,
+        "dipError": 3.8545149285276e-05,
         "centroidDip": 8.512429963873772e-07,
         "explained": 0.000769477959060625,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 9.008879586416242,
+        "gapEdgeDays": 2.664576435196068,
         "flag": false,
         "sector": 71
        },
        {
         "epoch": 3618.9040924878354,
         "dip": 0.0010911508754755954,
+        "dipError": 3.718018213647639e-05,
         "centroidDip": -2.1123758917363734e-06,
         "explained": -0.0019359154991427385,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 8.348663647235298,
+        "gapEdgeDays": 5.27759208348607,
         "flag": false,
         "sector": 85
        }
@@ -1399,14 +1633,16 @@
       "systematic": true,
       "flagged": 1,
       "events": 1,
+      "consistency": null,
       "detail": [
        {
         "epoch": 3623.6531776627817,
         "dip": 0.0004582669221631901,
+        "dipError": 3.0673803791754946e-05,
         "centroidDip": 0.00024834367931028114,
         "explained": 0.5419192773897071,
         "qualityFraction": 0.012903225806451613,
-        "gapEdgeDays": 12.396197492587817,
+        "gapEdgeDays": 0.5285069085398391,
         "flag": true,
         "sector": 85
        }
@@ -1448,10 +1684,19 @@
       "systematic": false,
       "flagged": 0,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0029913395015069718,
+       "chi2": 0.12990892240503912,
+       "dof": 1,
+       "p": 0.718526489957629,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2537.251985899964,
         "dip": 0.0029181373674685056,
+        "dipError": 0.00027502166347645154,
         "centroidDip": 0.000271913630459271,
         "explained": 0.09318054505952096,
         "qualityFraction": 0.0,
@@ -1462,10 +1707,11 @@
        {
         "epoch": 2570.192006790124,
         "dip": 0.003052367199703582,
+        "dipError": 0.0002511126137221137,
         "centroidDip": -5.366791760586102e-07,
         "explained": -0.00017582392318680646,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.179585214487361,
+        "gapEdgeDays": 3.469793367213242,
         "flag": false,
         "sector": 46
        }
@@ -1507,20 +1753,30 @@
       "systematic": true,
       "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0030353663167432083,
+       "chi2": 79.74128320122747,
+       "dof": 1,
+       "p": 4.267893334622883e-19,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 3314.365291491266,
         "dip": 0.0017489445300976321,
+        "dipError": 0.00017910282770586933,
         "centroidDip": -5.81888956161382e-05,
         "explained": -0.03327086400669888,
         "qualityFraction": 0.5664739884393064,
-        "gapEdgeDays": 1.509115634185946,
+        "gapEdgeDays": 0.06446791498092352,
         "flag": true,
         "sector": 74
        },
        {
         "epoch": 3505.441507007132,
         "dip": 0.0037373489447948866,
+        "dipError": 0.0001323042915784755,
         "centroidDip": -0.00016522317103292503,
         "explained": -0.044208655245594905,
         "qualityFraction": 0.001447178002894356,
@@ -1539,10 +1795,19 @@
       "systematic": true,
       "flagged": 4,
       "events": 8,
+      "consistency": {
+       "meanDip": 0.0008541727297160139,
+       "chi2": 717.3456468328877,
+       "dof": 7,
+       "p": 1.2547902454156612e-150,
+       "missing": 5,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2418.0463490193692,
         "dip": -0.00010950867703204913,
+        "dipError": 0.00012182500785740618,
         "centroidDip": -0.00015476197194660472,
         "explained": null,
         "qualityFraction": 0.0,
@@ -1553,6 +1818,7 @@
        {
         "epoch": 2445.5786520265656,
         "dip": 0.0003515974005364629,
+        "dipError": 0.00014437882383549995,
         "centroidDip": 9.244107473830622e-05,
         "explained": 0.26291740097412775,
         "qualityFraction": 0.0,
@@ -1563,36 +1829,40 @@
        {
         "epoch": 2775.96628811292,
         "dip": -4.9159837486496075e-05,
+        "dipError": 0.00013898915753457513,
         "centroidDip": -1.6076153503986397e-07,
         "explained": null,
         "qualityFraction": 0.017374517374517374,
-        "gapEdgeDays": 6.069882147169665,
+        "gapEdgeDays": 6.064326537599754,
         "flag": true,
         "sector": 54
        },
        {
         "epoch": 2803.4985911201165,
         "dip": 0.0002748557982969394,
+        "dipError": 0.0001392671690608231,
         "centroidDip": 7.539303489945015e-07,
         "explained": 0.002743003253582432,
         "qualityFraction": 0.015444015444015444,
-        "gapEdgeDays": 6.4007812121935785,
+        "gapEdgeDays": 6.395225728528658,
         "flag": false,
         "sector": 55
        },
        {
         "epoch": 3326.6123482568446,
         "dip": 0.0004074172447632396,
+        "dipError": 0.00013401607725654032,
         "centroidDip": 0.0003610315007158481,
         "explained": 0.8861468319183509,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 12.953407199739104,
+        "gapEdgeDays": 0.8367304892649372,
         "flag": true,
         "sector": 74
        },
        {
         "epoch": 3354.1446512640405,
         "dip": 0.0007966782563584428,
+        "dipError": 0.00015455445555548962,
         "centroidDip": 0.00019436702182134733,
         "explained": 0.2439717919625227,
         "qualityFraction": 0.0,
@@ -1603,20 +1873,22 @@
        {
         "epoch": 3491.8061663000217,
         "dip": 0.003552387239441573,
+        "dipError": 0.00014595856376609513,
         "centroidDip": 0.00027764383911393057,
         "explained": 0.07815697456383598,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 11.920642158545434,
+        "gapEdgeDays": 1.7648665489691666,
         "flag": false,
         "sector": 80
        },
        {
         "epoch": 3519.338469307218,
         "dip": 0.00432506080094521,
+        "dipError": 0.0002288036543656271,
         "centroidDip": 0.00022075972651538846,
         "explained": 0.051041993783565553,
         "qualityFraction": 0.09941520467836257,
-        "gapEdgeDays": 0.12332286016362559,
+        "gapEdgeDays": 0.1261006376048499,
         "flag": true,
         "sector": 81
        }
@@ -1631,40 +1903,52 @@
       "systematic": false,
       "flagged": 3,
       "events": 12,
+      "consistency": {
+       "meanDip": 0.0003800158776839714,
+       "chi2": 144.10177296423973,
+       "dof": 11,
+       "p": 2.381282296755154e-25,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2391.141845247614,
         "dip": -0.0006556812838561447,
+        "dipError": 0.00024563975357547635,
         "centroidDip": -0.0007605758269811724,
         "explained": null,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.4913318422636621,
+        "gapEdgeDays": 0.48577618445915505,
         "flag": true,
         "sector": 40
        },
        {
         "epoch": 2407.983082126517,
         "dip": 0.00019775725639601985,
+        "dipError": 0.00025141520966207644,
         "centroidDip": 5.099590408677029e-05,
         "explained": 0.25787121553025677,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.655942599991249,
+        "gapEdgeDays": 2.6503870045849,
         "flag": false,
         "sector": 40
        },
        {
         "epoch": 2424.8243190054195,
         "dip": -6.866202495017146e-06,
+        "dipError": 0.00027493679686004343,
         "centroidDip": -4.692995671008944e-05,
         "explained": null,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.837385592362807,
+        "gapEdgeDays": 4.831830063274538,
         "flag": true,
         "sector": 41
        },
        {
         "epoch": 2441.665555884322,
         "dip": 0.0004060021823589218,
+        "dipError": 0.00025224229759777576,
         "centroidDip": -2.3140740022040668e-05,
         "explained": -0.05699659023404793,
         "qualityFraction": 0.0,
@@ -1675,6 +1959,7 @@
        {
         "epoch": 2778.490293462376,
         "dip": 0.00017033017901643064,
+        "dipError": 0.0002737415720374088,
         "centroidDip": -1.0231583494179449e-05,
         "explained": -0.06006911724781593,
         "qualityFraction": 0.0,
@@ -1685,6 +1970,7 @@
        {
         "epoch": 2795.3315303412787,
         "dip": 0.0002722439305507054,
+        "dipError": 0.00027758966723898337,
         "centroidDip": 3.090782146330321e-05,
         "explained": 0.11352988256076706,
         "qualityFraction": 0.0,
@@ -1695,56 +1981,62 @@
        {
         "epoch": 2812.1727672201814,
         "dip": 9.89870533057249e-05,
+        "dipError": 0.0002440563826390037,
         "centroidDip": -4.787800459006837e-05,
         "explained": -0.48367946101189124,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.3043346929534891,
+        "gapEdgeDays": 1.29877926051131,
         "flag": false,
         "sector": 55
        },
        {
         "epoch": 3317.409873587262,
         "dip": 2.2656681450617765e-05,
+        "dipError": 0.00027038623091690513,
         "centroidDip": -1.1769796732004732e-05,
         "explained": -0.5194845837267934,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.5536977301821935,
+        "gapEdgeDays": 2.980114181015324,
         "flag": false,
         "sector": 74
        },
        {
         "epoch": 3334.251110466165,
         "dip": 0.00034522389829689094,
+        "dipError": 0.00026147401161663114,
         "centroidDip": 2.819630786324539e-06,
         "explained": 0.008167542282659904,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.314644990418856,
+        "gapEdgeDays": 5.214541258408644,
         "flag": false,
         "sector": 74
        },
        {
         "epoch": 3351.0923473450675,
         "dip": -0.0002131050261111659,
+        "dipError": 0.0002740558428789605,
         "centroidDip": -6.8930216487768746e-06,
         "explained": null,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 11.315479799082823,
+        "gapEdgeDays": 11.30992420475468,
         "flag": true,
         "sector": 75
        },
        {
         "epoch": 3485.822242376289,
         "dip": 0.0019663359522810704,
+        "dipError": 0.00028423393104298116,
         "centroidDip": 0.0003227119691767708,
         "explained": 0.16411842991651812,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.936718234812815,
+        "gapEdgeDays": 2.7190269668813016,
         "flag": false,
         "sector": 80
        },
        {
         "epoch": 3502.6634792551918,
         "dip": 0.003458826519599906,
+        "dipError": 0.00033562960091991723,
         "centroidDip": 0.0002541066645432084,
         "explained": 0.07346614902576895,
         "qualityFraction": 0.0,
@@ -1790,10 +2082,19 @@
       "systematic": false,
       "flagged": 0,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.007196346339207027,
+       "chi2": 126.34724672690493,
+       "dof": 1,
+       "p": 2.581245612427272e-29,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2428.4239525917947,
         "dip": 0.008085850811096154,
+        "dipError": 0.00011005269741230721,
         "centroidDip": -7.5310189547623054e-06,
         "explained": -0.0009313823777737209,
         "qualityFraction": 0.0,
@@ -1804,10 +2105,11 @@
        {
         "epoch": 3517.6658649157807,
         "dip": 0.006365492024069393,
+        "dipError": 0.00010636262906215455,
         "centroidDip": -5.751411545957042e-06,
         "explained": -0.0009035297702376547,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.549542695358923,
+        "gapEdgeDays": 1.546764908604473,
         "flag": false,
         "sector": 81
        }
@@ -1819,23 +2121,33 @@
      "epoch": 3327.5321849590914,
      "snr": 9.03709792157473,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0018548941636338221,
+       "chi2": 46.476304716098454,
+       "dof": 1,
+       "p": 9.27330790914625e-12,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 3327.5321849590914,
         "dip": 0.0025827981818392297,
+        "dipError": 0.00014243370340162752,
         "centroidDip": 7.562315234676525e-05,
         "explained": 0.02927954374387605,
         "qualityFraction": 0.43768115942028984,
-        "gapEdgeDays": 12.033298536309303,
-        "flag": false,
+        "gapEdgeDays": 0.029166370021812327,
+        "flag": true,
         "sector": 74
        },
        {
         "epoch": 3531.787558425194,
         "dip": 0.0012874604788249279,
+        "dipError": 0.00012575731745162263,
         "centroidDip": 8.670717762435884e-06,
         "explained": 0.006734744798030379,
         "qualityFraction": 0.0,
@@ -1878,27 +2190,37 @@
      "epoch": 3527.125329090514,
      "snr": 16.43996820104032,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.004933051411299658,
+       "chi2": 145.3426544807686,
+       "dof": 1,
+       "p": 1.8073770557217088e-33,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 3313.7885537936827,
         "dip": 0.006979215675508504,
+        "dipError": 0.00020672351814245827,
         "centroidDip": 0.0005870070811632326,
         "explained": 0.08410788668176003,
         "qualityFraction": 0.4794520547945205,
-        "gapEdgeDays": 0.9316286886391936,
-        "flag": false,
+        "gapEdgeDays": 0.007241627358325786,
+        "flag": true,
         "sector": 74
        },
        {
         "epoch": 3527.125329090514,
         "dip": 0.0039437007887175345,
+        "dipError": 0.00014374566468010328,
         "centroidDip": 5.15025475074989e-05,
         "explained": 0.013059446004332188,
         "qualityFraction": 0.003436426116838488,
-        "gapEdgeDays": 6.053015605511973,
+        "gapEdgeDays": 3.5919096082352553,
         "flag": false,
         "sector": 81
        }
@@ -1910,28 +2232,38 @@
      "epoch": 3532.3443193758494,
      "snr": 8.989964416591002,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0017602710182752373,
+       "chi2": 14.814227551430811,
+       "dof": 1,
+       "p": 0.00011863707610119143,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 3315.892976933819,
         "dip": 0.0010624435592211537,
+        "dipError": 0.00026829756688946763,
         "centroidDip": 6.387580988243183e-07,
         "explained": 0.0006012160300473497,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.036051828775726,
+        "gapEdgeDays": 0.5597117630636603,
         "flag": false,
         "sector": 74
        },
        {
         "epoch": 3532.3443193758494,
         "dip": 0.0025905880674597214,
+        "dipError": 0.00029266088707759685,
         "centroidDip": -8.323168182581539e-05,
         "explained": -0.03212848961642547,
         "qualityFraction": 0.36065573770491804,
-        "gapEdgeDays": 0.8340253201763517,
-        "flag": false,
+        "gapEdgeDays": 0.022916623802302638,
+        "flag": true,
         "sector": 81
        }
       ]
@@ -1972,10 +2304,19 @@
       "systematic": false,
       "flagged": 0,
       "events": 6,
+      "consistency": {
+       "meanDip": 0.002036591302118061,
+       "chi2": 10.71266502081836,
+       "dof": 5,
+       "p": 0.05738419407525229,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2399.6388412805995,
         "dip": 0.001748862156794331,
+        "dipError": 0.00022079538143716845,
         "centroidDip": 2.904071120289499e-06,
         "explained": 0.0016605488940378635,
         "qualityFraction": 0.0,
@@ -1986,6 +2327,7 @@
        {
         "epoch": 2431.217432804665,
         "dip": 0.0024522288360588366,
+        "dipError": 0.0001986030006611715,
         "centroidDip": -1.738353908374316e-05,
         "explained": -0.007088873121515677,
         "qualityFraction": 0.0,
@@ -1996,16 +2338,18 @@
        {
         "epoch": 2747.0033480453176,
         "dip": 0.002012678340017471,
+        "dipError": 0.00021669661602352733,
         "centroidDip": -5.691052899853418e-05,
         "explained": -0.028276018013906865,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.0100869951238565,
+        "gapEdgeDays": 3.004531314839369,
         "flag": false,
         "sector": 53
        },
        {
         "epoch": 2778.581939569383,
         "dip": 0.0015931918583101043,
+        "dipError": 0.000221902234717109,
         "centroidDip": -9.43259342265289e-06,
         "explained": -0.005920563410773405,
         "qualityFraction": 0.0,
@@ -2016,16 +2360,18 @@
        {
         "epoch": 3315.4179954784927,
         "dip": 0.0021879659283947305,
+        "dipError": 0.00021264909498706436,
         "centroidDip": 1.5294929219809045e-05,
         "explained": 0.006990478700475308,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.5618492614044044,
+        "gapEdgeDays": 0.7104820353770265,
         "flag": false,
         "sector": 74
        },
        {
         "epoch": 3504.8895446228844,
         "dip": 0.002116949823421569,
+        "dipError": 0.00022911015620367945,
         "centroidDip": 5.2403006171316245e-05,
         "explained": 0.024754014285808,
         "qualityFraction": 0.0,
@@ -2092,24 +2438,34 @@
       "systematic": false,
       "flagged": 0,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.004071855117344288,
+       "chi2": 4.585439671026004,
+       "dof": 1,
+       "p": 0.03224469775571056,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2775.872714688747,
         "dip": 0.0036881920484712295,
+        "dipError": 0.0002246192859976747,
         "centroidDip": -1.2822718672916984e-05,
         "explained": -0.0034766949509128877,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.977181723425474,
+        "gapEdgeDays": 5.971626066823774,
         "flag": false,
         "sector": 54
        },
        {
         "epoch": 3326.593581975424,
         "dip": 0.00429120282342806,
+        "dipError": 0.00016983945702216872,
         "centroidDip": 0.0007546772368641894,
         "explained": 0.17586613076035165,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 12.97276063743493,
+        "gapEdgeDays": 0.9215117227013252,
         "flag": false,
         "sector": 74
        }
@@ -2121,27 +2477,37 @@
      "epoch": 3319.1527366992455,
      "snr": 8.99530638647802,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0025978998174431707,
+       "chi2": 30.168958537050294,
+       "dof": 1,
+       "p": 3.959971219259748e-08,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1735.1041495307231,
         "dip": 0.0010976506453635967,
+        "dipError": 0.0003732392644972638,
         "centroidDip": 9.868336527069938e-05,
         "explained": 0.08990416548974972,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.3072290958664325,
-        "flag": false,
+        "gapEdgeDays": 0.030871637108703,
+        "flag": true,
         "sector": 15
        },
        {
         "epoch": 3319.1527366992455,
         "dip": 0.003899027733046476,
+        "dipError": 0.0003475886801415686,
         "centroidDip": 0.0006050186882679878,
         "explained": 0.15517168117069557,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 6.295684460288612,
+        "gapEdgeDays": 4.913775151630034,
         "flag": false,
         "sector": 74
        }
@@ -2153,27 +2519,37 @@
      "epoch": 3346.5739324148594,
      "snr": 7.842499285295552,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0018533869201697987,
+       "chi2": 33.86823934480976,
+       "dof": 1,
+       "p": 5.897361152724816e-09,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1734.8968302690885,
         "dip": 0.0011241200568720556,
+        "dipError": 0.0001822576357382286,
         "centroidDip": 6.274962999579723e-05,
         "explained": 0.05582111057639392,
         "qualityFraction": 0.005813953488372093,
-        "gapEdgeDays": 2.5145483575010985,
-        "flag": false,
+        "gapEdgeDays": 0.23819089874336896,
+        "flag": true,
         "sector": 15
        },
        {
         "epoch": 3346.5739324148594,
         "dip": 0.002666806291749384,
+        "dipError": 0.00019248626588285652,
         "centroidDip": 0.0003340465896235583,
         "explained": 0.12526091252185734,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 6.79648081762889,
+        "gapEdgeDays": 2.459015726686175,
         "flag": false,
         "sector": 75
        }
@@ -2236,30 +2612,41 @@
       "systematic": false,
       "flagged": 1,
       "events": 8,
+      "consistency": {
+       "meanDip": 0.001251190627915003,
+       "chi2": 26.816292535315398,
+       "dof": 7,
+       "p": 0.00035962659374811447,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2391.776167187609,
         "dip": 0.0005685200676937975,
+        "dipError": 0.0001803047874762805,
         "centroidDip": -0.00010935330874388858,
         "explained": -0.1923473153506796,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.126791380702798,
+        "gapEdgeDays": 1.1212357012450411,
         "flag": false,
         "sector": 40
        },
        {
         "epoch": 2420.2320162314672,
         "dip": 0.0014610062651185891,
+        "dipError": 0.0001696748211985787,
         "centroidDip": 0.00033413108462876373,
         "explained": 0.22869928254663746,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.2459925043349358,
+        "gapEdgeDays": 0.24043690458256606,
         "flag": true,
         "sector": 41
        },
        {
         "epoch": 2790.1580538016233,
         "dip": 0.0014258538817840418,
+        "dipError": 0.00021288257025855933,
         "centroidDip": -3.3938029439833426e-07,
         "explained": -0.00023801898548938158,
         "qualityFraction": 0.0,
@@ -2270,6 +2657,7 @@
        {
         "epoch": 2818.6139028454813,
         "dip": 0.0014702288011550588,
+        "dipError": 0.00016688249701051015,
         "centroidDip": -1.2242154796955731e-05,
         "explained": -0.0083267004342031,
         "qualityFraction": 0.0,
@@ -2280,26 +2668,29 @@
        {
         "epoch": 3330.819185634928,
         "dip": 0.001267849598171627,
+        "dipError": 0.00018118828652464184,
         "centroidDip": -1.0742004840478433e-05,
         "explained": -0.008472617616450356,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 8.747349803962607,
+        "gapEdgeDays": 1.8192022315283793,
         "flag": false,
         "sector": 74
        },
        {
         "epoch": 3359.275034678786,
         "dip": 0.0016314327611390155,
+        "dipError": 0.0001835046526111905,
         "centroidDip": 1.0610195624402662e-05,
         "explained": 0.006503605834784728,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 8.205390788893055,
+        "gapEdgeDays": 1.1585579691636667,
         "flag": false,
         "sector": 75
        },
        {
         "epoch": 3387.730883722644,
         "dip": 0.0013303561900433062,
+        "dipError": 0.0001823666467410237,
         "centroidDip": -6.359325999932395e-05,
         "explained": -0.04780167933615872,
         "qualityFraction": 0.0,
@@ -2310,6 +2701,7 @@
        {
         "epoch": 3558.465977985793,
         "dip": 0.0009176272494525386,
+        "dipError": 0.00016543482658396713,
         "centroidDip": -0.00022873075621344203,
         "explained": -0.2492632562403787,
         "qualityFraction": 0.0,
@@ -2376,24 +2768,34 @@
       "systematic": false,
       "flagged": 0,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.00791459461675477,
+       "chi2": 33.72969059070285,
+       "dof": 1,
+       "p": 6.33267371757277e-09,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 3298.6971216001584,
         "dip": 0.009134183352797023,
+        "dipError": 0.00029405704179405766,
         "centroidDip": 0.004139432618551344,
         "explained": 0.4531803729650104,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.117169363428729,
+        "gapEdgeDays": 0.8006003601781231,
         "flag": false,
         "sector": 73
        },
        {
         "epoch": 3485.8733730092163,
         "dip": 0.006742728862716127,
+        "dipError": 0.0002882463476225455,
         "centroidDip": 0.0003797965994252914,
         "explained": 0.05632683845933271,
         "qualityFraction": 0.012345679012345678,
-        "gapEdgeDays": 5.988857509132231,
+        "gapEdgeDays": 1.6848895317384631,
         "flag": false,
         "sector": 80
        }
@@ -2406,12 +2808,21 @@
      "snr": 12.14004655586604,
      "systematics": {
       "systematic": true,
-      "flagged": 1,
+      "flagged": 2,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.005433867089307179,
+       "chi2": 10.692571970128654,
+       "dof": 1,
+       "p": 0.0010756655569329348,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 3388.9263958326424,
         "dip": 0.004969320078268848,
+        "dipError": 0.00022184261810504684,
         "centroidDip": 0.0034020438760918544,
         "explained": 0.6846095285689501,
         "qualityFraction": 0.0,
@@ -2422,11 +2833,12 @@
        {
         "epoch": 3492.1217614258344,
         "dip": 0.0061020920011592,
+        "dipError": 0.0002660672850618972,
         "centroidDip": -0.00029639496949860456,
         "explained": -0.04857268121200059,
         "qualityFraction": 0.2602739726027397,
-        "gapEdgeDays": 12.237245925750358,
-        "flag": false,
+        "gapEdgeDays": 0.0967510339060027,
+        "flag": true,
         "sector": 80
        }
       ]
@@ -2438,27 +2850,37 @@
      "snr": 11.955425427056914,
      "systematics": {
       "systematic": true,
-      "flagged": 1,
+      "flagged": 2,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0022275074821209873,
+       "chi2": 13.362712531491542,
+       "dof": 1,
+       "p": 0.0002566767902696122,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2390.6923571594325,
         "dip": 0.0007115552602157016,
+        "dipError": 0.0005561292174998192,
         "centroidDip": 0.0008013273179025039,
         "explained": 1.1261631565475163,
         "qualityFraction": 0.058823529411764705,
-        "gapEdgeDays": 0.0428745028184494,
+        "gapEdgeDays": 0.037318863989639794,
         "flag": true,
         "sector": 40
        },
        {
         "epoch": 3505.7211257828494,
         "dip": 0.0034377729805542146,
+        "dipError": 0.0004969049027708792,
         "centroidDip": 0.0005336679464775314,
         "explained": 0.15523652943234692,
         "qualityFraction": 0.1643835616438356,
-        "gapEdgeDays": 0.6165629921938489,
-        "flag": false,
+        "gapEdgeDays": 0.03344460410562533,
+        "flag": true,
         "sector": 80
        }
       ]
@@ -2541,30 +2963,41 @@
       "systematic": false,
       "flagged": 1,
       "events": 9,
+      "consistency": {
+       "meanDip": 0.0052146401676943805,
+       "chi2": 20.67571817367899,
+       "dof": 8,
+       "p": 0.008060606892063421,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1719.3867739372972,
         "dip": 0.005357091826311903,
+        "dipError": 0.00030687590977723496,
         "centroidDip": 0.00011029317480866313,
         "explained": 0.020588255416296386,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.472543406521254,
+        "gapEdgeDays": 2.32812440659427,
         "flag": false,
         "sector": 15
        },
        {
         "epoch": 2434.349221084957,
         "dip": 0.005238924822341783,
+        "dipError": 0.00025725961611984874,
         "centroidDip": 1.1506571979872359e-05,
         "explained": 0.0021963613470461973,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.633103694179681,
+        "gapEdgeDays": 0.6275481564762231,
         "flag": false,
         "sector": 41
        },
        {
         "epoch": 2791.830444658787,
         "dip": 0.004295705128785242,
+        "dipError": 0.0002864452210987388,
         "centroidDip": 0.0001546594088882328,
         "explained": 0.03600326471476594,
         "qualityFraction": 0.0,
@@ -2575,16 +3008,18 @@
        {
         "epoch": 2814.1730211321515,
         "dip": 0.005367672078032598,
+        "dipError": 0.00026947070681812167,
         "centroidDip": 0.00019933556762059503,
         "explained": 0.03713631621357486,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.304360991548947,
+        "gapEdgeDays": 3.298805497639478,
         "flag": false,
         "sector": 55
        },
        {
         "epoch": 3328.052280019532,
         "dip": 0.004950287968702039,
+        "dipError": 0.00044978788673677135,
         "centroidDip": 0.0005964847926554882,
         "explained": 0.12049496845976133,
         "qualityFraction": 0.0,
@@ -2595,26 +3030,29 @@
        {
         "epoch": 3350.3948564928965,
         "dip": 0.0060147346261786375,
+        "dipError": 0.00026748210350768646,
         "centroidDip": 0.0002780295562628038,
         "explained": 0.0462247419948842,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 10.618037786166042,
+        "gapEdgeDays": 10.612482256564817,
         "flag": false,
         "sector": 75
        },
        {
         "epoch": 3506.792891806447,
         "dip": 0.005071326621425918,
+        "dipError": 0.00028226169678167404,
         "centroidDip": -5.957312848350711e-05,
         "explained": -0.011747050215976187,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.24319717362641313,
+        "gapEdgeDays": 0.23764150980969134,
         "flag": true,
         "sector": 81
        },
        {
         "epoch": 3529.1354682798114,
         "dip": 0.005287847333476151,
+        "dipError": 0.00027488348412482526,
         "centroidDip": 0.00023754655681848888,
         "explained": 0.04492311177643802,
         "qualityFraction": 0.0,
@@ -2625,6 +3063,7 @@
        {
         "epoch": 3551.4780447531757,
         "dip": 0.00509702448954181,
+        "dipError": 0.0002532623462896453,
         "centroidDip": 0.00012784017431577595,
         "explained": 0.025081334134862663,
         "qualityFraction": 0.0,
@@ -2641,26 +3080,36 @@
      "snr": 9.90036602377416,
      "systematics": {
       "systematic": true,
-      "flagged": 1,
+      "flagged": 2,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.004598698498676229,
+       "chi2": 623.804472044003,
+       "dof": 1,
+       "p": 1.1125060651350732e-137,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1721.6874124545404,
         "dip": 0.00612595278994464,
+        "dipError": 0.0006863238615471705,
         "centroidDip": 0.00018329998007523304,
         "explained": 0.029921872786239596,
         "qualityFraction": 0.023255813953488372,
-        "gapEdgeDays": 2.1719048892780393,
-        "flag": false,
+        "gapEdgeDays": 0.027485889351055448,
+        "flag": true,
         "sector": 15
        },
        {
         "epoch": 3312.9643576583885,
         "dip": -0.18626973173530462,
+        "dipError": 0.007672563159555674,
         "centroidDip": -0.15415155547352383,
         "explained": null,
         "qualityFraction": 0.023255813953488372,
-        "gapEdgeDays": 0.10792735629775052,
+        "gapEdgeDays": 0.102371950655197,
         "flag": true,
         "sector": 74
        }
@@ -2702,34 +3151,45 @@
       "systematic": false,
       "flagged": 0,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.00500863750823189,
+       "chi2": 1.0849611672178545,
+       "dof": 2,
+       "p": 0.5813044880404158,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1399.9329891788902,
         "dip": 0.005081564470244472,
+        "dipError": 0.00026674914149346526,
         "centroidDip": 1.9029917612267248e-05,
         "explained": 0.0037448934720199912,
         "qualityFraction": 0.015384615384615385,
-        "gapEdgeDays": 9.455319717326802,
+        "gapEdgeDays": 3.2874181294366736,
         "flag": false,
         "sector": 3
        },
        {
         "epoch": 2117.3105409724153,
         "dip": 0.005178862274324681,
+        "dipError": 0.0002843281442532973,
         "centroidDip": 2.467312425927322e-06,
         "explained": 0.0004764197801048991,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.4249793352551023,
+        "gapEdgeDays": 1.4194237286274074,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 4269.4431963529905,
         "dip": 0.004800434499638107,
+        "dipError": 0.00025788978553911804,
         "centroidDip": -0.00010530925065537497,
         "explained": -0.02193744142604466,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 7.35385002615476,
+        "gapEdgeDays": 4.66201296942927,
         "flag": false,
         "sector": 107
        }
@@ -2744,64 +3204,78 @@
       "systematic": false,
       "flagged": 0,
       "events": 6,
+      "consistency": {
+       "meanDip": 0.0023123318751795455,
+       "chi2": 10.14692444687368,
+       "dof": 5,
+       "p": 0.07117764957419327,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1393.0796324818373,
         "dip": 0.0018741606601166431,
+        "dipError": 0.000303630493182196,
         "centroidDip": -7.3326522076554104e-06,
         "explained": -0.0039124992663110555,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 11.039583408168482,
+        "gapEdgeDays": 1.197903455371943,
         "flag": false,
         "sector": 3
        },
        {
         "epoch": 1404.4134343668036,
         "dip": 0.00308656497798117,
+        "dipError": 0.0003354663941290465,
         "centroidDip": -1.3175908727792988e-05,
         "explained": -0.0042687935688335826,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.974874529413455,
+        "gapEdgeDays": 1.805529944610953,
         "flag": false,
         "sector": 3
        },
        {
         "epoch": 2118.4429531196865,
         "dip": 0.0025087769105568355,
+        "dipError": 0.0003602802760469895,
         "centroidDip": 1.7075377608953646e-05,
         "explained": 0.006806255883933371,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.5573914825263273,
+        "gapEdgeDays": 2.5518358758986324,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 2141.1105568896196,
         "dip": 0.0024566891544842446,
+        "dipError": 0.0003406967634956749,
         "centroidDip": 9.944132911962172e-05,
         "explained": 0.04047778244069236,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.116169573555908,
+        "gapEdgeDays": 0.699554511284532,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 4271.865311263302,
         "dip": 0.002193375962478649,
+        "dipError": 0.00032603980392943417,
         "centroidDip": 4.187289946939289e-05,
         "explained": 0.01909061655899336,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 9.775964936466153,
+        "gapEdgeDays": 4.402654369027005,
         "flag": false,
         "sector": 107
        },
        {
         "epoch": 4283.199113148269,
         "dip": 0.001747156209428234,
+        "dipError": 0.0003874455562960808,
         "centroidDip": -7.708018200993744e-05,
         "explained": -0.04411751026839342,
         "qualityFraction": 0.2558139534883721,
-        "gapEdgeDays": 7.579160787183355,
+        "gapEdgeDays": 3.2448680296347447,
         "flag": false,
         "sector": 107
        }
@@ -2814,56 +3288,69 @@
      "snr": 10.876414275749811,
      "systematics": {
       "systematic": false,
-      "flagged": 1,
+      "flagged": 2,
       "events": 5,
+      "consistency": {
+       "meanDip": 0.00206935935153033,
+       "chi2": 5.156142671856963,
+       "dof": 4,
+       "p": 0.2716482050294161,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1396.8693232780533,
         "dip": 0.002237884668459978,
+        "dipError": 0.00030378363684322,
         "centroidDip": 8.064399750309468e-05,
         "explained": 0.03603581482087307,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 12.518985618163697,
-        "flag": false,
+        "gapEdgeDays": 0.2237522285997784,
+        "flag": true,
         "sector": 3
        },
        {
         "epoch": 2122.2299668948554,
         "dip": 0.0022905196657704856,
+        "dipError": 0.00033992344054540176,
         "centroidDip": -4.294721815009985e-06,
         "explained": -0.0018749988830876617,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 6.3444052576951435,
+        "gapEdgeDays": 4.245811726158081,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 2133.5637269513677,
         "dip": 0.0023973759895567887,
+        "dipError": 0.00034312807346891904,
         "centroidDip": 2.028825940812177e-07,
         "explained": 8.462694002317312e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.3546643052759464,
+        "gapEdgeDays": 3.349108826704196,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 4275.644377632237,
         "dip": 0.0016093685039346103,
+        "dipError": 0.00033966470256160795,
         "centroidDip": -0.0001348902828713494,
         "explained": -0.08381565970849277,
         "qualityFraction": 0.06976744186046512,
-        "gapEdgeDays": 13.555031305400917,
+        "gapEdgeDays": 0.6235880000922407,
         "flag": false,
         "sector": 107
        },
        {
         "epoch": 4286.9781376887495,
         "dip": 0.0014088117601652387,
+        "dipError": 0.0005100434517173793,
         "centroidDip": 5.9132190682482854e-05,
         "explained": 0.04197309559337244,
         "qualityFraction": 0.5813953488372093,
-        "gapEdgeDays": 3.800136246703005,
+        "gapEdgeDays": 3.7987473258754108,
         "flag": true,
         "sector": 107
        }
@@ -2905,44 +3392,56 @@
       "systematic": false,
       "flagged": 1,
       "events": 4,
+      "consistency": {
+       "meanDip": 0.008031181896283695,
+       "chi2": 2.050742470923284,
+       "dof": 3,
+       "p": 0.5619419865458639,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2135.2925778318663,
         "dip": 0.0081175995648639,
+        "dipError": 0.00027519670833250096,
         "centroidDip": -1.2758713599530939e-05,
         "explained": -0.0015717347841048442,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.0835580605585164,
+        "gapEdgeDays": 5.078002468831073,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 3943.5423635047155,
         "dip": 0.007799780559071704,
+        "dipError": 0.00028635357057860415,
         "centroidDip": 8.735061945095368e-06,
         "explained": 0.0011199112435202891,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 9.883669136018852,
+        "gapEdgeDays": 3.3263904626301155,
         "flag": false,
         "sector": 97
        },
        {
         "epoch": 3978.9982416551634,
         "dip": 0.008293722917320922,
+        "dipError": 0.0002646725648092929,
         "centroidDip": 8.172846181935611e-08,
         "explained": 9.854255155868702e-06,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 9.290645828669767,
+        "gapEdgeDays": 0.6728403069600972,
         "flag": false,
         "sector": 97
        },
        {
         "epoch": 4298.1011450091955,
         "dip": 0.00787870333018086,
+        "dipError": 0.0002716105437998635,
         "centroidDip": 4.8953940981385405e-05,
         "explained": 0.0062134514944683986,
         "qualityFraction": 0.011627906976744186,
-        "gapEdgeDays": 0.11486620812138426,
+        "gapEdgeDays": 0.10931043595337542,
         "flag": true,
         "sector": 108
        }
@@ -2957,84 +3456,100 @@
       "systematic": false,
       "flagged": 1,
       "events": 8,
+      "consistency": {
+       "meanDip": 0.0026697378704938256,
+       "chi2": 9.169905375639118,
+       "dof": 7,
+       "p": 0.24068669091460979,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2117.8313179059337,
         "dip": 0.002628536211408168,
+        "dipError": 0.0003067196209886625,
         "centroidDip": -4.153790236852931e-06,
         "explained": -0.0015802674579201057,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.946074350775234,
+        "gapEdgeDays": 1.9405186351827979,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 2130.6040080618413,
         "dip": 0.0028431230265593245,
+        "dipError": 0.00029249282924073,
         "centroidDip": 0.0007581154282204987,
         "explained": 0.2666488298742214,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.3949882905335471,
+        "gapEdgeDays": 0.38943269880610387,
         "flag": true,
         "sector": 30
        },
        {
         "epoch": 3944.3260102007393,
         "dip": 0.0020172908949236353,
+        "dipError": 0.000343526027215246,
         "centroidDip": -2.1488040626781478e-05,
         "explained": -0.010651929615532671,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 10.667315832042732,
+        "gapEdgeDays": 2.542743766606236,
         "flag": false,
         "sector": 97
        },
        {
         "epoch": 3957.098700356647,
         "dip": 0.003292479140330494,
+        "dipError": 0.0002966946197011352,
         "centroidDip": 2.6531408204873184e-05,
         "explained": 0.008058185663162623,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 23.44000598795037,
+        "gapEdgeDays": 3.44789442647334,
         "flag": false,
         "sector": 97
        },
        {
         "epoch": 3969.8713905125546,
         "dip": 0.002452216717600598,
+        "dipError": 0.00030320418059641695,
         "centroidDip": 7.245551309924173e-06,
         "explained": 0.0029546945251289506,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 18.417496971278524,
+        "gapEdgeDays": 4.834682136920492,
         "flag": false,
         "sector": 97
        },
        {
         "epoch": 3982.6440806684623,
         "dip": 0.002604053975704267,
+        "dipError": 0.00029844204749552677,
         "centroidDip": 8.379496724746393e-06,
         "explained": 0.0032178659900780884,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.644806815370885,
+        "gapEdgeDays": 4.31867932025898,
         "flag": false,
         "sector": 97
        },
        {
         "epoch": 4301.9613345661555,
         "dip": 0.002476401137059587,
+        "dipError": 0.0004772933729923417,
         "centroidDip": -3.401163224186718e-05,
         "explained": -0.01373429842721349,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.975055765081379,
+        "gapEdgeDays": 3.2085008303865834,
         "flag": false,
         "sector": 108
        },
        {
         "epoch": 4314.734024722064,
         "dip": 0.002743779937956752,
+        "dipError": 0.00030088045643027493,
         "centroidDip": -3.0254255332249686e-06,
         "explained": -0.0011026487552343405,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.6179705892100174,
+        "gapEdgeDays": 3.613803925916727,
         "flag": false,
         "sector": 108
        }
@@ -3049,24 +3564,34 @@
       "systematic": true,
       "flagged": 2,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0028292259056466964,
+       "chi2": 53.15410317115881,
+       "dof": 1,
+       "p": 3.0838060857125776e-13,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 3936.5404772704333,
         "dip": 0.003548770043163353,
+        "dipError": 0.0001554135165424843,
         "centroidDip": 0.0018363306236693824,
         "explained": 0.5174555131311038,
         "qualityFraction": 0.16838487972508592,
-        "gapEdgeDays": 2.881782901736642,
+        "gapEdgeDays": 0.1330850613971961,
         "flag": true,
         "sector": 97
        },
        {
         "epoch": 4311.600214431079,
         "dip": 0.0017645150097589516,
+        "dipError": 0.00018904966713831456,
         "centroidDip": 0.0013180553991856206,
         "explained": 0.7469788536203377,
         "qualityFraction": 0.23766816143497757,
-        "gapEdgeDays": 6.751780880194929,
+        "gapEdgeDays": 2.3469574564333016,
         "flag": true,
         "sector": 108
        }
@@ -3108,24 +3633,34 @@
       "systematic": true,
       "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0074985189387191155,
+       "chi2": 646.3831032710441,
+       "dof": 1,
+       "p": 1.3668419073038807e-142,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 4086.147224274123,
         "dip": 0.011384083931449105,
+        "dipError": 0.0001867835793328159,
         "centroidDip": 0.011737406641638541,
         "explained": 1.0310365517609514,
         "qualityFraction": 0.22633744855967078,
-        "gapEdgeDays": 12.15842585161954,
+        "gapEdgeDays": 0.09111282670710352,
         "flag": true,
         "sector": 100
        },
        {
         "epoch": 4129.994983716714,
         "dip": 0.005580273688164809,
+        "dipError": 0.00013123922904345446,
         "centroidDip": 6.139501451679108e-05,
         "explained": 0.011002151139468954,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.9750118209140055,
+        "gapEdgeDays": 2.690276328111395,
         "flag": false,
         "sector": 102
        }
@@ -3140,34 +3675,45 @@
       "systematic": false,
       "flagged": 1,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.0027285864022440374,
+       "chi2": 832.978957318277,
+       "dof": 2,
+       "p": 1.3210451092789552e-181,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 4065.164794665547,
         "dip": 0.005343510970442691,
+        "dipError": 0.00012228035618083792,
         "centroidDip": 2.4287018453302644e-05,
         "explained": 0.004545142433064108,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.1532139336568434,
+        "gapEdgeDays": 2.1518249355708576,
         "flag": false,
         "sector": 99
        },
        {
         "epoch": 4099.3280211806505,
         "dip": 0.0021212516726301536,
+        "dipError": 0.00015910311585864612,
         "centroidDip": 0.002420560100893497,
         "explained": 1.1410999138504998,
         "qualityFraction": 0.027649769585253458,
-        "gapEdgeDays": 1.1390987520417184,
+        "gapEdgeDays": 0.20709242735301814,
         "flag": true,
         "sector": 100
        },
        {
         "epoch": 4133.491247695753,
         "dip": 0.0003354282816444745,
+        "dipError": 0.00012593760341960284,
         "centroidDip": 8.690304907093387e-05,
         "explained": 0.25908086415636156,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.722206001539234,
+        "gapEdgeDays": 4.738845716926335,
         "flag": false,
         "sector": 102
        }
@@ -3182,24 +3728,34 @@
       "systematic": true,
       "flagged": 2,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.003706192737433893,
+       "chi2": 15.860062133318964,
+       "dof": 1,
+       "p": 6.820292229672e-05,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 4074.194370591227,
         "dip": 0.005248675156463362,
+        "dipError": 0.00046289796171457905,
         "centroidDip": -0.007447513539650293,
         "explained": -1.4189320766935294,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.20557216872384743,
+        "gapEdgeDays": 0.030558033789020556,
         "flag": true,
         "sector": 100
        },
        {
         "epoch": 4127.335958847622,
         "dip": 0.003045468684999382,
+        "dipError": 0.0003029599465456716,
         "centroidDip": -0.00010041571930889777,
         "explained": -0.032972172658842544,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.3159869518221967,
+        "gapEdgeDays": 0.031251459019586036,
         "flag": true,
         "sector": 102
        }
@@ -3241,10 +3797,19 @@
       "systematic": false,
       "flagged": 0,
       "events": 5,
+      "consistency": {
+       "meanDip": 0.005522823857508089,
+       "chi2": 28.241485706437334,
+       "dof": 4,
+       "p": 1.1143264167213547e-05,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1563.9041353275022,
         "dip": 0.004954253986448725,
+        "dipError": 0.00015122240693775295,
         "centroidDip": 8.83148867600603e-06,
         "explained": 0.001782607169548156,
         "qualityFraction": 0.0,
@@ -3255,16 +3820,18 @@
        {
         "epoch": 1588.1494412057662,
         "dip": 0.005429037834844899,
+        "dipError": 0.00014467389415152387,
         "centroidDip": -9.52265765433527e-06,
         "explained": -0.0017540230781256509,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.38391722312258,
+        "gapEdgeDays": 3.4214378483227392,
         "flag": false,
         "sector": 10
        },
        {
         "epoch": 2291.263311675422,
         "dip": 0.00560299355848912,
+        "dipError": 0.00014796261507355962,
         "centroidDip": -1.090715143016957e-06,
         "explained": -0.00019466649954726607,
         "qualityFraction": 0.0,
@@ -3275,16 +3842,18 @@
        {
         "epoch": 3018.6224880233412,
         "dip": 0.006055674745930838,
+        "dipError": 0.00014565239402865266,
         "centroidDip": 5.818345094463826e-06,
         "explained": 0.0009608087188588707,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.256363977869569,
+        "gapEdgeDays": 4.250808314252026,
         "flag": false,
         "sector": 63
        },
        {
         "epoch": 3770.226970249525,
         "dip": 0.005536438234561043,
+        "dipError": 0.00015527683151451039,
         "centroidDip": 2.4373390116186163e-05,
         "explained": 0.0044023592576245205,
         "qualityFraction": 0.0,
@@ -3303,20 +3872,30 @@
       "systematic": true,
       "flagged": 2,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.0007841306750611816,
+       "chi2": 3.7418150381040336,
+       "dof": 2,
+       "p": 0.15398385510388993,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1584.792586106396,
         "dip": 0.0007064892366864488,
+        "dipError": 9.18109421137711e-05,
         "centroidDip": 0.0003896073765269826,
         "explained": 0.5514696562884744,
         "qualityFraction": 0.36416184971098264,
-        "gapEdgeDays": 2.02706212375233,
+        "gapEdgeDays": 0.06458274895248906,
         "flag": true,
         "sector": 10
        },
        {
         "epoch": 2293.0503667252297,
         "dip": 0.00047915714623904444,
+        "dipError": 0.00023223169498217937,
         "centroidDip": 4.608235535115375e-06,
         "explained": 0.009617378288701123,
         "qualityFraction": 0.0,
@@ -3327,6 +3906,7 @@
        {
         "epoch": 3773.9529989282455,
         "dip": 0.0008717205133329493,
+        "dipError": 7.675965350739306e-05,
         "centroidDip": -6.104760973317397e-05,
         "explained": -0.07003117260572844,
         "qualityFraction": 0.002898550724637681,
@@ -3342,27 +3922,37 @@
      "epoch": 1544.109577641094,
      "snr": 7.9981375998766655,
      "systematics": {
-      "systematic": false,
-      "flagged": 0,
+      "systematic": true,
+      "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0015542396405151516,
+       "chi2": 11.50298983563071,
+       "dof": 1,
+       "p": 0.0006948433312681983,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1544.109577641094,
         "dip": 0.0021176515135806354,
+        "dipError": 0.00022702067164886796,
         "centroidDip": 0.0004172997880786123,
         "explained": 0.19705781872156108,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.8903022761780903,
-        "flag": false,
+        "gapEdgeDays": 0.030556434899381202,
+        "flag": true,
         "sector": 9
        },
        {
         "epoch": 2296.482593611789,
         "dip": 0.0010654097145781718,
+        "dipError": 0.0002114614955785001,
         "centroidDip": 5.081106672565552e-08,
         "explained": 4.769157445290723e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.6923866116226236,
+        "gapEdgeDays": 1.5590428012178563,
         "flag": false,
         "sector": 36
        }
@@ -3404,100 +3994,118 @@
       "systematic": false,
       "flagged": 1,
       "events": 18,
+      "consistency": {
+       "meanDip": 0.0012781218841145488,
+       "chi2": 37.05319792423281,
+       "dof": 17,
+       "p": 0.0033097489992996755,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1688.9593602296886,
         "dip": 0.0011684188843866575,
+        "dipError": 0.0001988807114607517,
         "centroidDip": 5.5154462806517604e-06,
         "explained": 0.004720435756690978,
         "qualityFraction": 0.04081632653061224,
-        "gapEdgeDays": 5.611721061910885,
+        "gapEdgeDays": 5.606165547490491,
         "flag": false,
         "sector": 14
        },
        {
         "epoch": 1707.6155461278013,
         "dip": 0.0014033702066127075,
+        "dipError": 0.00019673203677422668,
         "centroidDip": -2.74977957983776e-06,
         "explained": -0.001959411398988482,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.5875542445537576,
+        "gapEdgeDays": 0.9736635994559037,
         "flag": false,
         "sector": 14
        },
        {
         "epoch": 1726.2717320259137,
         "dip": 0.0008399614425689776,
+        "dipError": 0.00018655388447167125,
         "centroidDip": 2.044603641355997e-06,
         "explained": 0.0024341636862552705,
         "qualityFraction": 0.02040816326530612,
-        "gapEdgeDays": 1.3366696181760744,
+        "gapEdgeDays": 1.331114053165038,
         "flag": false,
         "sector": 15
        },
        {
         "epoch": 1744.9279179240261,
         "dip": 0.001509735511572948,
+        "dipError": 0.00020085044189424502,
         "centroidDip": 3.475776211294689e-05,
         "explained": 0.023022418063634087,
         "qualityFraction": 0.030927835051546393,
-        "gapEdgeDays": 5.428117592159197,
+        "gapEdgeDays": 4.110049221570989,
         "flag": false,
         "sector": 16
        },
        {
         "epoch": 1782.2402897202512,
         "dip": 0.0015585506851113068,
+        "dipError": 0.00019085250669326336,
         "centroidDip": -3.314075920116731e-05,
         "explained": -0.021263831531279653,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.517299382628835,
+        "gapEdgeDays": 2.5327826423470015,
         "flag": false,
         "sector": 17
        },
        {
         "epoch": 1819.552661516476,
         "dip": 0.0013974258066235374,
+        "dipError": 0.00018141146334780148,
         "centroidDip": -1.4474491092753798e-05,
         "explained": -0.010357967502923886,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.4750052557781146,
+        "gapEdgeDays": 3.468060730516072,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1838.2088474145885,
         "dip": 0.0014267896564649112,
+        "dipError": 0.00017721264918603912,
         "centroidDip": 1.3838533569820116e-05,
         "explained": 0.009699070572257435,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.939938325112962,
+        "gapEdgeDays": 1.8177025833247171,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1856.8650333127011,
         "dip": 0.0011713235718923507,
+        "dipError": 0.00018585305060222826,
         "centroidDip": -0.00014188764838142737,
         "explained": -0.12113446001278579,
         "qualityFraction": 0.01020408163265306,
-        "gapEdgeDays": 0.47444293570515583,
+        "gapEdgeDays": 0.46749844968417165,
         "flag": true,
         "sector": 20
        },
        {
         "epoch": 1875.5212192108136,
         "dip": 0.0013719770256137604,
+        "dipError": 0.00018769327605880202,
         "centroidDip": 5.633506423100505e-07,
         "explained": 0.0004106123002008965,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.091653632114003,
+        "gapEdgeDays": 4.9555421183256385,
         "flag": false,
         "sector": 21
        },
        {
         "epoch": 1894.177405108926,
         "dip": 0.0014132292063403912,
+        "dipError": 0.00019455756150223738,
         "centroidDip": 1.2896052704259593e-05,
         "explained": 0.009125237892340475,
         "qualityFraction": 0.0,
@@ -3508,16 +4116,18 @@
        {
         "epoch": 1931.489776905151,
         "dip": 0.0015325870126809053,
+        "dipError": 0.00019470956583433294,
         "centroidDip": -4.87752800651359e-06,
         "explained": -0.0031825455691298636,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.3894988270949398,
+        "gapEdgeDays": 1.42840744551836,
         "flag": false,
         "sector": 23
        },
        {
         "epoch": 1950.1459628032635,
         "dip": 0.0012303187961396097,
+        "dipError": 0.00019627534192806883,
         "centroidDip": 1.8093585470877512e-05,
         "explained": 0.014706420423430119,
         "qualityFraction": 0.0,
@@ -3528,16 +4138,18 @@
        {
         "epoch": 1987.4583345994884,
         "dip": 0.0009653910244893727,
+        "dipError": 0.0002060005083471278,
         "centroidDip": 6.153457169022796e-06,
         "explained": 0.006374056742735477,
         "qualityFraction": 0.041237113402061855,
-        "gapEdgeDays": 3.8309572708333235,
+        "gapEdgeDays": 3.8254018034274395,
         "flag": false,
         "sector": 25
        },
        {
         "epoch": 2006.114520497601,
         "dip": 0.0008494851010484045,
+        "dipError": 0.00020559434480375217,
         "centroidDip": 4.502847948772429e-06,
         "explained": 0.0053006791328243106,
         "qualityFraction": 0.0,
@@ -3548,16 +4160,18 @@
        {
         "epoch": 2024.7707063957134,
         "dip": 0.0010588344266146577,
+        "dipError": 0.00019636938845794737,
         "centroidDip": -1.7399757297890993e-06,
         "explained": -0.0016432934990149597,
         "qualityFraction": 0.01020408163265306,
-        "gapEdgeDays": 1.6618927346112287,
+        "gapEdgeDays": 1.656337251930836,
         "flag": false,
         "sector": 26
        },
        {
         "epoch": 2397.894424357963,
         "dip": 0.00192779460136078,
+        "dipError": 0.00020282373854802746,
         "centroidDip": -4.230537257845225e-06,
         "explained": -0.002194495852856419,
         "qualityFraction": 0.0,
@@ -3568,6 +4182,7 @@
        {
         "epoch": 2416.5506102560757,
         "dip": 0.000851757088878983,
+        "dipError": 0.00018767619886861275,
         "centroidDip": 5.634380597417028e-06,
         "explained": 0.006615008751887894,
         "qualityFraction": 0.0,
@@ -3578,10 +4193,11 @@
        {
         "epoch": 2435.206796154188,
         "dip": 0.0013212155982924368,
+        "dipError": 0.00018760697057189794,
         "centroidDip": -1.1091221050684926e-05,
         "explained": -0.008394709436536644,
         "qualityFraction": 0.010309278350515464,
-        "gapEdgeDays": 1.494286133082369,
+        "gapEdgeDays": 1.4887306098144109,
         "flag": false,
         "sector": 41
        }
@@ -3594,12 +4210,21 @@
      "snr": 14.131681488970786,
      "systematics": {
       "systematic": false,
-      "flagged": 2,
+      "flagged": 3,
       "events": 26,
+      "consistency": {
+       "meanDip": 0.0010935802170322733,
+       "chi2": 66.41600174857705,
+       "dof": 25,
+       "p": 1.2922496779241871e-05,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1695.1778283984097,
         "dip": 0.00105283937393833,
+        "dipError": 0.00028409404325579877,
         "centroidDip": -3.7297510914176876e-06,
         "explained": -0.0035425642161025007,
         "qualityFraction": 0.0,
@@ -3610,76 +4235,84 @@
        {
         "epoch": 1708.1005066976263,
         "dip": 0.0006470369345956235,
+        "dipError": 0.00028979940789404887,
         "centroidDip": 3.000734891226302e-05,
         "explained": 0.046376562616192246,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.1025936747287233,
-        "flag": false,
+        "gapEdgeDays": 0.4887030296308694,
+        "flag": true,
         "sector": 14
        },
        {
         "epoch": 1721.0231849968427,
         "dip": 0.000803040862036959,
+        "dipError": 0.0002847384063719301,
         "centroidDip": 2.8631783660111993e-05,
         "explained": 0.03565420517641635,
         "qualityFraction": 0.0625,
-        "gapEdgeDays": 2.8327073739194475,
+        "gapEdgeDays": 0.7146433585890009,
         "flag": false,
         "sector": 15
        },
        {
         "epoch": 1733.945863296059,
         "dip": 0.001200211113158245,
+        "dipError": 0.0002684424733353235,
         "centroidDip": -7.5063227071063915e-06,
         "explained": -0.006254168641510238,
         "qualityFraction": 0.02040816326530612,
-        "gapEdgeDays": 3.4628623930384492,
+        "gapEdgeDays": 1.6295160870422478,
         "flag": false,
         "sector": 15
        },
        {
         "epoch": 1746.8685415952755,
         "dip": 0.0015538765755787431,
+        "dipError": 0.00027347058696345977,
         "centroidDip": 2.713861424361338e-06,
         "explained": 0.001746510287247594,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.4874939209098557,
+        "gapEdgeDays": 2.169425550321648,
         "flag": false,
         "sector": 16
        },
        {
         "epoch": 1759.791219894492,
         "dip": 0.0008964673126852427,
+        "dipError": 0.00026315068218565483,
         "centroidDip": -1.6721379975798338e-05,
         "explained": -0.018652526131389867,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.527434520430461,
+        "gapEdgeDays": 2.7121469393657662,
         "flag": false,
         "sector": 16
        },
        {
         "epoch": 1824.4046113905742,
         "dip": 0.0008635872058030599,
+        "dipError": 0.0002539258619830488,
         "centroidDip": 9.381780029304486e-06,
         "explained": 0.010863732077387899,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.5884713272103,
+        "gapEdgeDays": 2.234285953212975,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1837.3272896897909,
         "dip": 0.0010030626071076002,
+        "dipError": 0.00026712787594855916,
         "centroidDip": -1.7726506605326207e-05,
         "explained": -0.01767238303942144,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.8214960499105928,
+        "gapEdgeDays": 2.699260308122348,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1850.2499679890072,
         "dip": 0.0013568363332119775,
+        "dipError": 0.0002642757221436892,
         "centroidDip": -3.58357025416931e-06,
         "explained": -0.0026411219735589524,
         "qualityFraction": 0.04081632653061224,
@@ -3690,6 +4323,7 @@
        {
         "epoch": 1863.1726462882239,
         "dip": 0.000790657661565992,
+        "dipError": 0.0002554025712239571,
         "centroidDip": 4.262457471807202e-06,
         "explained": 0.005391027848089014,
         "qualityFraction": 0.0,
@@ -3700,36 +4334,40 @@
        {
         "epoch": 1876.0953245874402,
         "dip": 0.000810292508365032,
+        "dipError": 0.00026761196605813356,
         "centroidDip": 9.631463411520642e-07,
         "explained": 0.0011886403134782192,
         "qualityFraction": 0.020833333333333332,
-        "gapEdgeDays": 5.665759008740679,
+        "gapEdgeDays": 5.5296474949523144,
         "flag": false,
         "sector": 21
        },
        {
         "epoch": 1889.0180028866566,
         "dip": 0.001864951203670455,
+        "dipError": 0.0002601237548503606,
         "centroidDip": -5.509808737893038e-06,
         "explained": -0.002954398338706692,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.098116552110014,
+        "gapEdgeDays": 3.5828390182473413,
         "flag": false,
         "sector": 21
        },
        {
         "epoch": 1901.940681185873,
         "dip": 0.001980329660555413,
+        "dipError": 0.0002614116006801543,
         "centroidDip": -2.2785625828872614e-05,
         "explained": -0.01150597614261963,
         "qualityFraction": 0.02040816326530612,
-        "gapEdgeDays": 2.638857528871995,
+        "gapEdgeDays": 1.243029534180323,
         "flag": false,
         "sector": 22
        },
        {
         "epoch": 1940.7087160835226,
         "dip": 0.00011181006654216575,
+        "dipError": 0.00023826849620344048,
         "centroidDip": -0.00013542758927537213,
         "explained": -1.211228948015157,
         "qualityFraction": 0.02040816326530612,
@@ -3740,6 +4378,7 @@
        {
         "epoch": 1953.631394382739,
         "dip": 0.0009674323122434249,
+        "dipError": 0.0002612713405051858,
         "centroidDip": 5.927359641882775e-06,
         "explained": 0.006126898561138131,
         "qualityFraction": 0.0,
@@ -3750,16 +4389,18 @@
        {
         "epoch": 1966.5540726819554,
         "dip": 0.000386748324576297,
+        "dipError": 0.0003322562091160926,
         "centroidDip": 3.840185480847753e-05,
         "explained": 0.09929417238083388,
         "qualityFraction": 0.32653061224489793,
-        "gapEdgeDays": 1.7929605875563084,
+        "gapEdgeDays": 1.791571715467171,
         "flag": false,
         "sector": 24
        },
        {
         "epoch": 1979.476750981172,
         "dip": 0.0012784958576941225,
+        "dipError": 0.0002873521616274675,
         "centroidDip": 1.3964984520353204e-06,
         "explained": 0.0010922979872254148,
         "qualityFraction": 0.041666666666666664,
@@ -3770,6 +4411,7 @@
        {
         "epoch": 1992.3994292803884,
         "dip": 0.0010292418364420597,
+        "dipError": 0.0002797781450857628,
         "centroidDip": -5.242304172584605e-06,
         "explained": -0.005093364831249469,
         "qualityFraction": 0.04081632653061224,
@@ -3780,6 +4422,7 @@
        {
         "epoch": 2005.3221075796048,
         "dip": 0.0011531096958827128,
+        "dipError": 0.00027392343252928276,
         "centroidDip": -1.0337646985814452e-05,
         "explained": -0.008965016097536945,
         "qualityFraction": 0.0,
@@ -3790,6 +4433,7 @@
        {
         "epoch": 2018.2447858788214,
         "dip": 0.0011721859158932814,
+        "dipError": 0.00029085595286525764,
         "centroidDip": 1.0598617967418195e-05,
         "explained": 0.009041755086556694,
         "qualityFraction": 0.0,
@@ -3800,6 +4444,7 @@
        {
         "epoch": 2031.1674641780378,
         "dip": 0.0019630905568105996,
+        "dipError": 0.0002707029083035258,
         "centroidDip": -9.406382182815346e-06,
         "explained": -0.004791619087658257,
         "qualityFraction": 0.0,
@@ -3810,26 +4455,29 @@
        {
         "epoch": 2393.002456556099,
         "dip": 0.0014742371897607301,
+        "dipError": 0.0002923075545774389,
         "centroidDip": 3.4763038375390504e-06,
         "explained": 0.0023580356415396474,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.354939665272468,
+        "gapEdgeDays": 2.3493841888430325,
         "flag": false,
         "sector": 40
        },
        {
         "epoch": 2405.9251348553153,
         "dip": 0.0010051680406581438,
+        "dipError": 0.0002834980760606189,
         "centroidDip": -5.336550541244702e-05,
         "explained": -0.05309112830279147,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.6013669918629603,
+        "gapEdgeDays": 0.5958115001826627,
         "flag": false,
         "sector": 40
        },
        {
         "epoch": 2418.8478131545317,
         "dip": 0.0009892770714525355,
+        "dipError": 0.0003211896409818792,
         "centroidDip": 1.461347242340701e-05,
         "explained": 0.01477187013133777,
         "qualityFraction": 0.0,
@@ -3840,6 +4488,7 @@
        {
         "epoch": 2431.770491453748,
         "dip": 0.0010114747314682174,
+        "dipError": 0.0002601501552489821,
         "centroidDip": 4.019544633582715e-06,
         "explained": 0.003973944685447654,
         "qualityFraction": 0.0,
@@ -3850,6 +4499,7 @@
        {
         "epoch": 2444.6931697529644,
         "dip": 0.0010448167842739403,
+        "dipError": 0.00026666929782182523,
         "centroidDip": 4.058956323690139e-05,
         "explained": 0.038848498461964996,
         "qualityFraction": 0.0,
@@ -3868,20 +4518,30 @@
       "systematic": false,
       "flagged": 0,
       "events": 6,
+      "consistency": {
+       "meanDip": 0.0013099862719660057,
+       "chi2": 19.682582932402987,
+       "dof": 5,
+       "p": 0.0014332211020718448,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1700.706424509903,
         "dip": 0.0009883435883523653,
+        "dipError": 0.00019446064167797877,
         "centroidDip": 6.963053462362262e-07,
         "explained": 0.0007045174921375406,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.3685762174857246,
+        "gapEdgeDays": 3.363020686532991,
         "flag": false,
         "sector": 14
        },
        {
         "epoch": 1852.393815408859,
         "dip": 0.0011198958378759508,
+        "dipError": 0.000190379702888171,
         "centroidDip": -1.1313935714090677e-05,
         "explained": -0.01010266788342498,
         "qualityFraction": 0.0,
@@ -3892,26 +4552,29 @@
        {
         "epoch": 1890.3156631335978,
         "dip": 0.0018831010806890857,
+        "dipError": 0.00020537574149881395,
         "centroidDip": 4.258655798954101e-06,
         "explained": 0.0022615120572262244,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.395776799051191,
+        "gapEdgeDays": 4.880499265188519,
         "flag": false,
         "sector": 21
        },
        {
         "epoch": 1966.1593585830758,
         "dip": 0.0009419753334541277,
+        "dipError": 0.00024167678131438656,
         "centroidDip": -3.526638516425195e-08,
         "explained": -3.743875652766162e-05,
         "qualityFraction": 0.25287356321839083,
-        "gapEdgeDays": 2.187674686435912,
+        "gapEdgeDays": 2.1862858143467747,
         "flag": false,
         "sector": 24
        },
        {
         "epoch": 2004.0812063078147,
         "dip": 0.0017725871070034763,
+        "dipError": 0.00020695486222628597,
         "centroidDip": 3.3217897405589496e-06,
         "explained": 0.0018739782814816755,
         "qualityFraction": 0.0,
@@ -3922,10 +4585,11 @@
        {
         "epoch": 2421.2215312799435,
         "dip": 0.00111461773822614,
+        "dipError": 0.00021223563232961848,
         "centroidDip": -1.492131138359223e-06,
         "explained": -0.0013386931565739096,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.2381384635345967,
+        "gapEdgeDays": 1.2325829537712707,
         "flag": false,
         "sector": 41
        }
@@ -3965,52 +4629,65 @@
      "snr": 462.37572839888395,
      "systematics": {
       "systematic": false,
-      "flagged": 1,
+      "flagged": 2,
       "events": 15,
+      "consistency": {
+       "meanDip": 0.05931424380945532,
+       "chi2": 534.5367919813316,
+       "dof": 14,
+       "p": 4.3750843754512706e-105,
+       "missing": 3,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1439.0892415254132,
         "dip": 0.05942343577834058,
+        "dipError": 0.00021261671010021268,
         "centroidDip": 6.55545419719504e-05,
         "explained": 0.0011031765685255877,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.1111215486773744,
+        "gapEdgeDays": 0.87084176387566,
         "flag": false,
         "sector": 5
        },
        {
         "epoch": 1453.6977652667126,
         "dip": 0.05954542149254724,
+        "dipError": 0.00021665895063794133,
         "centroidDip": -6.633788757613971e-08,
         "explained": -1.1140720128153365e-06,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.1473238966884765,
+        "gapEdgeDays": 2.141768304667494,
         "flag": false,
         "sector": 5
        },
        {
         "epoch": 1468.3062890080123,
         "dip": 0.059949225479440926,
+        "dipError": 0.000249049949142458,
         "centroidDip": 7.698342630423886e-05,
         "explained": 0.0012841438015014834,
         "qualityFraction": 0.013513513513513514,
-        "gapEdgeDays": 0.03493240939815223,
+        "gapEdgeDays": 0.03354351427287838,
         "flag": true,
         "sector": 6
        },
        {
         "epoch": 1482.9148127493117,
         "dip": 0.05872105583475713,
+        "dipError": 0.00024623250764112687,
         "centroidDip": -1.9999556856944666e-05,
         "explained": -0.0003405857843091929,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.808722640357473,
+        "gapEdgeDays": 4.52399992241817,
         "flag": false,
         "sector": 6
        },
        {
         "epoch": 1497.5233364906114,
         "dip": 0.058977909727657034,
+        "dipError": 0.00023771677960575385,
         "centroidDip": 4.192698042519972e-05,
         "explained": 0.0007108929532905864,
         "qualityFraction": 0.0,
@@ -4021,6 +4698,7 @@
        {
         "epoch": 1512.1318602319109,
         "dip": 0.05916024157751725,
+        "dipError": 0.000262971059203328,
         "centroidDip": 9.37209526066555e-06,
         "explained": 0.00015841881322248085,
         "qualityFraction": 0.0,
@@ -4031,6 +4709,7 @@
        {
         "epoch": 1526.7403839732106,
         "dip": 0.0607193687746726,
+        "dipError": 0.00022113623311150157,
         "centroidDip": 8.946705200351275e-06,
         "explained": 0.0001473451615340762,
         "qualityFraction": 0.07216494845360824,
@@ -4041,6 +4720,7 @@
        {
         "epoch": 1541.34890771451,
         "dip": 0.06100921384443113,
+        "dipError": 0.00022382100353616325,
         "centroidDip": -1.6972611318358943e-05,
         "explained": -0.0002781975090129471,
         "qualityFraction": 0.0,
@@ -4051,70 +4731,77 @@
        {
         "epoch": 2038.038714918695,
         "dip": 0.05800703270504684,
+        "dipError": 0.00023650877218735742,
         "centroidDip": -5.782027319921032e-06,
         "explained": -9.967803989080746e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.7662257612857957,
+        "gapEdgeDays": 1.7606701851673279,
         "flag": false,
         "sector": 27
        },
        {
         "epoch": 2052.6472386599944,
         "dip": 0.06008201497088359,
+        "dipError": 0.0002392844983026254,
         "centroidDip": 2.4278566880109034e-05,
         "explained": 0.0004040904235963906,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.4997254232353043,
+        "gapEdgeDays": 3.4941698320994874,
         "flag": false,
         "sector": 27
        },
        {
         "epoch": 2067.2557624012943,
         "dip": 0.06018448788126255,
+        "dipError": 0.00025494163406186585,
         "centroidDip": 1.1212878702072945e-05,
         "explained": 0.00018630845084525327,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.410971791307929,
+        "gapEdgeDays": 2.326583426024172,
         "flag": false,
         "sector": 28
        },
        {
         "epoch": 2081.8642861425938,
         "dip": 0.061779320590180486,
+        "dipError": 0.0002795386553622377,
         "centroidDip": 2.036445052815479e-05,
         "explained": 0.0003296321541514592,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.232085209061552,
+        "gapEdgeDays": 1.6667812584237254,
         "flag": false,
         "sector": 28
        },
        {
         "epoch": 2096.472809883893,
         "dip": 0.055416841555605,
+        "dipError": 0.00023818792835932805,
         "centroidDip": -9.101717479431171e-06,
         "explained": -0.00016424100009919458,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.901483997689411,
-        "flag": false,
+        "gapEdgeDays": 0.08477414245953696,
+        "flag": true,
         "sector": 29
        },
        {
         "epoch": 2125.6898573664926,
         "dip": 0.058348703522673497,
+        "dipError": 0.00023020611929532484,
         "centroidDip": -8.391323618760694e-06,
         "explained": -0.00014381336880090132,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.4486447485292047,
+        "gapEdgeDays": 0.704173584810178,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 2140.298381107792,
         "dip": 0.05880927803630293,
+        "dipError": 0.00022203713238967538,
         "centroidDip": 9.239865179639837e-06,
         "explained": 0.0001571157730237068,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.9236168455036022,
+        "gapEdgeDays": 0.5291506455628223,
         "flag": false,
         "sector": 30
        }
@@ -4127,12 +4814,21 @@
      "snr": 39.209968844699425,
      "systematics": {
       "systematic": false,
-      "flagged": 1,
+      "flagged": 2,
       "events": 21,
+      "consistency": {
+       "meanDip": 0.0039723251840022705,
+       "chi2": 180.28850530437668,
+       "dof": 20,
+       "p": 8.523745383980646e-28,
+       "missing": 3,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1416.4868879511523,
         "dip": 0.003793890304807808,
+        "dipError": 0.0001557428721286805,
         "centroidDip": 1.0516899431248937e-05,
         "explained": 0.0027720620751531468,
         "qualityFraction": 0.0,
@@ -4143,46 +4839,51 @@
        {
         "epoch": 1431.0953357213562,
         "dip": 0.0038996546499151237,
+        "dipError": 0.00017085878296532996,
         "centroidDip": 6.364099728996726e-05,
         "explained": 0.016319649559571235,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.755000654724881,
+        "gapEdgeDays": 5.195275760026334,
         "flag": false,
         "sector": 4
        },
        {
         "epoch": 1445.70378349156,
         "dip": 0.003849403407475693,
+        "dipError": 0.00016600698986622494,
         "centroidDip": 5.708289317229758e-06,
         "explained": 0.0014829023391375493,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.49387564582662,
+        "gapEdgeDays": 4.318875248144195,
         "flag": false,
         "sector": 5
        },
        {
         "epoch": 1460.3122312617638,
         "dip": 0.0033935602469371746,
+        "dipError": 0.00014861449358770268,
         "centroidDip": -8.842153182577153e-06,
         "explained": -0.002605568352752115,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.9757741924565835,
+        "gapEdgeDays": 3.3091081620364093,
         "flag": false,
         "sector": 5
        },
        {
         "epoch": 1474.9206790319677,
         "dip": 0.0049257401634251125,
+        "dipError": 0.00018065070574333576,
         "centroidDip": 0.00010471989541779355,
         "explained": 0.02125972786696418,
         "qualityFraction": 0.05232558139534884,
-        "gapEdgeDays": 2.10069119034074,
+        "gapEdgeDays": 2.0479136043054496,
         "flag": false,
         "sector": 6
        },
        {
         "epoch": 1489.5291268021715,
         "dip": 0.004620878525832796,
+        "dipError": 0.0001815602501213984,
         "centroidDip": -5.210493754317282e-05,
         "explained": -0.011275980801460741,
         "qualityFraction": 0.0,
@@ -4193,46 +4894,51 @@
        {
         "epoch": 1518.7460223425792,
         "dip": 0.003974559875723005,
+        "dipError": 0.00018215404930687072,
         "centroidDip": -0.0002872643452539579,
         "explained": -0.07227576240795772,
         "qualityFraction": 0.06936416184971098,
-        "gapEdgeDays": 1.4039566852802636,
-        "flag": false,
+        "gapEdgeDays": 0.49423955591510094,
+        "flag": true,
         "sector": 8
        },
        {
         "epoch": 1547.9629178829869,
         "dip": 0.003970485506579959,
+        "dipError": 0.00017229109893989193,
         "centroidDip": 1.3628686572144184e-06,
         "explained": 0.0003432498758541867,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.7460962378982,
+        "gapEdgeDays": 2.7461147020708268,
         "flag": false,
         "sector": 9
        },
        {
         "epoch": 1562.571365653191,
         "dip": 0.003958426921883146,
+        "dipError": 0.00015784200721896598,
         "centroidDip": 4.2022748827511025e-05,
         "explained": 0.010616022388893693,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.847757711221448,
+        "gapEdgeDays": 4.008887462764278,
         "flag": false,
         "sector": 9
        },
        {
         "epoch": 1577.1798134233948,
         "dip": 0.004095505527902011,
+        "dipError": 0.00015905325102038426,
         "centroidDip": -6.718983824386197e-06,
         "explained": -0.0016405749616526838,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.604593510455516,
+        "gapEdgeDays": 4.224458291413384,
         "flag": false,
         "sector": 10
        },
        {
         "epoch": 1591.7882611935986,
         "dip": 0.003920219116254651,
+        "dipError": 0.00016659498837541656,
         "centroidDip": 1.672322281694852e-05,
         "explained": 0.004265889819170559,
         "qualityFraction": 0.0,
@@ -4243,6 +4949,7 @@
        {
         "epoch": 1606.3967089638024,
         "dip": 0.004105822944876816,
+        "dipError": 0.0001522456836892574,
         "centroidDip": -4.963151205840345e-06,
         "explained": -0.0012088078985561933,
         "qualityFraction": 0.0,
@@ -4253,6 +4960,7 @@
        {
         "epoch": 1621.0051567340063,
         "dip": 0.003664120164918582,
+        "dipError": 0.0001593990316008028,
         "centroidDip": 2.2085664085789216e-06,
         "explained": 0.0006027549068189462,
         "qualityFraction": 0.0,
@@ -4263,6 +4971,7 @@
        {
         "epoch": 1635.6136045042101,
         "dip": 0.003304634944074613,
+        "dipError": 0.0001797718214282131,
         "centroidDip": 3.7451422749680013e-06,
         "explained": 0.0011332998465331976,
         "qualityFraction": 0.05813953488372093,
@@ -4273,6 +4982,7 @@
        {
         "epoch": 1650.222052274414,
         "dip": 0.004168604170163052,
+        "dipError": 0.00016097614188799255,
         "centroidDip": -6.161822613940749e-06,
         "explained": -0.0014781500863152795,
         "qualityFraction": 0.0,
@@ -4283,6 +4993,7 @@
        {
         "epoch": 2044.6501420699183,
         "dip": 0.004040177525595964,
+        "dipError": 0.00021571505587394976,
         "centroidDip": -3.693020574749582e-05,
         "explained": -0.009140738374373356,
         "qualityFraction": 0.0,
@@ -4293,6 +5004,7 @@
        {
         "epoch": 2059.258589840122,
         "dip": 0.0035791832976265763,
+        "dipError": 0.00021510646120550332,
         "centroidDip": -0.00012980225765341994,
         "explained": -0.03626588717585217,
         "qualityFraction": 0.0,
@@ -4303,40 +5015,44 @@
        {
         "epoch": 2088.47548538053,
         "dip": 0.005097621985088918,
+        "dipError": 0.00015449509729497055,
         "centroidDip": -5.306169830673848e-05,
         "explained": -0.010409108102160095,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.2416029135106328,
+        "gapEdgeDays": 0.23604728721147694,
         "flag": true,
         "sector": 29
        },
        {
         "epoch": 2103.0839331507336,
         "dip": 0.002782302237772653,
+        "dipError": 0.0001775489527635353,
         "centroidDip": -0.000265149309444486,
         "explained": -0.0952985286230977,
         "qualityFraction": 0.011560693641618497,
-        "gapEdgeDays": 0.7624045625998406,
+        "gapEdgeDays": 0.7568489289660647,
         "flag": false,
         "sector": 29
        },
        {
         "epoch": 2117.6923809209375,
         "dip": 0.004029993970818983,
+        "dipError": 0.0001601144676840302,
         "centroidDip": -3.6148604380351686e-06,
         "explained": -0.0008969890437083084,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.8123666579031124,
+        "gapEdgeDays": 1.8068110210510895,
         "flag": false,
         "sector": 30
        },
        {
         "epoch": 2132.3008286911413,
         "dip": 0.004078267774849525,
+        "dipError": 0.00016208653737121473,
         "centroidDip": -1.9654422452694115e-05,
         "explained": -0.004819306513883655,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.097034969157903,
+        "gapEdgeDays": 2.0914793327269763,
         "flag": false,
         "sector": 30
        }
@@ -4349,22 +5065,32 @@
      "snr": 14.962527259272255,
      "systematics": {
       "systematic": true,
-      "flagged": 1,
+      "flagged": 2,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.004479612767428092,
+       "chi2": 14.338192721227347,
+       "dof": 1,
+       "p": 0.0001527345624629159,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1463.5953394287492,
         "dip": 0.005564147747209313,
+        "dipError": 0.00036911919738662,
         "centroidDip": 0.00018790580514674518,
         "explained": 0.03377081516949095,
         "qualityFraction": 0.24489795918367346,
-        "gapEdgeDays": 0.692666025471226,
-        "flag": false,
+        "gapEdgeDays": 0.025999995051051883,
+        "flag": true,
         "sector": 5
        },
        {
         "epoch": 1652.7938050389496,
         "dip": 0.0037628557679952254,
+        "dipError": 0.00030007569608780785,
         "centroidDip": -0.00016447285899818127,
         "explained": -0.04370958366172221,
         "qualityFraction": 0.0,
@@ -4410,30 +5136,41 @@
       "systematic": false,
       "flagged": 0,
       "events": 5,
+      "consistency": {
+       "meanDip": 0.0032377776049487867,
+       "chi2": 9.974302065985583,
+       "dof": 4,
+       "p": 0.040862792265484456,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2837.53444674885,
         "dip": 0.0031164851240366607,
+        "dipError": 0.00012044812631943921,
         "centroidDip": -5.125123358402808e-06,
         "explained": -0.001644520398597134,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 12.2797647617017,
+        "gapEdgeDays": 12.274209067617448,
         "flag": false,
         "sector": 56
        },
        {
         "epoch": 3380.1474643356487,
         "dip": 0.00321356750302728,
+        "dipError": 0.00010504134872174889,
         "centroidDip": -2.574807109392513e-06,
         "explained": -0.0008012301303666299,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 12.458027508395844,
+        "gapEdgeDays": 12.451083276872396,
         "flag": false,
         "sector": 76
        },
        {
         "epoch": 3405.9861794588296,
         "dip": 0.0030270631126607436,
+        "dipError": 0.00010631911558065176,
         "centroidDip": 4.720553752729309e-06,
         "explained": 0.001559450060022043,
         "qualityFraction": 0.0,
@@ -4444,20 +5181,22 @@
        {
         "epoch": 3561.018470197915,
         "dip": 0.0034103061658683625,
+        "dipError": 0.00010918782959316203,
         "centroidDip": 1.996871805277956e-06,
         "explained": 0.0005855403322034268,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 1.5936558099692775,
+        "gapEdgeDays": 1.5603217916723224,
         "flag": false,
         "sector": 83
        },
        {
         "epoch": 3586.857185321096,
         "dip": 0.003406370111595621,
+        "dipError": 0.00010700418989851654,
         "centroidDip": 2.2141012231296373e-05,
         "explained": 0.006499884482877001,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.2695772889032924,
+        "gapEdgeDays": 2.2640217373041196,
         "flag": false,
         "sector": 84
        }
@@ -4499,40 +5238,52 @@
       "systematic": false,
       "flagged": 3,
       "events": 8,
+      "consistency": {
+       "meanDip": 0.005247324546355742,
+       "chi2": 174.5209604047094,
+       "dof": 7,
+       "p": 2.7938261566164686e-34,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1791.628105299814,
         "dip": 0.0044143905677245295,
+        "dipError": 7.014653875974307e-05,
         "centroidDip": -0.0014394838372246753,
         "explained": -0.32608891649718275,
         "qualityFraction": 0.007692307692307693,
-        "gapEdgeDays": 0.9768861045256472,
+        "gapEdgeDays": 0.971330493425512,
         "flag": false,
         "sector": 18
        },
        {
         "epoch": 1832.3784990948443,
         "dip": 0.005429689284601217,
+        "dipError": 6.794686996277576e-05,
         "centroidDip": -2.6240048957190955e-07,
         "explained": -4.832698075672327e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 3.418577658295362,
+        "gapEdgeDays": 3.4116331686859667,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1873.1288928898746,
         "dip": 0.005295831907866692,
+        "dipError": 7.20286115217965e-05,
         "centroidDip": -3.441913312382526e-07,
         "explained": -6.499287311724786e-05,
         "qualityFraction": 0.046153846153846156,
-        "gapEdgeDays": 2.6993832493085392,
+        "gapEdgeDays": 2.6229945253367077,
         "flag": false,
         "sector": 21
        },
        {
         "epoch": 1954.6296804799351,
         "dip": 0.005514565823978316,
+        "dipError": 6.933197721659628e-05,
         "centroidDip": -4.043513476697788e-06,
         "explained": -0.0007332423994498116,
         "qualityFraction": 0.0,
@@ -4543,6 +5294,7 @@
        {
         "epoch": 1995.3800742749652,
         "dip": 0.0052549437284047165,
+        "dipError": 7.067677912437064e-05,
         "centroidDip": -1.712182473155326e-05,
         "explained": -0.0032582317939969766,
         "qualityFraction": 0.03076923076923077,
@@ -4553,6 +5305,7 @@
        {
         "epoch": 2402.8840122252677,
         "dip": 0.0053782870538580775,
+        "dipError": 7.125427503719008e-05,
         "centroidDip": 1.414977015519171e-05,
         "explained": 0.002630906460271857,
         "qualityFraction": 0.0,
@@ -4563,6 +5316,7 @@
        {
         "epoch": 2443.634406020298,
         "dip": 0.005427692577951929,
+        "dipError": 6.570524958047836e-05,
         "centroidDip": 1.8527371496794018e-06,
         "explained": 0.000341348947655121,
         "qualityFraction": 0.0,
@@ -4573,6 +5327,7 @@
        {
         "epoch": 2606.6359812004184,
         "dip": 0.005227475316240967,
+        "dipError": 6.820423742347008e-05,
         "centroidDip": -4.9593469178536076e-06,
         "explained": -0.0009487078594987669,
         "qualityFraction": 0.0,
@@ -4591,34 +5346,45 @@
       "systematic": false,
       "flagged": 0,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.0005469521206097853,
+       "chi2": 5.15076655081574,
+       "dof": 2,
+       "p": 0.07612464050390155,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1822.9563971764267,
         "dip": 0.000648631838339734,
+        "dipError": 5.9759407918085827e-05,
         "centroidDip": 3.3061518970856834e-06,
         "explained": 0.005097116270993191,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 5.0368490785460835,
+        "gapEdgeDays": 4.395176248888447,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1946.0172301878856,
         "dip": 0.00045308653627572587,
+        "dipError": 6.417653391746307e-05,
         "centroidDip": -1.0391516094533452e-06,
         "explained": -0.0022934947879823323,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.185446043608408,
+        "gapEdgeDays": 1.7146447781985898,
         "flag": false,
         "sector": 23
        },
        {
         "epoch": 2438.260562233722,
         "dip": 0.0005264526687942962,
+        "dipError": 6.006620210443543e-05,
         "centroidDip": -2.2524107612563043e-06,
         "explained": -0.0042784677422471225,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.547926351684055,
+        "gapEdgeDays": 4.542370800127173,
         "flag": false,
         "sector": 41
        }
@@ -4631,12 +5397,21 @@
      "snr": 8.723517106768476,
      "systematics": {
       "systematic": true,
-      "flagged": 2,
+      "flagged": 3,
       "events": 3,
+      "consistency": {
+       "meanDip": 0.0008333910352152309,
+       "chi2": 4.79693238182034,
+       "dof": 2,
+       "p": 0.09085720407553964,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1737.065317299353,
         "dip": 3.815421719339664e-05,
+        "dipError": 0.00041600196108720043,
         "centroidDip": -1.0277453239196937e-06,
         "explained": -0.02693661145530109,
         "qualityFraction": 0.9090909090909091,
@@ -4647,21 +5422,23 @@
        {
         "epoch": 1840.6967984133855,
         "dip": 0.000954020809992026,
+        "dipError": 0.00012340266157265774,
         "centroidDip": -1.6425962572135917e-05,
         "explained": -0.017217614542677753,
         "qualityFraction": 0.045454545454545456,
-        "gapEdgeDays": 0.4520870060039215,
+        "gapEdgeDays": 0.028472836382889,
         "flag": true,
         "sector": 19
        },
        {
         "epoch": 1944.328279527418,
         "dip": 0.000777146100683905,
+        "dipError": 0.0001300361906851196,
         "centroidDip": -5.950121046199399e-06,
         "explained": -0.007656373802767801,
         "qualityFraction": 0.09090909090909091,
-        "gapEdgeDays": 2.496495383140882,
-        "flag": false,
+        "gapEdgeDays": 0.02569411773106367,
+        "flag": true,
         "sector": 23
        }
       ]
@@ -4702,30 +5479,41 @@
       "systematic": false,
       "flagged": 0,
       "events": 8,
+      "consistency": {
+       "meanDip": 0.00274492123766616,
+       "chi2": 21.097922574552616,
+       "dof": 7,
+       "p": 0.003627891404214382,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1836.9751310303618,
         "dip": 0.0027598685991643292,
+        "dipError": 5.1542465096817025e-05,
         "centroidDip": 1.8209737267685913e-06,
         "explained": 0.0006598045020404127,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.176624587874585,
+        "gapEdgeDays": 4.022458036897888,
         "flag": false,
         "sector": 19
        },
        {
         "epoch": 1861.2581489813917,
         "dip": 0.002705481543583435,
+        "dipError": 5.084441740530505e-05,
         "centroidDip": 6.206024597146806e-07,
         "explained": 0.00022938706094172316,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.864850014473177,
+        "gapEdgeDays": 4.85790566861624,
         "flag": false,
         "sector": 20
        },
        {
         "epoch": 2031.2392746386013,
         "dip": 0.002804603616018632,
+        "dipError": 5.506742456787408e-05,
         "centroidDip": -1.5111779702422001e-06,
         "explained": -0.0005388205169568464,
         "qualityFraction": 0.0,
@@ -4736,50 +5524,55 @@
        {
         "epoch": 2395.48454390405,
         "dip": 0.0027215719788256693,
+        "dipError": 5.3479492642540884e-05,
         "centroidDip": -1.9044515958849019e-06,
         "explained": -0.0006997616122968218,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 4.840027621975423,
+        "gapEdgeDays": 4.834472062192617,
         "flag": false,
         "sector": 40
        },
        {
         "epoch": 2759.7298131694993,
         "dip": 0.0027888693391565932,
+        "dipError": 6.012821275573489e-05,
         "centroidDip": -5.7896033009390735e-08,
         "explained": -2.0759679270919012e-05,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 2.82574802467434,
+        "gapEdgeDays": 2.818803593994744,
         "flag": false,
         "sector": 53
        },
        {
         "epoch": 2929.7109388267086,
         "dip": 0.002705067397019187,
+        "dipError": 5.472498076238062e-05,
         "centroidDip": -1.9675425367540613e-06,
         "explained": -0.0007273543494414109,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 6.9791931913555345,
+        "gapEdgeDays": 4.47227178140156,
         "flag": false,
         "sector": 59
        },
        {
         "epoch": 3293.9562080921573,
         "dip": 0.0025988089400929516,
+        "dipError": 5.092144257124387e-05,
         "centroidDip": -5.841447987699687e-06,
         "explained": -0.002247740454321646,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 8.159448065103334,
+        "gapEdgeDays": 4.97885179228706,
         "flag": false,
         "sector": 73
        },
        {
         "epoch": 3463.937333749367,
         "dip": 0.0029202225038076936,
+        "dipError": 5.6144165623687775e-05,
         "centroidDip": -1.3866843982220256e-05,
         "explained": -0.004748557332237254,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 11.407169697728023,
+        "gapEdgeDays": 11.401614344606514,
         "flag": false,
         "sector": 79
        }
@@ -4794,20 +5587,30 @@
       "systematic": true,
       "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.0008951967700832036,
+       "chi2": 3.838245911984014,
+       "dof": 1,
+       "p": 0.05009590426509426,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 1856.420844871835,
         "dip": 0.0007644520565123269,
+        "dipError": 8.378240293956258e-05,
         "centroidDip": 0.000496243732803446,
         "explained": 0.6491495818161148,
         "qualityFraction": 0.171875,
-        "gapEdgeDays": 0.027545904916451036,
+        "gapEdgeDays": 0.02060155905951433,
         "flag": true,
         "sector": 20
        },
        {
         "epoch": 3473.3866502778696,
         "dip": 0.0009705218245478455,
+        "dipError": 6.359316941318517e-05,
         "centroidDip": 5.718699264659891e-05,
         "explained": 0.058923963583448154,
         "qualityFraction": 0.0,
@@ -4826,24 +5629,34 @@
       "systematic": true,
       "flagged": 1,
       "events": 2,
+      "consistency": {
+       "meanDip": 0.000451478167829939,
+       "chi2": 29.55698912667321,
+       "dof": 1,
+       "p": 5.429651223762521e-08,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
       "detail": [
        {
         "epoch": 2390.807161387046,
         "dip": 0.00025854346630409714,
+        "dipError": 6.38077113605386e-05,
         "centroidDip": 4.417795394622047e-06,
         "explained": 0.017087244391725858,
         "qualityFraction": 0.0,
-        "gapEdgeDays": 0.16264510497148876,
+        "gapEdgeDays": 0.15708954518868268,
         "flag": true,
         "sector": 40
        },
        {
         "epoch": 3459.3551461253273,
         "dip": 0.0008822728151748804,
+        "dipError": 9.534614603723111e-05,
         "centroidDip": 6.799065069813093e-06,
         "explained": 0.007706306884753568,
         "qualityFraction": 0.0851063829787234,
-        "gapEdgeDays": 6.824982073688261,
+        "gapEdgeDays": 6.819426720566753,
         "flag": false,
         "sector": 79
        }

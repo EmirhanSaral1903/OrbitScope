@@ -72,8 +72,12 @@ def event(c, epoch, hours, window=1.0):
     baseline = X @ np.r_[coef[:2], 0, 0]
     i = inside[ok]
     dip = float(np.mean(baseline[i] - y[ok][i]))
+    resid = y[ok][o] - X[o] @ coef
+    # White-noise error of the mean in-event flux, from out-of-event residual scatter (red noise ignored).
+    dip_error = float(1.4826 * np.median(np.abs(resid - np.median(resid))) / np.sqrt(i.sum()))
     centroid = float(-np.mean(X[i][:, 2:] @ coef[2:]))
-    finite = np.flatnonzero(np.isfinite(t))
+    # Gaps are measured in usable data: quality-flagged cadences (e.g. scattered light) have a TIME but no flux.
+    finite = np.flatnonzero(np.isfinite(t) & (q == 0) & np.isfinite(f))
     gaps = np.flatnonzero(np.diff(t[finite]) > 0.5)
     starts = np.r_[t[finite][0], t[finite][gaps + 1]]
     ends = np.r_[t[finite][gaps], t[finite][-1]]
@@ -82,11 +86,34 @@ def event(c, epoch, hours, window=1.0):
     return dict(
         epoch=float(epoch),
         dip=dip,
+        dipError=dip_error,
         centroidDip=centroid,
         explained=explained,
         qualityFraction=flagged,
         gapEdgeDays=edge,
         flag=bool((explained is not None and explained > 0.5) or edge < 0.5 or flagged > 0.5 or dip <= 0),
+    )
+
+
+def consistency(events):
+    """Do all predicted events show the same depth? A periodic transit should; a pair of unrelated
+    single events or systematics usually does not (predicted events without a dip)."""
+    from scipy.stats import chi2
+
+    d = np.array([e["dip"] for e in events if e.get("dipError")])
+    s = np.array([e["dipError"] for e in events if e.get("dipError")])
+    if len(d) < 2:
+        return None
+    w = 1 / s**2
+    mean = float(np.sum(w * d) / np.sum(w))
+    stat = float(np.sum(w * (d - mean) ** 2))
+    return dict(
+        meanDip=mean,
+        chi2=stat,
+        dof=len(d) - 1,
+        p=float(chi2.sf(stat, len(d) - 1)),
+        missing=int(np.sum(d < mean - 3 * s)),
+        note="White-noise errors; red noise makes p too small, so use p only as a ranking.",
     )
 
 
@@ -106,6 +133,7 @@ def check(sectors, signal):
     flagged = sum(r["flag"] for r in events)
     return dict(
         events=events,
+        consistency=consistency(events),
         flagged=flagged,
         systematic=bool(events and flagged * 2 >= len(events)),
         note="An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, "

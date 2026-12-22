@@ -56,21 +56,27 @@ for (const star of ordered) {
     continue;
   }
   const files = [];
-  for (const sector of sectors) {
-    const file = `.cache/tess-spoc/${star.tic}-s${sector}.json`;
-    try {
-      if (!existsSync(file)) {
-        const source = tessSpocSource(star.tic, sector);
-        await writeFile(
-          file,
-          JSON.stringify({ tic: star.tic, sector, source, points: readFits(await download(source)) })
-        );
+  let next = 0;
+  // Parallel downloads; the selection rule itself does not depend on download order.
+  await Promise.all(
+    Array.from({ length: 8 }, async () => {
+      while (next < sectors.length) {
+        const sector = sectors[next++];
+        const file = `.cache/tess-spoc/${star.tic}-s${sector}.json`;
+        try {
+          if (!existsSync(file)) {
+            const source = tessSpocSource(star.tic, sector);
+            const points = readFits(await download(source));
+            await writeFile(file, JSON.stringify({ tic: star.tic, sector, source, points }));
+          }
+          files.push({ sector, kind: 'ffi', file });
+        } catch (e) {
+          console.error(star.tic, sector, e.message.slice(0, 80));
+        }
       }
-      files.push({ sector, kind: 'ffi', file });
-    } catch (e) {
-      console.error(star.tic, sector, e.message.slice(0, 80));
-    }
-  }
+    })
+  );
+  files.sort((x, y) => x.sector - y.sector);
   if (files.length < minSectors) {
     skipped.push({ tic: star.tic, reason: files.length + ' sectors downloaded' });
     continue;

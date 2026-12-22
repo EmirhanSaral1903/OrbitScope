@@ -1,6 +1,6 @@
 # OrbitScope: technical report
 
-This report describes the transit-search methods in OrbitScope 4.4 and the tests used to measure them. The Turkish research notes in [research.md](research.md) hold the full history, including earlier versions. All numbers below come from files under [data/](../data/) and can be regenerated with the commands in the last section.
+This report describes the transit-search methods in OrbitScope 4.6 and the tests used to measure them. The Turkish research notes in [research.md](research.md) hold the full history, including earlier versions. All numbers below come from files under [data/](../data/) and can be regenerated with the commands in the last section.
 
 OrbitScope is a research and teaching tool. Its scores are not calibrated planet probabilities or false-alarm probabilities, and no planet has been confirmed with it.
 
@@ -32,6 +32,15 @@ OrbitScope is a research and teaching tool. Its scores are not calibrated planet
   - The simulation draws b ~ U(0, 1), e = 0.6u² and a uniform ω, and uses a log-normal stellar-density prior (from the host when it is known, otherwise solar with a broad width).
   - The likelihood is multiplied by a period prior P^α, with α = −5/3 by default.
   - The weights are a ranking, not probabilities. The flag `informative` is set only when the largest weight exceeds 2/N.
+- **Multiple signals.** With `maxSignals` > 1, each signal is masked and the search repeated (campaigns use 3).
+- **Per-target null.** With `nullTest`, the search is repeated on the inverted curve of the same star.
+- **Event-level check** (`event-systematics.py`). Uses SPOC or TESS-SPOC light-curve columns for each predicted event. An event is flagged when any of these holds:
+  - centroid motion explains more than half of the dip, from a regression of out-of-event flux on time and MOM_CENTR;
+  - the event lies within 0.5 d of a gap in usable data;
+  - most in-event cadences carry quality flags;
+  - no dip remains.
+
+  A signal is marked systematic when at least half of its events are flagged. The check also reports a χ² test of per-event depths and the number of predicted events with no dip.
 
 ### 2.3 Other tools
 
@@ -164,6 +173,87 @@ In the target pixel file (`data/pimen/sector4.json`):
 
 Masking 1 d after each data gap lowers this curve's null SNR from 20.1 to 8.2. Applied to all 69 curves, the same mask lowered the maximum only to 18.0, with the new maximum on a different (Kepler) star. The 90th percentile fell from 9.7 to 8.8. The mask was therefore not made a default.
 
+### 3.7 Multiple signals, event checks and all sectors (`data/real-long`)
+
+Same 30 known planets as in 3.4.
+
+**Searching again after masking** (first 14 sectors, blind):
+
+| Measure | One signal | Three signals |
+| --- | --- | --- |
+| Correct period | 10/30 | 13/30 |
+| True period ranked first among aliases | 11/30 | 14/30 |
+
+Three signals reach the result obtained by masking known siblings by hand (13/30). The cost is extra signals: of the 37 second and third signals, 11 match a known planet.
+
+**Filters** on the 62 signals of the blind three-signal run. A signal "matches" when its period is within 1 % of ½, 1, 2 or 3 times a known planet's period; epochs are not checked.
+
+| Filter | Matching a known planet (26) | Not matching (36) |
+| --- | --- | --- |
+| SNR > 1.5 × null | 20 | 11 |
+| Event check clean | 22 | 11 |
+| Both | 19 | 6 |
+
+**All sectors.** All available sectors were used: SPOC 2-min where it exists, otherwise TESS-SPOC FFI light curves (HLSP; Caldwell et al. 2020).
+
+| Setting | First 14 sectors | All sectors |
+| --- | --- | --- |
+| Blind, first signal | 10/30 | 12/30 |
+| Blind, any of 3 signals | 13/30 | 15/30 |
+| Siblings masked | 13/30 | 15/30 |
+
+Both gains (KOI-319 b and TIC 245076932 b) came from targets whose number of observed transits increased: from 3 to 7 and from 2 to 5. Recovery at 100–300 d stays at 0/3.
+
+### 3.8 False-positive features (`data/tess-benchmark/fp-features.json`)
+
+Features added to the six detection features:
+
+- ModShift MS1–MS6
+- transit shape (inner-half depth divided by full depth)
+- log depth
+- implied planet radius from the TIC v8 stellar radius
+- TIC contamination ratio
+- Tmag
+
+The model is an L2-regularised logistic regression. Gaia RUWE was not added, because the Gaia archive is not reachable from this environment.
+
+| Features | Fixed split AUC (95 % CI) | Recall / FPR | 5-fold CV AUC (20 repeats) |
+| --- | --- | --- | --- |
+| Detection (6) | 0.700 (0.65–0.75) | 0.465 / 0.230 | 0.670 ± 0.006 |
+| + ModShift | 0.676 (0.62–0.73) | 0.535 / 0.295 | 0.674 ± 0.008 |
+| + shape, depth | 0.685 (0.63–0.73) | 0.505 / 0.215 | 0.696 ± 0.006 |
+| + star (radius, contamination, Tmag) | 0.847 (0.81–0.88) | 0.770 / 0.285 | 0.863 ± 0.003 |
+| All | 0.845 (0.81–0.88) | 0.770 / 0.265 | 0.870 ± 0.004 |
+
+AUC of single features: contamination 0.758, implied radius 0.739, Tmag 0.602, depth 0.565, shape 0.544.
+
+The median contamination ratio is 0.0095 for CP and 0.097 for FP. The contamination ratio is missing for 65 FP but only 6 CP. On the 427 complete cases, AUC still rises from 0.638 to 0.856, so the effect is not driven by missing values.
+
+TFOPWG dispositions themselves consider contamination and plausible radius, so this separation is partly circular. The model is not used for automatic decisions.
+
+### 3.9 Pre-registered blind search (`docs/preregistration-duo.md`, `data/duo-search`)
+
+The rules were committed before the search was run:
+
+- **Targets.** 30 dwarfs with Tmag 8–10.5 in the southern continuous viewing zone (ecliptic latitude ≤ −80°), with no TOI and no known planet, each with 31–35 TESS-SPOC FFI sectors.
+- **Search.** 10–300 d, three signals, per-target null and the event check.
+- **Candidate criteria.** SNR ≥ 10, SNR ≥ 1.5 × null, at least two events, a clean event check and depth ≤ 3 %.
+
+The first run produced 51 signals, of which 4 met the criteria. Vetting them exposed a bug: the gap check looked only at the TIME column, which is defined for quality-flagged cadences too, so gaps caused by scattered light were invisible. After the fix (a recorded deviation), 1 of the 51 signals met the criteria.
+
+Post-hoc vetting of the four:
+
+| TIC | P (d) | SNR | Finding |
+| --- | --- | --- | --- |
+| 141026959 | 53.13 | 203.5 | Event depths 1.4–5.6 %. With R★ = 2.68 R☉, the implied radius is about 45 R⊕. An eclipsing binary. It passed the 3 % depth limit only because the 23 h box averages the eclipse. |
+| 40802388 | 143.74 | 12.8 | Two of the four predicted events show no dip. The two dips disagree (3607 ± 53 and 1527 ± 63 ppm). |
+| 294979328 | 217.10 | 11.0 | Two of the four predicted events show no dip. Effectively a single event (1632 ppm). |
+| 40897656 | 295.55 | 11.5 | Both events are at the first usable cadences after about 1 d of quality-flagged scattered light. The background is 1.3× and 4.2× its value at the event time and falling. TESSCut aperture flux shows 6 % and 35 % trends around the events. A systematic. |
+
+None of the four has a TOI, CTOI or follow-up entry in ExoFOP. The TESS eclipsing-binary catalogue (Prša et al. 2022) could not be checked from this environment.
+
+**Conclusion.** The search produced no planet candidate. This does not mean these stars have no planets; it is a test of the method.
+
 ## 4. Limitations
 
 - Neither search models stellar variability explicitly. The biweight filter can distort transits longer than about a third of its window.
@@ -171,7 +261,9 @@ Masking 1 d after each data gap lowers this curve's null SNR from 20.1 to 8.2. A
 - Duo-transit periods remain degenerate. The alias list is the honest output; the ranking adds little above about 40 d.
 - The benchmarks use catalogue labels and single sectors. Recall and FPR depend on how the sample was selected, and they should not be extrapolated to blind TESS searches.
 - Null distributions come from tens of curves and correlated systematics. They are descriptive, not calibrated false-alarm probabilities.
-- ModShift metrics were not yet added to the benchmark feature set.
+- In the TESS benchmark, catalogue features (contamination ratio, implied radius) carry almost all of the CP/FP separation. Light-curve features, ModShift included, add little. TFOPWG uses the same quantities, so part of the separation is circular.
+- The search counts supporting events but does not penalise predicted events that show no dip. The per-event depth test that addresses this separates poorly on known planets, so it is not used for selection.
+- Scattered light and data-gap edges are the dominant source of false long-period signals in the blind search.
 
 ## 5. Reproducing the results
 
@@ -187,6 +279,13 @@ python validation5.py
 node prepare-real-long.js
 python real-long.py
 python pimen-pixels.py
+node prepare-real-long-all.js
+python real-long.py --targets data/real-long/targets-all.json --out data/real-long/results-all.json
+python real-long.py --systematics
+node prepare-tic-params.js
+python fp-features.py
+node prepare-duo-search.js
+python duo-search.py
 ```
 
 Raw light curves are cached under `.cache/` and are not committed. The data preparation scripts pin source URLs and recreate the cache. They need network access to the NASA Exoplanet Archive and MAST.
@@ -200,4 +299,6 @@ Raw light curves are cached under `.cache/` and are not committed. The data prep
 - Kovács, G., Zucker, S. & Mazeh, T. 2002, A&A 391, 369 — BLS
 - Ofir, A. 2014, A&A 561, A138 — optimal frequency sampling
 - Pont, F., Zucker, S. & Queloz, D. 2006, MNRAS 373, 231 — red noise in transit searches
+- Caldwell, D. A. et al. 2020, RNAAS 4, 201 — TESS-SPOC FFI light curves
 - Giacalone, S. et al. 2021, AJ 161, 24 — TRICERATOPS
+- Prša, A. et al. 2022, ApJS 258, 16 — TESS eclipsing binaries (sectors 1–26)
