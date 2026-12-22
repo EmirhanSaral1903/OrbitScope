@@ -18,7 +18,12 @@ CACHE = Path(".cache/lc")
 
 
 def fetch(source):
-    if not source.startswith("https://stpubdata.s3.amazonaws.com/tess/public/"):
+    if not source.startswith(
+        (
+            "https://stpubdata.s3.amazonaws.com/tess/public/",
+            "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/",
+        )
+    ):
         raise ValueError("Unexpected light-curve source")
     CACHE.mkdir(parents=True, exist_ok=True)
     file = CACHE / source.rsplit("/", 1)[1]
