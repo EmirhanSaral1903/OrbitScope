@@ -87,3 +87,23 @@ export async function tessFiles(tic, sector, kind = 'lc') {
     source: 'https://stpubdata.s3.amazonaws.com/' + m[1]
   }));
 }
+// TESS-SPOC full-frame-image light curves (HLSP, Caldwell et al. 2020): many more stars and sectors than 2-min targets.
+export async function tessSpocSectors(tic) {
+  if (!/^\d{1,12}$/.test(String(tic))) throw Error('Geçersiz TIC kimliği.');
+  const rows = await mast('Mast.Caom.Filtered', {
+    columns: 'sequence_number,t_exptime,obs_id',
+    filters: [
+      { paramName: 'obs_collection', values: ['HLSP'] },
+      { paramName: 'provenance_name', values: ['TESS-SPOC'] },
+      { paramName: 'target_name', values: [String(tic)] }
+    ]
+  });
+  return [...new Set(rows.map(r => +r.sequence_number).filter(n => n > 0))].sort((a, b) => a - b);
+}
+export function tessSpocSource(tic, sector) {
+  const id = String(tic).padStart(16, '0'),
+    s = String(sector).padStart(4, '0');
+  const dir = `s${s}/target/${id.slice(0, 4)}/${id.slice(4, 8)}/${id.slice(8, 12)}/${id.slice(12, 16)}`;
+  const file = `hlsp_tess-spoc_tess_phot_${id}-s${s}_tess_v1_lc.fits`;
+  return `https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/${dir}/${file}`;
+}

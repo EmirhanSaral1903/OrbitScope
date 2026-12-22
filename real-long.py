@@ -16,10 +16,16 @@ eventsys = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(eventsys)
 
 
+def files(target):
+    if target.get("files"):
+        return [f["file"] for f in target["files"]]
+    return [f".cache/tess/{target['tic']}-s{s}.json" for s in target["sectors"]]
+
+
 def sector_spans(target):
     out = []
-    for s in target["sectors"]:
-        data = json.loads(Path(f".cache/tess/{target['tic']}-s{s}.json").read_text(encoding="utf8"))
+    for s, file in zip(target["sectors"], files(target)):
+        data = json.loads(Path(file).read_text(encoding="utf8"))
         out.append(dict(sector=s, source=data["source"], start=data["points"][0][0], end=data["points"][-1][0]))
     return out
 
@@ -31,8 +37,8 @@ def load(target, mask):
         for p in target["planets"]
         if mask and p["epoch"] is not None and abs(p["period"] / target["period"] - 1) > 0.01
     ]
-    for s in target["sectors"]:
-        data = json.loads(Path(f".cache/tess/{target['tic']}-s{s}.json").read_text(encoding="utf8"))
+    for file in files(target):
+        data = json.loads(Path(file).read_text(encoding="utf8"))
         a = module.decimate(np.asarray(data["points"], dtype=float), 8000)
         sectors.append({"points": module.remove_known(a, known).tolist()})
     return sectors
@@ -101,7 +107,7 @@ def run(job):
         tic=target["tic"],
         name=target["name"],
         period=period,
-        transitsCovered=target["transitsCovered"],
+        transitsCovered=target.get("transitsCoveredAll", target["transitsCovered"]),
         depthPercent=target["depthPercent"],
         masked=mask,
         match=match,
@@ -136,12 +142,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--out", default="data/real-long/results.json")
+    parser.add_argument("--targets", default="data/real-long/targets.json")
     parser.add_argument(
         "--systematics", action="store_true", help="event-level centroid/gap check (downloads LC files)"
     )
     parser.add_argument("--signals", type=int, default=3, help="search again after masking each signal")
     args = parser.parse_args()
-    targets = json.loads(Path("data/real-long/targets.json").read_text(encoding="utf8"))["targets"]
+    targets = json.loads(Path(args.targets).read_text(encoding="utf8"))["targets"]
     jobs = [(t, m, args.signals, args.systematics) for m in (False, True) for t in targets]
     with ProcessPoolExecutor(args.workers) as pool:
         rows = list(pool.map(run, jobs))
