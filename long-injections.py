@@ -121,7 +121,8 @@ if __name__ == "__main__":
     parser.add_argument("--stride", action="store_true", help="decimate by taking every k-th point (pre-4.2 behaviour)")
     parser.add_argument("--period-prior", type=float, default=-5 / 3, help="alias prior exponent, P^x")
     parser.add_argument("--no-consistency", action="store_true", help="disable the missing-event veto (pre-4.7)")
-    parser.add_argument("--tag", default="v5", help="cache/output tag, keeps experiments separate")
+    parser.add_argument("--no-folded", action="store_true", help="disable folded BLS seeds (pre-4.8)")
+    parser.add_argument("--tag", default="v6", help="cache/output tag, keeps experiments separate")
     parser.add_argument("--out", default="data/long-benchmark/injections.json")
     args = parser.parse_args()
     options = {
@@ -133,6 +134,7 @@ if __name__ == "__main__":
         "densityFraction": 0.3,
         "periodPrior": args.period_prior,
         "eventConsistency": not args.no_consistency,
+        "foldedSeeds": not args.no_folded,
     }
     manifest = json.loads(Path("data/long-benchmark/hosts.json").read_text(encoding="utf8"))
     hosts = [h for h in manifest["hosts"] if len(h["sectors"]) >= 2]

@@ -42,7 +42,7 @@ def init(targets, nulls):
 
 
 def trial(job):
-    ident, tic, period, radius, u_epoch, u_b, consistency = job
+    ident, tic, period, radius, u_epoch, u_b, consistency, folded = job
     s = STARS[tic]
     t = s["target"]
     rstar = t.get("radius") or 1.0
@@ -73,7 +73,9 @@ def trial(job):
     )
     if len(observed) < 2:
         return dict(row, outcome="unobservable")
-    req = dict(sectors=sectors, minPeriod=10, maxPeriod=300, maxSignals=3, eventConsistency=consistency)
+    req = dict(
+        sectors=sectors, minPeriod=10, maxPeriod=300, maxSignals=3, eventConsistency=consistency, foldedSeeds=folded
+    )
     req.update(longsearch.density_prior(t))
     try:
         res = longsearch.search(req)
@@ -88,7 +90,10 @@ def trial(job):
             check = eventsys.check(s["spans"], sig, inject=inject)
         except Exception as exc:
             check = dict(error=str(exc))
-        reasons = [CATEGORY[next(k for k in CATEGORY if r.startswith(k))] for r in duo.criteria(sig, s["null"], check)]
+        reasons = [
+            CATEGORY[next(k for k in CATEGORY if r.startswith(k))]
+            for r in duo.criteria(sig, s["null"], check, folded=folded)
+        ]
         if not reasons and sig["depth"] > duo.MAX_DEPTH:
             reasons.append("ebLike")
         outcome = "recovered" if not reasons else "found:" + "+".join(reasons)
@@ -100,12 +105,15 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--repeats", type=int, default=3)
-    parser.add_argument("--no-consistency", action="store_true")
-    parser.add_argument("--out", default="data/duo-search/completeness.json")
+    parser.add_argument("--pipeline", choices=sorted(duo.PIPELINES), default="current")
+    parser.add_argument(
+        "--out", default=None, help="default: completeness.json (current) or completeness-<pipeline>.json"
+    )
     args = parser.parse_args()
     targets = json.loads(Path("data/duo-search/targets.json").read_text(encoding="utf8"))["targets"]
     # Null SNRs come from the search run with the same settings (the veto also applies to the inverted search).
-    name = "results.json" if args.no_consistency else "results-veto.json"
+    name = duo.OUTPUT[args.pipeline]
+    veto, folded = duo.PIPELINES[args.pipeline]
     results = json.loads(Path("data/duo-search/" + name).read_text(encoding="utf8"))
     nulls = {r["tic"]: r.get("nullSnr") for r in results["rows"]}
     periods, radii = [25, 50, 100, 200], [2, 3, 4, 6]
@@ -115,9 +123,10 @@ def main():
         for p in periods:
             for r in radii:
                 for _ in range(args.repeats):
-                    jobs.append((len(jobs), t["tic"], p, r, rng.random(), rng.random(), not args.no_consistency))
+                    jobs.append((len(jobs), t["tic"], p, r, rng.random(), rng.random(), veto, folded))
     # Trials are appended to a cache as they finish, so an interrupted run resumes where it stopped.
-    cache = Path(f".cache/completeness/{'veto' if not args.no_consistency else 'noveto'}-r{args.repeats}.jsonl")
+    tag = {"registered": "noveto", "4.7": "veto", "current": "current"}[args.pipeline]
+    cache = Path(f".cache/completeness/{tag}-r{args.repeats}.jsonl")
     cache.parent.mkdir(parents=True, exist_ok=True)
     done = {}
     if cache.exists():
@@ -170,6 +179,18 @@ def main():
                 foundButRejected=sum(x["outcome"].startswith("found") for x in cell),
             )
         )
+    # Same grid restricted to stars the search marks as searchable (6 h noise <= NOISE_LIMIT_PPM).
+    limit = longsearch.NOISE_LIMIT_PPM
+    six = {tic: s / math.sqrt(0.25 / 0.02) * longsearch.beta_for(b, 0.24) * 1e6 for tic, (s, b) in noise.items()}
+    quiet = {tic for tic, v in six.items() if v <= limit}
+    grid_searchable = {}
+    for p in periods:
+        for r in radii:
+            obs = [x for x in rows if x["period"] == p and x["radius"] == r and x["outcome"] != "unobservable"]
+            obs = [x for x in obs if x["tic"] in quiet]
+            grid_searchable[f"{p}d_{r}Re"] = dict(
+                observable=len(obs), recovered=sum(x["outcome"] == "recovered" for x in obs)
+            )
     reasons = {}
     for x in rows:
         if x["outcome"].startswith("found:"):
@@ -180,14 +201,22 @@ def main():
         periods=periods,
         radiiEarth=radii,
         repeats=args.repeats,
-        eventConsistency=not args.no_consistency,
+        pipeline=args.pipeline,
+        eventConsistency=veto,
+        foldedSeeds=folded,
         grid=grid,
         byEventSnr=by_snr,
+        noise6hPpm={tic: round(v, 1) for tic, v in six.items()},
+        searchableStars=len(quiet),
+        gridSearchable=grid_searchable,
         rejectionReasons=reasons,
         rows=rows,
     )
-    Path(args.out).write_text(json.dumps(out, indent=1), encoding="utf8")
-    print(json.dumps({k: out[k] for k in ("grid", "byEventSnr", "rejectionReasons")}, indent=1))
+    out_file = args.out or "data/duo-search/" + (
+        "completeness.json" if args.pipeline == "current" else f"completeness-{args.pipeline}.json"
+    )
+    Path(out_file).write_text(json.dumps(out, indent=1), encoding="utf8")
+    print(json.dumps({k: out[k] for k in ("grid", "gridSearchable", "byEventSnr", "rejectionReasons")}, indent=1))
 
 
 if __name__ == "__main__":

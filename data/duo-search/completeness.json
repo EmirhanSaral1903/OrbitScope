@@ -13,55 +13,57 @@
   6
  ],
  "repeats": 3,
+ "pipeline": "current",
  "eventConsistency": true,
+ "foldedSeeds": true,
  "grid": {
   "25d_2Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 0,
-   "foundButRejected": 1
+   "recovered": 3,
+   "foundButRejected": 10
   },
   "25d_3Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 6,
-   "foundButRejected": 8
+   "recovered": 14,
+   "foundButRejected": 25
   },
   "25d_4Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 30,
-   "foundButRejected": 1
+   "recovered": 38,
+   "foundButRejected": 18
   },
   "25d_6Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 55,
-   "foundButRejected": 4
+   "recovered": 63,
+   "foundButRejected": 10
   },
   "50d_2Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 1,
-   "foundButRejected": 0
+   "recovered": 3,
+   "foundButRejected": 3
   },
   "50d_3Re": {
    "trials": 90,
    "observable": 90,
    "recovered": 9,
-   "foundButRejected": 6
+   "foundButRejected": 15
   },
   "50d_4Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 22,
-   "foundButRejected": 9
+   "recovered": 24,
+   "foundButRejected": 21
   },
   "50d_6Re": {
    "trials": 90,
    "observable": 90,
    "recovered": 57,
-   "foundButRejected": 0
+   "foundButRejected": 11
   },
   "100d_2Re": {
    "trials": 90,
@@ -73,19 +75,19 @@
    "trials": 90,
    "observable": 90,
    "recovered": 6,
-   "foundButRejected": 7
+   "foundButRejected": 12
   },
   "100d_4Re": {
    "trials": 90,
    "observable": 90,
    "recovered": 14,
-   "foundButRejected": 12
+   "foundButRejected": 22
   },
   "100d_6Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 52,
-   "foundButRejected": 4
+   "recovered": 45,
+   "foundButRejected": 15
   },
   "200d_2Re": {
    "trials": 90,
@@ -96,20 +98,20 @@
   "200d_3Re": {
    "trials": 90,
    "observable": 89,
-   "recovered": 4,
-   "foundButRejected": 4
+   "recovered": 3,
+   "foundButRejected": 6
   },
   "200d_4Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 8,
-   "foundButRejected": 13
+   "recovered": 7,
+   "foundButRejected": 20
   },
   "200d_6Re": {
    "trials": 90,
    "observable": 90,
-   "recovered": 30,
-   "foundButRejected": 10
+   "recovered": 28,
+   "foundButRejected": 14
   }
  },
  "byEventSnr": [
@@ -119,8 +121,8 @@
     3
    ],
    "observable": 726,
-   "recovered": 0,
-   "foundButRejected": 0
+   "recovered": 5,
+   "foundButRejected": 42
   },
   {
    "eventSnr": [
@@ -128,8 +130,8 @@
     5
    ],
    "observable": 217,
-   "recovered": 10,
-   "foundButRejected": 4
+   "recovered": 28,
+   "foundButRejected": 59
   },
   {
    "eventSnr": [
@@ -137,8 +139,8 @@
     7
    ],
    "observable": 119,
-   "recovered": 34,
-   "foundButRejected": 18
+   "recovered": 39,
+   "foundButRejected": 26
   },
   {
    "eventSnr": [
@@ -146,8 +148,8 @@
     10
    ],
    "observable": 137,
-   "recovered": 80,
-   "foundButRejected": 28
+   "recovered": 75,
+   "foundButRejected": 36
   },
   {
    "eventSnr": [
@@ -155,8 +157,8 @@
     20
    ],
    "observable": 151,
-   "recovered": 104,
-   "foundButRejected": 20
+   "recovered": 101,
+   "foundButRejected": 25
   },
   {
    "eventSnr": [
@@ -165,13 +167,112 @@
    ],
    "observable": 89,
    "recovered": 67,
-   "foundButRejected": 10
+   "foundButRejected": 15
   }
  ],
+ "noise6hPpm": {
+  "40802388": 165.1,
+  "40719527": 168.2,
+  "294781073": 94.9,
+  "40897656": 94.2,
+  "140690389": 2907.9,
+  "231084221": 642.1,
+  "141026959": 912.8,
+  "231073416": 87.1,
+  "55525364": 183.3,
+  "55451784": 5918.2,
+  "370100001": 140.3,
+  "30531008": 127.8,
+  "370221017": 91.4,
+  "55400261": 267.5,
+  "55399514": 116.1,
+  "294979328": 93.7,
+  "30192406": 124.6,
+  "55452503": 169.9,
+  "55651876": 87.9,
+  "30469454": 82.5,
+  "38811249": 2483.6,
+  "38943958": 133.3,
+  "55605074": 107.3,
+  "140633209": 270.7,
+  "294872166": 115.6,
+  "38843180": 214.5,
+  "55850719": 176.7,
+  "30106967": 85.0,
+  "141024724": 226.1,
+  "471015740": 849.2
+ },
+ "searchableStars": 24,
+ "gridSearchable": {
+  "25d_2Re": {
+   "observable": 72,
+   "recovered": 3
+  },
+  "25d_3Re": {
+   "observable": 72,
+   "recovered": 14
+  },
+  "25d_4Re": {
+   "observable": 72,
+   "recovered": 38
+  },
+  "25d_6Re": {
+   "observable": 72,
+   "recovered": 63
+  },
+  "50d_2Re": {
+   "observable": 72,
+   "recovered": 3
+  },
+  "50d_3Re": {
+   "observable": 72,
+   "recovered": 9
+  },
+  "50d_4Re": {
+   "observable": 72,
+   "recovered": 24
+  },
+  "50d_6Re": {
+   "observable": 72,
+   "recovered": 57
+  },
+  "100d_2Re": {
+   "observable": 72,
+   "recovered": 1
+  },
+  "100d_3Re": {
+   "observable": 72,
+   "recovered": 6
+  },
+  "100d_4Re": {
+   "observable": 72,
+   "recovered": 14
+  },
+  "100d_6Re": {
+   "observable": 72,
+   "recovered": 45
+  },
+  "200d_2Re": {
+   "observable": 72,
+   "recovered": 0
+  },
+  "200d_3Re": {
+   "observable": 71,
+   "recovered": 3
+  },
+  "200d_4Re": {
+   "observable": 72,
+   "recovered": 7
+  },
+  "200d_6Re": {
+   "observable": 72,
+   "recovered": 28
+  }
+ },
  "rejectionReasons": {
-  "snr": 6,
-  "null": 69,
-  "eventCheck": 11
+  "snr": 73,
+  "null": 198,
+  "eventCheck": 5
  },
  "rows": [
   {
@@ -219,7 +320,7 @@
    "hours": 5.691914293603747,
    "epoch": 1340.3706765061563,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.605865862588533
   },
   {
@@ -231,7 +332,7 @@
    "hours": 5.721565897324799,
    "epoch": 1344.9292447586088,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.6105473663177894
   },
   {
@@ -255,7 +356,7 @@
    "hours": 5.585524847373967,
    "epoch": 1344.1205591504945,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 6.380387248646634
   },
   {
@@ -831,7 +932,7 @@
    "hours": 8.703462727537332,
    "epoch": 1337.3233907343367,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.8294244081446562
   },
   {
@@ -843,7 +944,7 @@
    "hours": 7.791717855568865,
    "epoch": 1332.0063880063376,
    "observed": 25,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.7309583742709447
   },
   {
@@ -855,7 +956,7 @@
    "hours": 6.449871890678042,
    "epoch": 1327.761298134775,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.573071167714773
   },
   {
@@ -1155,7 +1256,7 @@
    "hours": 13.756260392379163,
    "epoch": 1357.9490093403397,
    "observed": 7,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 8.71084235985836
   },
   {
@@ -1167,7 +1268,7 @@
    "hours": 11.867235635952207,
    "epoch": 1420.2229509411288,
    "observed": 6,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 7.23135694284051
   },
   {
@@ -1299,7 +1400,7 @@
    "hours": 12.333375157843761,
    "epoch": 1431.3320452411485,
    "observed": 4,
-   "outcome": "recovered",
+   "outcome": "missed",
    "eventSnr": 7.582055777713683
   },
   {
@@ -1311,7 +1412,7 @@
    "hours": 8.870212002945674,
    "epoch": 1428.7152667420999,
    "observed": 2,
-   "outcome": "found:snr+null+eventCheck",
+   "outcome": "missed",
    "eventSnr": 6.405247072620354
   },
   {
@@ -1335,7 +1436,7 @@
    "hours": 7.525136433532323,
    "epoch": 1335.0942424434913,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.6355953600940112
   },
   {
@@ -1371,7 +1472,7 @@
    "hours": 7.283122802006301,
    "epoch": 1331.9310487540386,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.6165787053326364
   },
   {
@@ -1383,7 +1484,7 @@
    "hours": 7.553965994085868,
    "epoch": 1344.8511578157638,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.6875914268105148
   },
   {
@@ -1395,7 +1496,7 @@
    "hours": 7.787625945234378,
    "epoch": 1337.0374659765546,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.7479082590023456
   },
   {
@@ -1479,7 +1580,7 @@
    "hours": 8.184325636250824,
    "epoch": 1367.8196294020645,
    "observed": 13,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.7104068030991004
   },
   {
@@ -1515,7 +1616,7 @@
    "hours": 8.97763483068681,
    "epoch": 1353.9615688429517,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.042830389673014
   },
   {
@@ -1527,7 +1628,7 @@
    "hours": 7.84780035973173,
    "epoch": 1330.8296316181543,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.7633047141500318
   },
   {
@@ -1539,7 +1640,7 @@
    "hours": 8.820314646135119,
    "epoch": 1353.1349444194789,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.004932287083902
   },
   {
@@ -1671,7 +1772,7 @@
    "hours": 7.613955710071543,
    "epoch": 1366.5091899519844,
    "observed": 9,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.7031590237180643
   },
   {
@@ -1683,7 +1784,7 @@
    "hours": 11.996841262638176,
    "epoch": 1403.022886108835,
    "observed": 9,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.720714036700438
   },
   {
@@ -1911,7 +2012,7 @@
    "hours": 4.999217670057363,
    "epoch": 1367.6904312638153,
    "observed": 25,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.5991826571756773
   },
   {
@@ -1923,7 +2024,7 @@
    "hours": 3.995719883379421,
    "epoch": 1368.1580813158553,
    "observed": 24,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.2787438073643957
   },
   {
@@ -1935,7 +2036,7 @@
    "hours": 4.364157470020947,
    "epoch": 1356.9514503456862,
    "observed": 23,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.401189114935364
   },
   {
@@ -1959,7 +2060,7 @@
    "hours": 4.269219470858574,
    "epoch": 1362.9875265626129,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 7.582988164059671
   },
   {
@@ -2067,7 +2168,7 @@
    "hours": 6.412204201354383,
    "epoch": 1355.3046101218426,
    "observed": 15,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 4.050120714915152
   },
   {
@@ -2079,7 +2180,7 @@
    "hours": 6.431658219450558,
    "epoch": 1378.0786751847245,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 4.056865793514626
   },
   {
@@ -2475,7 +2576,7 @@
    "hours": 10.21507919051533,
    "epoch": 1420.858498864977,
    "observed": 2,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 47.08844579673265
   },
   {
@@ -3171,7 +3272,7 @@
    "hours": 10.486295649899184,
    "epoch": 1347.574741737924,
    "observed": 32,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.3578362817777672
   },
   {
@@ -3183,7 +3284,7 @@
    "hours": 10.792739781941018,
    "epoch": 1326.2825118609499,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.3775336390673212
   },
   {
@@ -3195,7 +3296,7 @@
    "hours": 7.06874015605714,
    "epoch": 1328.3661264977968,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.1148267185162566
   },
   {
@@ -3327,7 +3428,7 @@
    "hours": 13.806563559093306,
    "epoch": 1353.3029948610113,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.55804199100466
   },
   {
@@ -3339,7 +3440,7 @@
    "hours": 12.84543588845175,
    "epoch": 1338.8888564417468,
    "observed": 17,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.5028332074519535
   },
   {
@@ -4215,7 +4316,7 @@
    "hours": 4.243133526059061,
    "epoch": 1348.186850711265,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.1252116599721274
   },
   {
@@ -4239,7 +4340,7 @@
    "hours": 5.325796353658042,
    "epoch": 1325.5831397548213,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.50666431597933
   },
   {
@@ -4599,7 +4700,7 @@
    "hours": 6.91065438271712,
    "epoch": 1369.1973930220645,
    "observed": 8,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 16.083262915898047
   },
   {
@@ -4743,7 +4844,7 @@
    "hours": 11.228276987473306,
    "epoch": 1359.3576486970605,
    "observed": 5,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 20.837197558723794
   },
   {
@@ -4827,7 +4928,7 @@
    "hours": 8.996396526873678,
    "epoch": 1348.1320616671048,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.7392877388964538
   },
   {
@@ -4851,7 +4952,7 @@
    "hours": 5.387808130092757,
    "epoch": 1339.402909672993,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.4359934527648832
   },
   {
@@ -4863,7 +4964,7 @@
    "hours": 9.17094526706767,
    "epoch": 1339.0868604308475,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.116042825206512
   },
   {
@@ -4875,7 +4976,7 @@
    "hours": 4.342058403020947,
    "epoch": 1349.342329107769,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 2.4515924295803577
   },
   {
@@ -4887,7 +4988,7 @@
    "hours": 5.997564039849298,
    "epoch": 1342.6909802234213,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 2.6292805057591826
   },
   {
@@ -5007,7 +5108,7 @@
    "hours": 10.234572076434418,
    "epoch": 1352.7170586719412,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.2567773052163123
   },
   {
@@ -5019,7 +5120,7 @@
    "hours": 10.348609573617,
    "epoch": 1352.3551946275347,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.271358178566032
   },
   {
@@ -5031,7 +5132,7 @@
    "hours": 10.965091247999032,
    "epoch": 1328.0055257461195,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.3486302057932256
   },
   {
@@ -5139,7 +5240,7 @@
    "hours": 10.772591196564946,
    "epoch": 1359.777416046244,
    "observed": 10,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.870186091576865
   },
   {
@@ -5175,7 +5276,7 @@
    "hours": 13.17133671111958,
    "epoch": 1407.6209660009586,
    "observed": 4,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.7600322331930633
   },
   {
@@ -5295,7 +5396,7 @@
    "hours": 17.652301791017017,
    "epoch": 1374.2960829189503,
    "observed": 5,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.651599461436853
   },
   {
@@ -5355,7 +5456,7 @@
    "hours": 15.551324938500262,
    "epoch": 1468.2321082923024,
    "observed": 3,
-   "outcome": "found:snr",
+   "outcome": "found:snr+null+eventCheck",
    "eventSnr": 9.540216918349948
   },
   {
@@ -5979,7 +6080,7 @@
    "hours": 8.762306226305151,
    "epoch": 1336.231322155773,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "found:snr",
    "eventSnr": 2.32771705651229
   },
   {
@@ -5991,7 +6092,7 @@
    "hours": 8.866804612372821,
    "epoch": 1326.121984928782,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 2.336732748089207
   },
   {
@@ -6003,7 +6104,7 @@
    "hours": 8.720811939018278,
    "epoch": 1327.882596532112,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 2.324119774202988
   },
   {
@@ -6027,7 +6128,7 @@
    "hours": 3.9809992436848822,
    "epoch": 1341.2431770358671,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.262418886371666
   },
   {
@@ -6039,7 +6140,7 @@
    "hours": 8.244646890336417,
    "epoch": 1341.0014352337964,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 4.057079733610873
   },
   {
@@ -6135,7 +6236,7 @@
    "hours": 10.645480588904533,
    "epoch": 1331.5758549324232,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.4815751593169404
   },
   {
@@ -6159,7 +6260,7 @@
    "hours": 11.158918129912353,
    "epoch": 1368.0860154341867,
    "observed": 13,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 4.481279239008594
   },
   {
@@ -6171,7 +6272,7 @@
    "hours": 7.8204061998012495,
    "epoch": 1375.2469840041929,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.9883965758866338
   },
   {
@@ -6279,7 +6380,7 @@
    "hours": 13.397181596706593,
    "epoch": 1367.8062320892157,
    "observed": 7,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.817311607257176
   },
   {
@@ -6303,7 +6404,7 @@
    "hours": 9.910835874168859,
    "epoch": 1385.5958921089464,
    "observed": 8,
-   "outcome": "missed",
+   "outcome": "found:snr",
    "eventSnr": 4.308625735909357
   },
   {
@@ -6315,7 +6416,7 @@
    "hours": 9.775993256737284,
    "epoch": 1351.1578208354106,
    "observed": 8,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 4.289230070084966
   },
   {
@@ -6327,7 +6428,7 @@
    "hours": 11.015150267923822,
    "epoch": 1403.9344736530713,
    "observed": 8,
-   "outcome": "missed",
+   "outcome": "found:snr",
    "eventSnr": 4.461984898220809
   },
   {
@@ -6459,7 +6560,7 @@
    "hours": 9.673183133997679,
    "epoch": 1366.931452199097,
    "observed": 5,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.274337047175361
   },
   {
@@ -6591,7 +6692,7 @@
    "hours": 9.709639044346545,
    "epoch": 1334.6606540129742,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.3863284323044254
   },
   {
@@ -6615,7 +6716,7 @@
    "hours": 12.423271898826144,
    "epoch": 1339.9537080451255,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.731973108275499
   },
   {
@@ -6771,7 +6872,7 @@
    "hours": 9.149270589023317,
    "epoch": 1372.1021198060573,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 5.207715761055773
   },
   {
@@ -7431,7 +7532,7 @@
    "hours": 8.847520831909838,
    "epoch": 1395.5519037908575,
    "observed": 6,
-   "outcome": "missed",
+   "outcome": "found:snr+null+eventCheck",
    "eventSnr": 4.786205844830452
   },
   {
@@ -7755,7 +7856,7 @@
    "hours": 7.668576393655336,
    "epoch": 1336.848598619752,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.363448479590866
   },
   {
@@ -7791,7 +7892,7 @@
    "hours": 6.7351645097763315,
    "epoch": 1335.1885705098853,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.041402206249511
   },
   {
@@ -7803,7 +7904,7 @@
    "hours": 6.624124927156342,
    "epoch": 1341.410880842481,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.0387543457000965
   },
   {
@@ -7923,7 +8024,7 @@
    "hours": 8.431084557309658,
    "epoch": 1361.9216614008787,
    "observed": 17,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.0930635229618795
   },
   {
@@ -7935,7 +8036,7 @@
    "hours": 11.71478638580178,
    "epoch": 1367.9991241699638,
    "observed": 13,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.222458079140847
   },
   {
@@ -7947,7 +8048,7 @@
    "hours": 12.081325408685947,
    "epoch": 1329.7880109819716,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.246674057518675
   },
   {
@@ -8235,7 +8336,7 @@
    "hours": 13.44492543448662,
    "epoch": 1351.115997627589,
    "observed": 5,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.333738795960911
   },
   {
@@ -8319,7 +8420,7 @@
    "hours": 10.835552262299283,
    "epoch": 1333.7860670787197,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.2778572438768583
   },
   {
@@ -8331,7 +8432,7 @@
    "hours": 10.900073165167992,
    "epoch": 1326.4748268405492,
    "observed": 32,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.2852630826601357
   },
   {
@@ -8343,7 +8444,7 @@
    "hours": 5.75837348967565,
    "epoch": 1326.3910359541123,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.585635319079504
   },
   {
@@ -8487,7 +8588,7 @@
    "hours": 13.743419947268363,
    "epoch": 1326.1997789500774,
    "observed": 17,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.006885992502867
   },
   {
@@ -8643,7 +8744,7 @@
    "hours": 15.84229406903485,
    "epoch": 1412.1761089319396,
    "observed": 6,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 10.466623362571944
   },
   {
@@ -8655,7 +8756,7 @@
    "hours": 16.494505409276336,
    "epoch": 1327.985216543407,
    "observed": 6,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 10.932271826623468
   },
   {
@@ -8787,7 +8888,7 @@
    "hours": 12.380935378445914,
    "epoch": 1445.7602479810514,
    "observed": 5,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 8.108955995004104
   },
   {
@@ -8799,7 +8900,7 @@
    "hours": 12.088545899466798,
    "epoch": 1522.9751646018349,
    "observed": 3,
-   "outcome": "found:snr",
+   "outcome": "missed",
    "eventSnr": 7.917741091220697
   },
   {
@@ -8931,7 +9032,7 @@
    "hours": 8.000100091119,
    "epoch": 1336.7246647654742,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.959326903702115
   },
   {
@@ -9087,7 +9188,7 @@
    "hours": 19.75123316939074,
    "epoch": 1336.5286301171207,
    "observed": 18,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 6.4075470901359335
   },
   {
@@ -9363,7 +9464,7 @@
    "hours": 32.182181211482735,
    "epoch": 1367.999234816198,
    "observed": 6,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 8.216597641855778
   },
   {
@@ -9495,7 +9596,7 @@
    "hours": 14.351873895123116,
    "epoch": 1327.1210993854663,
    "observed": 34,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.3525306606493939
   },
   {
@@ -9507,7 +9608,7 @@
    "hours": 16.998257705175277,
    "epoch": 1347.243211167789,
    "observed": 32,
-   "outcome": "missed",
+   "outcome": "found:snr+eventCheck",
    "eventSnr": 3.3565223179685506
   },
   {
@@ -9519,7 +9620,7 @@
    "hours": 18.681696215507827,
    "epoch": 1349.3235790236365,
    "observed": 32,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.5454618462553715
   },
   {
@@ -9531,7 +9632,7 @@
    "hours": 11.916086206728998,
    "epoch": 1344.4061753895055,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 2.7330210182150902
   },
   {
@@ -9651,7 +9752,7 @@
    "hours": 22.44749839466789,
    "epoch": 1333.1695599682762,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.9445132093100654
   },
   {
@@ -9675,7 +9776,7 @@
    "hours": 23.617241243383283,
    "epoch": 1361.242845491731,
    "observed": 15,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.054582603247846
   },
   {
@@ -9807,7 +9908,7 @@
    "hours": 20.429866802528476,
    "epoch": 1346.9548273269056,
    "observed": 9,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.734435084957251
   },
   {
@@ -9819,7 +9920,7 @@
    "hours": 23.912562850801127,
    "epoch": 1377.5580619339225,
    "observed": 9,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.07985409503235
   },
   {
@@ -10023,7 +10124,7 @@
    "hours": 4.032583339635287,
    "epoch": 1331.637873264216,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.702629433124571
   },
   {
@@ -10035,7 +10136,7 @@
    "hours": 5.061831520428671,
    "epoch": 1342.4921335096,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.84588867560607
   },
   {
@@ -10443,7 +10544,7 @@
    "hours": 9.530108699825387,
    "epoch": 1328.4410728443863,
    "observed": 4,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 5.244525423216917
   },
   {
@@ -10587,7 +10688,7 @@
    "hours": 11.198931297610281,
    "epoch": 1332.4952429950386,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.93275291795928
   },
   {
@@ -10599,7 +10700,7 @@
    "hours": 11.163630421242077,
    "epoch": 1339.166375848267,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.9277039009489108
   },
   {
@@ -10611,7 +10712,7 @@
    "hours": 12.119357136057817,
    "epoch": 1342.206744005782,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.06144887218423
   },
   {
@@ -10623,7 +10724,7 @@
    "hours": 11.451882744042647,
    "epoch": 1329.5955145749892,
    "observed": 28,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 5.277732397055812
   },
   {
@@ -10635,7 +10736,7 @@
    "hours": 7.71153845248966,
    "epoch": 1351.1682600764384,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 4.253834482585797
   },
   {
@@ -10731,7 +10832,7 @@
    "hours": 14.108498637908792,
    "epoch": 1333.6646761316235,
    "observed": 13,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.3246781397339094
   },
   {
@@ -10743,7 +10844,7 @@
    "hours": 14.196214058041779,
    "epoch": 1347.10885087611,
    "observed": 15,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.335884127299849
   },
   {
@@ -10779,7 +10880,7 @@
    "hours": 15.091900121411102,
    "epoch": 1338.3042893118366,
    "observed": 18,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 6.130779907100883
   },
   {
@@ -10791,7 +10892,7 @@
    "hours": 15.129616256338508,
    "epoch": 1365.788721022851,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 6.139095036923961
   },
   {
@@ -10911,7 +11012,7 @@
    "hours": 18.9222981645888,
    "epoch": 1397.0450643315642,
    "observed": 7,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 6.932298720919521
   },
   {
@@ -10923,7 +11024,7 @@
    "hours": 17.79178549449831,
    "epoch": 1359.9277729006226,
    "observed": 10,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 6.704082673087986
   },
   {
@@ -11199,7 +11300,7 @@
    "hours": 14.969726856761078,
    "epoch": 1326.9014409472795,
    "observed": 33,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.887656421982727
   },
   {
@@ -11211,7 +11312,7 @@
    "hours": 11.604128408037392,
    "epoch": 1349.3255704917988,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.4307772481954903
   },
   {
@@ -11247,7 +11348,7 @@
    "hours": 17.426560374455345,
    "epoch": 1326.9593588275184,
    "observed": 33,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 7.207655538867906
   },
   {
@@ -11259,7 +11360,7 @@
    "hours": 15.72168047950812,
    "epoch": 1334.214862469102,
    "observed": 29,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 6.717781195790246
   },
   {
@@ -11523,7 +11624,7 @@
    "hours": 26.20085842184659,
    "epoch": 1398.6144100789322,
    "observed": 7,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 9.320367404550693
   },
   {
@@ -11535,7 +11636,7 @@
    "hours": 26.334352035773207,
    "epoch": 1377.5379286409318,
    "observed": 10,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 9.344080916484613
   },
   {
@@ -11547,7 +11648,7 @@
    "hours": 19.0742465095331,
    "epoch": 1369.078815772548,
    "observed": 8,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 7.669163136108711
   },
   {
@@ -12279,7 +12380,7 @@
    "hours": 5.55555079182149,
    "epoch": 1335.837791015824,
    "observed": 24,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.8356343951674012
   },
   {
@@ -12291,7 +12392,7 @@
    "hours": 5.410343303558316,
    "epoch": 1349.682037246718,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.808014305685973
   },
   {
@@ -12303,7 +12404,7 @@
    "hours": 4.922818636528688,
    "epoch": 1334.967234760264,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.7119733105663437
   },
   {
@@ -12327,7 +12428,7 @@
    "hours": 3.0363247874325383,
    "epoch": 1340.3843937772099,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 5.119464899157947
   },
   {
@@ -12891,7 +12992,7 @@
    "hours": 9.910312685407856,
    "epoch": 1350.7625030278298,
    "observed": 26,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.5081795963143834
   },
   {
@@ -12903,7 +13004,7 @@
    "hours": 8.556916765062184,
    "epoch": 1331.4315725626532,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.3163423140310737
   },
   {
@@ -12915,7 +13016,7 @@
    "hours": 10.474945708979051,
    "epoch": 1329.063962101947,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.584657552890839
   },
   {
@@ -12927,7 +13028,7 @@
    "hours": 10.45838437560531,
    "epoch": 1344.5248287868253,
    "observed": 26,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.591007021676125
   },
   {
@@ -12939,7 +13040,7 @@
    "hours": 8.12286572014414,
    "epoch": 1347.3562833188957,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.003439231510303
   },
   {
@@ -12951,7 +13052,7 @@
    "hours": 9.863510329875488,
    "epoch": 1343.076324009428,
    "observed": 23,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.447559998233696
   },
   {
@@ -13047,7 +13148,7 @@
    "hours": 13.268015818102022,
    "epoch": 1350.8187679651487,
    "observed": 11,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.947834564451604
   },
   {
@@ -13059,7 +13160,7 @@
    "hours": 12.577057435744209,
    "epoch": 1376.9996033695734,
    "observed": 18,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.859956633012603
   },
   {
@@ -13071,7 +13172,7 @@
    "hours": 9.529312801282106,
    "epoch": 1354.1547944966655,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.365243975072479
   },
   {
@@ -13083,7 +13184,7 @@
    "hours": 11.33981541565761,
    "epoch": 1344.8958189981036,
    "observed": 12,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 4.796902326991598
   },
   {
@@ -13227,7 +13328,7 @@
    "hours": 15.936058400741134,
    "epoch": 1367.1959460328626,
    "observed": 8,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 5.813687727265516
   },
   {
@@ -13239,7 +13340,7 @@
    "hours": 16.746826920580393,
    "epoch": 1388.5201164783496,
    "observed": 9,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 5.979565630390465
   },
   {
@@ -13359,7 +13460,7 @@
    "hours": 20.507063665874536,
    "epoch": 1374.8703054665425,
    "observed": 6,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 6.707981631992089
   },
   {
@@ -13563,7 +13664,7 @@
    "hours": 7.363312384184374,
    "epoch": 1328.1841263854994,
    "observed": 29,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.717860239080307
   },
   {
@@ -14691,7 +14792,7 @@
    "hours": 9.248841374954836,
    "epoch": 1341.1261951592987,
    "observed": 33,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.3966398839101837
   },
   {
@@ -14703,7 +14804,7 @@
    "hours": 12.24242700564092,
    "epoch": 1349.5487827039708,
    "observed": 31,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.8211931392846936
   },
   {
@@ -14715,7 +14816,7 @@
    "hours": 7.635947223443899,
    "epoch": 1343.4625928768517,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.183063357586982
   },
   {
@@ -15195,7 +15296,7 @@
    "hours": 8.489007814898091,
    "epoch": 1332.728978920128,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.7340481251862216
   },
   {
@@ -15207,7 +15308,7 @@
    "hours": 7.592684083489021,
    "epoch": 1349.748615874119,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.6952499740453653
   },
   {
@@ -15219,7 +15320,7 @@
    "hours": 8.876470385533517,
    "epoch": 1337.494697362237,
    "observed": 32,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.7503422761700862
   },
   {
@@ -15231,7 +15332,7 @@
    "hours": 8.726795681632266,
    "epoch": 1331.8363348306136,
    "observed": 26,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.1005890423790605
   },
   {
@@ -15243,7 +15344,7 @@
    "hours": 8.146812306596612,
    "epoch": 1329.1509877290823,
    "observed": 33,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.0567472855805073
   },
   {
@@ -15255,7 +15356,7 @@
    "hours": 8.270899642406707,
    "epoch": 1346.782503267662,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "recovered",
    "eventSnr": 3.0662235098562904
   },
   {
@@ -15279,7 +15380,7 @@
    "hours": 8.332304072831828,
    "epoch": 1346.5780431785695,
    "observed": 28,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 6.909509855799493
   },
   {
@@ -15339,7 +15440,7 @@
    "hours": 10.702396351441081,
    "epoch": 1338.719474095274,
    "observed": 17,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 1.823519228597406
   },
   {
@@ -15375,7 +15476,7 @@
    "hours": 11.18359222006525,
    "epoch": 1328.578988196287,
    "observed": 16,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.2744598649737924
   },
   {
@@ -15387,7 +15488,7 @@
    "hours": 9.34883704081757,
    "epoch": 1370.3003841021966,
    "observed": 12,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.146366783093727
   },
   {
@@ -15399,7 +15500,7 @@
    "hours": 5.244886540619469,
    "epoch": 1368.1725608410136,
    "observed": 11,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 2.826804813851175
   },
   {
@@ -15531,7 +15632,7 @@
    "hours": 13.779360523952096,
    "epoch": 1339.570318429091,
    "observed": 8,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.6873014228413044
   },
   {
@@ -15543,7 +15644,7 @@
    "hours": 13.954828064117464,
    "epoch": 1405.0033240727857,
    "observed": 8,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.716643895430619
   },
   {
@@ -15555,7 +15656,7 @@
    "hours": 12.369205802975884,
    "epoch": 1410.4182134666544,
    "observed": 4,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 7.754716761071673
   },
   {
@@ -15675,7 +15776,7 @@
    "hours": 17.57841068501804,
    "epoch": 1345.140470765172,
    "observed": 5,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 4.29684115343462
   },
   {
@@ -15687,7 +15788,7 @@
    "hours": 14.67171537019637,
    "epoch": 1363.5370525470146,
    "observed": 5,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.835217718718601
   },
   {
@@ -15699,7 +15800,7 @@
    "hours": 16.674805454468576,
    "epoch": 1465.9497448987684,
    "observed": 4,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 9.351822622633934
   },
   {
@@ -15711,7 +15812,7 @@
    "hours": 17.60965264007169,
    "epoch": 1412.5719820682198,
    "observed": 3,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 9.678719558456882
   },
   {
@@ -15723,7 +15824,7 @@
    "hours": 16.985126104170586,
    "epoch": 1328.9743660103081,
    "observed": 4,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 9.461017127362533
   },
   {
@@ -15735,7 +15836,7 @@
    "hours": 5.126940414283011,
    "epoch": 1333.7262306193402,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 2.923082985017872
   },
   {
@@ -15747,7 +15848,7 @@
    "hours": 5.81902466270298,
    "epoch": 1344.6613752884489,
    "observed": 30,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.0907994254074342
   },
   {
@@ -15759,7 +15860,7 @@
    "hours": 5.910565890377531,
    "epoch": 1329.1420023030807,
    "observed": 32,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.11346824829119
   },
   {
@@ -15771,7 +15872,7 @@
    "hours": 5.951513897025546,
    "epoch": 1349.9637663027395,
    "observed": 29,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 7.027983448277999
   },
   {
@@ -15783,7 +15884,7 @@
    "hours": 4.208089834437258,
    "epoch": 1342.1536417193226,
    "observed": 29,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 6.032404739625648
   },
   {
@@ -15795,7 +15896,7 @@
    "hours": 5.534217903658154,
    "epoch": 1327.5827978260343,
    "observed": 32,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 6.800928756864946
   },
   {
@@ -15891,7 +15992,7 @@
    "hours": 7.368359269396989,
    "epoch": 1333.99781753879,
    "observed": 15,
-   "outcome": "missed",
+   "outcome": "found:snr+null",
    "eventSnr": 3.45206238855309
   },
   {
@@ -15903,7 +16004,7 @@
    "hours": 7.145434328081171,
    "epoch": 1364.8251624460984,
    "observed": 13,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 3.402745448720514
   },
   {
@@ -16227,7 +16328,7 @@
    "hours": 11.39878528258036,
    "epoch": 1346.7305933385658,
    "observed": 4,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 9.529209705462913
   },
   {
@@ -16347,7 +16448,7 @@
    "hours": 5.024441692286228,
    "epoch": 1333.6246916056539,
    "observed": 27,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 5.562817246013754
   },
   {
@@ -16371,7 +16472,7 @@
    "hours": 4.40732447749358,
    "epoch": 1326.0905937496861,
    "observed": 28,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 5.413881547987508
   },
   {
@@ -16395,7 +16496,7 @@
    "hours": 4.8411278947952585,
    "epoch": 1349.4669809878699,
    "observed": 30,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 9.812167126250998
   },
   {
@@ -16419,7 +16520,7 @@
    "hours": 5.0219418737505155,
    "epoch": 1348.739916387071,
    "observed": 28,
-   "outcome": "found:eventCheck",
+   "outcome": "recovered",
    "eventSnr": 22.248914674983908
   },
   {
@@ -16527,7 +16628,7 @@
    "hours": 6.025982069061236,
    "epoch": 1351.5522562037752,
    "observed": 14,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 10.25914838802617
   },
   {
@@ -16815,7 +16916,7 @@
    "hours": 9.123614936277221,
    "epoch": 1350.137578323923,
    "observed": 4,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 11.045311766134228
   },
   {
@@ -16995,7 +17096,7 @@
    "hours": 1.9923892407814732,
    "epoch": 1332.4202544261855,
    "observed": 25,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 20.579048422310613
   },
   {
@@ -17139,7 +17240,7 @@
    "hours": 2.9783789922336914,
    "epoch": 1345.3424802802142,
    "observed": 14,
-   "outcome": "recovered",
+   "outcome": "found:null",
    "eventSnr": 22.882192291536086
   },
   {
@@ -17151,7 +17252,7 @@
    "hours": 3.772288490126151,
    "epoch": 1357.0225644020445,
    "observed": 11,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 23.805752237346905
   },
   {
@@ -17163,7 +17264,7 @@
    "hours": 3.6789023973820996,
    "epoch": 1364.9451934795177,
    "observed": 10,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 23.699239336538287
   },
   {
@@ -17307,7 +17408,7 @@
    "hours": 3.5919146283515704,
    "epoch": 1354.3151228398544,
    "observed": 7,
-   "outcome": "missed",
+   "outcome": "found:null",
    "eventSnr": 23.599445599463124
   },
   {

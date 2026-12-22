@@ -139,6 +139,7 @@ def binned(sectors, width=0.02, known=None, window=2.0):
 
 
 DURATIONS = [0.06, 0.12, 0.24, 0.48, 0.96]
+NOISE_LIMIT_PPM = 500.0
 
 
 def red_noise(t, y, w):
@@ -335,6 +336,43 @@ def alias_weights(periods, dmeas, derr, k, rho=1.41, fraction=0.3, eccentric=Tru
     return out / out.sum() if out.sum() > 0 else np.full(len(out), 1 / len(out))
 
 
+def folded_seeds(req, count=20):
+    """Box least squares on the folded light curve (astropy, 0.04 d bins) for periods with at least three
+    transits in the baseline. A pair of single events must each reach SNR 5; a planet with many shallow
+    transits never does, but its folded signal can. The strongest distinct BLS peaks are returned as seed
+    ephemerides and are then scored, vetoed and refined like the pair seeds."""
+    from astropy.timeseries import BoxLeastSquares
+
+    window = float(req.get("detrendWindow", 2.0))
+    t, y, w = binned(req["sectors"], width=0.04, known=req.get("known", []), window=window)
+    if req.get("invert"):
+        y = -y
+        keep = y * np.sqrt(w) < 5
+        t, y, w = t[keep], y[keep], w[keep]
+    span = float(t[-1] - t[0])
+    lo = max(2.0, float(req.get("minPeriod", 10)))
+    hi = min(300.0, float(req.get("maxPeriod", 300)), span / 3)
+    if not lo < hi:
+        return []
+    # Period step: the epoch may drift by half of a short (0.5 x central, Sun-like) transit over the baseline.
+    periods = [lo]
+    while periods[-1] < hi:
+        p = periods[-1]
+        periods.append(p + 0.5 * (13 / 24) * (p / 365.25) ** (1 / 3) * p / (2 * span))
+    model = BoxLeastSquares(t, y, dy=1 / np.sqrt(w))
+    res = model.power(np.asarray(periods), [0.12, 0.24, 0.48], method="fast", objective="likelihood", oversample=3)
+    order = np.argsort(res.power)[::-1]
+    seeds = []
+    for i in order:
+        p = float(res.period[i])
+        if res.depth[i] <= 0 or any(abs(p / q - 1) < 0.002 for _, q, _, _ in seeds):
+            continue
+        seeds.append((float(res.depth_snr[i]), p, float(res.transit_time[i]), float(res.duration[i])))
+        if len(seeds) == count:
+            break
+    return seeds
+
+
 def search_once(req):
     lo = max(2.0, float(req.get("minPeriod", 10)))
     hi = min(300.0, float(req.get("maxPeriod", 300)))
@@ -353,6 +391,7 @@ def search_once(req):
     beta = red_noise(t, y, w) if redNoise else {d: 1.0 for d in DURATIONS}
     ev = events(t, y, w, beta=beta)
     span = float(t[-1] - t[0])
+    noise6h = float(np.median(1 / np.sqrt(w)) / math.sqrt(0.25 / 0.02) * beta_for(beta, 0.24) * 1e6)
     seeds = []
     for i, a in enumerate(ev):
         for b in ev[i + 1 :]:
@@ -363,13 +402,14 @@ def search_once(req):
                 p = delta / k
                 seeds.append((min(a["snr"], b["snr"]), p, a["epoch"], (a["duration"] + b["duration"]) / 2))
     seeds.sort(reverse=True)
-    unique = []
+    folded = bool(req.get("foldedSeeds", False))
+    unique = list(req.get("seedEphemerides") or []) if folded else []
     # Deduplicate ephemerides by their drift across the observed baseline.
     for strength, p, epoch, d in seeds:
         if any(abs(p / q - 1) * span < 0.04 and abs((epoch - e + p / 2) % p - p / 2) < 0.08 for _, q, e, _ in unique):
             continue
         unique.append((strength, p, epoch, d))
-        if len(unique) >= 1000:
+        if len(unique) >= 1000 + (len(req.get("seedEphemerides") or []) if folded else 0):
             break
 
     consistency = bool(req.get("eventConsistency", True))
@@ -393,7 +433,10 @@ def search_once(req):
             count = np.bincount(inverse)
             b = beta_for(beta, duration)
             support = int(np.sum((count >= 3) & (cy / np.sqrt(cw) / b >= 3)))
-            if support < 2:
+            covered = int(np.sum(count >= 3))
+            # With folded seeds, three or more covered events can carry a signal whose single events are weak;
+            # the folded SNR, the missing-event veto and the null test then decide.
+            if support < 2 and not (folded and covered >= 3):
                 continue
             # Missing-event veto: a predicted event that is well covered but shows clearly less than half the
             # mean depth (3 sigma, red-noise errors) contradicts this period. Partly covered events are skipped,
@@ -417,6 +460,7 @@ def search_once(req):
                 missingEvents=missing,
                 missingSigma=missingSigma,
                 events=int(support),
+                coveredEvents=covered,
             )
             if best is None or snr > best["snr"]:
                 best = candidate
@@ -471,6 +515,10 @@ def search_once(req):
         span=span,
         binDays=0.02,
         seedsTested=len(unique),
+        # 6 h noise (bin scatter, red-noise beta at 0.24 d): the searchability diagnostic. In the blind CVZ
+        # completeness test no injection was recovered on stars above ~600 ppm (variable stars, binaries).
+        noise6hPpm=noise6h,
+        searchable=noise6h <= NOISE_LIMIT_PPM,
         detrendWindow=window,
         redNoiseBeta={str(k): round(v, 3) for k, v in beta.items()},
         method=(
@@ -487,6 +535,9 @@ def search(req):
     """Strongest signal first; with maxSignals > 1 mask it and search again (multi-planet systems)."""
     count = max(1, min(5, int(req.get("maxSignals", 1))))
     known = list(req.get("known", []))
+    if req.get("foldedSeeds", True) and "seedEphemerides" not in req:
+        # BLS once per call (it is the slow step); later signals rescore the same seeds on masked data.
+        req = dict(req, foldedSeeds=True, seedEphemerides=folded_seeds(req))
     result = None
     signals = []
     for _ in range(count):
@@ -501,7 +552,10 @@ def search(req):
     result["signals"] = signals
     if req.get("nullTest") and not req.get("invert"):
         # Same search on the inverted curve of this star: a per-target null level (no alias ranking needed).
-        null = search_once(dict(req, invert=True, known=list(req.get("known", [])), stellarDensity=None))["found"]
+        nreq = dict(req, invert=True, known=list(req.get("known", [])), stellarDensity=None)
+        if req.get("foldedSeeds"):
+            nreq["seedEphemerides"] = folded_seeds(nreq)
+        null = search_once(nreq)["found"]
         result["nullSnr"] = null["snr"] if null else None
         result["nullPeriod"] = null["period"] if null else None
         for s in signals:
