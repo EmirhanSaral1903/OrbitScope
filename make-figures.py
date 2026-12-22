@@ -21,23 +21,26 @@ TEXT, MUTED, GRID = "#191919", "#666666", "#e6e6e6"
 def panel(ax, data, title):
     periods, radii = data["periods"], data["radiiEarth"]
     grid = data["gridSearchable"]
+    ends = []
     for colour, r in zip(RAMP, radii):
         frac = [grid[f"{p}d_{r}Re"]["recovered"] / max(1, grid[f"{p}d_{r}Re"]["observable"]) for p in periods]
-        ax.plot(periods, frac, color=colour, lw=2, marker="o", ms=6, mec="white", mew=1.5, label=f"{r} R⊕")
+        ax.plot(periods, frac, color=colour, lw=2, marker="o", ms=6, mec="white", mew=1.5, label=f"{r} R$_\\oplus$")
+        ends.append([frac[-1], r])
+    # Direct labels at the line ends, pushed apart so close lines stay readable.
+    ends.sort()
+    for i in range(1, len(ends)):
+        ends[i][0] = max(ends[i][0], ends[i - 1][0] + 0.07)
+    for y, r in ends:
         ax.annotate(
-            f"{r} R⊕",
-            (periods[-1], frac[-1]),
-            xytext=(6, 0),
-            textcoords="offset points",
-            va="center",
-            color=TEXT,
-            fontsize=9,
+            f"{r} R$_\\oplus$", (periods[-1] * 1.08, y), va="center", color=TEXT, fontsize=9, annotation_clip=False
         )
     ax.set_xscale("log")
     ax.set_xticks(periods)
     ax.set_xticklabels([str(p) for p in periods])
+    ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+    ax.xaxis.set_minor_locator(matplotlib.ticker.NullLocator())
     ax.set_ylim(0, 1)
-    ax.set_xlim(periods[0] * 0.85, periods[-1] * 1.45)
+    ax.set_xlim(periods[0] * 0.85, periods[-1] * 1.6)
     ax.set_title(title, color=TEXT, fontsize=10, loc="left")
     ax.set_xlabel("Injected period (days)", color=MUTED, fontsize=9)
     ax.grid(axis="y", color=GRID, lw=0.8)

@@ -8,20 +8,21 @@
     "decimate": "mean",
     "stellarDensity": 1.41,
     "densityFraction": 0.3,
-    "eventConsistency": true
+    "eventConsistency": true,
+    "foldedSeeds": true
   },
   "summary": {
     "n": 720,
     "observable": 190,
-    "recovered": 20,
-    "inAliasSet": 75,
-    "aliasTop1": 32,
-    "aliasTop3": 39,
-    "rate": 0.027777777777777776,
-    "conditionalRate": 0.10526315789473684,
+    "recovered": 23,
+    "inAliasSet": 86,
+    "aliasTop1": 24,
+    "aliasTop3": 30,
+    "rate": 0.03194444444444444,
+    "conditionalRate": 0.12105263157894737,
     "descriptiveInterval": [
-      0.01805248902531962,
-      0.042515458437219135
+      0.02137894099725162,
+      0.047478112811205904
     ],
     "errors": 0
   },
@@ -32,9 +33,9 @@
       "n": 48,
       "observable": 39,
       "recovered": 0,
-      "inAliasSet": 6,
-      "aliasTop1": 6,
-      "aliasTop3": 6,
+      "inAliasSet": 16,
+      "aliasTop1": 0,
+      "aliasTop3": 0,
       "rate": 0.0,
       "conditionalRate": 0.0,
       "descriptiveInterval": [
@@ -48,15 +49,15 @@
       "depth": 0.001,
       "n": 48,
       "observable": 39,
-      "recovered": 3,
-      "inAliasSet": 20,
-      "aliasTop1": 11,
-      "aliasTop3": 13,
-      "rate": 0.0625,
-      "conditionalRate": 0.07692307692307693,
+      "recovered": 5,
+      "inAliasSet": 14,
+      "aliasTop1": 6,
+      "aliasTop3": 8,
+      "rate": 0.10416666666666667,
+      "conditionalRate": 0.1282051282051282,
       "descriptiveInterval": [
-        0.021482843131227225,
-        0.1683569766274222
+        0.045321050901178245,
+        0.2216768812614093
       ],
       "errors": 0
     },
@@ -65,15 +66,15 @@
       "depth": 0.003,
       "n": 48,
       "observable": 38,
-      "recovered": 14,
-      "inAliasSet": 26,
-      "aliasTop1": 15,
-      "aliasTop3": 18,
-      "rate": 0.2916666666666667,
-      "conditionalRate": 0.3684210526315789,
+      "recovered": 16,
+      "inAliasSet": 27,
+      "aliasTop1": 18,
+      "aliasTop3": 20,
+      "rate": 0.3333333333333333,
+      "conditionalRate": 0.42105263157894735,
       "descriptiveInterval": [
-        0.18241416061863377,
-        0.43179527736167544
+        0.2167660137089678,
+        0.47460153667527943
       ],
       "errors": 0
     },
@@ -83,7 +84,7 @@
       "n": 48,
       "observable": 18,
       "recovered": 0,
-      "inAliasSet": 1,
+      "inAliasSet": 4,
       "aliasTop1": 0,
       "aliasTop3": 0,
       "rate": 0.0,
@@ -99,15 +100,15 @@
       "depth": 0.001,
       "n": 48,
       "observable": 15,
-      "recovered": 1,
-      "inAliasSet": 5,
+      "recovered": 0,
+      "inAliasSet": 6,
       "aliasTop1": 0,
       "aliasTop3": 1,
-      "rate": 0.020833333333333332,
-      "conditionalRate": 0.06666666666666667,
+      "rate": 0.0,
+      "conditionalRate": 0.0,
       "descriptiveInterval": [
-        0.003687015979399688,
-        0.10899469137531158
+        0,
+        0.0741026511527422
       ],
       "errors": 0
     },
@@ -117,7 +118,7 @@
       "n": 48,
       "observable": 15,
       "recovered": 1,
-      "inAliasSet": 7,
+      "inAliasSet": 8,
       "aliasTop1": 0,
       "aliasTop3": 1,
       "rate": 0.020833333333333332,
@@ -185,7 +186,7 @@
       "n": 48,
       "observable": 3,
       "recovered": 0,
-      "inAliasSet": 0,
+      "inAliasSet": 1,
       "aliasTop1": 0,
       "aliasTop3": 0,
       "rate": 0.0,
@@ -288,9 +289,9 @@
       "n": 90,
       "observable": 12,
       "recovered": 1,
-      "inAliasSet": 1,
-      "aliasTop1": 1,
-      "aliasTop3": 1,
+      "inAliasSet": 2,
+      "aliasTop1": 2,
+      "aliasTop3": 2,
       "rate": 0.011111111111111112,
       "conditionalRate": 0.08333333333333333,
       "descriptiveInterval": [
@@ -304,7 +305,7 @@
       "n": 90,
       "observable": 29,
       "recovered": 3,
-      "inAliasSet": 19,
+      "inAliasSet": 27,
       "aliasTop1": 2,
       "aliasTop3": 4,
       "rate": 0.03333333333333333,
@@ -319,15 +320,15 @@
       "tic": "277103955",
       "n": 90,
       "observable": 22,
-      "recovered": 5,
-      "inAliasSet": 17,
+      "recovered": 6,
+      "inAliasSet": 20,
       "aliasTop1": 5,
       "aliasTop3": 5,
-      "rate": 0.05555555555555555,
-      "conditionalRate": 0.22727272727272727,
+      "rate": 0.06666666666666667,
+      "conditionalRate": 0.2727272727272727,
       "descriptiveInterval": [
-        0.023960618284343184,
-        0.12353899809048416
+        0.030909506550389258,
+        0.1379026194150674
       ],
       "errors": 0
     },
@@ -336,9 +337,9 @@
       "n": 90,
       "observable": 25,
       "recovered": 1,
-      "inAliasSet": 14,
-      "aliasTop1": 12,
-      "aliasTop3": 14,
+      "inAliasSet": 4,
+      "aliasTop1": 1,
+      "aliasTop3": 3,
       "rate": 0.011111111111111112,
       "conditionalRate": 0.04,
       "descriptiveInterval": [
@@ -351,15 +352,15 @@
       "tic": "41227743",
       "n": 90,
       "observable": 23,
-      "recovered": 2,
-      "inAliasSet": 6,
-      "aliasTop1": 2,
-      "aliasTop3": 3,
-      "rate": 0.022222222222222223,
-      "conditionalRate": 0.08695652173913043,
+      "recovered": 3,
+      "inAliasSet": 8,
+      "aliasTop1": 4,
+      "aliasTop3": 4,
+      "rate": 0.03333333333333333,
+      "conditionalRate": 0.13043478260869565,
       "descriptiveInterval": [
-        0.006115313794863603,
-        0.07744677380807581
+        0.011400183632439498,
+        0.09347441356112923
       ],
       "errors": 0
     },
@@ -367,15 +368,15 @@
       "tic": "150428135",
       "n": 90,
       "observable": 27,
-      "recovered": 5,
-      "inAliasSet": 14,
+      "recovered": 6,
+      "inAliasSet": 21,
       "aliasTop1": 7,
       "aliasTop3": 9,
-      "rate": 0.05555555555555555,
-      "conditionalRate": 0.18518518518518517,
+      "rate": 0.06666666666666667,
+      "conditionalRate": 0.2222222222222222,
       "descriptiveInterval": [
-        0.023960618284343184,
-        0.12353899809048416
+        0.030909506550389258,
+        0.1379026194150674
       ],
       "errors": 0
     },

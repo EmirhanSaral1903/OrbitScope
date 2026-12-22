@@ -15,6 +15,8 @@
    "tmag": 9.9858,
    "sectors": 34,
    "nullSnr": 8.526170207156742,
+   "noise6hPpm": 165.12841846097294,
+   "searchable": true,
    "signals": [
     {
      "period": 143.7398817951467,
@@ -230,6 +232,8 @@
    "tmag": 8.0916,
    "sectors": 32,
    "nullSnr": 5.663595137102447,
+   "noise6hPpm": 168.22820621928594,
+   "searchable": true,
    "signals": []
   },
   {
@@ -237,6 +241,8 @@
    "tmag": 10.0746,
    "sectors": 33,
    "nullSnr": 11.00521061374376,
+   "noise6hPpm": 94.9222707156213,
+   "searchable": true,
    "signals": [
     {
      "period": 262.1173571940496,
@@ -448,6 +454,8 @@
    "tmag": 9.4126,
    "sectors": 31,
    "nullSnr": null,
+   "noise6hPpm": 94.1806527678443,
+   "searchable": true,
    "signals": [
     {
      "period": 295.54975967382325,
@@ -639,6 +647,8 @@
    "tmag": 9.2656,
    "sectors": 32,
    "nullSnr": null,
+   "noise6hPpm": 2907.908405578584,
+   "searchable": false,
    "signals": []
   },
   {
@@ -646,6 +656,8 @@
    "tmag": 10.2639,
    "sectors": 35,
    "nullSnr": null,
+   "noise6hPpm": 642.1152272440179,
+   "searchable": false,
    "signals": []
   },
   {
@@ -653,6 +665,8 @@
    "tmag": 9.5284,
    "sectors": 35,
    "nullSnr": 57.308307088800746,
+   "noise6hPpm": 912.7802036011349,
+   "searchable": false,
    "signals": [
     {
      "period": 53.12941041673313,
@@ -1150,6 +1164,8 @@
    "tmag": 10.1084,
    "sectors": 33,
    "nullSnr": 23.063227299848606,
+   "noise6hPpm": 87.09492685717657,
+   "searchable": true,
    "signals": [
     {
      "period": 244.68961815657556,
@@ -1441,6 +1457,8 @@
    "tmag": 9.6257,
    "sectors": 32,
    "nullSnr": null,
+   "noise6hPpm": 183.31788238636173,
+   "searchable": true,
    "signals": []
   },
   {
@@ -1448,6 +1466,8 @@
    "tmag": 10.0411,
    "sectors": 34,
    "nullSnr": 9.988762638137356,
+   "noise6hPpm": 5918.198223364057,
+   "searchable": false,
    "signals": [
     {
      "period": 294.5399090912751,
@@ -3171,6 +3191,8 @@
    "tmag": 10.1343,
    "sectors": 32,
    "nullSnr": null,
+   "noise6hPpm": 140.25444747340958,
+   "searchable": true,
    "signals": [
     {
      "period": 13.510189256709518,
@@ -3729,6 +3751,8 @@
    "tmag": 10.1657,
    "sectors": 33,
    "nullSnr": 8.641053257837397,
+   "noise6hPpm": 127.78005763742651,
+   "searchable": true,
    "signals": [
     {
      "period": 271.8583913711091,
@@ -4406,6 +4430,8 @@
    "tmag": 10.0264,
    "sectors": 33,
    "nullSnr": 7.707556768761525,
+   "noise6hPpm": 91.43835042033291,
+   "searchable": true,
    "signals": [
     {
      "period": 243.79481148770776,
@@ -4620,6 +4646,8 @@
    "tmag": 8.4212,
    "sectors": 34,
    "nullSnr": null,
+   "noise6hPpm": 267.4624228133479,
+   "searchable": true,
    "signals": []
   },
   {
@@ -4627,6 +4655,8 @@
    "tmag": 9.1279,
    "sectors": 34,
    "nullSnr": null,
+   "noise6hPpm": 116.08127285538964,
+   "searchable": true,
    "signals": []
   },
   {
@@ -4634,6 +4664,8 @@
    "tmag": 10.0232,
    "sectors": 33,
    "nullSnr": 4.643376557012227,
+   "noise6hPpm": 93.66346269448005,
+   "searchable": true,
    "signals": [
     {
      "period": 217.10012140105235,
@@ -4921,6 +4953,8 @@
    "tmag": 9.0729,
    "sectors": 33,
    "nullSnr": null,
+   "noise6hPpm": 124.57888534686293,
+   "searchable": true,
    "signals": []
   },
   {
@@ -4928,6 +4962,8 @@
    "tmag": 9.4744,
    "sectors": 34,
    "nullSnr": 16.956628636077298,
+   "noise6hPpm": 169.88949854793756,
+   "searchable": true,
    "signals": [
     {
      "period": 226.43848889955598,
@@ -5131,6 +5167,8 @@
    "tmag": 9.9971,
    "sectors": 33,
    "nullSnr": 10.224952210075445,
+   "noise6hPpm": 87.94362152434934,
+   "searchable": true,
    "signals": [
     {
      "period": 182.0872017828926,
@@ -5208,6 +5246,8 @@
    "tmag": 9.336,
    "sectors": 33,
    "nullSnr": 7.321730521920682,
+   "noise6hPpm": 82.54937990747159,
+   "searchable": true,
    "signals": [
     {
      "period": 133.21755954164112,
@@ -5311,6 +5351,8 @@
    "tmag": 9.5468,
    "sectors": 33,
    "nullSnr": null,
+   "noise6hPpm": 2483.5910059828075,
+   "searchable": false,
    "signals": []
   },
   {
@@ -5318,6 +5360,8 @@
    "tmag": 10.4486,
    "sectors": 34,
    "nullSnr": 30.165174577237636,
+   "noise6hPpm": 133.26174173267745,
+   "searchable": true,
    "signals": [
     {
      "period": 174.19074399872628,
@@ -5556,6 +5600,8 @@
    "tmag": 10.4304,
    "sectors": 32,
    "nullSnr": 12.998409732103461,
+   "noise6hPpm": 107.29180493467534,
+   "searchable": true,
    "signals": [
     {
      "period": 105.35728509830862,
@@ -5914,6 +5960,8 @@
    "tmag": 10.4332,
    "sectors": 33,
    "nullSnr": 52.56799345666487,
+   "noise6hPpm": 270.73407198980755,
+   "searchable": true,
    "signals": [
     {
      "period": 190.9613329517066,
@@ -6096,6 +6144,8 @@
    "tmag": 10.1618,
    "sectors": 32,
    "nullSnr": 14.158044420943881,
+   "noise6hPpm": 115.6138745618846,
+   "searchable": true,
    "signals": [
     {
      "period": 276.0500428701705,
@@ -6432,6 +6482,8 @@
    "tmag": 9.4995,
    "sectors": 34,
    "nullSnr": null,
+   "noise6hPpm": 214.4921877459998,
+   "searchable": true,
    "signals": []
   },
   {
@@ -6439,6 +6491,8 @@
    "tmag": 8.9374,
    "sectors": 33,
    "nullSnr": 2.784255327714401,
+   "noise6hPpm": 176.68427503871098,
+   "searchable": true,
    "signals": []
   },
   {
@@ -6446,6 +6500,8 @@
    "tmag": 9.6186,
    "sectors": 33,
    "nullSnr": 7.131196336330586,
+   "noise6hPpm": 85.02353997719683,
+   "searchable": true,
    "signals": [
     {
      "period": 270.8115560120841,
@@ -6652,6 +6708,8 @@
    "tmag": 10.2862,
    "sectors": 33,
    "nullSnr": 25.81290042400298,
+   "noise6hPpm": 226.1212791823464,
+   "searchable": true,
    "signals": [
     {
      "period": 292.9478959500784,
@@ -6814,6 +6872,8 @@
    "tmag": 10.328,
    "sectors": 33,
    "nullSnr": 71.01003187201633,
+   "noise6hPpm": 849.1840094202082,
+   "searchable": false,
    "signals": [
     {
      "period": 231.47577018521517,

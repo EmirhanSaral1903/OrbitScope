@@ -1,6 +1,6 @@
 # OrbitScope: technical report
 
-This report describes the transit-search methods in OrbitScope 4.7 and the tests used to measure them. The Turkish research notes in [research.md](research.md) hold the full history, including earlier versions. All numbers below come from files under [data/](../data/) and can be regenerated with the commands in the last section.
+This report describes the transit-search methods in OrbitScope 4.8 and the tests used to measure them. The Turkish research notes in [research.md](research.md) hold the full history, including earlier versions. All numbers below come from files under [data/](../data/) and can be regenerated with the commands in the last section.
 
 OrbitScope is a research and teaching tool. Its scores are not calibrated planet probabilities or false-alarm probabilities, and no planet has been confirmed with it.
 
@@ -41,6 +41,8 @@ OrbitScope is a research and teaching tool. Its scores are not calibrated planet
   - no dip remains.
 
   A signal is marked systematic when at least half of its events are flagged. The check also reports a χ² test of per-event depths and the number of predicted events with no dip.
+- **Folded seeds** (`foldedSeeds`, on by default since 4.8). Once per call, astropy BLS runs on 0.04 d bins for periods with at least three transits in the baseline (step: the epoch drifts by 25 % of a Sun-like central duration over the baseline; about 74,000 periods and 18 s for 35 sectors). The 20 strongest distinct peaks join the pair seeds and go through the same scoring, veto and refinement. With folded seeds, a signal with at least three covered events is accepted even if fewer than two single events reach 3σ.
+- **Searchability.** The result reports the 6 h noise (bin scatter × red-noise β at 0.24 d) and `searchable` (≤ 500 ppm). The threshold is a rounded value from the 4.7 completeness test, in which no injection was recovered on the six stars above 600 ppm; it is not calibrated.
 - **Missing-event veto** (`eventConsistency`, on by default since 4.7). A predicted event is well covered when it has at least 3 points and at least half the median event coverage. Well-covered events shallower than half the mean depth are combined; if their combined depth lies more than 3σ (red-noise errors) below half the mean depth, the period is rejected. Partly covered events are ignored, because a box fitted to a partial event is biased.
 
 ### 2.3 Other tools
@@ -96,24 +98,24 @@ In version 4.2 the logistic model was trained on only 50 development targets, an
 
 ### 3.3 Long-period injections
 
-All numbers in 3.3 and 3.4 are with the missing-event veto (4.7). Without it they were 192 / 211 / 246 / 309 and 20 / 33 / 40 / 76 in the first table, and 13 / 14 / 16 for the masked row in 3.4.
+All numbers in 3.3 and 3.4 are with the missing-event veto (4.7) and folded seeds (4.8). With the veto only (4.7) they were 199 / 219 / 260 / 333 and 20 / 32 / 39 / 75 in the first table; before the veto, 192 / 211 / 246 / 309 and 20 / 33 / 40 / 76. In validation5 the drop in "ranked first" (32 → 24) comes from one host (TIC 374829238, 30 d): 4.7 also missed those injections but reported a pair at 30.2 d with the wrong epoch, which the alias metric counted; 4.8 reports a 30.39 d, 2.2 h systematic pair (SNR 9.4) there.
 
 - **Long benchmark.** Two hosts, seven SPOC sectors and 973 observable trials (at least two transits in the data).
 - **Independent-host study (validation5).** Eight further hosts and 190 observable trials.
 
 | Experiment | Correct period | True period ranked first | True period in top 3 | True period in alias list |
 | --- | --- | --- | --- | --- |
-| Long benchmark (973) | 199 | 219 | 260 | 333 |
-| validation5 (190) | 20 | 32 | 39 | 75 |
+| Long benchmark (973) | 210 | 220 | 261 | 342 |
+| validation5 (190) | 23 | 24 | 30 | 86 |
 
 Long benchmark by period (first / top 3 / in alias list):
 
 | Period | First | Top 3 | In alias list |
 | --- | --- | --- | --- |
-| 14 d | 152 | 152 | 152 |
-| 30 d | 64 | 96 | 111 |
+| 14 d | 153 | 153 | 153 |
+| 30 d | 64 | 97 | 113 |
 | 60 d | 3 | 4 | 45 |
-| 100 d | 0 | 8 | 23 |
+| 100 d | 0 | 7 | 29 |
 
 The alias ranking was identical for α = 0, −2/3 and −5/3. When b is unknown, the duration likelihood already falls with P. In practice the ranking therefore prefers the shortest allowed alias. It helps at 30 d but does almost nothing at 60–100 d.
 
@@ -126,13 +128,13 @@ The alias ranking was identical for α = 0, −2/3 and −5/3. When b is unknown
 | Setting | Recovered | Other planet found | True period ranked first | True period in alias list |
 | --- | --- | --- | --- | --- |
 | Blind | 10/30 | 4/30 | 11/30 | 12/30 |
-| Known siblings masked | 12/30 | — | 13/30 | 15/30 |
+| Known siblings masked | 13/30 | — | 14/30 | 16/30 |
 
 With siblings masked, results by period bin are:
 
 | Period | Recovered | True period ranked first |
 | --- | --- | --- |
-| 20–40 d | 9/17 | 10/17 |
+| 20–40 d | 10/17 | 11/17 |
 | 40–100 d | 3/10 | 3/10 |
 | 100–300 d | 0/3 | 0/3 |
 
@@ -143,7 +145,7 @@ Causes of failure:
 - **TOI-1338 b.** The search returns the 14.6 d eclipsing binary that this circumbinary planet orbits.
 - **GJ 143 b.** On this bright host a 289.6 d pair of systematic events wins, with SNR 48.5.
 - **Kepler-1515 b.** The search returns a different event pair: its period is 0.5 % off and its epoch is off by 24 d. This counts as a miss.
-- **TOI-1246 e (with the veto).** Found at three times its period (113.7 d), counted as a harmonic.
+- **TOI-1246 e.** With the veto only (4.7) it was found at three times its period; with folded seeds (4.8) it is recovered again when siblings are masked.
 
 The sample is small, so the confidence intervals are wide. It is selected by brightness, depth and alphabetical order, and it includes planets that TESS itself discovered.
 
@@ -158,8 +160,9 @@ The sample is small, so the confidence intervals are wide. It is selected by bri
 | Short, β-scaled SNR (4.3) | 6.1 | 9.7 | 20.1 |
 | Long, β-scaled SNR (4.3) | — | 9.4 | 33.3 |
 | Long, β-scaled SNR, missing-event veto (4.7) | — | 8.9 | 15.8 |
+| Long, veto and folded seeds (4.8) | — | 9.6 | 17.7 |
 
-With the veto, the 99th percentile of the long null falls from 28.0 to 11.1; the 33.3 null on π Men disappears (its largest null is now 7.0).
+With the veto, the 99th percentile of the long null falls from 28.0 to 11.1; the 33.3 null on π Men disappears (its largest null is now 7.0). Folded seeds raise it again to 13.7; the largest value (17.7) comes from TIC 374829238, which has a strong 30.39 d systematic pair.
 
 The null level depends strongly on the star. A fixed SNR threshold is therefore not a false-alarm probability. This is why the app reports a per-target null.
 
@@ -182,34 +185,34 @@ Masking 1 d after each data gap lowers this curve's null SNR from 20.1 to 8.2. A
 
 ### 3.7 Multiple signals, event checks and all sectors (`data/real-long`)
 
-Same 30 known planets as in 3.4, with the missing-event veto (4.7).
+Same 30 known planets as in 3.4, with the missing-event veto and folded seeds (4.8).
 
 **Searching again after masking** (first 14 sectors, blind):
 
 | Measure | One signal | Three signals |
 | --- | --- | --- |
-| Correct period | 10/30 | 13/30 |
-| True period ranked first among aliases | 11/30 | 14/30 |
+| Correct period | 10/30 | 12/30 |
+| True period ranked first among aliases | 11/30 | 13/30 |
 
-Three signals (13/30) do slightly better than masking known siblings by hand with one signal (12/30). The cost is extra signals: of the 37 second and third signals, 11 match a known planet.
+Three signals reach about the result of masking known siblings by hand with one signal (13/30). The cost is extra signals: of the 45 second and third signals, 14 match a known planet.
 
-**Filters** on the 62 signals of the blind three-signal run. A signal "matches" when its period is within 1 % of ½, 1, 2 or 3 times a known planet's period; epochs are not checked.
+**Filters** on the 75 signals of the blind three-signal run. A signal "matches" when its period is within 1 % of ½, 1, 2 or 3 times a known planet's period; epochs are not checked.
 
-| Filter | Matching a known planet (26) | Not matching (36) |
+| Filter | Matching a known planet (31) | Not matching (44) |
 | --- | --- | --- |
-| SNR > 1.5 × null | 20 | 10 |
-| Event check clean | 22 | 9 |
-| Both | 19 | 6 |
+| SNR > 1.5 × null | 18 | 10 |
+| Event check clean | 27 | 16 |
+| Both | 17 | 6 |
 
 **All sectors.** All available sectors were used: SPOC 2-min where it exists, otherwise TESS-SPOC FFI light curves (HLSP; Caldwell et al. 2020).
 
 | Setting | First 14 sectors | All sectors |
 | --- | --- | --- |
-| Blind, first signal | 10/30 | 12/30 |
-| Blind, any of 3 signals | 13/30 | 15/30 |
-| Siblings masked | 12/30 | 15/30 |
+| Blind, first signal | 10/30 | 13/30 |
+| Blind, any of 3 signals | 12/30 | 15/30 |
+| Siblings masked | 13/30 | 16/30 |
 
-The blind gains (KOI-319 b and TIC 245076932 b) came from targets whose number of observed transits increased: from 3 to 7 and from 2 to 5. Recovery at 100–300 d stays at 0/3.
+Two of the three gains (KOI-319 b and TIC 245076932 b) come from targets whose number of observed transits increased: from 3 to 7 and from 2 to 5. The third, Kepler-522 b (6 transits in both), is recovered with all sectors only since folded seeds were added. Recovery at 100–300 d stays at 0/3.
 
 ### 3.8 False-positive features (`data/tess-benchmark/fp-features.json`)
 
@@ -265,37 +268,42 @@ None of the four has a TOI, CTOI or follow-up entry in ExoFOP, and none is in th
 
 **Conclusion.** The search produced no planet candidate. This does not mean these stars have no planets; 3.10 gives the completeness.
 
-### 3.10 Completeness of the blind search (`completeness.py`, `data/duo-search/completeness.json`)
+### 3.10 Completeness of the blind search (`completeness.py`, `data/duo-search/completeness*.json`)
 
 Transits were injected into the same TESS-SPOC light curves of the 30 blind-search stars, and the registered criteria (`criteria()` in `duo-search.py`) were applied unchanged. The event check reads the FITS flux with the same transit multiplied in.
 
 - Grid: P = 25, 50, 100, 200 d; R = 2, 3, 4, 6 R⊕; three trials per star and cell (1440 trials). Depth (R/R★)² with the TIC radius; duration = central duration × √(1 − b²), b ~ U(0, 0.9), TIC density; uniform epoch.
-- A trial is recovered when one of the three reported signals matches the period (1 %) and epoch and passes every criterion. The null SNR is the star's uninjected value.
-- The search is the 4.7 version (veto on). The registered version was not measured separately; it gives the same candidate list on these stars.
+- A trial is recovered when one of the three reported signals matches the period (1 %) and epoch and passes every criterion. The null SNR is the star's uninjected value from the same pipeline.
+- Two pipelines were measured with the same trials: 4.7 (veto, event pairs only) and 4.8 (veto and folded seeds; the event criterion accepts three or more covered events). The registered pipeline was not measured separately; all three give the same candidate list on these stars.
+
+Recovered / 90 trials (4.7 → 4.8):
 
 | P \ R | 2 R⊕ | 3 R⊕ | 4 R⊕ | 6 R⊕ |
 | --- | --- | --- | --- | --- |
-| 25 d | 0/90 | 6/90 | 30/90 | 55/90 |
-| 50 d | 1/90 | 9/90 | 22/90 | 57/90 |
-| 100 d | 1/90 | 6/90 | 14/90 | 52/90 |
-| 200 d | 0/90 | 4/89 | 8/90 | 30/90 |
+| 25 d | 0 → 3 | 6 → 14 | 30 → 38 | 55 → 63 |
+| 50 d | 1 → 3 | 9 → 9 | 22 → 24 | 57 → 57 |
+| 100 d | 1 → 1 | 6 → 6 | 14 → 14 | 52 → 45 |
+| 200 d | 0 → 0 | 4 → 3 | 8 → 7 | 30 → 28 |
 
-Median depths are 114, 257, 457 and 1029 ppm for 2, 3, 4 and 6 R⊕. Of the 80 trials found but rejected, 69 failed the null ratio, 11 the event check and 6 the SNR threshold.
+Median depths are 114, 257, 457 and 1029 ppm for 2, 3, 4 and 6 R⊕.
 
-Recovery by expected single-event SNR (bin noise of the uninjected curve, red-noise β, number of 0.02 d bins per event):
+![Completeness of the blind search](figures/completeness.png)
+
+Recovery by expected single-event SNR (bin noise of the uninjected curve, red-noise β, number of 0.02 d bins per event), 4.7 → 4.8:
 
 | Single-event SNR | Observable | Recovered | Found but rejected |
 | --- | --- | --- | --- |
-| < 3 | 726 | 0 | 0 |
-| 3–5 | 217 | 10 | 4 |
-| 5–7 | 119 | 34 | 18 |
-| 7–10 | 137 | 80 | 28 |
-| 10–20 | 151 | 104 | 20 |
-| ≥ 20 | 89 | 67 | 10 |
+| < 3 | 726 | 0 → 5 | 0 → 42 |
+| 3–5 | 217 | 10 → 28 | 4 → 59 |
+| 5–7 | 119 | 34 → 39 | 18 → 26 |
+| 7–10 | 137 | 80 → 75 | 28 → 36 |
+| 10–20 | 151 | 104 → 101 | 20 → 25 |
+| ≥ 20 | 89 | 67 → 67 | 10 → 15 |
 
-- Completeness follows the single-event SNR, not the folded SNR. The long search builds periods from pairs of events that each reach SNR 5, so a planet with 30 weak transits at 25 d, easily seen in a folded search, is missed by design. Short and intermediate periods with many transits need a folded search (BLS/TLS).
-- Six of the 30 stars have bin noise of 1400–10,000 ppm (variable stars and the eclipsing binary TIC 141026959); no injection was recovered on them.
-- **Upper limit.** The empty result excludes 6 R⊕ planets at 25–100 d on these stars with roughly 60 % probability per star, and says almost nothing about 2–3 R⊕ planets. With 90 trials per cell the uncertainty is about ±10 percentage points.
+- In 4.7, completeness followed the single-event SNR: periods were built only from pairs of events that each reach SNR 5. Folded seeds lift recovery where it was expected, at 25 d for 3–6 R⊕ (+8 trials per cell); the total rises from 295 to 315.
+- The gain is capped by the registered thresholds, not by detection. Trials found but rejected rise from 80 to 203 (SNR < 1.5 × null 198, SNR < 10 73). The folded search also finds stronger dips in the inverted curves, so the median null rises from 7.5 to 9.2; in 4.7, 12 stars had no null at all. This costs 7 trials at 100 d, 6 R⊕.
+- Six of the 30 stars have a 6 h noise of 640–5900 ppm (variable stars and the eclipsing binary TIC 141026959) and are now marked not searchable. Almost no injection is recovered on them.
+- **Upper limit.** On the 24 searchable stars, the empty result excludes 6 R⊕ planets at 25 d with about 88 % probability per star (63/72), at 100 d with about 62 %, and says little about 2–3 R⊕ planets (≤ 20 %). With 72–90 trials per cell the uncertainty is about ±10 percentage points.
 
 ## 4. Limitations
 
@@ -307,13 +315,15 @@ Recovery by expected single-event SNR (bin noise of the uninjected curve, red-no
 - In the TESS benchmark, catalogue features (contamination ratio, implied radius) carry almost all of the CP/FP separation. Light-curve features, ModShift included, add little. TFOPWG uses the same quantities, so part of the separation is circular.
 - The missing-event veto ignores partly covered events. Predicted events at gap edges can therefore still be missing without penalty (TIC 294979328 in the blind search). A softer penalty based on the scatter of event depths cost known planets (13 → 10 of 30), because red noise makes real event depths scatter by 4–5 times their formal errors.
 - Scattered light and data-gap edges are the dominant source of false long-period signals in the blind search.
-- The long search needs each event to reach SNR 5 on its own. Its completeness for many-transit, shallow signals is far below that of a folded search, and it is near zero on variable stars.
+- Before 4.8 the long search needed each event to reach SNR 5 on its own. Folded seeds remove that limit, but the fixed SNR ≥ 10 and 1.5 × null thresholds now reject most of the extra detections. A per-star threshold calibrated by injection would be the next step.
+- Variable stars are not modelled; the search only marks them (`searchable`).
 
 ## 5. Reproducing the results
 
 ```sh
 npm test
 python -m unittest discover -s tests -p "test_*.py"
+pip install -r requirements-figures.txt  # only for the figure step
 node reproduce.js --stage all
 ```
 
