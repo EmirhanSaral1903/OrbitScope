@@ -1,0 +1,207 @@
+{
+ "method": "TESS EB catalogue v1.0 (sectors 1-26) and Gaia DR3 RUWE > 1.4.",
+ "benchmark": {
+  "confirmed": {
+   "n": 250,
+   "inEbCatalogue": 13,
+   "ruweAbove14": 15,
+   "withRuwe": 250
+  },
+  "falsePositive": {
+   "n": 250,
+   "inEbCatalogue": 21,
+   "ruweAbove14": 62,
+   "withRuwe": 246
+  }
+ },
+ "realLong": {
+  "n": 30,
+  "inEbCatalogue": 3,
+  "ruweAbove14": 4,
+  "withRuwe": 30
+ },
+ "blindSearch": [
+  {
+   "tic": "40802388",
+   "ebCatalogue": null,
+   "ruwe": 5.9203486,
+   "candidates": []
+  },
+  {
+   "tic": "40719527",
+   "ebCatalogue": null,
+   "ruwe": 0.7649449,
+   "candidates": []
+  },
+  {
+   "tic": "294781073",
+   "ebCatalogue": null,
+   "ruwe": 0.8883823,
+   "candidates": []
+  },
+  {
+   "tic": "40897656",
+   "ebCatalogue": null,
+   "ruwe": 0.7345528,
+   "candidates": []
+  },
+  {
+   "tic": "140690389",
+   "ebCatalogue": null,
+   "ruwe": 0.9264014,
+   "candidates": []
+  },
+  {
+   "tic": "231084221",
+   "ebCatalogue": null,
+   "ruwe": 1.2080997,
+   "candidates": []
+  },
+  {
+   "tic": "141026959",
+   "ebCatalogue": null,
+   "ruwe": 1.0503681,
+   "candidates": [
+    53.12941041673313
+   ]
+  },
+  {
+   "tic": "231073416",
+   "ebCatalogue": null,
+   "ruwe": 1.1805376,
+   "candidates": []
+  },
+  {
+   "tic": "55525364",
+   "ebCatalogue": null,
+   "ruwe": 0.86987424,
+   "candidates": []
+  },
+  {
+   "tic": "55451784",
+   "ebCatalogue": null,
+   "ruwe": 1.0423161,
+   "candidates": []
+  },
+  {
+   "tic": "370100001",
+   "ebCatalogue": null,
+   "ruwe": 1.1249279,
+   "candidates": []
+  },
+  {
+   "tic": "30531008",
+   "ebCatalogue": null,
+   "ruwe": 0.7908567,
+   "candidates": []
+  },
+  {
+   "tic": "370221017",
+   "ebCatalogue": null,
+   "ruwe": 1.5926296,
+   "candidates": []
+  },
+  {
+   "tic": "55400261",
+   "ebCatalogue": null,
+   "ruwe": 2.7054012,
+   "candidates": []
+  },
+  {
+   "tic": "55399514",
+   "ebCatalogue": null,
+   "ruwe": 1.0044173,
+   "candidates": []
+  },
+  {
+   "tic": "294979328",
+   "ebCatalogue": null,
+   "ruwe": 0.7832995,
+   "candidates": []
+  },
+  {
+   "tic": "30192406",
+   "ebCatalogue": null,
+   "ruwe": 1.8555889,
+   "candidates": []
+  },
+  {
+   "tic": "55452503",
+   "ebCatalogue": null,
+   "ruwe": 9.979409,
+   "candidates": []
+  },
+  {
+   "tic": "55651876",
+   "ebCatalogue": null,
+   "ruwe": 1.015505,
+   "candidates": []
+  },
+  {
+   "tic": "30469454",
+   "ebCatalogue": null,
+   "ruwe": 0.85453445,
+   "candidates": []
+  },
+  {
+   "tic": "38811249",
+   "ebCatalogue": null,
+   "ruwe": 0.8952233,
+   "candidates": []
+  },
+  {
+   "tic": "38943958",
+   "ebCatalogue": null,
+   "ruwe": 0.9819835,
+   "candidates": []
+  },
+  {
+   "tic": "55605074",
+   "ebCatalogue": null,
+   "ruwe": 0.8235617,
+   "candidates": []
+  },
+  {
+   "tic": "140633209",
+   "ebCatalogue": null,
+   "ruwe": 0.93801063,
+   "candidates": []
+  },
+  {
+   "tic": "294872166",
+   "ebCatalogue": null,
+   "ruwe": 2.9518418,
+   "candidates": []
+  },
+  {
+   "tic": "38843180",
+   "ebCatalogue": null,
+   "ruwe": 1.8624856,
+   "candidates": []
+  },
+  {
+   "tic": "55850719",
+   "ebCatalogue": null,
+   "ruwe": 0.8232546,
+   "candidates": []
+  },
+  {
+   "tic": "30106967",
+   "ebCatalogue": null,
+   "ruwe": 0.8715348,
+   "candidates": []
+  },
+  {
+   "tic": "141024724",
+   "ebCatalogue": null,
+   "ruwe": 0.85468096,
+   "candidates": []
+  },
+  {
+   "tic": "471015740",
+   "ebCatalogue": null,
+   "ruwe": null,
+   "candidates": []
+  }
+ ]
+}

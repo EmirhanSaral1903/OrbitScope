@@ -117,8 +117,15 @@ def consistency(events):
     )
 
 
-def check(sectors, signal):
-    """sectors: [{source, start, end}]; signal: {period, epoch, duration (hours)}."""
+def transit_shape(t, period, epoch, hours, depth):
+    """Trapezoid transit (28 % ingress), the same shape long-injections.py injects."""
+    delta = (t - epoch + period / 2) % period - period / 2
+    return 1 - depth * np.clip((hours / 48 - np.abs(delta)) / (hours / 48 * 0.28), 0, 1)
+
+
+def check(sectors, signal, inject=None):
+    """sectors: [{source, start, end}]; signal: {period, epoch, duration (hours)}.
+    inject: optional {period, epoch, hours, depth}, multiplied into PDCSAP_FLUX (injection tests)."""
     p, e, hours = float(signal["period"]), float(signal["epoch"]), float(signal["duration"])
     events = []
     for s in sectors:
@@ -126,6 +133,10 @@ def check(sectors, signal):
         if not epochs:
             continue
         c = columns(fetch(s["source"]))
+        if inject:
+            c["PDCSAP_FLUX"] = c["PDCSAP_FLUX"] * transit_shape(
+                c["TIME"], inject["period"], inject["epoch"], inject["hours"], inject["depth"]
+            )
         for epoch in epochs:
             r = event(c, epoch, hours)
             if r:

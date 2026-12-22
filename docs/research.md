@@ -14,6 +14,103 @@ OrbitScope, ışık eğrilerindeki geçiş sinyallerini inceler. Bir sinyalin ad
 
 ## Sonuçları nasıl okumalı?
 
+### OrbitScope 4.7: eksik olay vetosu, tamlık, Gaia RUWE ve TESS EB kataloğu
+
+**Eksik olay vetosu** (`long-search.py`, `eventConsistency`, varsayılan açık). Bir periyot adayı, iyi kapsanan ama düşüş göstermeyen öngörülen olayları artık hesaba katar:
+
+- İyi kapsanan olay: en az 3 nokta ve medyan olay kapsamasının en az yarısı. Kısmen kapsanan olaylar atlanır, çünkü kutu modeli onlarda yanlı derinlik verir.
+- "Zayıf" olay: derinliği ortalama derinliğin yarısından az olan iyi kapsanan olay.
+- Zayıf olayların birleşik derinliği, ortalamanın yarısının kırmızı gürültü hatasıyla 3σ altındaysa aday reddedilir.
+
+Önce, olay derinliklerinin dağılımıyla (Birge oranı) SNR'ı küçülten yumuşak bir ceza denendi. Bilinen gezegenlerde (ilk 14 sektör, kardeşler maskeli) doğru periyot 13/30'dan 10/30'a düştü. HD 95338 b ve HD 17156 b'de olay derinlikleri kırmızı gürültü hatasının 4–5 katı saçılıyor; ceza gerçek sinyalleri de vuruyordu. Bu yüzden yalnızca belirgin biçimde eksik olayları reddeden veto seçildi.
+
+| Test | Veto yok | Veto |
+| --- | --- | --- |
+| Uzun enjeksiyon (973 gözlenebilir): doğru periyot / 1. sırada / alias listesinde | 192 / 211 / 309 | 199 / 219 / 333 |
+| validation5 (190): doğru periyot / 1. sırada / alias listesinde | 20 / 33 / 76 | 20 / 32 / 75 |
+| Bilinen 30 gezegen, ilk 14 sektör, kör / kardeşler maskeli | 10 / 13 | 10 / 12 |
+| Bilinen 30 gezegen, tüm sektörler, kör / kardeşler maskeli | 12 / 15 | 12 / 15 |
+| Bilinen 30 gezegen, karşılık gelmeyen sinyallerden null filtresini geçen | 11/36 | 10/36 |
+| Uzun null testi (10 yıldız, 210 gerçekleme): %90 / %99 / en büyük | 9,4 / 28,0 / 33,3 | 8,9 / 11,1 / 15,8 |
+| Kör tarama: kayıtlı ölçütleri geçen sinyal | 1 | 1 |
+
+Null testinde pi Men'in 33,3'lük null sinyali vetoyla kayboldu (bu yıldızda en büyük null artık 7,0). Kayıp tek hedeften: TOI-1246 e (37,9 gün) artık 3 katı periyotta (113,7 gün) bulunuyor. Tüm sektörlerle kayıp yok.
+
+Kör taramada, 4.6'da elle incelenen iki "eksik olaylı" sinyalin durumu (ikisi de boşluk düzeltmesinden sonra zaten olay kontrolüyle reddediliyordu):
+
+- TIC 40802388, 143,7 gün: Veto bu periyodu reddediyor. Arama 105,2 güne kayıyor; o sinyal de SNR < 1,5 × null ve olay kontrolüyle eleniyor.
+- TIC 294979328, 217,1 gün: Veto bu sinyali reddetmiyor. Düşüş göstermeyen iki olay veri boşluklarının yakınında ve "iyi kapsanan" sayılmıyor. Sinyal yine olay kontrolüyle eleniyor.
+
+Kalan aday yine TIC 141026959 (tutulan çift). Veto, kapsaması kısmi olan olaylara bakmadığı için eksik olay sorununu yalnızca kısmen çözer.
+
+Ön kayıtlı analiz vetodan önce yazıldığı için birincil sonuç (`data/duo-search/results.json`) vetosuz kalır; vetolu sürüm `results-veto.json` dosyasındadır.
+
+**Kör taramanın tamlığı** (`completeness.py`, [data/duo-search/completeness.json](../data/duo-search/completeness.json)). Aynı 30 yıldızın aynı TESS-SPOC eğrilerine yapay geçiş eklendi ve kayıtlı ölçütler (`duo-search.py` içindeki `criteria`) değiştirilmeden uygulandı.
+
+- Izgara: P = 25, 50, 100, 200 gün; R = 2, 3, 4, 6 R⊕; yıldız ve hücre başına 3 deneme (1440 deneme).
+- Derinlik (R/R★)², R★ TIC'den. Süre, merkezi geçiş süresinin √(1 − b²) katı; b ~ U(0; 0,9), yoğunluk TIC'den. Epoch tekdüze.
+- Olay kontrolü, yapay geçişin aynı biçimde çarpıldığı FITS akısı üzerinde çalışır.
+- Bir deneme, raporlanan üç sinyalden biri periyodu %1 ve epoch'u tutturur ve tüm ölçütleri geçerse "bulundu" sayılır. Null SNR yıldızın enjeksiyonsuz aramasından alınır.
+- Arama 4.7 sürümüyle (veto açık) yapıldı. Kayıtlı sürümün (veto kapalı) tamlığı ayrıca ölçülmedi; iki sürüm bu yıldızlarda aynı aday listesini veriyor.
+
+Bulunan / gözlenebilir deneme (en az iki olay veride):
+
+| P \ R | 2 R⊕ | 3 R⊕ | 4 R⊕ | 6 R⊕ |
+| --- | --- | --- | --- | --- |
+| 25 gün | 0/90 | 6/90 | 30/90 | 55/90 |
+| 50 gün | 1/90 | 9/90 | 22/90 | 57/90 |
+| 100 gün | 1/90 | 6/90 | 14/90 | 52/90 |
+| 200 gün | 0/90 | 4/89 | 8/90 | 30/90 |
+
+Medyan derinlik: 2 R⊕ için 114 ppm, 3 R⊕ 257, 4 R⊕ 457, 6 R⊕ 1029 ppm (yıldızların çoğu 1–3 R☉). Sinyalin bulunup ölçütlerde elendiği 80 denemede nedenler: SNR < 1,5 × null 69, olay kontrolü 11, SNR < 10 6.
+
+Geri bulma, olay başına beklenen SNR'a göre (enjeksiyonsuz eğrinin bin gürültüsü, kırmızı gürültü β'sı ve olaydaki 0,02 günlük bin sayısıyla):
+
+| Olay başına SNR | Gözlenebilir | Bulundu | Bulundu ama elendi |
+| --- | --- | --- | --- |
+| < 3 | 726 | 0 | 0 |
+| 3–5 | 217 | 10 | 4 |
+| 5–7 | 119 | 34 | 18 |
+| 7–10 | 137 | 80 | 28 |
+| 10–20 | 151 | 104 | 20 |
+| ≥ 20 | 89 | 67 | 10 |
+
+Yorum:
+
+- Tamlığı belirleyen, katlanmış SNR değil, tek olayın SNR'ıdır. Uzun arama periyodu, tek başına SNR ≥ 5 olan olay çiftlerinden kurar. 25 günde 30'dan fazla geçişi olan ama tek tek zayıf bir gezegen, katlanarak kolayca görülebilecekken bu arama tarafından tasarım gereği kaçırılır. Kısa ve orta periyotlarda çok geçişli sinyaller için katlamalı bir arama (BLS/TLS) gerekir.
+- 30 yıldızın 6'sında bin gürültüsü 1400–10.000 ppm (değişken yıldızlar ve TIC 141026959'daki tutulan çift). Bu yıldızlarda hiçbir hücrede enjeksiyon bulunmadı. Arama yıldız değişkenliğini modellemiyor.
+- Olay başına SNR ≥ 20 olduğunda bile denemelerin %25'i kaçıyor ya da eleniyor; çoğu null ölçütüyle.
+- Sonuç: Bu taramada aday çıkmaması, 25–100 günlük 6 R⊕ gezegenleri bu yıldızlarda kabaca %60 olasılıkla, 2–3 R⊕ gezegenleri ise neredeyse hiç dışlamaz. 30 yıldız, 3 deneme ve tekdüze epoch ile bu oranların belirsizliği hücre başına yaklaşık ±%10'dur.
+
+**Gaia DR3 RUWE** (`prepare-gaia-ruwe.py`, [data/external/gaia-ruwe.json](../data/external/gaia-ruwe.json)). TIC v8, Gaia DR2 kimliklerini taşır. Bunlar `gaiadr3.dr2_neighbourhood` tablosuyla DR3'e eşlendi (en yakın açısal uzaklık, sonra en küçük parlaklık farkı) ve RUWE `gaiadr3.gaia_source`'tan okundu. 557 yıldızın 552'sinde RUWE var.
+
+TESS kıyas kümesinde RUWE > 1,4 olan yıldız oranı: CP'lerde 15/250 (%6), FP'lerde 62/246 (%25). Gaia `non_single_star` bayrağı 37 hedefte var; 36'sı FP.
+
+| Özellikler | Sabit bölme AUC (%95) | Duyarlılık / YPO | 5 katlı CV AUC (20 tekrar) |
+| --- | --- | --- | --- |
+| + yıldız (4.5) | 0,847 (0,81–0,88) | 0,770 / 0,285 | 0,863 ± 0,003 |
+| + yıldız + Gaia (log RUWE, non_single_star) | 0,888 (0,85–0,92) | 0,755 / 0,195 | 0,906 ± 0,003 |
+| Hepsi + Gaia | 0,887 (0,85–0,92) | 0,815 / 0,175 | 0,911 ± 0,003 |
+
+Tek başına AUC: log RUWE 0,609, non_single_star 0,571. Gaia, modelin YPO'sunu sabit bölmede 0,265'ten 0,175'e düşürdü. Bu da kısmen döngüseldir: TFOPWG, RUWE'yi ve Gaia çift yıldız çözümlerini de kullanır.
+
+**TESS tutulan çift kataloğu** (Prša ve diğerleri 2022, sektör 1–26, 4584 satır, 4578 yıldız; MAST HLSP `tess-ebs`, [data/external/checks.json](../data/external/checks.json)). VizieR bu ortamdan çalışmadı (CDS "sayfa kullanılamıyor" yanıtı verdi); katalog MAST indirme API'siyle alındı.
+
+- TESS kıyas kümesi: CP'lerin 13/250'si, FP'lerin 21/250'si katalogda. Katalog yalnızca 26 sektörü ve kendi seçimini kapsıyor; ayrıca bazı gezegen barındıran yıldızları da içeriyor. Tek başına ayırıcı değil, bu yüzden modele eklenmedi.
+- Bilinen 30 gezegenin 3'ü katalogda.
+- Kör taramadaki 30 yıldızın hiçbiri katalogda değil. TIC 141026959 da yok: 53 günlük, 4.6'da tutulan çift olarak yorumlanan sinyal katalogda değil. RUWE'si 1,05. Tutulan çift yorumu, olay derinliklerinden (%1,4–5,6) ve 2,68 R☉'lik yıldızda ~45 R⊕'lik karşılık gelen yarıçaptan gelir; katalogda olmaması bu yorumu doğrulamaz ama çürütmez de. Katalog 26 sektörle sınırlı ve uzun periyotlu tutulan çiftleri eksik içerir.
+- Kör taramadaki yıldızlardan 7'sinde RUWE > 1,4. Bunlardan biri TIC 40802388 (RUWE 5,9): elle reddedilen 143,7 günlük sinyalin yıldızı. Çözülmemiş bir eş, derinlikleri tutmayan olayları açıklayabilir, ama bu bir çıkarımdır, ölçüm değil.
+
+**Tek komutla yeniden üretim** (`reproduce.js`). 4.3–4.7 ölçümleri `node reproduce.js` ile yeniden üretilir:
+
+- `--stage prepare`: Ağ gerektirir; örneklem listelerini ve önbelleği oluşturur. Çıktısı varsa atlanır, çünkü yeniden çalıştırmak yeni TESS sektörlerini alıp örneklemi değiştirebilir (`--force` ile zorlanır).
+- `--stage analysis` (varsayılan): Önbellekten, çevrimdışı çalışır.
+- `--list`, `--only adım1,adım2`, `--dry-run` seçenekleri vardır.
+- Çalıştırma sonunda `data/reproduce-log.json` dosyasına commit, süreler ve her çıktının SHA-256 özeti yazılır.
+- Analiz aşaması bu ortamda baştan sona çalıştırıldı (yaklaşık 10 dakika; enjeksiyon ve tamlık denemeleri önbellekten). 12 çıktının 11'i birebir aynı çıktı; `evaluate-tess.js` yalnızca zaman damgasında farklı. Kısa null testi önce `.cache/tess` içindeki bütün eğrileri okuyordu ve önbellek büyüdükçe örneklemi değişiyordu (69 → 464 eğri). Eğri listesi artık `data/null-test/short-curves.json` dosyasında sabit.
+
+Ortak kod `long-search.py` içine taşındı: sektör yükleme (`load_sectors`) ve yoğunluk önseli (`density_prior`). Kayıtlı aday ölçütleri `duo-search.py` içindeki `criteria` fonksiyonunda; tamlık testi de bunu kullanır. Bu düzenleme sonuçları değiştirmedi (`duo-search` ve `real-long` çıktıları birebir aynı). Atıf bilgileri `CITATION.cff` ve `.zenodo.json` dosyalarındadır.
+
 ### OrbitScope 4.6: önceden kayıtlı kör tarama
 
 Yöntem, hedef seçimi ve aday ölçütleri [preregistration-duo.md](preregistration-duo.md) dosyasında aramadan önce yazıldı ve commit'lendi (`11dfbfd`). Kurallar:
@@ -38,12 +135,12 @@ Düzeltmeden sonra ret nedenleri (bir sinyalin birden çok nedeni olabilir): SNR
 | 294979328 | 217,10 | 11,0 | Öngörülen 4 olaydan 2'sinde düşüş yok. Belirgin tek olay 1632 ppm. Pratikte tek olaylı. |
 | 40897656 | 295,55 | 11,5 | İki olay (1299 ± 112 ve 759 ± 92 ppm). İkisi de, saçılan ışık nedeniyle kalite bayraklı yaklaşık 1 günlük bir aralığın hemen sonrasındaki ilk geçerli ölçümlerde. Olaydan önceki gün arka plan, olay anındakinin 1,3 (sektör 37) ve 4,2 katı (sektör 69) ve düşüyor. TESSCut açıklık akısında da olay çevresinde %6 ve %35'lik eğilimler var. Sistematik. |
 
-Dördü için de ExoFOP'ta TOI, CTOI veya takip kaydı yok. TESS tutulan çift kataloğu (Prša ve diğerleri 2022) bu ortamdan erişilemediği için kontrol edilmedi. TIC 141026959'un o katalogda olması muhtemel ama doğrulanmadı.
+Dördü için de ExoFOP'ta TOI, CTOI veya takip kaydı yok. TESS tutulan çift kataloğu (Prša ve diğerleri 2022) 4.7'de kontrol edildi: dördü de katalogda yok (bkz. 4.7).
 
 Sonuç: Bu taramada gezegen adayı yok. Kayıtlı ölçütlerden geçen dört sinyalin üçü sistematik veya periyodik olmayan sinyallerdi, biri tutulan çift. Bu sonuç arama yönteminin iki zayıflığını gösterdi:
 
 - Boşluk kontrolü, kalite bayraklı boşlukları görmüyordu. Düzeltildi.
-- Arama, öngörülen olaylarda düşüş olmamasını cezalandırmıyor. Olay başına derinlik testi eklendi, ama bilinen gezegenlerde zayıf ayırdığı için eleme ölçütü yapılmadı.
+- Arama, öngörülen olaylarda düşüş olmamasını cezalandırmıyordu. Olay başına derinlik testi eklendi, ama bilinen gezegenlerde zayıf ayırdığı için eleme ölçütü yapılmadı. 4.7'de eksik olay vetosu eklendi.
 
 Bu tarama bir yöntem denemesidir. 30 yıldızda aday çıkmaması, bu yıldızlarda gezegen olmadığını göstermez.
 
@@ -94,7 +191,7 @@ Kazanç iki hedeften gelir ve ikisinde de görünen geçiş sayısı arttı: KOI
 - TIC kontaminasyon oranı
 - Tmag
 
-Gaia RUWE eklenmedi, çünkü Gaia arşivi bu ortamın ağ izin listesinde değil. Model L2 düzenlemeli lojistik regresyondur.
+Gaia RUWE 4.7'de eklendi. Model L2 düzenlemeli lojistik regresyondur.
 
 | Özellikler | Sabit bölme AUC (%95) | Duyarlılık / YPO | 5 katlı CV AUC (20 tekrar) |
 | --- | --- | --- | --- |
@@ -287,6 +384,14 @@ OrbitScope 2.0'ın küçük Kepler kör testinde 12 örneğin 12 periyodu geri b
 
 Bilimsel Python ortamını [kurulum bölümüne](../README.md#yerelde-çalıştırma) göre hazırlayın. Veri hazırlama ve canlı kampanyalar internet gerektirir. Ham eğriler ve ara sonuçlar yerel önbellekte tutulur.
 
+4.3–4.7 ölçümlerinin hepsi tek komutla yeniden üretilir (ayrıntılar 4.7 bölümünde):
+
+```sh
+node reproduce.js --stage all
+```
+
+Adımlar tek tek de çalıştırılabilir:
+
 ```sh
 node prepare-long-hosts.js
 python long-injections.py --repeats 100 --workers 6
@@ -309,6 +414,10 @@ node prepare-tic-params.js
 python fp-features.py
 node prepare-duo-search.js
 python duo-search.py
+python duo-search.py --consistency
+python completeness.py
+python prepare-gaia-ruwe.py
+node external-checks.js
 ```
 
 `pimen-pixels.py`, sektör 4 hedef piksel dosyasının `.cache/pixels` altında olmasını bekler. Dosya sunucudaki piksel analizi veya `pixelProduct('261136679', '4')` ile indirilir.
@@ -346,7 +455,8 @@ Kepler başlangıç testi `node run-benchmark.js` ile çalışır. Canlı entegr
 
 - [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) ve [TOI sütunları](https://exoplanetarchive.ipac.caltech.edu/docs/API_TOI_columns.html)
 - [MAST TESS](https://archive.stsci.edu/missions-and-data/active-missions/tess) ve [TESSCut](https://mast.stsci.edu/tesscut/docs/)
-- [Gaia arşivi](https://gea.esac.esa.int/archive/)
+- [Gaia arşivi](https://gea.esac.esa.int/archive/); RUWE için [Lindegren ve diğerleri, 2021](https://doi.org/10.1051/0004-6361/202039709)
+- [TESS tutulan çift kataloğu](https://archive.stsci.edu/hlsp/tess-ebs), [Prša ve diğerleri, 2022](https://doi.org/10.3847/1538-4365/ac324a)
 - [Astropy Box Least Squares](https://docs.astropy.org/en/stable/timeseries/bls.html)
 - [TRICERATOPS](https://github.com/stevengiacalone/triceratops) ve [Giacalone ve diğerleri, 2021](https://doi.org/10.3847/1538-3881/abc6af)
 

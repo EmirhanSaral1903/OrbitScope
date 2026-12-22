@@ -45,6 +45,23 @@ class LongSearchTests(unittest.TestCase):
         self.assertTrue(any(abs(p - 61.3) < 0.2 for p in periods[1:]), periods)
         self.assertTrue(result["nullSnr"] is None or result["nullSnr"] < result["signals"][1]["snr"] / 2)
 
+    def test_missing_event_veto(self):
+        # Two dips 50 d apart, and a third, well-covered window 50 d later without a dip:
+        # P = 50 d (and its aliases) predict an event that is not there.
+        rng = np.random.default_rng(11)
+        sectors = []
+        for start in [0, 50, 100]:
+            t = np.arange(start, start + 20, 0.02)
+            y = 1 + rng.normal(0, 0.0003, len(t))
+            if start < 100:
+                y -= 0.004 * (np.abs(t - (start + 10)) < 0.12)
+            sectors.append(dict(points=np.column_stack((t, y)).tolist()))
+        req = dict(sectors=sectors, minPeriod=10, maxPeriod=150)
+        plain = module.search(dict(req, eventConsistency=False))["found"]
+        self.assertAlmostEqual(plain["period"], 50, delta=0.2)
+        vetoed = module.search(dict(req, eventConsistency=True))["found"]
+        self.assertTrue(vetoed is None or abs(vetoed["period"] - 50) > 0.5, vetoed)
+
     def test_decimate_averages_instead_of_dropping(self):
         rng = np.random.default_rng(1)
         t = np.arange(0, 27, 2 / 1440)

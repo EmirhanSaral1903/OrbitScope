@@ -38,6 +38,27 @@ def decimate(a, limit=8000):
     return np.column_stack([np.bincount(idx, weights=a[:, j]) / counts for j in range(a.shape[1])])
 
 
+def load_sectors(entries, known=(), limit=8000):
+    """entries: [(sector, file)] of cached light-curve JSON files ({source, points}).
+    Returns (sectors for search(), spans for event-systematics.check())."""
+    sectors, spans = [], []
+    for sector, file in entries:
+        with open(file, encoding="utf8") as handle:
+            data = json.load(handle)
+        a = decimate(np.asarray(data["points"], dtype=float), limit)
+        spans.append(dict(sector=sector, source=data["source"], start=float(a[0, 0]), end=float(a[-1, 0])))
+        sectors.append({"points": (remove_known(a, known) if known else a).tolist()})
+    return sectors, spans
+
+
+def density_prior(target):
+    """Stellar-density prior for the alias ranking; archive densities outside 0.01-50 g/cm3 are ignored."""
+    rho = target.get("rho")
+    if not rho or not 0.01 < rho < 50:
+        return {}
+    return dict(stellarDensity=rho, densityFraction=max(0.1, (target.get("rhoError") or 0.3 * rho) / rho))
+
+
 def remove_known(a, known):
     keep = np.ones(len(a), dtype=bool)
     for ep in known:
@@ -351,6 +372,8 @@ def search_once(req):
         if len(unique) >= 1000:
             break
 
+    consistency = bool(req.get("eventConsistency", True))
+
     def score(p, epoch, d):
         phase = np.abs((t - epoch + p / 2) % p - p / 2)
         best = None
@@ -368,8 +391,22 @@ def search_once(req):
             cw = np.bincount(inverse, weights=w[mask])
             cy = np.bincount(inverse, weights=-w[mask] * y[mask])
             count = np.bincount(inverse)
-            support = int(np.sum((count >= 3) & (cy / np.sqrt(cw) / beta_for(beta, duration) >= 3)))
+            b = beta_for(beta, duration)
+            support = int(np.sum((count >= 3) & (cy / np.sqrt(cw) / b >= 3)))
             if support < 2:
+                continue
+            # Missing-event veto: a predicted event that is well covered but shows clearly less than half the
+            # mean depth (3 sigma, red-noise errors) contradicts this period. Partly covered events are skipped,
+            # because a box model fitted to a partial event is biased.
+            full = count >= max(3, 0.5 * float(np.median(count)))
+            d_i = cy / cw
+            weak = full & (d_i < depth / 2)
+            missing = int(weak.sum())
+            # Combine all weak, well-covered events: is their mean depth significantly below half the depth?
+            missingSigma = 0.0
+            if missing:
+                missingSigma = float((depth / 2 - cy[weak].sum() / cw[weak].sum()) * math.sqrt(cw[weak].sum()) / b)
+            if consistency and missingSigma > 3:
                 continue
             candidate = dict(
                 period=float(p),
@@ -377,6 +414,8 @@ def search_once(req):
                 duration=float(duration * 24),
                 depth=depth,
                 snr=snr,
+                missingEvents=missing,
+                missingSigma=missingSigma,
                 events=int(support),
             )
             if best is None or snr > best["snr"]:

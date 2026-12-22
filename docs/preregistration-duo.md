@@ -61,6 +61,14 @@ All deviations were made after the first run (commit `11dfbfd` is the registrati
 2. **Depth-consistency test added** to the event check (chi-square of per-event depths and a count of "missing" events). It is reported for information only and is not a selection criterion.
 3. **Post-hoc vetting not in the plan:** implied radius from the TIC radius, per-event depths, ExoFOP lookup and a TESSCut difference image for TIC 40897656.
 
+## Later analyses (not registered)
+
+These were added after the registered analysis and do not change it. `data/duo-search/results.json` stays the registered analysis (with deviation 1).
+
+- **Missing-event veto (OrbitScope 4.7).** The long search can now reject a period whose well-covered predicted events show clearly less than half the mean depth. Run with it (`python duo-search.py --consistency`, output `results-veto.json`), the candidate list is the same: TIC 141026959 only.
+- **Completeness.** `completeness.py` injects transits into the same light curves and applies the registered criteria unchanged, with the 4.7 search (veto on). Output: `completeness.json`.
+- **External catalogues.** None of the 30 stars is in the TESS eclipsing-binary catalogue (Prša et al. 2022, sectors 1–26), TIC 141026959 included. Gaia DR3 RUWE is in `data/external/gaia-ruwe.json`.
+
 ## Result
 
-See [research.md](research.md), section 4.6, and [data/duo-search](../data/duo-search/).
+See [research.md](research.md), sections 4.6 and 4.7, and [data/duo-search](../data/duo-search/).

@@ -22,26 +22,13 @@ def files(target):
     return [f".cache/tess/{target['tic']}-s{s}.json" for s in target["sectors"]]
 
 
-def sector_spans(target):
-    out = []
-    for s, file in zip(target["sectors"], files(target)):
-        data = json.loads(Path(file).read_text(encoding="utf8"))
-        out.append(dict(sector=s, source=data["source"], start=data["points"][0][0], end=data["points"][-1][0]))
-    return out
-
-
 def load(target, mask):
-    sectors = []
     known = [
         dict(period=p["period"], epoch=p["epoch"], duration=p["durationHours"] or 6)
         for p in target["planets"]
         if mask and p["epoch"] is not None and abs(p["period"] / target["period"] - 1) > 0.01
     ]
-    for file in files(target):
-        data = json.loads(Path(file).read_text(encoding="utf8"))
-        a = module.decimate(np.asarray(data["points"], dtype=float), 8000)
-        sectors.append({"points": module.remove_known(a, known).tolist()})
-    return sectors
+    return module.load_sectors(list(zip(target["sectors"], files(target))), known)
 
 
 def near(p, q, tol=0.01):
@@ -50,7 +37,7 @@ def near(p, q, tol=0.01):
 
 def systematics(target, signal):
     try:
-        r = eventsys.check(sector_spans(target), signal)
+        r = eventsys.check(load(target, False)[1], signal)
         return dict(
             systematic=r["systematic"],
             flagged=r["flagged"],
@@ -91,9 +78,16 @@ def judge(target, found):
 
 
 def run(job):
-    target, mask, signals, check = job
+    target, mask, signals, check, consistency = job
     check = check and not mask
-    req = {"sectors": load(target, mask), "minPeriod": 10, "maxPeriod": 300, "maxSignals": signals, "nullTest": True}
+    req = {
+        "sectors": load(target, mask)[0],
+        "minPeriod": 10,
+        "maxPeriod": 300,
+        "maxSignals": signals,
+        "nullTest": True,
+        "eventConsistency": consistency,
+    }
     # Archive densities outside 0.01-50 g/cm3 are treated as unreliable (e.g. Kepler-1731: 102.9).
     if target.get("stellarDensity") and 0.01 < float(target["stellarDensity"]) < 50:
         rho = float(target["stellarDensity"])
@@ -153,9 +147,10 @@ def main():
         "--systematics", action="store_true", help="event-level centroid/gap check (downloads LC files)"
     )
     parser.add_argument("--signals", type=int, default=3, help="search again after masking each signal")
+    parser.add_argument("--no-consistency", action="store_true", help="disable the missing-event veto")
     args = parser.parse_args()
     targets = json.loads(Path(args.targets).read_text(encoding="utf8"))["targets"]
-    jobs = [(t, m, args.signals, args.systematics) for m in (False, True) for t in targets]
+    jobs = [(t, m, args.signals, args.systematics, not args.no_consistency) for m in (False, True) for t in targets]
     with ProcessPoolExecutor(args.workers) as pool:
         rows = list(pool.map(run, jobs))
 

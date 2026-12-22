@@ -7,3 +7,4 @@ data/workspace.json
 data/automation.json
 _site/
 node_modules/
+data/reproduce-log.json

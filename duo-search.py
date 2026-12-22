@@ -21,17 +21,27 @@ eventsys = load("eventsys", "event-systematics.py")
 MIN_SNR, NULL_RATIO, MAX_DEPTH = 10.0, 1.5, 0.03
 
 
-def run(target):
-    sectors, spans = [], []
-    for f in target["files"]:
-        data = json.loads(Path(f["file"]).read_text(encoding="utf8"))
-        a = longsearch.decimate(np.asarray(data["points"], dtype=float), 8000)
-        sectors.append({"points": a.tolist()})
-        spans.append(dict(sector=f["sector"], source=data["source"], start=a[0, 0], end=a[-1, 0]))
-    req = dict(sectors=sectors, minPeriod=10, maxPeriod=300, maxSignals=3, nullTest=True)
-    rho = target.get("rho")
-    if rho and 0.01 < rho < 50:
-        req.update(stellarDensity=rho, densityFraction=max(0.1, (target.get("rhoError") or 0.3 * rho) / rho))
+def criteria(signal, null, check):
+    """The registered candidate criteria (docs/preregistration-duo.md). Returns the rejection reasons."""
+    reasons = []
+    if signal["snr"] < MIN_SNR:
+        reasons.append(f"SNR {signal['snr']:.1f} < {MIN_SNR}")
+    if null and signal["snr"] < NULL_RATIO * null:
+        reasons.append(f"SNR < {NULL_RATIO} x null ({null:.1f})")
+    if signal["events"] < 2:
+        reasons.append("fewer than two supported events")
+    if check.get("error"):
+        reasons.append("event check failed: " + check["error"][:80])
+    elif check.get("systematic"):
+        reasons.append(f"event check: {check['flagged']}/{len(check['events'])} events flagged")
+    return reasons
+
+
+def run(job):
+    target, consistency = job
+    sectors, spans = longsearch.load_sectors([(f["sector"], f["file"]) for f in target["files"]])
+    req = dict(sectors=sectors, minPeriod=10, maxPeriod=300, maxSignals=3, nullTest=True, eventConsistency=consistency)
+    req.update(longsearch.density_prior(target))
     try:
         res = longsearch.search(req)
     except Exception as exc:
@@ -43,17 +53,7 @@ def run(target):
             sysr = eventsys.check(spans, s)
         except Exception as exc:
             sysr = dict(error=str(exc))
-        reasons = []
-        if s["snr"] < MIN_SNR:
-            reasons.append(f"SNR {s['snr']:.1f} < {MIN_SNR}")
-        if null and s["snr"] < NULL_RATIO * null:
-            reasons.append(f"SNR < {NULL_RATIO} x null ({null:.1f})")
-        if s["events"] < 2:
-            reasons.append("fewer than two supported events")
-        if sysr.get("error"):
-            reasons.append("event check failed: " + sysr["error"][:80])
-        elif sysr.get("systematic"):
-            reasons.append(f"event check: {sysr['flagged']}/{len(sysr['events'])} events flagged")
+        reasons = criteria(s, null, sysr)
         status = "candidate" if not reasons else "rejected"
         if status == "candidate" and s["depth"] > MAX_DEPTH:
             status = "EB-like"
@@ -80,10 +80,13 @@ def run(target):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--workers", type=int, default=4)
+    # The registered analysis predates the missing-event veto (4.7), so it runs without it by default.
+    parser.add_argument("--consistency", action="store_true", help="enable the 4.7 missing-event veto")
+    parser.add_argument("--out", default=None, help="default: results.json, or results-veto.json with --consistency")
     args = parser.parse_args()
     targets = json.loads(Path("data/duo-search/targets.json").read_text(encoding="utf8"))["targets"]
     with ProcessPoolExecutor(args.workers) as pool:
-        rows = list(pool.map(run, targets))
+        rows = list(pool.map(run, [(t, args.consistency) for t in targets]))
     signals = [s for r in rows for s in r.get("signals", [])]
     count = lambda k: sum(s["status"] == k for s in signals)
     summary = dict(
@@ -95,7 +98,7 @@ def main():
         rejected=count("rejected"),
         starsWithCandidate=sum(any(s["status"] == "candidate" for s in r.get("signals", [])) for r in rows),
     )
-    Path("data/duo-search/results.json").write_text(
+    Path(args.out or f"data/duo-search/results{'-veto' if args.consistency else ''}.json").write_text(
         json.dumps(dict(preregistration="docs/preregistration-duo.md", summary=summary, rows=rows), indent=1),
         encoding="utf8",
     )

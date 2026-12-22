@@ -1,6 +1,6 @@
 {
   "name": "orbitscope",
-  "version": "4.2.0",
+  "version": "4.7.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,8 @@
     "format": "prettier --write . && python -m black .",
     "format:check": "prettier --check .",
     "null:short": "node null-test-short.js",
-    "null:long": "python null-test.py"
+    "null:long": "python null-test.py",
+    "reproduce": "node reproduce.js"
   },
   "devDependencies": {
     "prettier": "3.10.3"
