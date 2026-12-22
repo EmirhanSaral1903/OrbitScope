@@ -1,0 +1,50 @@
+[
+ {
+  "file": "tess-s0037-4-4_78.703939_-69.662890_15x15_astrocut.fits",
+  "epoch": 2308.88,
+  "nIn": 22,
+  "nOut": 244,
+  "apertureDepthPpm": 13831.07634722683,
+  "apertureDepthErrorPpm": 2885.068268583003,
+  "targetPixel": [
+   7.441166823580227,
+   7.152082968588138
+  ],
+  "differenceCentroid": [
+   7.380458078012007,
+   7.252264871042587
+  ],
+  "offsetPixels": 0.11714079292825223,
+  "peakPixel": [
+   8,
+   7
+  ],
+  "peakSnr": 2.0874091852546957,
+  "peakDistancePixels": 0.5791577923174249,
+  "backgroundChange": null
+ },
+ {
+  "file": "tess-s0069-4-2_78.703939_-69.662890_15x15_astrocut.fits",
+  "epoch": 3195.53,
+  "nIn": 66,
+  "nOut": 587,
+  "apertureDepthPpm": 122963.96157018143,
+  "apertureDepthErrorPpm": 8913.104802706894,
+  "targetPixel": [
+   7.61083294918749,
+   7.033130741326943
+  ],
+  "differenceCentroid": [
+   7.693453786114633,
+   7.161330550365772
+  ],
+  "offsetPixels": 0.15251686376310603,
+  "peakPixel": [
+   7,
+   8
+  ],
+  "peakSnr": 5.530510024895237,
+  "peakDistancePixels": 1.1436577526428409,
+  "backgroundChange": null
+ }
+]

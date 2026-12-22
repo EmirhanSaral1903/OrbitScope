@@ -14,6 +14,105 @@ OrbitScope, ışık eğrilerindeki geçiş sinyallerini inceler. Bir sinyalin ad
 
 ## Sonuçları nasıl okumalı?
 
+### OrbitScope 4.6: önceden kayıtlı kör tarama
+
+Yöntem, hedef seçimi ve aday ölçütleri [preregistration-duo.md](preregistration-duo.md) dosyasında aramadan önce yazıldı ve commit'lendi (`11dfbfd`). Kurallar:
+
+- **Hedefler:** Güney sürekli gözlem bölgesinde (ekliptik enlemi ≤ −80°) Tmag 8–10,5 aralığındaki cüce yıldızlar. TOI'si veya bilinen gezegeni olanlar çıkarıldı; ilk 500 kayıttan 7 yıldız. En az 15 TESS-SPOC FFI sektörü olan ilk 30 yıldız alındı (31–35 sektör).
+- **Arama:** 10–300 gün, 3 sinyal, yıldıza özgü null ve olay kontrolü açık.
+- **Aday ölçütleri:** SNR ≥ 10; SNR ≥ 1,5 × null; en az iki olay; olay kontrolü temiz; derinlik ≤ %3.
+
+| Çalıştırma | Sinyal | Aday | Reddedilen |
+| --- | --- | --- | --- |
+| İlk çalıştırma (kayıtlı kod) | 51 | 4 | 47 |
+| Boşluk kontrolü düzeltildikten sonra | 51 | 1 | 50 |
+
+Düzeltmeden sonra ret nedenleri (bir sinyalin birden çok nedeni olabilir): SNR < 1,5 × null 43, SNR < 10 25, olay kontrolü 33.
+
+İlk çalıştırmadaki 4 adayın sonradan yapılan incelemesi:
+
+| TIC | P (gün) | SNR | Bulgu |
+| --- | --- | --- | --- |
+| 141026959 | 53,13 | 203,5 | 17 olay, olay derinlikleri %1,4–5,6. Yıldız yarıçapı 2,68 R☉, karşılık gelen yarıçap yaklaşık 45 R⊕ (~4 R_J). Neredeyse kesin olarak tutulan çift. %3 derinlik ölçütünü, kutu modelinin 23 saatlik ortalama derinliği (%2,4) sayesinde geçti. |
+| 40802388 | 143,74 | 12,8 | Öngörülen 4 olaydan 2'sinde düşüş yok (−82 ± 42 ve 74 ± 46 ppm). Düşüş görülen iki olay da birbirini tutmuyor (3607 ± 53 ve 1527 ± 63 ppm). Periyodik bir sinyalle tutarsız. |
+| 294979328 | 217,10 | 11,0 | Öngörülen 4 olaydan 2'sinde düşüş yok. Belirgin tek olay 1632 ppm. Pratikte tek olaylı. |
+| 40897656 | 295,55 | 11,5 | İki olay (1299 ± 112 ve 759 ± 92 ppm). İkisi de, saçılan ışık nedeniyle kalite bayraklı yaklaşık 1 günlük bir aralığın hemen sonrasındaki ilk geçerli ölçümlerde. Olaydan önceki gün arka plan, olay anındakinin 1,3 (sektör 37) ve 4,2 katı (sektör 69) ve düşüyor. TESSCut açıklık akısında da olay çevresinde %6 ve %35'lik eğilimler var. Sistematik. |
+
+Dördü için de ExoFOP'ta TOI, CTOI veya takip kaydı yok. TESS tutulan çift kataloğu (Prša ve diğerleri 2022) bu ortamdan erişilemediği için kontrol edilmedi. TIC 141026959'un o katalogda olması muhtemel ama doğrulanmadı.
+
+Sonuç: Bu taramada gezegen adayı yok. Kayıtlı ölçütlerden geçen dört sinyalin üçü sistematik veya periyodik olmayan sinyallerdi, biri tutulan çift. Bu sonuç arama yönteminin iki zayıflığını gösterdi:
+
+- Boşluk kontrolü, kalite bayraklı boşlukları görmüyordu. Düzeltildi.
+- Arama, öngörülen olaylarda düşüş olmamasını cezalandırmıyor. Olay başına derinlik testi eklendi, ama bilinen gezegenlerde zayıf ayırdığı için eleme ölçütü yapılmadı.
+
+Bu tarama bir yöntem denemesidir. 30 yıldızda aday çıkmaması, bu yıldızlarda gezegen olmadığını göstermez.
+
+### OrbitScope 4.5: çoklu sinyal, olay kontrolü, tüm sektörler ve FP özellikleri
+
+**Sırayla çoklu sinyal arama.** Uzun periyot araması bulduğu sinyali maskeleyip aramayı tekrarlayabilir (`maxSignals`, kampanyada 3). Bilinen 30 gezegenlik testte (ilk 14 sektör, kör):
+
+| Ölçüt | Tek sinyal | 3 sinyal |
+| --- | --- | --- |
+| Doğru periyot | 10/30 | 13/30 |
+| Gerçek periyot alias sıralamasında 1. | 11/30 | 14/30 |
+
+13/30, diğer gezegenlerin elle maskelendiği üst sınıra eşittir. Bedeli: 2. sıradaki 21 sinyalin 7'si, 3. sıradaki 16 sinyalin 4'ü bilinen bir gezegene karşılık gelir. Gerisi büyük olasılıkla sistematik veya gürültüdür (SNR çoğunlukla 7–12).
+
+**Yıldıza özgü null ve olay düzeyinde sistematik kontrolü.** Uzun arama ters çevrilmiş eğride de çalıştırılır (`nullTest`). `event-systematics.py`, her olay için SPOC ışık eğrisindeki MOM_CENTR sütunlarını kullanır. Bir olayı şu durumlarda işaretler: centroid hareketi derinliğin yarısından fazlasını açıklıyorsa, olay veri boşluğuna 0,5 günden yakınsa, ölçümlerin çoğu kalite bayraklıysa veya trend giderildikten sonra derinlik kalmıyorsa. Olaylarının yarısı işaretlenen sinyal "sistematik şüphesi" alır.
+
+Bilinen 30 gezegen testindeki 62 sinyal (kör, 3 sinyal) üzerinde. "Bilinen gezegene karşılık gelen", periyodun sistemdeki bir gezegenin 1/2, 1, 2 veya 3 katıyla %1 içinde eşleşmesidir; epoch kontrol edilmez.
+
+| Filtre | Bilinen gezegene karşılık gelen (26) | Karşılık gelmeyen (36) |
+| --- | --- | --- |
+| Filtre yok | 26 | 36 |
+| SNR > 1,5 × null | 20 | 11 |
+| Olay kontrolü temiz | 22 | 11 |
+| İkisi birlikte | 19 | 6 |
+
+İşaret nedenleri (olay sayısı): veri boşluğuna yakınlık 46, centroid ve boşluk 11, derinlik yok 7, centroid 4, boşluk ve derinlik yok 3, boşluk ve kalite 3, kalite 1. Bilinen gezegenlerle eşleşen sinyallerden 4'ü işaretlendi: GJ 143 b, Kepler-1515 b (iki sinyal; epoch'u tutmayan başka olay çiftleri) ve TOI-1338 b. GJ 143'te null SNR 44,1'dir; buradaki 45 SNR'lık sahte çift null filtresiyle elenir. Bu oranlar 62 sinyalden gelir ve kalibre edilmiş değildir.
+
+Boşluk kontrolü önce yalnızca TIME sütununa bakıyordu. Kalite bayraklı ölçümlerin (örneğin saçılan ışık) zamanı vardır ama akısı yoktur; bu yüzden bu boşluklar görülmüyordu. Ön kayıtlı aramada bu hata bulundu ve düzeltildi (aşağıya bakın). Tablo düzeltilmiş sürümle hesaplandı. Düzeltmeden önce işaretlenen sinyaller 1/26 ve 19/36 idi.
+
+Her olayın derinlik hatası da raporlanır. Bütün olayların aynı derinlikte olup olmadığı χ² ile test edilir ve ortalamanın 3σ altında kalan "eksik" olaylar sayılır. Bu test zayıf ayırır: "eksik olay ≤ 1" eşiği bilinenlerin 25/26'sını tutar, diğerlerinin yalnız 7/36'sını eler. Kırmızı gürültü yüzünden gerçek gezegenlerde de χ²/sd büyük çıkabilir (HD 95338 b'de 25,7). Test eleme için değil, bilgi için gösterilir.
+
+**Tüm sektörler ve TESS-SPOC FFI ışık eğrileri** (`prepare-real-long-all.js`). Aynı 30 hedefte MAST'ın listelediği bütün sektörler kullanıldı: 2 dakikalık SPOC eğrisi varsa o, yoksa TESS-SPOC FFI eğrisi (HLSP, Caldwell ve diğerleri 2020). Dosyalar `mast.stsci.edu` indirme API'siyle alınır.
+
+| Durum | İlk 14 sektör | Tüm sektörler |
+| --- | --- | --- |
+| Kör, doğru periyot (1. sinyal) | 10/30 | 12/30 |
+| Kör, 3 sinyalden birinde | 13/30 | 15/30 |
+| Kardeşler maskelendi | 13/30 | 15/30 |
+
+Kazanç iki hedeften gelir ve ikisinde de görünen geçiş sayısı arttı: KOI-319 b (46,1 gün; 3 → 7 geçiş) ve TIC 245076932 b (21,6 gün; 2 → 5). Geçiş sayısı artmayan hedeflerde sonuç değişmedi. Yani kazanç kapsamdan geliyor, gürültüden değil. 100–300 gün aralığında sonuç hâlâ 0/3. Bu hedeflerin çoğu Kepler alanında, TESS'te az sektörü var.
+
+**Yanlış pozitif özellikleri** (`prepare-tic-params.js`, `fp-features.py`, [data/tess-benchmark/fp-features.json](../data/tess-benchmark/fp-features.json)). Mevcut altı özellik zaten tek/çift ve ikincil tutulma testlerini içeriyordu. Eklenen özellikler:
+
+- ModShift MS1–MS6
+- geçiş şekli: iç yarıdaki derinliğin tüm geçiş derinliğine oranı
+- log derinlik
+- TIC v8 yarıçapından hesaplanan gezegen yarıçapı
+- TIC kontaminasyon oranı
+- Tmag
+
+Gaia RUWE eklenmedi, çünkü Gaia arşivi bu ortamın ağ izin listesinde değil. Model L2 düzenlemeli lojistik regresyondur.
+
+| Özellikler | Sabit bölme AUC (%95) | Duyarlılık / YPO | 5 katlı CV AUC (20 tekrar) |
+| --- | --- | --- | --- |
+| Mevcut 6 | 0,700 (0,65–0,75) | 0,465 / 0,230 | 0,670 ± 0,006 |
+| + ModShift | 0,676 (0,62–0,73) | 0,535 / 0,295 | 0,674 ± 0,008 |
+| + şekil ve derinlik | 0,685 (0,63–0,73) | 0,505 / 0,215 | 0,696 ± 0,006 |
+| + yıldız (yarıçap, kontaminasyon, Tmag) | 0,847 (0,81–0,88) | 0,770 / 0,285 | 0,863 ± 0,003 |
+| Hepsi | 0,845 (0,81–0,88) | 0,770 / 0,265 | 0,870 ± 0,004 |
+
+Tek başına CV AUC: kontaminasyon 0,758, gezegen yarıçapı 0,739, Tmag 0,602, derinlik 0,565, şekil 0,544, MS4–MS6 0,558. Medyan kontaminasyon CP'lerde 0,0095, FP'lerde 0,097. Medyan gezegen yarıçapı CP'lerde 3,6 R⊕, FP'lerde 10,4 R⊕. Kontaminasyon değeri FP'lerin 65'inde, CP'lerin 6'sında eksik. Eksik değerleri çıkarınca (427 hedef) AUC 0,638'den 0,856'ya çıkıyor; etki eksiklikten gelmiyor.
+
+Yorum ve sınırlar:
+
+- Işık eğrisi özelliklerinin hiçbiri (ModShift dahil) sabit bölmede anlamlı katkı vermedi. Katkının neredeyse tamamı yıldız ve katalog bilgisinden geliyor.
+- Bu kısmen döngüseldir: TFOPWG, etiket verirken kontaminasyona ve olası yarıçapa zaten bakıyor. Yüksek AUC, etiketlerin bu bilgilerle verildiğini de yansıtır.
+- Etiketler gezegen olasılığı değildir.
+- Bu model uygulamada otomatik karar için kullanılmıyor.
+
 ### OrbitScope 4.4: gerçek gezegenler, daha büyük TESS kümesi ve pi Men
 
 **Bilinen uzun periyotlu gezegenlerde kör arama** (`prepare-real-long.js`, `real-long.py`, [data/real-long](../data/real-long/)). NASA Exoplanet Archive `pscomppars` tablosundan geçiş yapan, P = 20–300 gün, derinliği %0,1'den büyük, Tmag < 12 olan doğrulanmış gezegenler seçildi. Her yıldızdan bir gezegen alındı. İlk 14 SPOC sektöründe en az iki geçişi bulunan ilk 30 hedef kullanıldı. Efemeris yalnızca seçimde ve puanlamada kullanılır, aramaya verilmez. Arşivdeki yıldız yoğunluğu yalnızca alias sıralamasına girer (0,01–50 g/cm³ dışındaki değerler yok sayılır; Kepler-1731 için arşiv 102,9 veriyor). Doğru sayılma koşulu: periyot %1 içinde ve epoch farkı max(0,5 gün, arşiv periyot hatasının yayılımının 3σ'sı) içinde.
@@ -203,6 +302,13 @@ node evaluate-tess.js
 node prepare-real-long.js
 python real-long.py
 python pimen-pixels.py
+node prepare-real-long-all.js
+python real-long.py --targets data/real-long/targets-all.json --out data/real-long/results-all.json
+python real-long.py --systematics
+node prepare-tic-params.js
+python fp-features.py
+node prepare-duo-search.js
+python duo-search.py
 ```
 
 `pimen-pixels.py`, sektör 4 hedef piksel dosyasının `.cache/pixels` altında olmasını bekler. Dosya sunucudaki piksel analizi veya `pixelProduct('261136679', '4')` ile indirilir.

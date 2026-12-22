@@ -1,0 +1,6399 @@
+{
+ "created": "2026-12-22T05:36:56.780Z",
+ "poolSize": 500,
+ "excluded": [
+  "29781292",
+  "55525572",
+  "55452495",
+  "30037565",
+  "294981566",
+  "38846515",
+  "294781547"
+ ],
+ "skipped": [
+  {
+   "tic": "677308132",
+   "reason": "0 TESS-SPOC sectors"
+  }
+ ],
+ "targets": [
+  {
+   "tic": "40802388",
+   "tmag": 9.9858,
+   "teff": 5758,
+   "radius": 1.11379,
+   "rho": 0.74547,
+   "rhoError": 0.158523,
+   "contratio": 0.0972907841,
+   "eclat": -84.2936803626407,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s30.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40802388-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "40719527",
+   "tmag": 8.0916,
+   "teff": 7653,
+   "radius": 1.77516,
+   "rho": 0.319991,
+   "rhoError": 0.0654186,
+   "contratio": 0.0217107981,
+   "eclat": -85.2986997691499,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s4.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s31.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s34.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40719527-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "294781073",
+   "tmag": 10.0746,
+   "teff": 6907,
+   "radius": 1.56371,
+   "rho": 0.392304,
+   "rhoError": 0.091585,
+   "contratio": 0.0575434156,
+   "eclat": -82.6190244456168,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s4.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s64.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294781073-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "40897656",
+   "tmag": 9.4126,
+   "teff": 6401,
+   "radius": 0.956863,
+   "rho": 1.46103,
+   "rhoError": 0.333216,
+   "contratio": 0.195338234,
+   "eclat": -84.7824368346512,
+   "sectors": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s10.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s27.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s63.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/40897656-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "140690389",
+   "tmag": 9.2656,
+   "teff": 7309,
+   "radius": 2.84657,
+   "rho": 0.0715346,
+   "rhoError": 0.0147274,
+   "contratio": 0.065699026,
+   "eclat": -81.73951691774,
+   "sectors": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    39,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s3.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s33.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s39.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140690389-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "231084221",
+   "tmag": 10.2639,
+   "teff": 7065.66,
+   "radius": 2.14148,
+   "rho": 0.158848,
+   "rhoError": 0.0337397,
+   "contratio": 0.008578151,
+   "eclat": -81.3858401668089,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231084221-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "141026959",
+   "tmag": 9.5284,
+   "teff": 7005,
+   "radius": 2.68317,
+   "rho": 0.0797218,
+   "rhoError": 0.0178894,
+   "contratio": 0.00605625845,
+   "eclat": -82.0172950970547,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141026959-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "231073416",
+   "tmag": 10.1084,
+   "teff": 5727.14,
+   "radius": 1.0179,
+   "rho": 0.967132,
+   "rhoError": 0.188352,
+   "contratio": 0.0140381744,
+   "eclat": -81.2196672405256,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s4.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s34.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/231073416-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55525364",
+   "tmag": 9.6257,
+   "teff": 6369.55,
+   "radius": 1.66637,
+   "rho": 0.274466,
+   "rhoError": 0.0589551,
+   "contratio": 0.000402788137,
+   "eclat": -80.0267139956867,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s6.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s39.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s66.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55525364-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55451784",
+   "tmag": 10.0411,
+   "teff": 7300,
+   "radius": 1.64718,
+   "rho": 0.369201,
+   "rhoError": 0.0789032,
+   "contratio": 0.164046437,
+   "eclat": -81.0023228419999,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s29.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55451784-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "370100001",
+   "tmag": 10.1343,
+   "teff": 6351.75,
+   "radius": 1.61072,
+   "rho": 0.301517,
+   "rhoError": 0.0666367,
+   "contratio": 0.005952127,
+   "eclat": -80.6714831689534,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s4.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s34.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s64.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370100001-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "30531008",
+   "tmag": 10.1657,
+   "teff": 5411.01,
+   "radius": 2.37665,
+   "rho": 0.0700218,
+   "rhoError": 0.0147516,
+   "contratio": 0.136059284,
+   "eclat": -83.627817402134,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s7.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s67.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30531008-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "370221017",
+   "tmag": 10.0264,
+   "teff": 5934.33,
+   "radius": 1.44939,
+   "rho": 0.354703,
+   "rhoError": 0.0856112,
+   "contratio": 0.0137454681,
+   "eclat": -80.6767181710924,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s6.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s66.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/370221017-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55400261",
+   "tmag": 8.4212,
+   "teff": 7198,
+   "radius": 1.91429,
+   "rho": 0.229511,
+   "rhoError": 0.0492496,
+   "contratio": 0.002480098,
+   "eclat": -80.6850369035344,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s9.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55400261-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55399514",
+   "tmag": 9.1279,
+   "teff": 6897,
+   "radius": 2.09471,
+   "rho": 0.163199,
+   "rhoError": 0.0365335,
+   "contratio": 0.00144734047,
+   "eclat": -81.6233723639937,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s65.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55399514-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "294979328",
+   "tmag": 10.0232,
+   "teff": 6245.9,
+   "radius": 3.08747,
+   "rho": 0.0411126,
+   "rhoError": 0.00905886,
+   "contratio": 0.0339806452,
+   "eclat": -82.9626579439278,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s4.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s34.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294979328-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "30192406",
+   "tmag": 9.0729,
+   "teff": 5999.2,
+   "radius": 3.26419,
+   "rho": 0.031915,
+   "rhoError": 0.00674836,
+   "contratio": 0.0278170239,
+   "eclat": -83.0253027169592,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s27.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s37.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30192406-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55452503",
+   "tmag": 9.4744,
+   "teff": 5359,
+   "radius": 0.939185,
+   "rho": null,
+   "rhoError": null,
+   "contratio": 0.005809597,
+   "eclat": -81.9057158468235,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s5.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55452503-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55651876",
+   "tmag": 9.9971,
+   "teff": 5610.3,
+   "radius": 2.03153,
+   "rho": 0.118077,
+   "rhoError": 0.0236975,
+   "contratio": 0.000645231747,
+   "eclat": -80.8408760898483,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s39.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s66.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55651876-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "30469454",
+   "tmag": 9.336,
+   "teff": 6248,
+   "radius": 3.12735,
+   "rho": 0.0395599,
+   "rhoError": 0.00886135,
+   "contratio": 0.035082452,
+   "eclat": -83.8922813872619,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39,
+    61,
+    62,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s35.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s62.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30469454-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "38811249",
+   "tmag": 9.5468,
+   "teff": 7071.1,
+   "radius": 2.55128,
+   "rho": 0.0945417,
+   "rhoError": 0.0224671,
+   "contratio": 0.0017630104,
+   "eclat": -80.5628064804233,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s5.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s35.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38811249-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "38943958",
+   "tmag": 10.4486,
+   "teff": 5545.78,
+   "radius": 0.927237,
+   "rho": 1.22929,
+   "rhoError": 0.244543,
+   "contratio": 0.004978578,
+   "eclat": -80.8511801846919,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s29.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38943958-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55605074",
+   "tmag": 10.4304,
+   "teff": 6384.05,
+   "radius": 1.92182,
+   "rho": 0.180333,
+   "rhoError": 0.0402252,
+   "contratio": 0.00167538924,
+   "eclat": -81.6001971926082,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    61,
+    62,
+    63,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s13.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s36.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s63.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55605074-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "140633209",
+   "tmag": 10.4332,
+   "teff": 6755.92,
+   "radius": 1.76698,
+   "rho": 0.261017,
+   "rhoError": 0.0584413,
+   "contratio": 0.410285175,
+   "eclat": -81.0662988561545,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    39,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s33.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s39.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/140633209-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "294872166",
+   "tmag": 10.1618,
+   "teff": 6118.19,
+   "radius": 1.3994,
+   "rho": 0.419636,
+   "rhoError": 0.0923976,
+   "contratio": 0.08668385,
+   "eclat": -82.7710899011985,
+   "sectors": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s1.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s11.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s28.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/294872166-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "38843180",
+   "tmag": 9.4995,
+   "teff": 7380,
+   "radius": 2.69446,
+   "rho": 0.0858806,
+   "rhoError": 0.0179924,
+   "contratio": 0.04912439,
+   "eclat": -81.03689527353,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s5.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/38843180-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "55850719",
+   "tmag": 8.9374,
+   "teff": 6378.6,
+   "radius": 1.61329,
+   "rho": 0.30246,
+   "rhoError": 0.0652397,
+   "contratio": 0.00128845859,
+   "eclat": -82.6434093172832,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s6.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s39.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/55850719-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "30106967",
+   "tmag": 9.6186,
+   "teff": 6691,
+   "radius": 1.12203,
+   "rho": 1.00526,
+   "rhoError": 0.219037,
+   "contratio": 0.0576253533,
+   "eclat": -83.4152637340926,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s4.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s6.json"
+    },
+    {
+     "sector": 7,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s7.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s34.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/30106967-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "141024724",
+   "tmag": 10.2862,
+   "teff": 4572,
+   "radius": 0.756092,
+   "rho": 1.66574,
+   "rhoError": 0.472739,
+   "contratio": 0.09913339,
+   "eclat": -83.3230489579365,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s6.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s39.json"
+    },
+    {
+     "sector": 61,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s61.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s66.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/141024724-s69.json"
+    }
+   ]
+  },
+  {
+   "tic": "471015740",
+   "tmag": 10.328,
+   "teff": null,
+   "radius": 0.367,
+   "rho": 7.88981,
+   "rhoError": 3.74067,
+   "contratio": null,
+   "eclat": -81.160977,
+   "sectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "files": [
+    {
+     "sector": 1,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s1.json"
+    },
+    {
+     "sector": 2,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s2.json"
+    },
+    {
+     "sector": 3,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s3.json"
+    },
+    {
+     "sector": 4,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s4.json"
+    },
+    {
+     "sector": 5,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s5.json"
+    },
+    {
+     "sector": 6,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s6.json"
+    },
+    {
+     "sector": 8,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s8.json"
+    },
+    {
+     "sector": 9,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s9.json"
+    },
+    {
+     "sector": 10,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s10.json"
+    },
+    {
+     "sector": 11,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s11.json"
+    },
+    {
+     "sector": 12,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s12.json"
+    },
+    {
+     "sector": 13,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s13.json"
+    },
+    {
+     "sector": 27,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s27.json"
+    },
+    {
+     "sector": 28,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s28.json"
+    },
+    {
+     "sector": 29,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s29.json"
+    },
+    {
+     "sector": 30,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s30.json"
+    },
+    {
+     "sector": 31,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s31.json"
+    },
+    {
+     "sector": 32,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s32.json"
+    },
+    {
+     "sector": 33,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s33.json"
+    },
+    {
+     "sector": 34,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s34.json"
+    },
+    {
+     "sector": 35,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s35.json"
+    },
+    {
+     "sector": 36,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s36.json"
+    },
+    {
+     "sector": 37,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s37.json"
+    },
+    {
+     "sector": 38,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s38.json"
+    },
+    {
+     "sector": 39,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s39.json"
+    },
+    {
+     "sector": 62,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s62.json"
+    },
+    {
+     "sector": 63,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s63.json"
+    },
+    {
+     "sector": 64,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s64.json"
+    },
+    {
+     "sector": 65,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s65.json"
+    },
+    {
+     "sector": 66,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s66.json"
+    },
+    {
+     "sector": 67,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s67.json"
+    },
+    {
+     "sector": 68,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s68.json"
+    },
+    {
+     "sector": 69,
+     "kind": "ffi",
+     "file": ".cache/tess-spoc/471015740-s69.json"
+    }
+   ]
+  }
+ ]
+}

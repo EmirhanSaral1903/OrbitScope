@@ -51,7 +51,13 @@ def near(p, q, tol=0.01):
 def systematics(target, signal):
     try:
         r = eventsys.check(sector_spans(target), signal)
-        return dict(systematic=r["systematic"], flagged=r["flagged"], events=len(r["events"]), detail=r["events"])
+        return dict(
+            systematic=r["systematic"],
+            flagged=r["flagged"],
+            events=len(r["events"]),
+            consistency=r["consistency"],
+            detail=r["events"],
+        )
     except Exception as exc:
         return dict(error=str(exc))
 
