@@ -1,6 +1,6 @@
 # OrbitScope: technical report
 
-This report describes the transit-search methods in OrbitScope 4.6 and the tests used to measure them. The Turkish research notes in [research.md](research.md) hold the full history, including earlier versions. All numbers below come from files under [data/](../data/) and can be regenerated with the commands in the last section.
+This report describes the transit-search methods in OrbitScope 4.7 and the tests used to measure them. The Turkish research notes in [research.md](research.md) hold the full history, including earlier versions. All numbers below come from files under [data/](../data/) and can be regenerated with the commands in the last section.
 
 OrbitScope is a research and teaching tool. Its scores are not calibrated planet probabilities or false-alarm probabilities, and no planet has been confirmed with it.
 
@@ -41,6 +41,7 @@ OrbitScope is a research and teaching tool. Its scores are not calibrated planet
   - no dip remains.
 
   A signal is marked systematic when at least half of its events are flagged. The check also reports a χ² test of per-event depths and the number of predicted events with no dip.
+- **Missing-event veto** (`eventConsistency`, on by default since 4.7). A predicted event is well covered when it has at least 3 points and at least half the median event coverage. Well-covered events shallower than half the mean depth are combined; if their combined depth lies more than 3σ (red-noise errors) below half the mean depth, the period is rejected. Partly covered events are ignored, because a box fitted to a partial event is biased.
 
 ### 2.3 Other tools
 
@@ -95,22 +96,24 @@ In version 4.2 the logistic model was trained on only 50 development targets, an
 
 ### 3.3 Long-period injections
 
+All numbers in 3.3 and 3.4 are with the missing-event veto (4.7). Without it they were 192 / 211 / 246 / 309 and 20 / 33 / 40 / 76 in the first table, and 13 / 14 / 16 for the masked row in 3.4.
+
 - **Long benchmark.** Two hosts, seven SPOC sectors and 973 observable trials (at least two transits in the data).
 - **Independent-host study (validation5).** Eight further hosts and 190 observable trials.
 
 | Experiment | Correct period | True period ranked first | True period in top 3 | True period in alias list |
 | --- | --- | --- | --- | --- |
-| Long benchmark (973) | 192 | 211 | 246 | 309 |
-| validation5 (190) | 20 | 33 | 40 | 76 |
+| Long benchmark (973) | 199 | 219 | 260 | 333 |
+| validation5 (190) | 20 | 32 | 39 | 75 |
 
 Long benchmark by period (first / top 3 / in alias list):
 
 | Period | First | Top 3 | In alias list |
 | --- | --- | --- | --- |
-| 14 d | 146 | 146 | 146 |
-| 30 d | 63 | 89 | 101 |
-| 60 d | 2 | 3 | 39 |
-| 100 d | 0 | 8 | 21 |
+| 14 d | 152 | 152 | 152 |
+| 30 d | 64 | 96 | 111 |
+| 60 d | 3 | 4 | 45 |
+| 100 d | 0 | 8 | 23 |
 
 The alias ranking was identical for α = 0, −2/3 and −5/3. When b is unknown, the duration likelihood already falls with P. In practice the ranking therefore prefers the shortest allowed alias. It helps at 30 d but does almost nothing at 60–100 d.
 
@@ -123,13 +126,13 @@ The alias ranking was identical for α = 0, −2/3 and −5/3. When b is unknown
 | Setting | Recovered | Other planet found | True period ranked first | True period in alias list |
 | --- | --- | --- | --- | --- |
 | Blind | 10/30 | 4/30 | 11/30 | 12/30 |
-| Known siblings masked | 13/30 | — | 14/30 | 16/30 |
+| Known siblings masked | 12/30 | — | 13/30 | 15/30 |
 
 With siblings masked, results by period bin are:
 
 | Period | Recovered | True period ranked first |
 | --- | --- | --- |
-| 20–40 d | 10/17 | 11/17 |
+| 20–40 d | 9/17 | 10/17 |
 | 40–100 d | 3/10 | 3/10 |
 | 100–300 d | 0/3 | 0/3 |
 
@@ -140,6 +143,7 @@ Causes of failure:
 - **TOI-1338 b.** The search returns the 14.6 d eclipsing binary that this circumbinary planet orbits.
 - **GJ 143 b.** On this bright host a 289.6 d pair of systematic events wins, with SNR 48.5.
 - **Kepler-1515 b.** The search returns a different event pair: its period is 0.5 % off and its epoch is off by 24 d. This counts as a miss.
+- **TOI-1246 e (with the veto).** Found at three times its period (113.7 d), counted as a harmonic.
 
 The sample is small, so the confidence intervals are wide. It is selected by brightness, depth and alphabetical order, and it includes planets that TESS itself discovered.
 
@@ -152,7 +156,10 @@ The sample is small, so the confidence intervals are wide. It is selected by bri
 | --- | --- | --- | --- |
 | Short, white-noise SNR (4.2) | 6.9 | 17.4 | 59.9 |
 | Short, β-scaled SNR (4.3) | 6.1 | 9.7 | 20.1 |
-| Long, β-scaled SNR | — | 9.4 | 33.3 |
+| Long, β-scaled SNR (4.3) | — | 9.4 | 33.3 |
+| Long, β-scaled SNR, missing-event veto (4.7) | — | 8.9 | 15.8 |
+
+With the veto, the 99th percentile of the long null falls from 28.0 to 11.1; the 33.3 null on π Men disappears (its largest null is now 7.0).
 
 The null level depends strongly on the star. A fixed SNR threshold is therefore not a false-alarm probability. This is why the app reports a per-target null.
 
@@ -175,7 +182,7 @@ Masking 1 d after each data gap lowers this curve's null SNR from 20.1 to 8.2. A
 
 ### 3.7 Multiple signals, event checks and all sectors (`data/real-long`)
 
-Same 30 known planets as in 3.4.
+Same 30 known planets as in 3.4, with the missing-event veto (4.7).
 
 **Searching again after masking** (first 14 sectors, blind):
 
@@ -184,14 +191,14 @@ Same 30 known planets as in 3.4.
 | Correct period | 10/30 | 13/30 |
 | True period ranked first among aliases | 11/30 | 14/30 |
 
-Three signals reach the result obtained by masking known siblings by hand (13/30). The cost is extra signals: of the 37 second and third signals, 11 match a known planet.
+Three signals (13/30) do slightly better than masking known siblings by hand with one signal (12/30). The cost is extra signals: of the 37 second and third signals, 11 match a known planet.
 
 **Filters** on the 62 signals of the blind three-signal run. A signal "matches" when its period is within 1 % of ½, 1, 2 or 3 times a known planet's period; epochs are not checked.
 
 | Filter | Matching a known planet (26) | Not matching (36) |
 | --- | --- | --- |
-| SNR > 1.5 × null | 20 | 11 |
-| Event check clean | 22 | 11 |
+| SNR > 1.5 × null | 20 | 10 |
+| Event check clean | 22 | 9 |
 | Both | 19 | 6 |
 
 **All sectors.** All available sectors were used: SPOC 2-min where it exists, otherwise TESS-SPOC FFI light curves (HLSP; Caldwell et al. 2020).
@@ -200,9 +207,9 @@ Three signals reach the result obtained by masking known siblings by hand (13/30
 | --- | --- | --- |
 | Blind, first signal | 10/30 | 12/30 |
 | Blind, any of 3 signals | 13/30 | 15/30 |
-| Siblings masked | 13/30 | 15/30 |
+| Siblings masked | 12/30 | 15/30 |
 
-Both gains (KOI-319 b and TIC 245076932 b) came from targets whose number of observed transits increased: from 3 to 7 and from 2 to 5. Recovery at 100–300 d stays at 0/3.
+The blind gains (KOI-319 b and TIC 245076932 b) came from targets whose number of observed transits increased: from 3 to 7 and from 2 to 5. Recovery at 100–300 d stays at 0/3.
 
 ### 3.8 False-positive features (`data/tess-benchmark/fp-features.json`)
 
@@ -215,7 +222,7 @@ Features added to the six detection features:
 - TIC contamination ratio
 - Tmag
 
-The model is an L2-regularised logistic regression. Gaia RUWE was not added, because the Gaia archive is not reachable from this environment.
+The model is an L2-regularised logistic regression. Gaia DR3 RUWE and the `non_single_star` flag were added in 4.7 (`prepare-gaia-ruwe.py`): TIC v8 Gaia DR2 ids are mapped to DR3 with `gaiadr3.dr2_neighbourhood` (nearest match, then smallest magnitude difference). 552 of 557 stars have a RUWE value.
 
 | Features | Fixed split AUC (95 % CI) | Recall / FPR | 5-fold CV AUC (20 repeats) |
 | --- | --- | --- | --- |
@@ -224,12 +231,16 @@ The model is an L2-regularised logistic regression. Gaia RUWE was not added, bec
 | + shape, depth | 0.685 (0.63–0.73) | 0.505 / 0.215 | 0.696 ± 0.006 |
 | + star (radius, contamination, Tmag) | 0.847 (0.81–0.88) | 0.770 / 0.285 | 0.863 ± 0.003 |
 | All | 0.845 (0.81–0.88) | 0.770 / 0.265 | 0.870 ± 0.004 |
+| + star + Gaia (log RUWE, non_single_star) | 0.888 (0.85–0.92) | 0.755 / 0.195 | 0.906 ± 0.003 |
+| All + Gaia | 0.887 (0.85–0.92) | 0.815 / 0.175 | 0.911 ± 0.003 |
 
-AUC of single features: contamination 0.758, implied radius 0.739, Tmag 0.602, depth 0.565, shape 0.544.
+AUC of single features: contamination 0.758, implied radius 0.739, log RUWE 0.609, Tmag 0.602, non_single_star 0.571, depth 0.565, shape 0.544. RUWE > 1.4 occurs for 15/250 CP hosts (6 %) and 62/246 FP hosts (25 %); 36 of the 37 stars with a Gaia non-single-star solution are FP.
+
+**TESS eclipsing-binary catalogue** (Prša et al. 2022, sectors 1–26, 4578 stars; downloaded from the MAST HLSP `tess-ebs`). It contains 13/250 CP and 21/250 FP hosts of the benchmark, so membership alone separates poorly and it is not a model feature.
 
 The median contamination ratio is 0.0095 for CP and 0.097 for FP. The contamination ratio is missing for 65 FP but only 6 CP. On the 427 complete cases, AUC still rises from 0.638 to 0.856, so the effect is not driven by missing values.
 
-TFOPWG dispositions themselves consider contamination and plausible radius, so this separation is partly circular. The model is not used for automatic decisions.
+TFOPWG dispositions themselves consider contamination, plausible radius and Gaia binarity, so this separation is partly circular. The model is not used for automatic decisions.
 
 ### 3.9 Pre-registered blind search (`docs/preregistration-duo.md`, `data/duo-search`)
 
@@ -250,9 +261,41 @@ Post-hoc vetting of the four:
 | 294979328 | 217.10 | 11.0 | Two of the four predicted events show no dip. Effectively a single event (1632 ppm). |
 | 40897656 | 295.55 | 11.5 | Both events are at the first usable cadences after about 1 d of quality-flagged scattered light. The background is 1.3× and 4.2× its value at the event time and falling. TESSCut aperture flux shows 6 % and 35 % trends around the events. A systematic. |
 
-None of the four has a TOI, CTOI or follow-up entry in ExoFOP. The TESS eclipsing-binary catalogue (Prša et al. 2022) could not be checked from this environment.
+None of the four has a TOI, CTOI or follow-up entry in ExoFOP, and none is in the TESS eclipsing-binary catalogue (Prša et al. 2022; sectors 1–26 only). TIC 141026959 has RUWE 1.05; the eclipsing-binary reading rests on its event depths and implied radius. TIC 40802388 (143.7 d) has RUWE 5.9, consistent with, but not proof of, an unresolved companion.
 
-**Conclusion.** The search produced no planet candidate. This does not mean these stars have no planets; it is a test of the method.
+**Conclusion.** The search produced no planet candidate. This does not mean these stars have no planets; 3.10 gives the completeness.
+
+### 3.10 Completeness of the blind search (`completeness.py`, `data/duo-search/completeness.json`)
+
+Transits were injected into the same TESS-SPOC light curves of the 30 blind-search stars, and the registered criteria (`criteria()` in `duo-search.py`) were applied unchanged. The event check reads the FITS flux with the same transit multiplied in.
+
+- Grid: P = 25, 50, 100, 200 d; R = 2, 3, 4, 6 R⊕; three trials per star and cell (1440 trials). Depth (R/R★)² with the TIC radius; duration = central duration × √(1 − b²), b ~ U(0, 0.9), TIC density; uniform epoch.
+- A trial is recovered when one of the three reported signals matches the period (1 %) and epoch and passes every criterion. The null SNR is the star's uninjected value.
+- The search is the 4.7 version (veto on). The registered version was not measured separately; it gives the same candidate list on these stars.
+
+| P \ R | 2 R⊕ | 3 R⊕ | 4 R⊕ | 6 R⊕ |
+| --- | --- | --- | --- | --- |
+| 25 d | 0/90 | 6/90 | 30/90 | 55/90 |
+| 50 d | 1/90 | 9/90 | 22/90 | 57/90 |
+| 100 d | 1/90 | 6/90 | 14/90 | 52/90 |
+| 200 d | 0/90 | 4/89 | 8/90 | 30/90 |
+
+Median depths are 114, 257, 457 and 1029 ppm for 2, 3, 4 and 6 R⊕. Of the 80 trials found but rejected, 69 failed the null ratio, 11 the event check and 6 the SNR threshold.
+
+Recovery by expected single-event SNR (bin noise of the uninjected curve, red-noise β, number of 0.02 d bins per event):
+
+| Single-event SNR | Observable | Recovered | Found but rejected |
+| --- | --- | --- | --- |
+| < 3 | 726 | 0 | 0 |
+| 3–5 | 217 | 10 | 4 |
+| 5–7 | 119 | 34 | 18 |
+| 7–10 | 137 | 80 | 28 |
+| 10–20 | 151 | 104 | 20 |
+| ≥ 20 | 89 | 67 | 10 |
+
+- Completeness follows the single-event SNR, not the folded SNR. The long search builds periods from pairs of events that each reach SNR 5, so a planet with 30 weak transits at 25 d, easily seen in a folded search, is missed by design. Short and intermediate periods with many transits need a folded search (BLS/TLS).
+- Six of the 30 stars have bin noise of 1400–10,000 ppm (variable stars and the eclipsing binary TIC 141026959); no injection was recovered on them.
+- **Upper limit.** The empty result excludes 6 R⊕ planets at 25–100 d on these stars with roughly 60 % probability per star, and says almost nothing about 2–3 R⊕ planets. With 90 trials per cell the uncertainty is about ±10 percentage points.
 
 ## 4. Limitations
 
@@ -262,33 +305,26 @@ None of the four has a TOI, CTOI or follow-up entry in ExoFOP. The TESS eclipsin
 - The benchmarks use catalogue labels and single sectors. Recall and FPR depend on how the sample was selected, and they should not be extrapolated to blind TESS searches.
 - Null distributions come from tens of curves and correlated systematics. They are descriptive, not calibrated false-alarm probabilities.
 - In the TESS benchmark, catalogue features (contamination ratio, implied radius) carry almost all of the CP/FP separation. Light-curve features, ModShift included, add little. TFOPWG uses the same quantities, so part of the separation is circular.
-- The search counts supporting events but does not penalise predicted events that show no dip. The per-event depth test that addresses this separates poorly on known planets, so it is not used for selection.
+- The missing-event veto ignores partly covered events. Predicted events at gap edges can therefore still be missing without penalty (TIC 294979328 in the blind search). A softer penalty based on the scatter of event depths cost known planets (13 → 10 of 30), because red noise makes real event depths scatter by 4–5 times their formal errors.
 - Scattered light and data-gap edges are the dominant source of false long-period signals in the blind search.
+- The long search needs each event to reach SNR 5 on its own. Its completeness for many-transit, shallow signals is far below that of a folded search, and it is near zero on variable stars.
 
 ## 5. Reproducing the results
 
 ```sh
 npm test
 python -m unittest discover -s tests -p "test_*.py"
-node null-test-short.js
-python null-test.py
-TESS_BENCH_PER_CLASS=250 node prepare-tess-benchmark.js
-node evaluate-tess.js
-python long-injections.py --repeats 100 --workers 6
-python validation5.py
-node prepare-real-long.js
-python real-long.py
-python pimen-pixels.py
-node prepare-real-long-all.js
-python real-long.py --targets data/real-long/targets-all.json --out data/real-long/results-all.json
-python real-long.py --systematics
-node prepare-tic-params.js
-python fp-features.py
-node prepare-duo-search.js
-python duo-search.py
+node reproduce.js --stage all
 ```
 
-Raw light curves are cached under `.cache/` and are not committed. The data preparation scripts pin source URLs and recreate the cache. They need network access to the NASA Exoplanet Archive and MAST.
+`reproduce.js` runs every step in order and writes `data/reproduce-log.json` with the commit, the duration and the SHA-256 of every output. `--list` shows the steps, `--only a,b` runs a subset and `--dry-run` prints the commands.
+
+- **Prepare stage** (network: NASA Exoplanet Archive, MAST, Gaia archive). Builds the frozen target lists and fills `.cache/` with light curves. A step is skipped when its output exists, because re-running it can pick up new TESS sectors and change the sample. `--force` rebuilds.
+- **Analysis stage** (default, offline once the cache is filled). Null tests, the TESS benchmark, long-period injections, validation5, known planets, false-positive features, the blind search (registered and with the veto), completeness, catalogue cross-matches and the site.
+
+The full analysis stage was run end to end in this environment: 11 of 12 outputs were identical, and `evaluate-tess.js` differed only in its timestamp. The short null test used to read every curve in `.cache/tess`, so its sample grew with the cache (69 → 464 curves); its curve list is now pinned in `data/null-test/short-curves.json`.
+
+Raw light curves are cached under `.cache/` and are not committed. Interrupted injection and completeness runs resume from their caches. `pimen-pixels.py` needs the sector-4 target pixel file under `.cache/pixels` and is not part of the runner.
 
 ## References
 
@@ -296,7 +332,9 @@ Raw light curves are cached under `.cache/` and are not committed. The data prep
 - Hippke, M. & Heller, R. 2019, A&A 623, A39 — Transit Least Squares
 - Hippke, M. et al. 2019, AJ 158, 143 — wotan detrending
 - Kipping, D. M. 2013, MNRAS 435, 2152 — limb-darkening parameterisation
+- Gaia Collaboration, Vallenari, A. et al. 2023, A&A 674, A1 — Gaia DR3
 - Kovács, G., Zucker, S. & Mazeh, T. 2002, A&A 391, 369 — BLS
+- Lindegren, L. et al. 2021, A&A 649, A2 — Gaia EDR3 astrometric solution (RUWE)
 - Ofir, A. 2014, A&A 561, A138 — optimal frequency sampling
 - Pont, F., Zucker, S. & Queloz, D. 2006, MNRAS 373, 231 — red noise in transit searches
 - Caldwell, D. A. et al. 2020, RNAAS 4, 201 — TESS-SPOC FFI light curves

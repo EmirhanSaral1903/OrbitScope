@@ -1,0 +1,3892 @@
+{
+ "method": "Gaia DR3 RUWE for the benchmark, real-long and blind-search stars.\n\nTIC v8 stores Gaia DR2 source ids. They are mapped to DR3 with gaiadr3.dr2_neighbourhood\n(the nearest DR3 counterpart by angular distance, then smallest magnitude difference) and\nRUWE is read from gaiadr3.gaia_source. RUWE > 1.4 is the usual threshold for a poor\nsingle-star astrometric fit, often caused by an unresolved companion (Lindegren et al. 2021).",
+ "stars": {
+  "2758565": {
+   "gaiaDr2": "2394278756660548224",
+   "gaiaDr3": "2394278756660548224",
+   "ruwe": 1.5133803,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "4426490": {
+   "gaiaDr2": "879273714953307008",
+   "gaiaDr3": "879273714953307008",
+   "ruwe": 0.93839824,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "4646810": {
+   "gaiaDr2": "5175239363214344960",
+   "gaiaDr3": "5175239363214344960",
+   "ruwe": 1.1519828,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "4897275": {
+   "gaiaDr2": "796063843195758208",
+   "gaiaDr3": "796063843195758208",
+   "ruwe": 0.9596625,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "4999813": {
+   "gaiaDr2": "3109224372873369600",
+   "gaiaDr3": "3109224372873369600",
+   "ruwe": 5.5633993,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "5109298": {
+   "gaiaDr2": "3053158664358619264",
+   "gaiaDr3": "3053158664358619264",
+   "ruwe": 1.0618124,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "8260536": {
+   "gaiaDr2": "750888548244441344",
+   "gaiaDr3": "750888548244441344",
+   "ruwe": 0.8172814,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "8348911": {
+   "gaiaDr2": "1319243773843954304",
+   "gaiaDr3": "1319243773843954304",
+   "ruwe": 1.0321832,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "9032368": {
+   "gaiaDr2": "2433037576627154176",
+   "gaiaDr3": "2433037576627154176",
+   "ruwe": 0.96261233,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "9100874": {
+   "gaiaDr2": "2385268572403772032",
+   "gaiaDr3": "2385268572403772032",
+   "ruwe": 1.1106399,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "9727392": {
+   "gaiaDr2": "2434381179836445952",
+   "gaiaDr3": "2434381179836445952",
+   "ruwe": 1.1696266,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "9828416": {
+   "gaiaDr2": "1333887756897562368",
+   "gaiaDr3": "1333887756897562368",
+   "ruwe": 1.1076449,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "9989136": {
+   "gaiaDr2": "898844639674672640",
+   "gaiaDr3": "898844639674672640",
+   "ruwe": 0.9300826,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "11561667": {
+   "gaiaDr2": "5466556141521710592",
+   "gaiaDr3": "5466556141521710592",
+   "ruwe": 0.9932015,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "13533330": {
+   "gaiaDr2": "465296935580218368",
+   "gaiaDr3": "465296935580218368",
+   "ruwe": 0.97631687,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "15682927": {
+   "gaiaDr2": "2057806861164700032",
+   "gaiaDr3": "2057806861164700032",
+   "ruwe": 0.98136777,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "17005768": {
+   "gaiaDr2": "296405352479035008",
+   "gaiaDr3": "296405352479035008",
+   "ruwe": null,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 69
+  },
+  "17150865": {
+   "gaiaDr2": "47836418030074368",
+   "gaiaDr3": "47836418030074368",
+   "ruwe": 1.1490949,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "17416749": {
+   "gaiaDr2": "1330060219481975424",
+   "gaiaDr3": "1330060219481975424",
+   "ruwe": 4.37251,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "17865622": {
+   "gaiaDr2": "1896138833241139584",
+   "gaiaDr3": "1896138833241139584",
+   "ruwe": 1.9788274,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 45
+  },
+  "19155785": {
+   "gaiaDr2": "3400649109477479424",
+   "gaiaDr3": "3400649109477479424",
+   "ruwe": 1.6317623,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "22020459": {
+   "gaiaDr2": "5659911308580312832",
+   "gaiaDr3": "5659911308580312832",
+   "ruwe": 1.0022103,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "22221375": {
+   "gaiaDr2": "5660492297395345408",
+   "gaiaDr3": "5660492297395345408",
+   "ruwe": 0.99001557,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "22705558": {
+   "gaiaDr2": "930290225551897984",
+   "gaiaDr3": "930290225551897984",
+   "ruwe": 1.4575341,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "22843856": {
+   "gaiaDr2": "126206278258814336",
+   "gaiaDr3": "126206278258814336",
+   "ruwe": 18.600077,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 30
+  },
+  "23650642": {
+   "gaiaDr2": "915566978877258112",
+   "gaiaDr3": "915566978877258112",
+   "ruwe": 1.1930038,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "24364065": {
+   "gaiaDr2": "2046210522490114816",
+   "gaiaDr3": "2046210522490114816",
+   "ruwe": 0.9109546,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "27064468": {
+   "gaiaDr2": "623633615066248576",
+   "gaiaDr3": "623633615066248576",
+   "ruwe": 1.1640942,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "27491137": {
+   "gaiaDr2": "1490845584382687232",
+   "gaiaDr3": "1490845584382687232",
+   "ruwe": 0.97615695,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "27649847": {
+   "gaiaDr2": "649852779797683968",
+   "gaiaDr3": "649852779797683968",
+   "ruwe": 1.1155201,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "27844066": {
+   "gaiaDr2": "2135488152241000576",
+   "gaiaDr3": "2135488152241000576",
+   "ruwe": 26.461653,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 2
+  },
+  "28873762": {
+   "gaiaDr2": "118442798454455424",
+   "gaiaDr3": "118442798454455424",
+   "ruwe": 1.9976563,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 40
+  },
+  "29117085": {
+   "gaiaDr2": "932604250851353984",
+   "gaiaDr3": "932604250851353984",
+   "ruwe": 1.0563446,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "29374525": {
+   "gaiaDr2": "3398372261415571328",
+   "gaiaDr3": "3398372261415571328",
+   "ruwe": 1.0310401,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "29960109": {
+   "gaiaDr2": "5157183324996789760",
+   "gaiaDr3": "5157183324996789760",
+   "ruwe": 1.5251437,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "30329585": {
+   "gaiaDr2": "2039904204830244096",
+   "gaiaDr3": "2039904204830244096",
+   "ruwe": 1.4762099,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "31374837": {
+   "gaiaDr2": "2908664557091200768",
+   "gaiaDr3": "2908664557091200768",
+   "ruwe": 1.13817,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "31553893": {
+   "gaiaDr2": "6757952644494426624",
+   "gaiaDr3": "6757952644494426624",
+   "ruwe": 1.0889957,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "33595516": {
+   "gaiaDr2": "5023809953208388352",
+   "gaiaDr3": "5023809953208388352",
+   "ruwe": 1.1040108,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "34551972": {
+   "gaiaDr2": "116922311314227840",
+   "gaiaDr3": "116922311314227840",
+   "ruwe": 1.1353726,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "34737413": {
+   "gaiaDr2": "5411522079867224064",
+   "gaiaDr3": "5411522079867224064",
+   "ruwe": 2.0967553,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "35009898": {
+   "gaiaDr2": "3788670679927991296",
+   "gaiaDr3": "3788670679927991296",
+   "ruwe": 1.1644784,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "35377903": {
+   "gaiaDr2": "6890404144503366144",
+   "gaiaDr3": "6890404144503366144",
+   "ruwe": 0.94424796,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "36724087": {
+   "gaiaDr2": "3767281845873242112",
+   "gaiaDr3": "3767281845873242112",
+   "ruwe": 1.2409304,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "37770169": {
+   "gaiaDr2": "2912264564319611136",
+   "gaiaDr3": "2912264564319611136",
+   "ruwe": 1.1750677,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "39516274": {
+   "gaiaDr2": "4602034956332491264",
+   "gaiaDr3": "4602034956332491264",
+   "ruwe": 1.0266923,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "39699648": {
+   "gaiaDr2": "1011435012611142784",
+   "gaiaDr3": "1011435012611767552",
+   "ruwe": 1.094715,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "41330864": {
+   "gaiaDr2": "2061833070913337472",
+   "gaiaDr3": "2061833070913337472",
+   "ruwe": 0.82643735,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "42123111": {
+   "gaiaDr2": "2061648421682044672",
+   "gaiaDr3": "2061648421682044672",
+   "ruwe": 0.82193315,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "42763678": {
+   "gaiaDr2": "3117079180863496320",
+   "gaiaDr3": "3117079180863496320",
+   "ruwe": 1.1568435,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "42883782": {
+   "gaiaDr2": "2042653052618584960",
+   "gaiaDr3": "2042653052618584960",
+   "ruwe": 1.0117818,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "44647437": {
+   "gaiaDr2": "5082797618168232320",
+   "gaiaDr3": "5082797618168232320",
+   "ruwe": 0.97825605,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "44792534": {
+   "gaiaDr2": "4890874702443960832",
+   "gaiaDr3": "4890874702443960832",
+   "ruwe": 1.1212991,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "45465399": {
+   "gaiaDr2": "5302531409214821888",
+   "gaiaDr3": "5302531409214821888",
+   "ruwe": 2.6731684,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 1
+  },
+  "45684223": {
+   "gaiaDr2": "5302638229338516352",
+   "gaiaDr3": "5302638229338516352",
+   "ruwe": 1.0425878,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "47244580": {
+   "gaiaDr2": "5757394524893637376",
+   "gaiaDr3": "5757394524893637376",
+   "ruwe": 0.86406916,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "48276576": {
+   "gaiaDr2": "5435190716916070912",
+   "gaiaDr3": "5435190716916070912",
+   "ruwe": 1.0158306,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "48476907": {
+   "gaiaDr2": "5434682330226436480",
+   "gaiaDr3": "5434682330226436480",
+   "ruwe": 8.150943,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "48806546": {
+   "gaiaDr2": "2927194111161579136",
+   "gaiaDr3": "2927194111161579136",
+   "ruwe": 2.0260546,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "49428710": {
+   "gaiaDr2": "3793743895297313408",
+   "gaiaDr3": "3793743895297313408",
+   "ruwe": 1.0451661,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "49705089": {
+   "gaiaDr2": "2936390357694302336",
+   "gaiaDr3": "2936390357694302336",
+   "ruwe": 1.001828,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "50120414": {
+   "gaiaDr2": "466007701130563200",
+   "gaiaDr3": "466007701130563200",
+   "ruwe": 0.90581816,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "51637609": {
+   "gaiaDr2": "2736318583335936128",
+   "gaiaDr3": "2736318583335936128",
+   "ruwe": 1.1096977,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "52204645": {
+   "gaiaDr2": "4704688557356511872",
+   "gaiaDr3": "4704688557356511872",
+   "ruwe": 0.9520684,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "52368076": {
+   "gaiaDr2": "4698692744355471616",
+   "gaiaDr3": "4698692748651744128",
+   "ruwe": 0.8974345,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "53498154": {
+   "gaiaDr2": "1546352569189373952",
+   "gaiaDr3": "1546352569189373952",
+   "ruwe": 0.9830532,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "54962195": {
+   "gaiaDr2": "3762515188088861184",
+   "gaiaDr3": "3762515188088861184",
+   "ruwe": 1.60307,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "55452495": {
+   "gaiaDr2": "4663258615624221696",
+   "gaiaDr3": "4663258615627525376",
+   "ruwe": 2.047861,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "55748194": {
+   "gaiaDr2": "1573816690319230080",
+   "gaiaDr3": "1573816690319230080",
+   "ruwe": 0.9351044,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "58825110": {
+   "gaiaDr2": "2776823148594090752",
+   "gaiaDr3": "2776823148594090752",
+   "ruwe": 1.2352492,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "61980227": {
+   "gaiaDr2": "6614188514161182464",
+   "gaiaDr3": "6614188514161182464",
+   "ruwe": 1.1243649,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "63303499": {
+   "gaiaDr2": "2921445417696098944",
+   "gaiaDr3": "2921445417696098944",
+   "ruwe": 1.287837,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 15
+  },
+  "64531556": {
+   "gaiaDr2": "2062882245502344192",
+   "gaiaDr3": "2062882245502344192",
+   "ruwe": 0.92553866,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "64836837": {
+   "gaiaDr2": "2003397429495307136",
+   "gaiaDr3": "2003397429495307136",
+   "ruwe": 0.83824086,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "65412605": {
+   "gaiaDr2": "5617241426979996800",
+   "gaiaDr3": "5617241426979996800",
+   "ruwe": 1.1691266,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "66151343": {
+   "gaiaDr2": "5606838500793003008",
+   "gaiaDr3": "5606838500793003008",
+   "ruwe": 0.98164713,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "66561343": {
+   "gaiaDr2": "3010759262610139776",
+   "gaiaDr3": "3010759262610139776",
+   "ruwe": 1.0433341,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "67309890": {
+   "gaiaDr2": "1985230606874854784",
+   "gaiaDr3": "1985230611179130368",
+   "ruwe": 0.989596,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 30
+  },
+  "68007716": {
+   "gaiaDr2": "3085216850017388672",
+   "gaiaDr3": "3085216850017388672",
+   "ruwe": 0.95240104,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "69672493": {
+   "gaiaDr2": "3418915433588729856",
+   "gaiaDr3": "3418915433588729856",
+   "ruwe": 0.9767416,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "70513361": {
+   "gaiaDr2": "5019835424832215424",
+   "gaiaDr3": "5019835424832215424",
+   "ruwe": 0.91478467,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "70899085": {
+   "gaiaDr2": "3189306030970782208",
+   "gaiaDr3": "3189306030970782208",
+   "ruwe": 1.1321315,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "71431780": {
+   "gaiaDr2": "1096515188009314688",
+   "gaiaDr3": "1096515188009314688",
+   "ruwe": 0.9814427,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "73540072": {
+   "gaiaDr2": "1233227944114002688",
+   "gaiaDr3": "1233227944114002688",
+   "ruwe": 1.0895127,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "75208638": {
+   "gaiaDr2": "5423774689545278592",
+   "gaiaDr3": "5423774689545278592",
+   "ruwe": 0.8691639,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "76923707": {
+   "gaiaDr2": "6552346035980010624",
+   "gaiaDr3": "6552346035980010624",
+   "ruwe": 0.88382965,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "79748331": {
+   "gaiaDr2": "6683371847364921088",
+   "gaiaDr3": "6683371847364921088",
+   "ruwe": 1.2157134,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "81231810": {
+   "gaiaDr2": "2934180476767739008",
+   "gaiaDr3": "2934180476767739008",
+   "ruwe": 1.0011413,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "81429971": {
+   "gaiaDr2": "5521343392888866048",
+   "gaiaDr3": "5521343392888866048",
+   "ruwe": 0.9394127,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "82302240": {
+   "gaiaDr2": "5519850256101401600",
+   "gaiaDr3": "5519850256101401600",
+   "ruwe": 1.0288787,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "83092282": {
+   "gaiaDr2": "5516690878153930240",
+   "gaiaDr3": "5516690878153930240",
+   "ruwe": 0.9136824,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "84788795": {
+   "gaiaDr2": "3383887600171161600",
+   "gaiaDr3": "3383887600171161600",
+   "ruwe": 1.0970124,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "88902249": {
+   "gaiaDr2": "6206457922905803392",
+   "gaiaDr3": "6206457922905803392",
+   "ruwe": 0.9699395,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "89876424": {
+   "gaiaDr2": "2058372285020741376",
+   "gaiaDr3": "2058372285020741376",
+   "ruwe": 1.0331935,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "90504905": {
+   "gaiaDr2": "2024066976804483072",
+   "gaiaDr3": "2024066976804483072",
+   "ruwe": 1.0230907,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "91555165": {
+   "gaiaDr2": "5049575943053753088",
+   "gaiaDr3": "5049575943053753088",
+   "ruwe": 1.1148181,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "98286422": {
+   "gaiaDr2": "5590571741648858752",
+   "gaiaDr3": "5590571741648858752",
+   "ruwe": 1.0080425,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "98796344": {
+   "gaiaDr2": "5153091836072107136",
+   "gaiaDr3": "5153091836072107136",
+   "ruwe": 1.0732157,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 3
+  },
+  "100099031": {
+   "gaiaDr2": "4931054568174608256",
+   "gaiaDr3": "4931054568174608256",
+   "ruwe": 1.1258069,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "100389539": {
+   "gaiaDr2": "2930141657016297216",
+   "gaiaDr3": "2930141657016297216",
+   "ruwe": 1.0551684,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "101011575": {
+   "gaiaDr2": "5746824674801810816",
+   "gaiaDr3": "5746824674801810816",
+   "ruwe": 1.0304028,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "101497191": {
+   "gaiaDr2": "5435719891246543232",
+   "gaiaDr3": "5435719891247651712",
+   "ruwe": null,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 75
+  },
+  "102713734": {
+   "gaiaDr2": "490410811948906752",
+   "gaiaDr3": "490410811948906752",
+   "ruwe": 1.5290061,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "102734241": {
+   "gaiaDr2": "2034047656176989952",
+   "gaiaDr3": "2034047656176989952",
+   "ruwe": 1.1257516,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "102840239": {
+   "gaiaDr2": "5415648821879172096",
+   "gaiaDr3": "5415648821879172096",
+   "ruwe": 1.0128883,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "103633434": {
+   "gaiaDr2": "1070387905514406400",
+   "gaiaDr3": "1070387905514406400",
+   "ruwe": 1.0603184,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "106997505": {
+   "gaiaDr2": "5616646762986692608",
+   "gaiaDr3": "5616646762986692608",
+   "ruwe": 1.093115,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "108645766": {
+   "gaiaDr2": "5611912368997873536",
+   "gaiaDr3": "5611912368997873536",
+   "ruwe": 1.1415908,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "112395568": {
+   "gaiaDr2": "6745377431229335168",
+   "gaiaDr3": "6745377431229335168",
+   "ruwe": 1.0029778,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "113553629": {
+   "gaiaDr2": "5593167070135870080",
+   "gaiaDr3": "5593167070135870080",
+   "ruwe": 0.96504533,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "115242351": {
+   "gaiaDr2": "5004925944080225792",
+   "gaiaDr3": "5004925944080225792",
+   "ruwe": 0.9805796,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "116483514": {
+   "gaiaDr2": "1401760747118886016",
+   "gaiaDr3": "1401760747118886016",
+   "ruwe": 1.0716174,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "117689799": {
+   "gaiaDr2": "1833519030401513984",
+   "gaiaDr3": "1833519030401513984",
+   "ruwe": 0.9137047,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "118021229": {
+   "gaiaDr2": "5703553673866426112",
+   "gaiaDr3": "5703553673866426112",
+   "ruwe": 1.244197,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 4
+  },
+  "118308828": {
+   "gaiaDr2": "5315360304731362688",
+   "gaiaDr3": "5315360304731362688",
+   "ruwe": 0.99048686,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "119292328": {
+   "gaiaDr2": "5574111674620962688",
+   "gaiaDr3": "5574111674620962688",
+   "ruwe": 0.8804028,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "119584412": {
+   "gaiaDr2": "3980045523465047168",
+   "gaiaDr3": "3980045523465047168",
+   "ruwe": 1.0406826,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "120602501": {
+   "gaiaDr2": "1909086338574083328",
+   "gaiaDr3": "1909086338574083328",
+   "ruwe": 1.3743454,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "120723776": {
+   "gaiaDr2": "5359528717614996736",
+   "gaiaDr3": "5359528717614996736",
+   "ruwe": 5.934373,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 5
+  },
+  "120826158": {
+   "gaiaDr2": "2099011888349441536",
+   "gaiaDr3": "2099011888349441536",
+   "ruwe": 0.9690182,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "120896927": {
+   "gaiaDr2": "5068777809824976256",
+   "gaiaDr3": "5068777809824976256",
+   "ruwe": 0.89089304,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 4
+  },
+  "122617317": {
+   "gaiaDr2": "5064693746900436736",
+   "gaiaDr3": "5064693746900436736",
+   "ruwe": 1.297949,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "123357034": {
+   "gaiaDr2": "2119155349385688576",
+   "gaiaDr3": "2119155349385688576",
+   "ruwe": 1.0050578,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "123482865": {
+   "gaiaDr2": "5535473358555685760",
+   "gaiaDr3": "5535473358555685760",
+   "ruwe": 0.8478141,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "124709665": {
+   "gaiaDr2": "3049191145375930624",
+   "gaiaDr3": "3049191145375930624",
+   "ruwe": 3.9254117,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "125520907": {
+   "gaiaDr2": "2879320137933766912",
+   "gaiaDr3": "2879320137933766912",
+   "ruwe": 0.9761102,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "126606859": {
+   "gaiaDr2": "1841177820379504768",
+   "gaiaDr3": "1841177820379504768",
+   "ruwe": 1.0718448,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "127315102": {
+   "gaiaDr2": "6102575170962644480",
+   "gaiaDr3": "6102575170962644480",
+   "ruwe": 5.8787985,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "128463355": {
+   "gaiaDr2": "5600246065283564672",
+   "gaiaDr3": "5600246065283564672",
+   "ruwe": 1.7378961,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 45
+  },
+  "129881395": {
+   "gaiaDr2": "5600820633138638336",
+   "gaiaDr3": "5600820633138638336",
+   "ruwe": 1.0203711,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "130181866": {
+   "gaiaDr2": "875071278432954240",
+   "gaiaDr3": "875071278432954240",
+   "ruwe": 0.9908184,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "131081852": {
+   "gaiaDr2": "6160330558260215936",
+   "gaiaDr3": "6160330558260215936",
+   "ruwe": 26.889835,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 57
+  },
+  "131581522": {
+   "gaiaDr2": "5539299001888065280",
+   "gaiaDr3": "5539299001888065280",
+   "ruwe": 1.1497812,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "135083444": {
+   "gaiaDr2": "3950657811037444864",
+   "gaiaDr3": "3950657811038367616",
+   "ruwe": 1.2929527,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "137500798": {
+   "gaiaDr2": "1145953216523040896",
+   "gaiaDr3": "1145953216523040896",
+   "ruwe": 1.0020351,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "138497780": {
+   "gaiaDr2": "3439454787534329472",
+   "gaiaDr3": "3439454787534329472",
+   "ruwe": 1.033104,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "138820713": {
+   "gaiaDr2": "4004950247813103488",
+   "gaiaDr3": "4004950247813103488",
+   "ruwe": 1.3597685,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "139285832": {
+   "gaiaDr2": "6529471108882243840",
+   "gaiaDr3": "6529471108882243840",
+   "ruwe": 1.9093695,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "139375960": {
+   "gaiaDr2": "338382713564401920",
+   "gaiaDr3": "338382713564401920",
+   "ruwe": 1.3308684,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "140830390": {
+   "gaiaDr2": "4649937757389347456",
+   "gaiaDr3": "4649937757389347456",
+   "ruwe": 0.85384893,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "141205978": {
+   "gaiaDr2": "1547655215589870336",
+   "gaiaDr3": "1547655215589870336",
+   "ruwe": 1.0298641,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "141663464": {
+   "gaiaDr2": "6003544598199761408",
+   "gaiaDr3": "6003544598199761408",
+   "ruwe": 1.0660015,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "142276270": {
+   "gaiaDr2": "1677343097418015488",
+   "gaiaDr3": "1677343097418015488",
+   "ruwe": 0.95570606,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "142532090": {
+   "gaiaDr2": "2949605211853441664",
+   "gaiaDr3": "2949605211853441664",
+   "ruwe": 1.0706247,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "142748283": {
+   "gaiaDr2": "1126422935076082176",
+   "gaiaDr3": "1126422935076082176",
+   "ruwe": 1.0785204,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "143994283": {
+   "gaiaDr2": "5533812202648246784",
+   "gaiaDr3": "5533812202648246784",
+   "ruwe": 0.75009716,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "144043410": {
+   "gaiaDr2": "5706296470044551424",
+   "gaiaDr3": "5706296470044551424",
+   "ruwe": 3.2804828,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "144441148": {
+   "gaiaDr2": "1458687549330917376",
+   "gaiaDr3": "1458687549330917376",
+   "ruwe": 7.368051,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "146520535": {
+   "gaiaDr2": "2974906868489280768",
+   "gaiaDr3": "2974906868489280768",
+   "ruwe": 1.0892086,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "146836153": {
+   "gaiaDr2": "5548345135033440384",
+   "gaiaDr3": "5548345135033440384",
+   "ruwe": 6.6457243,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "147340931": {
+   "gaiaDr2": "5387770498397701760",
+   "gaiaDr3": "5387770498397701760",
+   "ruwe": 1.0256522,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "147430118": {
+   "gaiaDr2": "2948509548514786688",
+   "gaiaDr3": "2948509548514786688",
+   "ruwe": 14.88277,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 63
+  },
+  "148004811": {
+   "gaiaDr2": "5577525005390356992",
+   "gaiaDr3": "5577525005390356992",
+   "ruwe": 0.93778914,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "148233571": {
+   "gaiaDr2": "5575485342601960832",
+   "gaiaDr3": "5575485342601960832",
+   "ruwe": 0.9876314,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "149845414": {
+   "gaiaDr2": "5762607889340459008",
+   "gaiaDr3": "5762607889340459008",
+   "ruwe": 1.0141407,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "150098860": {
+   "gaiaDr2": "5481210874877547904",
+   "gaiaDr3": "5481210874877547904",
+   "ruwe": 1.0843678,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "150151262": {
+   "gaiaDr2": "5284358990266469760",
+   "gaiaDr3": "5284358990266469760",
+   "ruwe": 0.99447435,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "150428135": {
+   "gaiaDr2": "5284517766615492736",
+   "gaiaDr3": "5284517766615850752",
+   "ruwe": 1.3531475,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "151724385": {
+   "gaiaDr2": "4216036349838071424",
+   "gaiaDr3": "4216036349838071424",
+   "ruwe": 0.960907,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "151759246": {
+   "gaiaDr2": "4216059714460162944",
+   "gaiaDr3": "4216059714460162944",
+   "ruwe": 1.0856229,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "151825527": {
+   "gaiaDr2": "5396580575830873728",
+   "gaiaDr3": "5396580575830873728",
+   "ruwe": 1.1586992,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "153651591": {
+   "gaiaDr2": "5697187948233837312",
+   "gaiaDr3": "5697187948233837312",
+   "ruwe": 1.0106779,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "153896150": {
+   "gaiaDr2": "1124896774281611392",
+   "gaiaDr3": "1124896774281611392",
+   "ruwe": 0.9222042,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "153951307": {
+   "gaiaDr2": "1685195530290375168",
+   "gaiaDr3": "1685195530290375168",
+   "ruwe": 1.2988186,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "154089169": {
+   "gaiaDr2": "1674293361400214272",
+   "gaiaDr3": "1674293361400214272",
+   "ruwe": 1.09749,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "154220877": {
+   "gaiaDr2": "1545570133528453888",
+   "gaiaDr3": "1545570133528453888",
+   "ruwe": 1.065616,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "154459165": {
+   "gaiaDr2": "5693753348782558336",
+   "gaiaDr3": "5693753348782558336",
+   "ruwe": 0.8477821,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "154872375": {
+   "gaiaDr2": "1726858366624544640",
+   "gaiaDr3": "1726858366624544640",
+   "ruwe": 0.97424847,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 3
+  },
+  "155005217": {
+   "gaiaDr2": "1931395738738987520",
+   "gaiaDr3": "1931395738740010368",
+   "ruwe": 1.4066482,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "155044736": {
+   "gaiaDr2": "5693723176622854528",
+   "gaiaDr3": "5693723176622854528",
+   "ruwe": 1.3187429,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "155491828": {
+   "gaiaDr2": "5697796768429439488",
+   "gaiaDr3": "5697796768432105216",
+   "ruwe": 1.3347614,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "155947004": {
+   "gaiaDr2": "1585997939125414272",
+   "gaiaDr3": "1585997939125414272",
+   "ruwe": 1.1554573,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "155995204": {
+   "gaiaDr2": "4925896243732869376",
+   "gaiaDr3": "4925896243732869376",
+   "ruwe": 0.9953506,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "156648452": {
+   "gaiaDr2": "1255520718461480960",
+   "gaiaDr3": "1255520718461480960",
+   "ruwe": 0.9917049,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "156991337": {
+   "gaiaDr2": "5569479810090831104",
+   "gaiaDr3": "5569479810090831104",
+   "ruwe": 1.4870148,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "158241252": {
+   "gaiaDr2": "4529634417760144896",
+   "gaiaDr3": "4529634417760144896",
+   "ruwe": 0.95254517,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "158916431": {
+   "gaiaDr2": "4584649753353926272",
+   "gaiaDr3": "4584649753353926272",
+   "ruwe": 1.1110462,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "159334269": {
+   "gaiaDr2": "1708859017681062272",
+   "gaiaDr3": "1708859017681062272",
+   "ruwe": 0.97882384,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "159781361": {
+   "gaiaDr2": "1402405129651594624",
+   "gaiaDr3": "1402405129651594624",
+   "ruwe": 0.8930349,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "159873822": {
+   "gaiaDr2": "1404488390652463872",
+   "gaiaDr3": "1404488390652463872",
+   "ruwe": 0.89658874,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 3
+  },
+  "160390955": {
+   "gaiaDr2": "1950477552581609984",
+   "gaiaDr3": "1950477552581609984",
+   "ruwe": 0.97790766,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "161156159": {
+   "gaiaDr2": "6127994505409607808",
+   "gaiaDr3": "6127994505409607808",
+   "ruwe": 0.99366814,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "162577466": {
+   "gaiaDr2": "1399138033928999552",
+   "gaiaDr3": "1399138033928999552",
+   "ruwe": 1.0505303,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "162802770": {
+   "gaiaDr2": "5382970374226953600",
+   "gaiaDr3": "5382970374226953600",
+   "ruwe": 1.0083102,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "163539739": {
+   "gaiaDr2": "1867491607542113536",
+   "gaiaDr3": "1867491607542113536",
+   "ruwe": 1.1294141,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "164150539": {
+   "gaiaDr2": "1894826016359425792",
+   "gaiaDr3": "1894826016359425792",
+   "ruwe": 3.2501762,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "164173105": {
+   "gaiaDr2": "1905671319879758464",
+   "gaiaDr3": "1905671319879758464",
+   "ruwe": 1.1660912,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "164280385": {
+   "gaiaDr2": "1901857255778669184",
+   "gaiaDr3": "1901857255778669184",
+   "ruwe": 1.062476,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "164767175": {
+   "gaiaDr2": "5140454049422547200",
+   "gaiaDr3": "5140454049422547200",
+   "ruwe": 0.8255865,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "165464482": {
+   "gaiaDr2": "1562935820172427392",
+   "gaiaDr3": "1562935820172427392",
+   "ruwe": 0.8801612,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "165598669": {
+   "gaiaDr2": "1600846431341704704",
+   "gaiaDr3": "1600846431341704704",
+   "ruwe": 1.0373774,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "166648874": {
+   "gaiaDr2": "733540939112687104",
+   "gaiaDr3": "733540939112687104",
+   "ruwe": 1.0486816,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "169532369": {
+   "gaiaDr2": "2988427421239442432",
+   "gaiaDr3": "2988427421239442432",
+   "ruwe": 1.3074565,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "169765334": {
+   "gaiaDr2": "2407507535105410944",
+   "gaiaDr3": "2407507535105410944",
+   "ruwe": 1.0430592,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "172464366": {
+   "gaiaDr2": "2919669912573091840",
+   "gaiaDr3": "2919669912574582912",
+   "ruwe": 1.2304441,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "172518755": {
+   "gaiaDr2": "646125297938578944",
+   "gaiaDr3": "646125297938578944",
+   "ruwe": 0.94819933,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "174328045": {
+   "gaiaDr2": "363314964355784192",
+   "gaiaDr3": "363314964357100800",
+   "ruwe": 0.91635156,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "175079720": {
+   "gaiaDr2": "5538615006876247040",
+   "gaiaDr3": "5538615006876247040",
+   "ruwe": 1.1815538,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "175180796": {
+   "gaiaDr2": "5586963793023755136",
+   "gaiaDr3": "5586963793023755136",
+   "ruwe": 0.97786033,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "176778112": {
+   "gaiaDr2": "5047972477144240512",
+   "gaiaDr3": "5047972477144240512",
+   "ruwe": 0.9500218,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "176956893": {
+   "gaiaDr2": "5280444557068991616",
+   "gaiaDr3": "5280444557068991616",
+   "ruwe": 0.9825645,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "177126182": {
+   "gaiaDr2": "3045756958247989632",
+   "gaiaDr3": "3045756958247989632",
+   "ruwe": 1.0106167,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "178155732": {
+   "gaiaDr2": "5064574720469473792",
+   "gaiaDr3": "5064574724769475968",
+   "ruwe": 0.8887221,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "178819686": {
+   "gaiaDr2": "6140553127216043648",
+   "gaiaDr3": "6140553127216043648",
+   "ruwe": 1.0103964,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "181804752": {
+   "gaiaDr2": "3562427951852172288",
+   "gaiaDr3": "3562427951852172288",
+   "ruwe": 1.1227449,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "184869170": {
+   "gaiaDr2": "3362861677969560192",
+   "gaiaDr3": "3362861677969560192",
+   "ruwe": 1.2716594,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "186936449": {
+   "gaiaDr2": "5627550104398594816",
+   "gaiaDr3": "5627550104398594816",
+   "ruwe": 0.94546723,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "189620016": {
+   "gaiaDr2": "5661901905662171264",
+   "gaiaDr3": "5661901905662171264",
+   "ruwe": 1.5617583,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "192372961": {
+   "gaiaDr2": "432518221914467968",
+   "gaiaDr3": "432518221914467968",
+   "ruwe": 1.0967687,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "192790476": {
+   "gaiaDr2": "4807503030677131392",
+   "gaiaDr3": "4807503030677131392",
+   "ruwe": 1.1358488,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "193634953": {
+   "gaiaDr2": "1363205856494897024",
+   "gaiaDr3": "1363205856494897024",
+   "ruwe": 1.3755177,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "193641523": {
+   "gaiaDr2": "5880886001621564928",
+   "gaiaDr3": "5880886001621564928",
+   "ruwe": 0.8159591,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "193708920": {
+   "gaiaDr2": "2083182013295086464",
+   "gaiaDr3": "2083182013295086464",
+   "ruwe": 0.99153084,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "194179013": {
+   "gaiaDr2": "4042184693721031040",
+   "gaiaDr3": "4042184693721031040",
+   "ruwe": 1.0201519,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "194795551": {
+   "gaiaDr2": "4042548116644168832",
+   "gaiaDr3": "4042548116644168832",
+   "ruwe": 1.069936,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "198008005": {
+   "gaiaDr2": "4683737294569921664",
+   "gaiaDr3": "4683737294569921664",
+   "ruwe": 1.009855,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "198153540": {
+   "gaiaDr2": "1505890751741673856",
+   "gaiaDr3": "1505890751741673856",
+   "ruwe": 1.0209526,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "198241702": {
+   "gaiaDr2": "1635108588053258752",
+   "gaiaDr3": "1635108588053258752",
+   "ruwe": 0.89576423,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "198356533": {
+   "gaiaDr2": "1433416717674304640",
+   "gaiaDr3": "1433416717674304640",
+   "ruwe": 0.99553835,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "198385543": {
+   "gaiaDr2": "1420011162670761600",
+   "gaiaDr3": "1420011162670761600",
+   "ruwe": 1.3013114,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "201177276": {
+   "gaiaDr2": "6521531466699512064",
+   "gaiaDr3": "6521531466699512064",
+   "ruwe": 1.0419203,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "201793781": {
+   "gaiaDr2": "4743138925656526976",
+   "gaiaDr3": "4743138925656526976",
+   "ruwe": 0.9150512,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "204650483": {
+   "gaiaDr2": "3476605537386300032",
+   "gaiaDr3": "3476605537386300032",
+   "ruwe": 0.9827071,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "207141131": {
+   "gaiaDr2": "4728513943538448512",
+   "gaiaDr3": "4728513943538448512",
+   "ruwe": 0.9935849,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "207468071": {
+   "gaiaDr2": "1428639816392087552",
+   "gaiaDr3": "1428639816392087552",
+   "ruwe": 0.98888135,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "209459275": {
+   "gaiaDr2": "5057924844082070016",
+   "gaiaDr3": "5057924844082070016",
+   "ruwe": 1.1131008,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "212957629": {
+   "gaiaDr2": "2528453161326406016",
+   "gaiaDr3": "2528453161326406016",
+   "ruwe": 1.0589795,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "219015370": {
+   "gaiaDr2": "1695343683312903168",
+   "gaiaDr3": "1695343683312903168",
+   "ruwe": 0.94024295,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "219189765": {
+   "gaiaDr2": "3545653561942122368",
+   "gaiaDr3": "3545653561942122368",
+   "ruwe": 1.0050224,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 7
+  },
+  "219239945": {
+   "gaiaDr2": "4779298186602189440",
+   "gaiaDr3": "4779298186602189440",
+   "ruwe": 0.8573596,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "219850915": {
+   "gaiaDr2": "1649087121757063040",
+   "gaiaDr3": "1649087121757063040",
+   "ruwe": 1.0066524,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "219852584": {
+   "gaiaDr2": "1636690613486307840",
+   "gaiaDr3": "1636690613486307840",
+   "ruwe": 1.0369089,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "219854185": {
+   "gaiaDr2": "1650851223740149504",
+   "gaiaDr3": "1650851223740149504",
+   "ruwe": 0.9433833,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "219875976": {
+   "gaiaDr2": "1637184500366418432",
+   "gaiaDr3": "1637184500366418432",
+   "ruwe": 1.26625,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "220396259": {
+   "gaiaDr2": "4775627123435383168",
+   "gaiaDr3": "4775627123435383168",
+   "ruwe": 1.2882494,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "220518305": {
+   "gaiaDr2": "4720986721294105216",
+   "gaiaDr3": "4720986721294105216",
+   "ruwe": 1.1612368,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "224245334": {
+   "gaiaDr2": "6535747220036134272",
+   "gaiaDr3": "6535747220036134272",
+   "ruwe": 1.3392372,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "229285649": {
+   "gaiaDr2": "3331155817074924288",
+   "gaiaDr3": "3331155817074924288",
+   "ruwe": 0.8716651,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "229400092": {
+   "gaiaDr2": "2241743203599727744",
+   "gaiaDr3": "2241743203599727744",
+   "ruwe": 0.8388129,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "229536616": {
+   "gaiaDr2": "1679498552524609664",
+   "gaiaDr3": "1679498552524609664",
+   "ruwe": 4.0582614,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 85
+  },
+  "229650439": {
+   "gaiaDr2": "2268101727131230464",
+   "gaiaDr3": "2268101727131230464",
+   "ruwe": 0.853397,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "230017325": {
+   "gaiaDr2": "2240116441786135680",
+   "gaiaDr3": "2240116441786135680",
+   "ruwe": 1.1747047,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 24
+  },
+  "230127302": {
+   "gaiaDr2": "1650110904522335744",
+   "gaiaDr3": "1650110904522335744",
+   "ruwe": 0.93050665,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "231076038": {
+   "gaiaDr2": "4656474246629229056",
+   "gaiaDr3": "4656474246629229056",
+   "ruwe": 1.0940057,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "231077395": {
+   "gaiaDr2": "4655671573080397056",
+   "gaiaDr3": "4655671573080397056",
+   "ruwe": 0.8568248,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "232967440": {
+   "gaiaDr2": "1686171213716517504",
+   "gaiaDr3": "1686171213716517504",
+   "ruwe": 0.8390987,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "232976128": {
+   "gaiaDr2": "1678371724905519744",
+   "gaiaDr3": "1678371724905519744",
+   "ruwe": 0.8930447,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "232982938": {
+   "gaiaDr2": "1647053819815671808",
+   "gaiaDr3": "1647053819815671808",
+   "ruwe": 0.9436558,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "233087860": {
+   "gaiaDr2": "2158781336134901760",
+   "gaiaDr3": "2158781336134901760",
+   "ruwe": 1.0763569,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "233390838": {
+   "gaiaDr2": "2236532858514382336",
+   "gaiaDr3": "2236532858514382336",
+   "ruwe": 1.1081016,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "233503636": {
+   "gaiaDr2": "1705768084336603008",
+   "gaiaDr3": "1705768084336603008",
+   "ruwe": 0.8800459,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "233602827": {
+   "gaiaDr2": "2253774094189458432",
+   "gaiaDr3": "2253774094189458432",
+   "ruwe": 1.0307297,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "233684822": {
+   "gaiaDr2": "1632890460783011584",
+   "gaiaDr3": "1632890460783011584",
+   "ruwe": 1.0732684,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "236387002": {
+   "gaiaDr2": "1303675097215915264",
+   "gaiaDr3": "1303675097215915264",
+   "ruwe": 1.9313997,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "237101326": {
+   "gaiaDr2": "1648020771572869888",
+   "gaiaDr3": "1648020771572869888",
+   "ruwe": 2.5265024,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 59
+  },
+  "238197709": {
+   "gaiaDr2": "4641589646622686720",
+   "gaiaDr3": "4641589646622686720",
+   "ruwe": 0.94412535,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "238374636": {
+   "gaiaDr2": "5513717974811809792",
+   "gaiaDr3": "5513717974811809792",
+   "ruwe": 1.257956,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "238597883": {
+   "gaiaDr2": "5514577414951631488",
+   "gaiaDr3": "5514577414951631488",
+   "ruwe": 1.3699487,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "239372503": {
+   "gaiaDr2": "2066929852738261760",
+   "gaiaDr3": "2066929852738261760",
+   "ruwe": 0.9628619,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "240148934": {
+   "gaiaDr2": "936985224869093504",
+   "gaiaDr3": "936985224869093504",
+   "ruwe": 1.0253826,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "240823272": {
+   "gaiaDr2": "404433018447476096",
+   "gaiaDr3": "404433018447476096",
+   "ruwe": 1.1812457,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "240968774": {
+   "gaiaDr2": "403141126645929728",
+   "gaiaDr3": "403141126645929728",
+   "ruwe": 1.4674538,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "247873937": {
+   "gaiaDr2": "3346453391071304192",
+   "gaiaDr3": "3346453391071304192",
+   "ruwe": 1.1449244,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "249812036": {
+   "gaiaDr2": "1987206055618079744",
+   "gaiaDr3": "1987206055618079744",
+   "ruwe": 1.995585,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 1
+  },
+  "251848941": {
+   "gaiaDr2": "2318295979126499200",
+   "gaiaDr3": "2318295979126499200",
+   "ruwe": 1.549344,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "254113311": {
+   "gaiaDr2": "6715688452614516736",
+   "gaiaDr3": "6715688452614516736",
+   "ruwe": 1.1373644,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "256621916": {
+   "gaiaDr2": "2237333887095024512",
+   "gaiaDr3": "2237333882796275840",
+   "ruwe": 45.603737,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 91
+  },
+  "256783784": {
+   "gaiaDr2": "1949538745751215232",
+   "gaiaDr3": "1949538745753745408",
+   "ruwe": 1.1816671,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "257060897": {
+   "gaiaDr2": "1697129530714536320",
+   "gaiaDr3": "1697129530714536320",
+   "ruwe": 0.89659995,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "257605131": {
+   "gaiaDr2": "4844691297067063424",
+   "gaiaDr3": "4844691297067063424",
+   "ruwe": 0.9487417,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "258776466": {
+   "gaiaDr2": "2262793662949277056",
+   "gaiaDr3": "2262793662949277056",
+   "ruwe": 1.2056832,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "258801269": {
+   "gaiaDr2": "2254612639308455296",
+   "gaiaDr3": "2254612643607436160",
+   "ruwe": 1.1133025,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "258920431": {
+   "gaiaDr2": "2254929887069708160",
+   "gaiaDr3": "2254929887069708160",
+   "ruwe": 0.92093766,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "259172249": {
+   "gaiaDr2": "2263568371970517120",
+   "gaiaDr3": "2263568371970517120",
+   "ruwe": 1.0509018,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "259377017": {
+   "gaiaDr2": "4781196115469953024",
+   "gaiaDr3": "4781196115469953024",
+   "ruwe": 0.995752,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "259502942": {
+   "gaiaDr2": "255515511474443008",
+   "gaiaDr3": "255515511474443008",
+   "ruwe": 1.0547279,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "260004324": {
+   "gaiaDr2": "5500061456275483776",
+   "gaiaDr3": "5500061456275483776",
+   "ruwe": 1.0641497,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "260609205": {
+   "gaiaDr2": "5495203195428412416",
+   "gaiaDr3": "5495203195428412416",
+   "ruwe": 1.4746192,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 29
+  },
+  "261136679": {
+   "gaiaDr2": "4623036865373793408",
+   "gaiaDr3": "4623036865373793408",
+   "ruwe": 0.81413287,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "261867566": {
+   "gaiaDr2": "5795534040654879744",
+   "gaiaDr3": "5795534040654879744",
+   "ruwe": 0.83425146,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "262781201": {
+   "gaiaDr2": "3845758148275527936",
+   "gaiaDr3": "3845758148275527936",
+   "ruwe": 1.1210128,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "263003176": {
+   "gaiaDr2": "4617759514501503616",
+   "gaiaDr3": "4617759514501503616",
+   "ruwe": 1.0134053,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "264678534": {
+   "gaiaDr2": "2300641567596591488",
+   "gaiaDr3": "2300641567596591488",
+   "ruwe": 0.88648903,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "266688542": {
+   "gaiaDr2": "1972151435025978240",
+   "gaiaDr3": "1972151435025978240",
+   "ruwe": 4.723577,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 13
+  },
+  "266980320": {
+   "gaiaDr2": "6492940453524576128",
+   "gaiaDr3": "6492940453524576128",
+   "ruwe": 0.9640262,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "267215820": {
+   "gaiaDr2": "2642766361608754432",
+   "gaiaDr3": "2642766361608754432",
+   "ruwe": 0.971115,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "267527924": {
+   "gaiaDr2": "5506543244822990976",
+   "gaiaDr3": "5506543244822990976",
+   "ruwe": 43.232353,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 61
+  },
+  "268042363": {
+   "gaiaDr2": "5489679352092654336",
+   "gaiaDr3": "5489679352092654336",
+   "ruwe": 2.3174949,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "268334473": {
+   "gaiaDr2": "2303587361109316224",
+   "gaiaDr3": "2303587361109316224",
+   "ruwe": 1.0273561,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "268439377": {
+   "gaiaDr2": "5518067054395835648",
+   "gaiaDr3": "5518067054395835648",
+   "ruwe": 0.99888253,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "268914377": {
+   "gaiaDr2": "5518190925553638016",
+   "gaiaDr3": "5518190925553638016",
+   "ruwe": 1.2649494,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "269269740": {
+   "gaiaDr2": "2085193947769230976",
+   "gaiaDr3": "2085193947769230976",
+   "ruwe": 1.0472978,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "269859655": {
+   "gaiaDr2": "5249550994759610624",
+   "gaiaDr3": "5249550994759610624",
+   "ruwe": 1.0163506,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "270604417": {
+   "gaiaDr2": "579084083968560256",
+   "gaiaDr3": "579084083968560256",
+   "ruwe": 9.582684,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "271478281": {
+   "gaiaDr2": "6748283784056800384",
+   "gaiaDr3": "6748283784056800384",
+   "ruwe": 0.99363804,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "271971130": {
+   "gaiaDr2": "5262666416118954368",
+   "gaiaDr3": "5262666416118954368",
+   "ruwe": 1.006146,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "274122380": {
+   "gaiaDr2": "2078560628480188800",
+   "gaiaDr3": "2078560628480188800",
+   "ruwe": 0.90809155,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "274170255": {
+   "gaiaDr2": "2165112053529598976",
+   "gaiaDr3": "2165112053529598976",
+   "ruwe": 0.953556,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "277014266": {
+   "gaiaDr2": "2184857972373671296",
+   "gaiaDr3": "2184857972373671296",
+   "ruwe": 0.9503227,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "278866211": {
+   "gaiaDr2": "5497106965452682752",
+   "gaiaDr3": "5497106965452682752",
+   "ruwe": 1.0064211,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 30
+  },
+  "279982557": {
+   "gaiaDr2": "2248604224877067264",
+   "gaiaDr3": "2248604224877067264",
+   "ruwe": 3.8488154,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "280212554": {
+   "gaiaDr2": "3106998999999238272",
+   "gaiaDr3": "3106998999999238272",
+   "ruwe": 1.1622819,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "280437559": {
+   "gaiaDr2": "3087206553745290624",
+   "gaiaDr3": "3087206553745290624",
+   "ruwe": 1.3770378,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 2
+  },
+  "280655495": {
+   "gaiaDr2": "5409268527708808320",
+   "gaiaDr3": "5409268527708808320",
+   "ruwe": 0.8083825,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "283015592": {
+   "gaiaDr2": "432141093729340544",
+   "gaiaDr3": "432141093729340544",
+   "ruwe": 1.036414,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "284564230": {
+   "gaiaDr2": "2142573229072032128",
+   "gaiaDr3": "2142573229072032128",
+   "ruwe": 0.9035594,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "285233023": {
+   "gaiaDr2": "427351930317834112",
+   "gaiaDr3": "427351930317834112",
+   "ruwe": 1.1879667,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "285666479": {
+   "gaiaDr2": "440705876990532096",
+   "gaiaDr3": "440705876990532096",
+   "ruwe": 1.4442127,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "285677945": {
+   "gaiaDr2": "442000758088682624",
+   "gaiaDr3": "442000758088682624",
+   "ruwe": 1.0643002,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "287256467": {
+   "gaiaDr2": "4548496986402688384",
+   "gaiaDr3": "4548496986402688384",
+   "ruwe": 0.9560942,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "287329267": {
+   "gaiaDr2": "5485544840475249920",
+   "gaiaDr3": "5485544840475249920",
+   "ruwe": 1.2487195,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "287591638": {
+   "gaiaDr2": "1947514613564280704",
+   "gaiaDr3": "1947514613564280704",
+   "ruwe": 1.1942086,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "288144647": {
+   "gaiaDr2": "2872039996566868480",
+   "gaiaDr3": "2872039996566868480",
+   "ruwe": 1.2119126,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "288391628": {
+   "gaiaDr2": "1711283750057562880",
+   "gaiaDr3": "1711283750057562880",
+   "ruwe": 4.1488266,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 37
+  },
+  "288421619": {
+   "gaiaDr2": "1740534092250753920",
+   "gaiaDr3": "1740534092250753920",
+   "ruwe": 1.0095793,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "289125016": {
+   "gaiaDr2": "1813419820406830592",
+   "gaiaDr3": "1813419820406830592",
+   "ruwe": 0.98844165,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "289316336": {
+   "gaiaDr2": "2110039302778802944",
+   "gaiaDr3": "2110039302778802944",
+   "ruwe": 0.82602817,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "289988797": {
+   "gaiaDr2": "3528720292598617344",
+   "gaiaDr3": "3528720292598617344",
+   "ruwe": 0.9494271,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "293607057": {
+   "gaiaDr2": "3751877374435102720",
+   "gaiaDr3": "3751877374435102720",
+   "ruwe": 3.5083437,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 36
+  },
+  "293853437": {
+   "gaiaDr2": "3123364264204562944",
+   "gaiaDr3": "3123364264204562944",
+   "ruwe": 0.9090119,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "294176967": {
+   "gaiaDr2": "2089189573023214464",
+   "gaiaDr3": "2089189573023214464",
+   "ruwe": 1.914127,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "294500964": {
+   "gaiaDr2": "650072785203431936",
+   "gaiaDr3": "650072785203431936",
+   "ruwe": 1.1271636,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "295354126": {
+   "gaiaDr2": "5877772322132290816",
+   "gaiaDr3": "5877772322132290816",
+   "ruwe": 0.93995196,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "295413003": {
+   "gaiaDr2": "2184649516141021568",
+   "gaiaDr3": "2184649516141021568",
+   "ruwe": 5.2336297,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 19
+  },
+  "297967252": {
+   "gaiaDr2": "5312912791851427840",
+   "gaiaDr3": "5312912791851427840",
+   "ruwe": 0.9047911,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "298495970": {
+   "gaiaDr2": "4570820611494681984",
+   "gaiaDr3": "4570820611494681984",
+   "ruwe": 1.150088,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "299780329": {
+   "gaiaDr2": "4632142191744789888",
+   "gaiaDr3": "4632142191744789888",
+   "ruwe": 0.8013977,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "299798795": {
+   "gaiaDr2": "4620009665047355520",
+   "gaiaDr3": "4620009665047355520",
+   "ruwe": 1.4750093,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "300710077": {
+   "gaiaDr2": "5264306681309492864",
+   "gaiaDr3": "5264306681309492864",
+   "ruwe": 1.1808614,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "303883880": {
+   "gaiaDr2": "5333105975771372544",
+   "gaiaDr3": "5333105975771372544",
+   "ruwe": 1.3333998,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "304025075": {
+   "gaiaDr2": "5246767168747121408",
+   "gaiaDr3": "5246767168747121408",
+   "ruwe": 1.4475513,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 19
+  },
+  "305048087": {
+   "gaiaDr2": "2329387852426700800",
+   "gaiaDr3": "2329387852426700800",
+   "ruwe": 1.068267,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "305424003": {
+   "gaiaDr2": "5910312231273215872",
+   "gaiaDr3": "5910312231273215872",
+   "ruwe": 1.0571288,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "305506996": {
+   "gaiaDr2": "1741429438313012608",
+   "gaiaDr3": "1741429438313012608",
+   "ruwe": 0.98350525,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "305550963": {
+   "gaiaDr2": "2196442190665141504",
+   "gaiaDr3": "2196442190665141504",
+   "ruwe": 4.443545,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "306204904": {
+   "gaiaDr2": "93730381266212352",
+   "gaiaDr3": "93730381266212352",
+   "ruwe": 0.9417931,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "306955329": {
+   "gaiaDr2": "402396521052843264",
+   "gaiaDr3": "402396521052843264",
+   "ruwe": 1.0379373,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "307377219": {
+   "gaiaDr2": "3356111222034530688",
+   "gaiaDr3": "3356111222034530688",
+   "ruwe": 1.134435,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "307809773": {
+   "gaiaDr2": "3359074685047632640",
+   "gaiaDr3": "3359074685047632640",
+   "ruwe": 1.0874019,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "308034948": {
+   "gaiaDr2": "6070859208338354688",
+   "gaiaDr3": "6070859208338354688",
+   "ruwe": 0.9774714,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "308073360": {
+   "gaiaDr2": "726500525642401536",
+   "gaiaDr3": "726500525642401536",
+   "ruwe": 1.435251,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 42
+  },
+  "310483807": {
+   "gaiaDr2": "5301898674629223424",
+   "gaiaDr3": "5301898674629223424",
+   "ruwe": 1.8352551,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "312899686": {
+   "gaiaDr2": "2056881351553143040",
+   "gaiaDr3": "2056881351553143040",
+   "ruwe": 0.9420703,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "313408643": {
+   "gaiaDr2": "2056621798082974592",
+   "gaiaDr3": "2056621798082974592",
+   "ruwe": 72.37238,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 52
+  },
+  "313506357": {
+   "gaiaDr2": "1941338416230703872",
+   "gaiaDr3": "1941338416230703872",
+   "ruwe": 0.87832505,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "313891529": {
+   "gaiaDr2": "2333107053587898368",
+   "gaiaDr3": "2333107053587898368",
+   "ruwe": 1.3750138,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "316916655": {
+   "gaiaDr2": "2987545475475708416",
+   "gaiaDr3": "2987545475475708416",
+   "ruwe": 0.9944296,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "317548889": {
+   "gaiaDr2": "2992025233741516928",
+   "gaiaDr3": "2992025233741516928",
+   "ruwe": 0.9857429,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "317597583": {
+   "gaiaDr2": "2233231540491361408",
+   "gaiaDr3": "2233231540491361408",
+   "ruwe": 0.941595,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "320004517": {
+   "gaiaDr2": "6641996571978861440",
+   "gaiaDr3": "6641996571978861440",
+   "ruwe": 1.0433036,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "320411045": {
+   "gaiaDr2": "5590921485126584832",
+   "gaiaDr3": "5590921485126584832",
+   "ruwe": 0.91693515,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "321668398": {
+   "gaiaDr2": "1416731285125373184",
+   "gaiaDr3": "1416731285125373184",
+   "ruwe": 1.0115528,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "321669174": {
+   "gaiaDr2": "1416730563570869376",
+   "gaiaDr3": "1416730563570869376",
+   "ruwe": 1.153069,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "321857016": {
+   "gaiaDr2": "2221164434736927360",
+   "gaiaDr3": "2221164434736927360",
+   "ruwe": 0.86550343,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "324395151": {
+   "gaiaDr2": "5332594393607179776",
+   "gaiaDr3": "5332594393607179776",
+   "ruwe": 1.0558119,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "326732851": {
+   "gaiaDr2": "2013013277155431296",
+   "gaiaDr3": "2013013277155431296",
+   "ruwe": 1.2425085,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "328750515": {
+   "gaiaDr2": "2199483268036425728",
+   "gaiaDr3": "2199483268036425728",
+   "ruwe": 0.8373604,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "328934463": {
+   "gaiaDr2": "1443530261848942336",
+   "gaiaDr3": "1443530266145475840",
+   "ruwe": 1.4515331,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "329864959": null,
+  "330468175": {
+   "gaiaDr2": "2163960108934075520",
+   "gaiaDr3": "2163960108934075520",
+   "ruwe": 1.5389328,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 1
+  },
+  "334597566": {
+   "gaiaDr2": "2218068072558681088",
+   "gaiaDr3": "2218068072558681088",
+   "ruwe": 10.01546,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 7
+  },
+  "334911765": {
+   "gaiaDr2": "5853828394877790592",
+   "gaiaDr3": "5853828394877790592",
+   "ruwe": 5.418317,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "335483600": {
+   "gaiaDr2": "2206061061984055168",
+   "gaiaDr3": "2206061061984055168",
+   "ruwe": 14.064458,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "340700241": {
+   "gaiaDr2": "5295562704512589824",
+   "gaiaDr3": "5295562704512589824",
+   "ruwe": 3.3859828,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "341544930": {
+   "gaiaDr2": "1666179068666885248",
+   "gaiaDr3": "1666179068666885248",
+   "ruwe": 7.4383416,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "343628284": {
+   "gaiaDr2": "2189711770761074816",
+   "gaiaDr3": "2189711770761074816",
+   "ruwe": 1.0789707,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "347011522": {
+   "gaiaDr2": "420272724698281472",
+   "gaiaDr3": "420272724698281472",
+   "ruwe": 0.86013174,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "347332255": {
+   "gaiaDr2": "3948424496764080640",
+   "gaiaDr3": "3948424496764080640",
+   "ruwe": 0.94285405,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "350044062": {
+   "gaiaDr2": "3876428887693553152",
+   "gaiaDr3": "3876428887693553152",
+   "ruwe": 0.99472755,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "350332997": {
+   "gaiaDr2": "4768613025228556416",
+   "gaiaDr3": "4768613025228556416",
+   "ruwe": 1.0255954,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "353893493": {
+   "gaiaDr2": "102403908806478848",
+   "gaiaDr3": "102403908806478848",
+   "ruwe": 1.331692,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "354151219": {
+   "gaiaDr2": "406861191095721856",
+   "gaiaDr3": "406861191095721856",
+   "ruwe": 1.0791539,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "356919658": {
+   "gaiaDr2": "2152187053802823296",
+   "gaiaDr3": "2152187053802823296",
+   "ruwe": 0.97398394,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "357501308": {
+   "gaiaDr2": "1272123859439770368",
+   "gaiaDr3": "1272123859439770368",
+   "ruwe": 1.233272,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "358070912": {
+   "gaiaDr2": "4640654168385886592",
+   "gaiaDr3": "4640654168385886592",
+   "ruwe": 1.0322871,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "359271092": {
+   "gaiaDr2": "5299440441521812992",
+   "gaiaDr3": "5299440441521812992",
+   "ruwe": 1.0209795,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "360286627": {
+   "gaiaDr2": "5299081107374317184",
+   "gaiaDr3": "5299081107374317184",
+   "ruwe": 1.1112391,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "360630575": {
+   "gaiaDr2": "5838450865699668736",
+   "gaiaDr3": "5838450865699668736",
+   "ruwe": 0.9106599,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "360816293": {
+   "gaiaDr2": "5789192087638234368",
+   "gaiaDr3": "5789192087638234368",
+   "ruwe": 1.0630977,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "361711730": {
+   "gaiaDr2": "5820908638718592256",
+   "gaiaDr3": "5820908638718592256",
+   "ruwe": 1.149708,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "364107753": {
+   "gaiaDr2": "5806162435437141888",
+   "gaiaDr3": "5806162435437141888",
+   "ruwe": 1.0362226,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 8
+  },
+  "364186197": {
+   "gaiaDr2": "2275130045974715904",
+   "gaiaDr3": "2275130045974715904",
+   "ruwe": 0.87687075,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "365733349": {
+   "gaiaDr2": "2245652826430109184",
+   "gaiaDr3": "2245652826430109184",
+   "ruwe": 1.1734626,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 9
+  },
+  "366074069": {
+   "gaiaDr2": "2214199475249349376",
+   "gaiaDr3": "2214199475249349376",
+   "ruwe": 1.0402596,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 28
+  },
+  "366602797": {
+   "gaiaDr2": "157236454901120384",
+   "gaiaDr3": "157236454901120384",
+   "ruwe": 0.9291981,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "366622912": {
+   "gaiaDr2": "602466302541172736",
+   "gaiaDr3": "602466302541172736",
+   "ruwe": 1.0300994,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "366804698": {
+   "gaiaDr2": "3717138824247066112",
+   "gaiaDr3": "3717138824247066112",
+   "ruwe": 1.1065415,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "366989877": {
+   "gaiaDr2": "6473033932942902528",
+   "gaiaDr3": "6473033932942902528",
+   "ruwe": 1.0248795,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "367099243": {
+   "gaiaDr2": "2273540427038914944",
+   "gaiaDr3": "2273540427038914944",
+   "ruwe": 1.7272576,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "367102581": {
+   "gaiaDr2": "2296860072230979712",
+   "gaiaDr3": "2296860072230979712",
+   "ruwe": 8.861636,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "367287018": {
+   "gaiaDr2": "2281105101398480384",
+   "gaiaDr3": "2281105101398480384",
+   "ruwe": 1.9800726,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "368287008": {
+   "gaiaDr2": "1270814787767025408",
+   "gaiaDr3": "1270814787767025408",
+   "ruwe": 1.13013,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "368435330": {
+   "gaiaDr2": "729899906357408768",
+   "gaiaDr3": "729899906357408768",
+   "ruwe": 1.0373096,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "368739874": {
+   "gaiaDr2": "1159042833731813760",
+   "gaiaDr3": "1159042833731813760",
+   "ruwe": 1.0487009,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "371711170": {
+   "gaiaDr2": "557540528012082944",
+   "gaiaDr3": "557540528012082944",
+   "ruwe": 4.0588346,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "372172128": {
+   "gaiaDr2": "6375983988633147392",
+   "gaiaDr3": "6375983988633147392",
+   "ruwe": 1.0924244,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "372596796": {
+   "gaiaDr2": "5244968986206799488",
+   "gaiaDr3": "5244968986206799488",
+   "ruwe": 1.0288595,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "372913430": {
+   "gaiaDr2": "5290721997195236480",
+   "gaiaDr3": "5290721997195236480",
+   "ruwe": 1.0283681,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "373424049": {
+   "gaiaDr2": "5311609320829656704",
+   "gaiaDr3": "5311609320829656704",
+   "ruwe": 0.93746555,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "374400599": {
+   "gaiaDr2": "515206654589680256",
+   "gaiaDr3": "515206654589680256",
+   "ruwe": 0.93290865,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "375199523": {
+   "gaiaDr2": "1747824266661548032",
+   "gaiaDr3": "1747824266661548032",
+   "ruwe": 0.88349307,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "375225453": {
+   "gaiaDr2": "5217369801231356032",
+   "gaiaDr3": "5217369801231356032",
+   "ruwe": 1.0667461,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "375850439": {
+   "gaiaDr2": "2225153870941863040",
+   "gaiaDr3": "2225153119326766464",
+   "ruwe": 0.8331918,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "376353509": {
+   "gaiaDr2": "540977282990133888",
+   "gaiaDr3": "540977282990133888",
+   "ruwe": 1.0113091,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "376524552": {
+   "gaiaDr2": "3962403923821595264",
+   "gaiaDr3": "3962403923821595264",
+   "ruwe": 1.6642473,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "377144784": {
+   "gaiaDr2": "2225349553951111168",
+   "gaiaDr3": "2225349553951111168",
+   "ruwe": 0.9813653,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "378291076": {
+   "gaiaDr2": "2011939088651937664",
+   "gaiaDr3": "2011939088651937664",
+   "ruwe": 1.089236,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "379931600": {
+   "gaiaDr2": "2032540672367775616",
+   "gaiaDr3": "2032540672367775616",
+   "ruwe": 19.979513,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 63
+  },
+  "382302241": {
+   "gaiaDr2": "4760166237602380032",
+   "gaiaDr3": "4760166237602380032",
+   "ruwe": 0.9367436,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "383531859": {
+   "gaiaDr2": "5878699210401287808",
+   "gaiaDr3": "5878699210401287808",
+   "ruwe": 7.09101,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 43
+  },
+  "384045439": {
+   "gaiaDr2": "2173621483246634624",
+   "gaiaDr3": "2173621483246634624",
+   "ruwe": 0.9159367,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "384888319": {
+   "gaiaDr2": "2584622022068408576",
+   "gaiaDr3": "2584622022068408576",
+   "ruwe": 1.2256856,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "384984325": {
+   "gaiaDr2": "241035591876195328",
+   "gaiaDr3": "241035596174886016",
+   "ruwe": 1.0702055,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "387342052": {
+   "gaiaDr2": "3166196736096450816",
+   "gaiaDr3": "3166196736096450816",
+   "ruwe": 0.8725729,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "387413037": {
+   "gaiaDr2": "2271258974771973888",
+   "gaiaDr3": "2271258974771973888",
+   "ruwe": 0.9574022,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "387690507": {
+   "gaiaDr2": "3353218995355814656",
+   "gaiaDr3": "3353218995355814656",
+   "ruwe": 1.1881516,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "387834907": {
+   "gaiaDr2": "2271546325263538944",
+   "gaiaDr3": "2271546325264034560",
+   "ruwe": 14.737197,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 74
+  },
+  "388076422": {
+   "gaiaDr2": "2270404997834401664",
+   "gaiaDr3": "2270404997834401664",
+   "ruwe": 1.0637456,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "388624270": {
+   "gaiaDr2": "5322417520110230400",
+   "gaiaDr3": "5322417520110230400",
+   "ruwe": 1.1153024,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "389525208": {
+   "gaiaDr2": "6774883616031582208",
+   "gaiaDr3": "6774883616031582208",
+   "ruwe": 2.0579453,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "391903064": {
+   "gaiaDr2": "5212899427468919296",
+   "gaiaDr3": "5212899427468919296",
+   "ruwe": 0.8930078,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "391949880": {
+   "gaiaDr2": "4621607053580909568",
+   "gaiaDr3": "4621607053580909568",
+   "ruwe": 0.9353997,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "392681545": {
+   "gaiaDr2": "474143193821024256",
+   "gaiaDr3": "474143193821024256",
+   "ruwe": 1.003099,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "393818343": {
+   "gaiaDr2": "4233021433662981760",
+   "gaiaDr3": "4233021433662981760",
+   "ruwe": 1.0059748,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "394050135": {
+   "gaiaDr2": "2296342614570999552",
+   "gaiaDr3": "2296342614570999552",
+   "ruwe": 0.84571236,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "394137592": {
+   "gaiaDr2": "4707634458245031552",
+   "gaiaDr3": "4707634458245031552",
+   "ruwe": 0.9779523,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "394287035": {
+   "gaiaDr2": "4619939536821435904",
+   "gaiaDr3": "4619939536821435904",
+   "ruwe": 0.8868005,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "394561119": {
+   "gaiaDr2": "5192364501633274880",
+   "gaiaDr3": "5192364501633274880",
+   "ruwe": 0.9678615,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "394657039": {
+   "gaiaDr2": "4626444453769772160",
+   "gaiaDr3": "4626444453769772160",
+   "ruwe": 0.9727735,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 19
+  },
+  "395393265": {
+   "gaiaDr2": "562109759036198272",
+   "gaiaDr3": "562109759036198272",
+   "ruwe": 1.1151665,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 13
+  },
+  "396740648": {
+   "gaiaDr2": "1104269596843209472",
+   "gaiaDr3": "1104269596843209472",
+   "ruwe": 1.3826933,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "397058826": {
+   "gaiaDr2": "3703635962465099776",
+   "gaiaDr3": "3703635962465099776",
+   "ruwe": 0.93081313,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "397362481": {
+   "gaiaDr2": "5378886891122066560",
+   "gaiaDr3": "5378886891123024512",
+   "ruwe": 0.9155402,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "398912927": {
+   "gaiaDr2": "2786834060230525440",
+   "gaiaDr3": "2786834060230525440",
+   "ruwe": 2.153863,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "399444057": {
+   "gaiaDr2": "512069537451334144",
+   "gaiaDr3": "512069537451334144",
+   "ruwe": 0.980501,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "399642071": {
+   "gaiaDr2": "5231593594752514304",
+   "gaiaDr3": "5231593594752514304",
+   "ruwe": 1.0523419,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "399870368": {
+   "gaiaDr2": "3291455819447952768",
+   "gaiaDr3": "3291455819447952768",
+   "ruwe": 0.9491751,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "400323948": {
+   "gaiaDr2": "5237910838802694400",
+   "gaiaDr3": "5237910838802694400",
+   "ruwe": 0.7919112,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "401125028": {
+   "gaiaDr2": "5325498111172934784",
+   "gaiaDr3": "5325498111172934784",
+   "ruwe": 0.95636296,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "401604346": {
+   "gaiaDr2": "6373308503181838592",
+   "gaiaDr3": "6373308503181838592",
+   "ruwe": 0.8223369,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "404610583": {
+   "gaiaDr2": "2737201972209515392",
+   "gaiaDr3": "2737201972209515392",
+   "ruwe": 0.76405406,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "405904232": {
+   "gaiaDr2": "2089158924136160256",
+   "gaiaDr3": "2089158924136160256",
+   "ruwe": 0.99484205,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "407126408": {
+   "gaiaDr2": "5772195974332632192",
+   "gaiaDr3": "5772195974332632192",
+   "ruwe": 1.013619,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "407966340": {
+   "gaiaDr2": "3301771025223950336",
+   "gaiaDr3": "3301771025223950336",
+   "ruwe": 1.0273341,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "408469564": {
+   "gaiaDr2": "2759270957286443008",
+   "gaiaDr3": "2759270957286443008",
+   "ruwe": 1.0479676,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "408549705": {
+   "gaiaDr2": "1152177929805383296",
+   "gaiaDr3": "1152177929805383296",
+   "ruwe": 1.0385175,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "408618999": {
+   "gaiaDr2": "541725187117160960",
+   "gaiaDr3": "541725187117160960",
+   "ruwe": 0.9858769,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "408729765": {
+   "gaiaDr2": "565822156968529536",
+   "gaiaDr3": "565822156968529536",
+   "ruwe": 1.1319181,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "409459226": {
+   "gaiaDr2": "3034682878989275904",
+   "gaiaDr3": "3034682878989275904",
+   "ruwe": 1.2576172,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "410214986": {
+   "gaiaDr2": "6387058411482257536",
+   "gaiaDr3": "6387058411482257536",
+   "ruwe": 0.91262376,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "411608801": {
+   "gaiaDr2": "2790691147020786816",
+   "gaiaDr3": "2790691147020786816",
+   "ruwe": 1.0153549,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "415741431": {
+   "gaiaDr2": "2008325681123031552",
+   "gaiaDr3": "2008325681123031552",
+   "ruwe": 1.0144634,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "415969574": {
+   "gaiaDr2": "2402974759764634496",
+   "gaiaDr3": "2402974764060816512",
+   "ruwe": null,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 74
+  },
+  "417931607": {
+   "gaiaDr2": "1581799694493008384",
+   "gaiaDr3": "1581799694493008384",
+   "ruwe": 0.8423625,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "417948359": {
+   "gaiaDr2": "1556242405699527424",
+   "gaiaDr3": "1556242405699527424",
+   "ruwe": 0.852108,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "418959198": {
+   "gaiaDr2": "1915640389946957312",
+   "gaiaDr3": "1915640389946957312",
+   "ruwe": 1.2195097,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "419419534": {
+   "gaiaDr2": "5545850721105940864",
+   "gaiaDr3": "5545850721105940864",
+   "ruwe": 1.0718424,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "420112589": {
+   "gaiaDr2": "2264839957167921024",
+   "gaiaDr3": "2264839957167921024",
+   "ruwe": 1.4139313,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "422838133": {
+   "gaiaDr2": "534656328082308736",
+   "gaiaDr3": "534656328082308736",
+   "ruwe": 0.87806225,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "423903685": {
+   "gaiaDr2": "1794845186364346368",
+   "gaiaDr3": "1794845186364346368",
+   "ruwe": 1.067425,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "425997655": {
+   "gaiaDr2": "4674216245427964416",
+   "gaiaDr3": "4674216245427964416",
+   "ruwe": 1.0004674,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "428787891": {
+   "gaiaDr2": "570653411060484480",
+   "gaiaDr3": "570653411060484480",
+   "ruwe": 0.9197812,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "429304876": {
+   "gaiaDr2": "3538925100535948416",
+   "gaiaDr3": "3538925100535948416",
+   "ruwe": 1.1456349,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "432008938": {
+   "gaiaDr2": "5698870063579265024",
+   "gaiaDr3": "5698870063579265024",
+   "ruwe": 1.0554928,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "437011608": {
+   "gaiaDr2": "3368214650329888512",
+   "gaiaDr3": "3368214650329888512",
+   "ruwe": 0.98436576,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "437740083": {
+   "gaiaDr2": "2859788722613818112",
+   "gaiaDr3": "2859788722613818112",
+   "ruwe": 1.1743419,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "437856897": {
+   "gaiaDr2": "3402980516507429888",
+   "gaiaDr3": "3402980516507429888",
+   "ruwe": 0.99885494,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "438295981": {
+   "gaiaDr2": "3332303565476622464",
+   "gaiaDr3": "3332303565476622464",
+   "ruwe": 0.93334144,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "439943973": {
+   "gaiaDr2": "384783100688683776",
+   "gaiaDr3": "384783100688683776",
+   "ruwe": 0.81643945,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "440887364": {
+   "gaiaDr2": "6230733559097425152",
+   "gaiaDr3": "6230733559097425152",
+   "ruwe": 1.0924206,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "441462736": {
+   "gaiaDr2": "2388463203438164096",
+   "gaiaDr3": "2388463203438164096",
+   "ruwe": 1.0128897,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "441739020": {
+   "gaiaDr2": "1651911084230149248",
+   "gaiaDr3": "1651911084230149248",
+   "ruwe": 1.0684243,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "445496795": {
+   "gaiaDr2": "505253909692306176",
+   "gaiaDr3": "505253909692306176",
+   "ruwe": 0.9984356,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "445586472": {
+   "gaiaDr2": "5295349601116616064",
+   "gaiaDr3": "5295349601116616064",
+   "ruwe": 0.92414635,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "445822015": {
+   "gaiaDr2": "5409559279817308800",
+   "gaiaDr3": "5409559279817308800",
+   "ruwe": 0.759419,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "445859771": {
+   "gaiaDr2": "1611685760565507840",
+   "gaiaDr3": "1611685004650291840",
+   "ruwe": 0.8548785,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "449197831": {
+   "gaiaDr2": "3233785128901216128",
+   "gaiaDr3": "3233785128901216128",
+   "ruwe": 0.9234336,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "449549170": {
+   "gaiaDr2": "5868278107931807360",
+   "gaiaDr3": "5868278107931807360",
+   "ruwe": 0.89438736,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 2
+  },
+  "450327768": {
+   "gaiaDr2": "751544445585226496",
+   "gaiaDr3": "751544445585226496",
+   "ruwe": 1.028067,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 1
+  },
+  "451645081": {
+   "gaiaDr2": "5346489781022102400",
+   "gaiaDr3": "5346489781022102400",
+   "ruwe": 0.93199104,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "452006073": {
+   "gaiaDr2": "5342880462319699200",
+   "gaiaDr3": "5342880462319699200",
+   "ruwe": 0.8177569,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "452483795": {
+   "gaiaDr2": "1832209722526995328",
+   "gaiaDr3": "1832209722526995328",
+   "ruwe": 0.95463157,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "453211454": {
+   "gaiaDr2": "3145754895088191744",
+   "gaiaDr3": "3145754895088191744",
+   "ruwe": 1.1213553,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "453230066": {
+   "gaiaDr2": "409144876748083712",
+   "gaiaDr3": "409144876748083712",
+   "ruwe": 1.5395284,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "453464017": {
+   "gaiaDr2": "5230095205216110080",
+   "gaiaDr3": "5230095205216110080",
+   "ruwe": 6.227646,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "454248975": {
+   "gaiaDr2": "5227928170880093568",
+   "gaiaDr3": "5227928170880093568",
+   "ruwe": 0.9244909,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "457138169": {
+   "gaiaDr2": "1019092973660283648",
+   "gaiaDr3": "1019092973660283648",
+   "ruwe": 0.9749009,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "458419328": {
+   "gaiaDr2": "1044013542142711296",
+   "gaiaDr3": "1044013542142711296",
+   "ruwe": 1.1536306,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "458856474": {
+   "gaiaDr2": "5350357313186767104",
+   "gaiaDr3": "5350357313186767104",
+   "ruwe": 0.9367013,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "458876004": {
+   "gaiaDr2": "513437226835967744",
+   "gaiaDr3": "513437226835967744",
+   "ruwe": 0.9072365,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "460205581": {
+   "gaiaDr2": "5251470948229949568",
+   "gaiaDr3": "5251470948229949568",
+   "ruwe": 1.0375421,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "461538935": {
+   "gaiaDr2": "2300993441380715520",
+   "gaiaDr3": "2300993441380715520",
+   "ruwe": 1.0646064,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "461662295": {
+   "gaiaDr2": "932236090550183296",
+   "gaiaDr3": "932236090550183296",
+   "ruwe": 1.3885175,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 0
+  },
+  "462162963": {
+   "gaiaDr2": "5256717749007641344",
+   "gaiaDr3": "5256717749007641344",
+   "ruwe": 0.89213526,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "464646604": {
+   "gaiaDr2": "6632318361397624960",
+   "gaiaDr3": "6632318361397624960",
+   "ruwe": 1.0695139,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "466382581": {
+   "gaiaDr2": "2700166125618717696",
+   "gaiaDr3": "2700166125618717696",
+   "ruwe": 0.9833663,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "467331291": {
+   "gaiaDr2": "2283857930619750144",
+   "gaiaDr3": "2283857930619750144",
+   "ruwe": 0.89803714,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "468977648": {
+   "gaiaDr2": "5312585274825481600",
+   "gaiaDr3": "5312585274825481600",
+   "ruwe": 11.636091,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 93
+  },
+  "469184909": {
+   "gaiaDr2": "5259476904708794368",
+   "gaiaDr3": "5259476904708794368",
+   "ruwe": 0.96011055,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "470911286": {
+   "gaiaDr2": "528409762006619392",
+   "gaiaDr3": "528409762006619392",
+   "ruwe": 1.1515875,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "158933249": {
+   "gaiaDr2": "2127132821641254272",
+   "gaiaDr3": "2127132821641254272",
+   "ruwe": 12.490296,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 88
+  },
+  "245076932": {
+   "gaiaDr2": "6080787214190400384",
+   "gaiaDr3": "6080787214190400384",
+   "ruwe": 1.2017727,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "121865656": {
+   "gaiaDr2": "2101243789577188736",
+   "gaiaDr3": "2101243789577188736",
+   "ruwe": 0.9926987,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "158657354": {
+   "gaiaDr2": "2103117666624517888",
+   "gaiaDr3": "2103117666624517888",
+   "ruwe": 0.94269514,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "294979328": {
+   "gaiaDr2": "4655542586633267456",
+   "gaiaDr3": "4655542586658033152",
+   "ruwe": 0.7832995,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "137685450": {
+   "gaiaDr2": "2051866238502437632",
+   "gaiaDr3": "2051866238502437632",
+   "ruwe": 0.83928496,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "27534138": {
+   "gaiaDr2": "2135590578620605568",
+   "gaiaDr3": "2135590578620605568",
+   "ruwe": 1.4042461,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 17
+  },
+  "120255950": {
+   "gaiaDr2": "2103392720630278656",
+   "gaiaDr3": "2103392720630278656",
+   "ruwe": 0.7820462,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "294781073": {
+   "gaiaDr2": "4656310045740643840",
+   "gaiaDr3": "4656310045740643840",
+   "ruwe": 0.8883823,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "140690389": {
+   "gaiaDr2": "4652956775801688064",
+   "gaiaDr3": "4652956775801688064",
+   "ruwe": 0.9264014,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "231084221": {
+   "gaiaDr2": "4655717920072668800",
+   "gaiaDr3": "4655717920072668800",
+   "ruwe": 1.2080997,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "294872166": {
+   "gaiaDr2": "4662405944364859904",
+   "gaiaDr3": "4662405944364859904",
+   "ruwe": 2.9518418,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "27769688": {
+   "gaiaDr2": "2134847343119885440",
+   "gaiaDr3": "2134847343121798528",
+   "ruwe": 1.0907997,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "141026959": {
+   "gaiaDr2": "4649656282406877312",
+   "gaiaDr3": "4649656282406877312",
+   "ruwe": 1.0503681,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "140633209": {
+   "gaiaDr2": "4652868162034877056",
+   "gaiaDr3": "4652868162034877056",
+   "ruwe": 0.93801063,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "269701147": {
+   "gaiaDr2": "2248126315275354496",
+   "gaiaDr3": "2248126315275354496",
+   "ruwe": 1.0476453,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "137099260": {
+   "gaiaDr2": "2050239300586448000",
+   "gaiaDr3": "2050239300586448000",
+   "ruwe": 0.9131854,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "299089652": {
+   "gaiaDr2": "2133344791759137152",
+   "gaiaDr3": "2133344791759137152",
+   "ruwe": 0.99705696,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "141024724": {
+   "gaiaDr2": "4651361899839233024",
+   "gaiaDr3": "4651361899839233024",
+   "ruwe": 0.85468096,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "279741379": {
+   "gaiaDr2": "4673947174316727040",
+   "gaiaDr3": "4673947174316727040",
+   "ruwe": 0.89594316,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "30106967": {
+   "gaiaDr2": "4655524204190842368",
+   "gaiaDr3": "4655524204198523904",
+   "ruwe": 0.8715348,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "159303995": {
+   "gaiaDr2": "2127045311688712832",
+   "gaiaDr3": "2127045311688712832",
+   "ruwe": 0.9699677,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "260128333": {
+   "gaiaDr2": "5494443978353833088",
+   "gaiaDr3": "5494443978353833088",
+   "ruwe": 0.9204402,
+   "nonSingleStar": 2,
+   "ipdFracMultiPeak": 1
+  },
+  "231073416": {
+   "gaiaDr2": "4656034270181475456",
+   "gaiaDr3": "4656034270181475456",
+   "ruwe": 1.1805376,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "273231214": {
+   "gaiaDr2": "2076970047474270208",
+   "gaiaDr3": "2076970047474270208",
+   "ruwe": 0.857834,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "30192406": {
+   "gaiaDr2": "4655121508065728640",
+   "gaiaDr3": "4655121508065728640",
+   "ruwe": 1.8555889,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 48
+  },
+  "388804061": {
+   "gaiaDr2": "3910747531814692736",
+   "gaiaDr3": "3910747531814692736",
+   "ruwe": 1.4287813,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "447061717": {
+   "gaiaDr2": "5357465071715078016",
+   "gaiaDr3": "5357465071731312768",
+   "ruwe": 0.931512,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "30531008": {
+   "gaiaDr2": "4655252624846872448",
+   "gaiaDr3": "4655252624846872448",
+   "ruwe": 0.7908567,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "302773669": {
+   "gaiaDr2": "545560867790611072",
+   "gaiaDr3": "545560867790611072",
+   "ruwe": 0.90149856,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "445805961": {
+   "gaiaDr2": "1116613161053977472",
+   "gaiaDr3": "1116613161053977472",
+   "ruwe": 0.9394631,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "40719527": {
+   "gaiaDr2": "4658781816623035776",
+   "gaiaDr3": "4658781816623035776",
+   "ruwe": 0.7649449,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "30469454": {
+   "gaiaDr2": "4662137972794718464",
+   "gaiaDr3": "4662137972794718464",
+   "ruwe": 0.85453445,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "40897656": {
+   "gaiaDr2": "4658155502985806592",
+   "gaiaDr3": "4658155502985806592",
+   "ruwe": 0.7345528,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "54002556": {
+   "gaiaDr2": "2453680078509741056",
+   "gaiaDr3": "2453680078509741056",
+   "ruwe": 0.9487759,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "417660218": {
+   "gaiaDr2": "2129311576952316544",
+   "gaiaDr3": "2129311576952316544",
+   "ruwe": 0.9006401,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "40802388": {
+   "gaiaDr2": "4652102554036484352",
+   "gaiaDr3": "4652102554036484352",
+   "ruwe": 5.9203486,
+   "nonSingleStar": 1,
+   "ipdFracMultiPeak": 0
+  },
+  "343019899": {
+   "gaiaDr2": "2005028761147595648",
+   "gaiaDr3": "2005028761147595648",
+   "ruwe": 0.921894,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "38811249": {
+   "gaiaDr2": "4674986826984564352",
+   "gaiaDr3": "4674986831282205056",
+   "ruwe": 0.8952233,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "55399514": {
+   "gaiaDr2": "4663408698963031680",
+   "gaiaDr3": "4663408698963031680",
+   "ruwe": 1.0044173,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "55400261": {
+   "gaiaDr2": "4677139468889427456",
+   "gaiaDr3": "4677139468889427456",
+   "ruwe": 2.7054012,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "304142124": {
+   "gaiaDr2": "5340648488081462528",
+   "gaiaDr3": "5340648488081462528",
+   "ruwe": 0.96494997,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "306263608": {
+   "gaiaDr2": "94468978202180352",
+   "gaiaDr3": "94468978202180352",
+   "ruwe": 1.028615,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "399954349": {
+   "gaiaDr2": "2132768952604988672",
+   "gaiaDr3": "2132768956905956352",
+   "ruwe": 0.9581752,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "471015740": null,
+  "38943958": {
+   "gaiaDr2": "4677026665868908672",
+   "gaiaDr3": "4677026665868908672",
+   "ruwe": 0.9819835,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "38843180": {
+   "gaiaDr2": "4675306720444975616",
+   "gaiaDr3": "4675306720444975616",
+   "ruwe": 1.8624856,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "370100001": {
+   "gaiaDr2": "4656097221516776064",
+   "gaiaDr3": "4656097221516776064",
+   "ruwe": 1.1249279,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "370221017": {
+   "gaiaDr2": "4649393082507200640",
+   "gaiaDr3": "4649393082507200640",
+   "ruwe": 1.5926296,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 38
+  },
+  "55451784": {
+   "gaiaDr2": "4665021888679704192",
+   "gaiaDr3": "4665021888679704192",
+   "ruwe": 1.0423161,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "56815340": {
+   "gaiaDr2": "3698307419878650240",
+   "gaiaDr3": "3698307419878650240",
+   "ruwe": 0.93699294,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "92226327": {
+   "gaiaDr2": "2371032916186181760",
+   "gaiaDr3": "2371032916186181760",
+   "ruwe": 1.529972,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "55850719": {
+   "gaiaDr2": "4664594895913099136",
+   "gaiaDr3": "4664594895913099136",
+   "ruwe": 0.8232546,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 1
+  },
+  "55452503": {
+   "gaiaDr2": "4663252774468626048",
+   "gaiaDr3": "4663252774471992832",
+   "ruwe": 9.979409,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 14
+  },
+  "55605074": {
+   "gaiaDr2": "4665305665758491008",
+   "gaiaDr3": "4665305665758491008",
+   "ruwe": 0.8235617,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "55525364": {
+   "gaiaDr2": "4761811588034072064",
+   "gaiaDr3": "4761811588034072064",
+   "ruwe": 0.86987424,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  },
+  "55651876": {
+   "gaiaDr2": "4761749740504836096",
+   "gaiaDr3": "4761749740504836096",
+   "ruwe": 1.015505,
+   "nonSingleStar": 0,
+   "ipdFracMultiPeak": 0
+  }
+ }
+}

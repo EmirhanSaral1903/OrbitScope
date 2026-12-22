@@ -72,9 +72,14 @@ Linux ve macOS üzerinde ortamı `python3.10 -m venv .venv-triceratops` ile olu�
 | Deney | Sonuç |
 | --- | --- |
 | TESS doğrulaması | 250 hedef, 200 test hedefi; 85 doğru periyot (4.1: 72) |
-| İlk uzun periyot deneyi | 2.400 deneme, 973 gözlenebilir, 192 doğru periyot (4.1: 159), 309'unda gerçek periyot alias listesinde |
-| Ek hedef deneyi | 8 yıldız, 720 deneme, 190 gözlenebilir, 20 doğru periyot (4.1: 13), 76'sında gerçek periyot alias listesinde |
+| İlk uzun periyot deneyi | 2.400 deneme, 973 gözlenebilir, 199 doğru periyot (4.1: 159), 333'ünde gerçek periyot alias listesinde |
+| Ek hedef deneyi | 8 yıldız, 720 deneme, 190 gözlenebilir, 20 doğru periyot (4.1: 13), 75'inde gerçek periyot alias listesinde |
+| Bilinen 30 uzun periyotlu gezegen | Tüm sektörlerle kör aramada 12/30, üç sinyalden birinde 15/30; 100–300 günde 0/3 |
+| Önceden kayıtlı kör tarama | 30 yıldız; aday çıkmadı (ölçütü geçen tek sinyal tutulan çift). Tamlık: 25–100 günlük 6 R⊕ için ~%60, 2–3 R⊕ için ~%0–10 |
+| Yanlış pozitif ayrımı | 500 TOI; 5 katlı CV AUC 0,911 (yıldız, katalog ve Gaia RUWE özellikleriyle; kısmen döngüsel) |
 | Null testleri | Yanlış alarm SNR düzeyi yıldıza bağlı; bir yıldızda ters çevrilmiş veride SNR 29–60 |
+
+Bütün ölçümler `node reproduce.js` ile yeniden üretilir ([araştırma belgesi, 4.7](docs/research.md#orbitscope-47-eksik-olay-vetosu-tamlık-gaia-ruwe-ve-tess-eb-kataloğu)).
 
 4.2 değişiklikleri ve önce/sonra karşılaştırması [araştırma belgesinde](docs/research.md#orbitscope-42-yöntem-düzeltmeleri-ve-yeniden-ölçüm) bulunur.
 

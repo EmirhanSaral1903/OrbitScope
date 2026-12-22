@@ -29,6 +29,7 @@ analysis = load("analysis", "analysis-backend.py")
 longsearch = load("longsearch", "long-search.py")
 BASE = ["logSnr", "logEvents", "oddEven", "secondary", "scatterRatio", "logDutyCycle"]
 NEW = ["MS1", "MS2", "MS3", "MS4", "MS5", "MS6", "shape", "logDepth", "logRadius", "logContamination", "tmag"]
+GAIA = ["logRuwe", "nonSingleStar"]
 
 
 def features(job):
@@ -64,6 +65,9 @@ def features(job):
         out["logContamination"] = math.log10(star["contratio"] + 1e-4)
     if star and star.get("tmag") is not None:
         out["tmag"] = star["tmag"]
+    if star and star.get("gaia") and star["gaia"].get("ruwe") is not None:
+        out["logRuwe"] = math.log10(star["gaia"]["ruwe"])
+        out["nonSingleStar"] = float(bool(star["gaia"]["nonSingleStar"]))
     return out
 
 
@@ -171,6 +175,9 @@ def main():
         r["tid"]: r for r in json.loads(Path("data/tess-benchmark/manifest.json").read_text(encoding="utf8"))["records"]
     }
     stars = json.loads(Path("data/tess-benchmark/tic.json").read_text(encoding="utf8"))["stars"]
+    gaia = json.loads(Path("data/external/gaia-ruwe.json").read_text(encoding="utf8"))["stars"]
+    for tic, s in stars.items():
+        s["gaia"] = gaia.get(tic)
     records = [dict(r, cache=manifest[r["tid"]]["cache"]) for r in results["records"]]
     with ProcessPoolExecutor(args.workers) as pool:
         feats = list(pool.map(features, [(r, stars.get(r["tid"])) for r in records], chunksize=4))
@@ -184,10 +191,12 @@ def main():
         "base+shape+depth": BASE + ["shape", "logDepth"],
         "base+star": BASE + ["logRadius", "logContamination", "tmag"],
         "all": BASE + NEW,
+        "base+star+gaia": BASE + ["logRadius", "logContamination", "tmag"] + GAIA,
+        "all+gaia": BASE + NEW + GAIA,
     }
     report = dict(
         method=__doc__.strip(),
-        coverage={n: sum(r["x"].get(n) is not None for r in rows) for n in BASE + NEW},
+        coverage={n: sum(r["x"].get(n) is not None for r in rows) for n in BASE + NEW + GAIA},
         split={k: split_eval(rows, v) for k, v in sets.items()},
         crossValidation={k: cv_eval(rows, v) for k, v in sets.items()},
         recoveredOnly={

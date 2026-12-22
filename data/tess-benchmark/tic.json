@@ -1,5 +1,5 @@
 {
- "created": "2026-12-21T20:12:42.223Z",
+ "created": "2026-12-22T06:34:03.564Z",
  "source": "MAST Mast.Catalogs.Filtered.Tic (TIC v8.2)",
  "stars": {
   "2758565": {
@@ -10,7 +10,8 @@
    "rho": 0.649194,
    "logg": 4.31866,
    "contratio": 0.0145410327,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2394278756660548224"
   },
   "4426490": {
    "tmag": 12.1616,
@@ -20,7 +21,8 @@
    "rho": 0.641649,
    "logg": 4.3234,
    "contratio": 0.03419315,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "879273714953307008"
   },
   "4646810": {
    "tmag": 8.8723,
@@ -30,7 +32,8 @@
    "rho": 1.94152,
    "logg": 4.59786,
    "contratio": 0.0000416099865,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5175239363214344960"
   },
   "4897275": {
    "tmag": 7.6474,
@@ -40,7 +43,8 @@
    "rho": 0.812432,
    "logg": 4.38636,
    "contratio": 0.000417826843,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "796063843195758208"
   },
   "4999813": {
    "tmag": 12.6063,
@@ -50,7 +54,8 @@
    "rho": 1.42258,
    "logg": 4.56334,
    "contratio": 0.2638769,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3109224372873369600"
   },
   "5109298": {
    "tmag": 10.6698,
@@ -60,7 +65,8 @@
    "rho": 0.21616,
    "logg": 4.12011,
    "contratio": 0.797063947,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3053158664358619264"
   },
   "8260536": {
    "tmag": 9.58055,
@@ -70,7 +76,8 @@
    "rho": 0.952772,
    "logg": 4.43956,
    "contratio": 0.0008865329,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "750888548244441344"
   },
   "8348911": {
    "tmag": 13.5042,
@@ -80,7 +87,8 @@
    "rho": 13.0827,
    "logg": 4.97167,
    "contratio": 0.0001761417,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1319243773843954304"
   },
   "9032368": {
    "tmag": 13.2889,
@@ -90,7 +98,8 @@
    "rho": 0.801056,
    "logg": 4.38895,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2433037576627154176"
   },
   "9100874": {
    "tmag": 13.1198,
@@ -100,7 +109,8 @@
    "rho": 0.48935,
    "logg": 4.23543,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2385268572403772032"
   },
   "9727392": {
    "tmag": 11.2932,
@@ -110,7 +120,8 @@
    "rho": 0.262544,
    "logg": 4.08773,
    "contratio": 0.0305886045,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2434381179836445952"
   },
   "9828416": {
    "tmag": 9.8251,
@@ -120,7 +131,8 @@
    "rho": 0.138806,
    "logg": 3.90208,
    "contratio": 0.001958572,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1333887756897562368"
   },
   "9989136": {
    "tmag": 8.5446,
@@ -130,7 +142,8 @@
    "rho": 2.21612,
    "logg": 4.62487,
    "contratio": 0.0158035029,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "898844639674672640"
   },
   "11561667": {
    "tmag": 14.9181,
@@ -140,7 +153,8 @@
    "rho": 1.91586,
    "logg": 4.5617,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5466556141521710592"
   },
   "13533330": {
    "tmag": 11.2381,
@@ -150,7 +164,8 @@
    "rho": 0.468618,
    "logg": 4.20352,
    "contratio": 0.06568538,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "465296935580218368"
   },
   "15682927": {
    "tmag": 12.3886,
@@ -160,7 +175,8 @@
    "rho": 0.246301,
    "logg": 4.11256,
    "contratio": 0.182427153,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2057806861164700032"
   },
   "17005768": {
    "tmag": 9.9176,
@@ -170,7 +186,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.00575213833,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "296405352479035008"
   },
   "17150865": {
    "tmag": 12.5065,
@@ -180,7 +197,8 @@
    "rho": 0.362464,
    "logg": 4.16573,
    "contratio": 0.180398241,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "47836418030074368"
   },
   "17416749": {
    "tmag": 8.63532,
@@ -190,7 +208,8 @@
    "rho": 0.133105,
    "logg": 3.89027,
    "contratio": 0.00672755763,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1330060219481975424"
   },
   "17865622": {
    "tmag": 10.9541,
@@ -200,7 +219,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.06600766,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1896138833241139584"
   },
   "19155785": {
    "tmag": 10.2207,
@@ -210,7 +230,8 @@
    "rho": 1.02225,
    "logg": 4.44631,
    "contratio": 0.114774279,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3400649109477479424"
   },
   "22020459": {
    "tmag": 12.5961,
@@ -220,7 +241,8 @@
    "rho": 0.29049,
    "logg": 4.12467,
    "contratio": 0.1892352,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5659911308580312832"
   },
   "22221375": {
    "tmag": 7.3635,
@@ -230,7 +252,8 @@
    "rho": 0.986014,
    "logg": 4.44647,
    "contratio": 0.002188597,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5660492297395345408"
   },
   "22705558": {
    "tmag": 10.8756,
@@ -240,7 +263,8 @@
    "rho": 0.894906,
    "logg": 4.4065,
    "contratio": 0.009267442,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "930290225551897984"
   },
   "22843856": {
    "tmag": 9.8203,
@@ -250,7 +274,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.00295333727,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "126206278258814336"
   },
   "23650642": {
    "tmag": 10.8219,
@@ -260,7 +285,8 @@
    "rho": 0.930752,
    "logg": 4.41288,
    "contratio": 0.03557346,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "915566978877258112"
   },
   "24364065": {
    "tmag": 10.4717,
@@ -270,7 +296,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2046210522490114816"
   },
   "27064468": {
    "tmag": 9.56225,
@@ -280,7 +307,8 @@
    "rho": 0.622781,
    "logg": 4.32747,
    "contratio": 0.0573782176,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "623633615066248576"
   },
   "27491137": {
    "tmag": 8.3745,
@@ -290,7 +318,8 @@
    "rho": 1.88981,
    "logg": 4.60219,
    "contratio": 0.0002954656,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1490845584382687232"
   },
   "27649847": {
    "tmag": 12.4029,
@@ -300,7 +329,8 @@
    "rho": 5.58541,
    "logg": 4.8084,
    "contratio": 0.0031216708,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "649852779797683968"
   },
   "27844066": {
    "tmag": 12.5299,
@@ -310,7 +340,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2135488152241000576"
   },
   "28873762": {
    "tmag": 13.3483,
@@ -320,7 +351,8 @@
    "rho": 0.403709,
    "logg": 4.20304,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "118442798454455424"
   },
   "29117085": {
    "tmag": 11.2119,
@@ -330,7 +362,8 @@
    "rho": 1.32619,
    "logg": 4.50945,
    "contratio": 0.030988764,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "932604250851353984"
   },
   "29374525": {
    "tmag": 11.8338,
@@ -340,7 +373,8 @@
    "rho": 2.1256,
    "logg": 4.61436,
    "contratio": 0.07139792,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3398372261415571328"
   },
   "29960109": {
    "tmag": 11.2003,
@@ -350,7 +384,8 @@
    "rho": 4.96413,
    "logg": 4.7842,
    "contratio": 1.14240158,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5157183324996789760"
   },
   "30329585": {
    "tmag": 10.2026,
@@ -360,7 +395,8 @@
    "rho": 0.581016,
    "logg": 4.30761,
    "contratio": 0.156907618,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2039904204830244096"
   },
   "31374837": {
    "tmag": 8.1705,
@@ -370,7 +406,8 @@
    "rho": 2.0852,
    "logg": 4.61853,
    "contratio": 0.0008505397,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2908664557091200768"
   },
   "31553893": {
    "tmag": 9.3781,
@@ -380,7 +417,8 @@
    "rho": 0.0258684,
    "logg": 3.38835,
    "contratio": 0.04969625,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6757952644494426624"
   },
   "33595516": {
    "tmag": 11.5485,
@@ -390,7 +428,8 @@
    "rho": 1.16289,
    "logg": 4.46874,
    "contratio": 0.000809610065,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5023809953208388352"
   },
   "34551972": {
    "tmag": 10.5873,
@@ -400,7 +439,8 @@
    "rho": 0.192157,
    "logg": 4.03123,
    "contratio": 0.004003551,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "116922311314227840"
   },
   "34737413": {
    "tmag": 12.5382,
@@ -410,7 +450,8 @@
    "rho": 0.164148,
    "logg": 3.96463,
    "contratio": 0.0937274545,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5411522079867224064"
   },
   "35009898": {
    "tmag": 12.2255,
@@ -420,7 +461,8 @@
    "rho": 5.39244,
    "logg": 4.80125,
    "contratio": 0.0216518883,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3788670679927991296"
   },
   "35377903": {
    "tmag": 10.3313,
@@ -430,7 +472,8 @@
    "rho": 0.151477,
    "logg": 3.91186,
    "contratio": 0.00468438165,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6890404144503366144"
   },
   "36724087": {
    "tmag": 10.5848,
@@ -440,7 +483,8 @@
    "rho": 6.91253,
    "logg": 4.85074,
    "contratio": 1.24747908,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3767281845873242112"
   },
   "37770169": {
    "tmag": 10.6995,
@@ -450,7 +494,8 @@
    "rho": 1.44932,
    "logg": 4.52401,
    "contratio": 0.07120208,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2912264564319611136"
   },
   "39516274": {
    "tmag": 9.2576,
@@ -460,7 +505,8 @@
    "rho": 2.11394,
    "logg": 4.61121,
    "contratio": 0.006117303,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4602034956332491264"
   },
   "39699648": {
    "tmag": 8.4594,
@@ -470,7 +516,8 @@
    "rho": 0.476666,
    "logg": 4.23995,
    "contratio": 0.00442443369,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1011435012611142784"
   },
   "41330864": {
    "tmag": 10.381,
@@ -480,7 +527,8 @@
    "rho": 0.358354,
    "logg": 4.16722,
    "contratio": 0.226780862,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2061833070913337472"
   },
   "42123111": {
    "tmag": 9.5526,
@@ -490,7 +538,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2061648421682044672"
   },
   "42763678": {
    "tmag": 12.7993,
@@ -500,7 +549,8 @@
    "rho": 0.404498,
    "logg": 4.18099,
    "contratio": 0.102926955,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3117079180863496320"
   },
   "42883782": {
    "tmag": 9.6069,
@@ -510,7 +560,8 @@
    "rho": 1.61,
    "logg": 4.57739,
    "contratio": 0.019576773,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2042653052618584960"
   },
   "44647437": {
    "tmag": 12.9383,
@@ -520,7 +571,8 @@
    "rho": 2.0749,
    "logg": 4.58297,
    "contratio": 0.000122689031,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5082797618168232320"
   },
   "44792534": {
    "tmag": 9.77919,
@@ -530,7 +582,8 @@
    "rho": 0.142644,
    "logg": 3.87852,
    "contratio": 0.0142486384,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4890874702443960832"
   },
   "45465399": {
    "tmag": 13.3342,
@@ -540,7 +593,8 @@
    "rho": 0.376892,
    "logg": 4.19899,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5302531409214821888"
   },
   "45684223": {
    "tmag": 12.7818,
@@ -550,7 +604,8 @@
    "rho": 1.1389,
    "logg": 4.4814,
    "contratio": 0.09652142,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5302638229338516352"
   },
   "47244580": {
    "tmag": 12.9007,
@@ -560,7 +615,8 @@
    "rho": 1.56014,
    "logg": 4.53124,
    "contratio": 0.0121153183,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5757394524893637376"
   },
   "48276576": {
    "tmag": 13.5379,
@@ -570,7 +626,8 @@
    "rho": 0.418494,
    "logg": 4.20355,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5435190716916070912"
   },
   "48476907": {
    "tmag": 9.5359,
@@ -580,7 +637,8 @@
    "rho": 0.319036,
    "logg": 4.14638,
    "contratio": 0.5174124,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5434682330226436480"
   },
   "48806546": {
    "tmag": 11.1649,
@@ -590,7 +648,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2927194111161579136"
   },
   "49428710": {
    "tmag": 10.6309,
@@ -600,7 +659,8 @@
    "rho": 0.762555,
    "logg": 4.35958,
    "contratio": 0.0014398339,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3793743895297313408"
   },
   "49705089": {
    "tmag": 12.2627,
@@ -610,7 +670,8 @@
    "rho": 0.107971,
    "logg": 3.79068,
    "contratio": 0.616230249,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2936390357694302336"
   },
   "50120414": {
    "tmag": 8.951,
@@ -620,7 +681,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "466007701130563200"
   },
   "51637609": {
    "tmag": 12.1088,
@@ -630,7 +692,8 @@
    "rho": 0.327565,
    "logg": 4.122,
    "contratio": 0.0316805542,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2736318583335936128"
   },
   "52204645": {
    "tmag": 10.8545,
@@ -640,7 +703,8 @@
    "rho": 1.97654,
    "logg": 4.60483,
    "contratio": 0.0169752948,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4704688557356511872"
   },
   "52368076": {
    "tmag": 10.1985,
@@ -650,7 +714,8 @@
    "rho": 1.46999,
    "logg": 4.53596,
    "contratio": 0.0008560611,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4698692744355471616"
   },
   "53498154": {
    "tmag": 10.0326,
@@ -660,7 +725,8 @@
    "rho": 1.62967,
    "logg": 4.56787,
    "contratio": 0.0499251038,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1546352569189373952"
   },
   "54962195": {
    "tmag": 11.7602,
@@ -670,7 +736,8 @@
    "rho": 3.7928,
    "logg": 4.7266,
    "contratio": 0.0295175742,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3762515188088861184"
   },
   "55452495": {
    "tmag": 9.9524,
@@ -680,7 +747,8 @@
    "rho": 0.0855855,
    "logg": 3.81772,
    "contratio": 0.02564683,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4663258615624221696"
   },
   "55748194": {
    "tmag": 12.4244,
@@ -690,7 +758,8 @@
    "rho": null,
    "logg": null,
    "contratio": 1.08060336,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "1573816690319230080"
   },
   "58825110": {
    "tmag": 11.1893,
@@ -700,7 +769,8 @@
    "rho": 0.104079,
    "logg": 3.81984,
    "contratio": 0.0040354887,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2776823148594090752"
   },
   "61980227": {
    "tmag": 12.0516,
@@ -710,7 +780,8 @@
    "rho": 0.687422,
    "logg": 4.37512,
    "contratio": 0.05636865,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6614188514161182464"
   },
   "63303499": {
    "tmag": 10.194,
@@ -720,7 +791,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "2921445417696098944"
   },
   "64531556": {
    "tmag": 11.7018,
@@ -730,7 +802,8 @@
    "rho": 0.155737,
    "logg": 4.00707,
    "contratio": 0.116772994,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2062882245502344192"
   },
   "64836837": {
    "tmag": 9.8115,
@@ -740,7 +813,8 @@
    "rho": 0.060847,
    "logg": 3.75001,
    "contratio": 0.577777565,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2003397429495307136"
   },
   "65412605": {
    "tmag": 9.50712,
@@ -750,7 +824,8 @@
    "rho": 0.168916,
    "logg": 4.03128,
    "contratio": 0.07844971,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5617241426979996800"
   },
   "66151343": {
    "tmag": 13.3693,
@@ -760,7 +835,8 @@
    "rho": 0.592752,
    "logg": 4.33843,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5606838500793003008"
   },
   "66561343": {
    "tmag": 10.9739,
@@ -770,7 +846,8 @@
    "rho": 0.731573,
    "logg": 4.43426,
    "contratio": 0.00295655453,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3010759262610139776"
   },
   "67309890": {
    "tmag": 10.2108,
@@ -780,7 +857,8 @@
    "rho": 0.107669,
    "logg": 3.81749,
    "contratio": 0.0566323362,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1985230606874854784"
   },
   "68007716": {
    "tmag": 10.9657,
@@ -790,7 +868,8 @@
    "rho": 0.205048,
    "logg": 3.98498,
    "contratio": 0.166520953,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3085216850017388672"
   },
   "69672493": {
    "tmag": 9.6429,
@@ -800,7 +879,8 @@
    "rho": 1.64233,
    "logg": 4.55988,
    "contratio": 0.162080273,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3418915433588729856"
   },
   "70513361": {
    "tmag": 8.1345,
@@ -810,7 +890,8 @@
    "rho": 1.48874,
    "logg": 4.53963,
    "contratio": 0.0000604148045,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5019835424832215424"
   },
   "70899085": {
    "tmag": 10.7329,
@@ -820,7 +901,8 @@
    "rho": 2.64775,
    "logg": 4.64467,
    "contratio": 0.0001606114,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3189306030970782208"
   },
   "71431780": {
    "tmag": 9.09942,
@@ -830,7 +912,8 @@
    "rho": 0.805279,
    "logg": 4.38035,
    "contratio": 0.00280956738,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1096515188009314688"
   },
   "73540072": {
    "tmag": 11.3719,
@@ -840,7 +923,8 @@
    "rho": 1.38518,
    "logg": 4.50368,
    "contratio": 0.000183577882,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1233227944114002688"
   },
   "75208638": {
    "tmag": 11.7159,
@@ -850,7 +934,8 @@
    "rho": 1.21347,
    "logg": 4.56303,
    "contratio": 0.195094019,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5423774689545278592"
   },
   "76923707": {
    "tmag": 10.4654,
@@ -860,7 +945,8 @@
    "rho": 1.45378,
    "logg": 4.50667,
    "contratio": 0.134277821,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6552346035980010624"
   },
   "79748331": {
    "tmag": 10.0059,
@@ -870,7 +956,8 @@
    "rho": 1.84712,
    "logg": 4.57214,
    "contratio": 0.0452137478,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6683371847364921088"
   },
   "81231810": {
    "tmag": 12.9,
@@ -880,7 +967,8 @@
    "rho": 0.239289,
    "logg": 4.03245,
    "contratio": 0.334158778,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2934180476767739008"
   },
   "81429971": {
    "tmag": 10.1356,
@@ -890,7 +978,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5521343392888866048"
   },
   "82302240": {
    "tmag": 12.5225,
@@ -900,7 +989,8 @@
    "rho": 0.178736,
    "logg": 4.04417,
    "contratio": 0.416668475,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5519850256101401600"
   },
   "83092282": {
    "tmag": 8.5615,
@@ -910,7 +1000,8 @@
    "rho": 0.509591,
    "logg": 4.29364,
    "contratio": 0.0699245855,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5516690878153930240"
   },
   "84788795": {
    "tmag": 12.7601,
@@ -920,7 +1011,8 @@
    "rho": 0.374354,
    "logg": 4.19703,
    "contratio": 0.2924852,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3383887600171161600"
   },
   "88902249": {
    "tmag": 10.1757,
@@ -930,7 +1022,8 @@
    "rho": 0.213853,
    "logg": 4.03057,
    "contratio": 0.007506257,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6206457922905803392"
   },
   "89876424": {
    "tmag": 13.3403,
@@ -940,7 +1033,8 @@
    "rho": 0.132661,
    "logg": 3.87472,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2058372285020741376"
   },
   "90504905": {
    "tmag": 13.7991,
@@ -950,7 +1044,8 @@
    "rho": 5.80444,
    "logg": 4.81617,
    "contratio": 0.1754596,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2024066976804483072"
   },
   "91555165": {
    "tmag": 10.3759,
@@ -960,7 +1055,8 @@
    "rho": 1.67235,
    "logg": 4.54139,
    "contratio": 0.00531899137,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5049575943053753088"
   },
   "98286422": {
    "tmag": 13.1057,
@@ -970,7 +1066,8 @@
    "rho": 1.35764,
    "logg": 4.51294,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5590571741648858752"
   },
   "98796344": {
    "tmag": 8.84294,
@@ -980,7 +1077,8 @@
    "rho": 11.8702,
    "logg": 4.95336,
    "contratio": 1.3065325,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5153091836072107136"
   },
   "100099031": {
    "tmag": 13.4735,
@@ -990,7 +1088,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "4931054568174608256"
   },
   "100389539": {
    "tmag": 10.8961,
@@ -1000,7 +1099,8 @@
    "rho": 0.328999,
    "logg": 4.12907,
    "contratio": 0.185247034,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2930141657016297216"
   },
   "101011575": {
    "tmag": 8.5925,
@@ -1010,7 +1110,8 @@
    "rho": 2.99524,
    "logg": 4.71404,
    "contratio": 0.042161487,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5746824674801810816"
   },
   "101497191": {
    "tmag": 10.298,
@@ -1020,7 +1121,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5435719891246543232"
   },
   "102713734": {
    "tmag": 10.8064,
@@ -1030,7 +1132,8 @@
    "rho": 0.224389,
    "logg": 4.05129,
    "contratio": 0.0814436749,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "490410811948906752"
   },
   "102734241": {
    "tmag": 12.6396,
@@ -1040,7 +1143,8 @@
    "rho": 14.9631,
    "logg": 4.99712,
    "contratio": 0.784643233,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2034047656176989952"
   },
   "102840239": {
    "tmag": 9.36,
@@ -1050,7 +1154,8 @@
    "rho": 1.87251,
    "logg": 4.59095,
    "contratio": 0.158261374,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5415648821879172096"
   },
   "103633434": {
    "tmag": 9.91924,
@@ -1060,7 +1165,8 @@
    "rho": 2.45081,
    "logg": 4.62642,
    "contratio": 0.000820514164,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1070387905514406400"
   },
   "106997505": {
    "tmag": 9.3003,
@@ -1070,7 +1176,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "5616646762986692608"
   },
   "108645766": {
    "tmag": 13.2312,
@@ -1080,7 +1187,8 @@
    "rho": 9.66974,
    "logg": 4.91483,
    "contratio": 2.18349648,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5611912368997873536"
   },
   "112395568": {
    "tmag": 8.8849,
@@ -1090,7 +1198,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "6745377431229335168"
   },
   "113553629": {
    "tmag": 10.1989,
@@ -1100,7 +1209,8 @@
    "rho": 0.0143838,
    "logg": 3.24458,
    "contratio": 0.215003341,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5593167070135870080"
   },
   "115242351": {
    "tmag": 13.1099,
@@ -1110,7 +1220,8 @@
    "rho": 0.602885,
    "logg": 4.25743,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5004925944080225792"
   },
   "116483514": {
    "tmag": 9.1043,
@@ -1120,7 +1231,8 @@
    "rho": 1.98191,
    "logg": 4.57376,
    "contratio": 0.001387601,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1401760747118886016"
   },
   "117689799": {
    "tmag": 11.6006,
@@ -1130,7 +1242,8 @@
    "rho": 0.927939,
    "logg": 4.42485,
    "contratio": 2.51610351,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1833519030401513984"
   },
   "118021229": {
    "tmag": 9.94733,
@@ -1140,7 +1253,8 @@
    "rho": 0.109058,
    "logg": 3.7909,
    "contratio": 0.0986079648,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5703553673866426112"
   },
   "118308828": {
    "tmag": 12.1162,
@@ -1150,7 +1264,8 @@
    "rho": 0.299689,
    "logg": 4.09898,
    "contratio": 0.7244525,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5315360304731362688"
   },
   "119292328": {
    "tmag": 8.9767,
@@ -1160,7 +1275,8 @@
    "rho": 1.33778,
    "logg": 4.51025,
    "contratio": 0.00163491745,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5574111674620962688"
   },
   "119584412": {
    "tmag": 9.85623,
@@ -1170,7 +1286,8 @@
    "rho": 3.33284,
    "logg": 4.69775,
    "contratio": 0.000276353385,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3980045523465047168"
   },
   "120602501": {
    "tmag": 8.48216,
@@ -1180,7 +1297,8 @@
    "rho": 0.195759,
    "logg": 3.96875,
    "contratio": 0.00480959145,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1909086338574083328"
   },
   "120723776": {
    "tmag": 13.0015,
@@ -1190,7 +1308,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5359528717614996736"
   },
   "120826158": {
    "tmag": 9.00568,
@@ -1200,7 +1319,8 @@
    "rho": 0.48591,
    "logg": 4.25196,
    "contratio": 0.0713719949,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2099011888349441536"
   },
   "120896927": {
    "tmag": 8.3157,
@@ -1210,7 +1330,8 @@
    "rho": 1.475,
    "logg": 4.53209,
    "contratio": 0.0000507358382,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5068777809824976256"
   },
   "122617317": {
    "tmag": 10.7236,
@@ -1220,7 +1341,8 @@
    "rho": 1.41626,
    "logg": 4.519,
    "contratio": 0.00186010182,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5064693746900436736"
   },
   "123357034": {
    "tmag": 11.8417,
@@ -1230,7 +1352,8 @@
    "rho": 1.56925,
    "logg": 4.51034,
    "contratio": 0.07599134,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2119155349385688576"
   },
   "123482865": {
    "tmag": 9.4727,
@@ -1240,7 +1363,8 @@
    "rho": 0.326075,
    "logg": 4.11929,
    "contratio": 0.06929272,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5535473358555685760"
   },
   "124709665": {
    "tmag": 9.2995,
@@ -1250,7 +1374,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "3049191145375930624"
   },
   "125520907": {
    "tmag": 10.0651,
@@ -1260,7 +1385,8 @@
    "rho": 0.126362,
    "logg": 3.83622,
    "contratio": 0.007099208,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2879320137933766912"
   },
   "126606859": {
    "tmag": 12.9374,
@@ -1270,7 +1396,8 @@
    "rho": 5.40586,
    "logg": 4.80176,
    "contratio": 0.0527167,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1841177820379504768"
   },
   "127315102": {
    "tmag": 8.4672,
@@ -1280,7 +1407,8 @@
    "rho": 0.0917972,
    "logg": 3.80913,
    "contratio": 0.0443053059,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6102575170962644480"
   },
   "128463355": {
    "tmag": 10.1078,
@@ -1290,7 +1418,8 @@
    "rho": 0.103806,
    "logg": 3.81475,
    "contratio": 0.134074718,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5600246065283564672"
   },
   "129881395": {
    "tmag": 13.4704,
@@ -1300,7 +1429,8 @@
    "rho": 0.380513,
    "logg": 4.17211,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5600820633138638336"
   },
   "130181866": {
    "tmag": 6.2683,
@@ -1310,7 +1440,8 @@
    "rho": 1.37201,
    "logg": 4.53108,
    "contratio": 0.000442855846,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "875071278432954240"
   },
   "131081852": {
    "tmag": 9.9575,
@@ -1320,7 +1451,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.0255380981,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6160330558260215936"
   },
   "131581522": {
    "tmag": 13.2864,
@@ -1330,7 +1462,8 @@
    "rho": 0.792279,
    "logg": 4.37065,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5539299001888065280"
   },
   "135083444": {
    "tmag": 10.0721,
@@ -1340,7 +1473,8 @@
    "rho": 0.721435,
    "logg": 4.36174,
    "contratio": 0.0178201571,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3950657811037444864"
   },
   "137500798": {
    "tmag": 10.3042,
@@ -1350,7 +1484,8 @@
    "rho": 0.300773,
    "logg": 4.13894,
    "contratio": 0.062173605,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1145953216523040896"
   },
   "138497780": {
    "tmag": 12.2337,
@@ -1360,7 +1495,8 @@
    "rho": 0.374694,
    "logg": 4.18499,
    "contratio": 0.09574284,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3439454787534329472"
   },
   "138820713": {
    "tmag": 11.1557,
@@ -1370,7 +1506,8 @@
    "rho": 4.61525,
    "logg": 4.76894,
    "contratio": 0.0009098622,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4004950247813103488"
   },
   "139285832": {
    "tmag": 11.5273,
@@ -1380,7 +1517,8 @@
    "rho": 0.999263,
    "logg": 4.41935,
    "contratio": 0.00334470184,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6529471108882243840"
   },
   "139375960": {
    "tmag": 10.1035,
@@ -1390,7 +1528,8 @@
    "rho": 0.0982296,
    "logg": 3.77737,
    "contratio": 0.0200317632,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "338382713564401920"
   },
   "140830390": {
    "tmag": 11.7106,
@@ -1400,7 +1539,8 @@
    "rho": 0.0714509,
    "logg": 3.68114,
    "contratio": 0.4337083,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4649937757389347456"
   },
   "141205978": {
    "tmag": 11.7201,
@@ -1410,7 +1550,8 @@
    "rho": 1.13288,
    "logg": 4.46212,
    "contratio": 0.00108023628,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1547655215589870336"
   },
   "141663464": {
    "tmag": 7.185,
@@ -1420,7 +1561,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "6003544598199761408"
   },
   "142276270": {
    "tmag": 8.9361,
@@ -1430,7 +1572,8 @@
    "rho": 1.10201,
    "logg": 4.47047,
    "contratio": 0.0005978787,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1677343097418015488"
   },
   "142532090": {
    "tmag": 11.992,
@@ -1440,7 +1583,8 @@
    "rho": 0.230197,
    "logg": 4.02354,
    "contratio": 0.06250197,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2949605211853441664"
   },
   "142748283": {
    "tmag": 13.4764,
@@ -1450,7 +1594,8 @@
    "rho": 14.407,
    "logg": 4.98992,
    "contratio": 0.0007661185,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1126422935076082176"
   },
   "143994283": {
    "tmag": 10.5551,
@@ -1460,7 +1605,8 @@
    "rho": 0.912545,
    "logg": 4.45502,
    "contratio": 0.114034325,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5533812202648246784"
   },
   "144043410": {
    "tmag": 10.5484,
@@ -1470,7 +1616,8 @@
    "rho": 0.175551,
    "logg": 3.99303,
    "contratio": 0.5607127,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5706296470044551424"
   },
   "144441148": {
    "tmag": 8.70842,
@@ -1480,7 +1627,8 @@
    "rho": 0.138489,
    "logg": 3.87842,
    "contratio": 0.00115743733,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1458687549330917376"
   },
   "146520535": {
    "tmag": 11.0462,
@@ -1490,7 +1638,8 @@
    "rho": 1.07973,
    "logg": 4.43049,
    "contratio": 0.00254698447,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2974906868489280768"
   },
   "146836153": {
    "tmag": 13.3181,
@@ -1500,7 +1649,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5548345135033440384"
   },
   "147340931": {
    "tmag": 10.5287,
@@ -1510,7 +1660,8 @@
    "rho": 0.280709,
    "logg": 4.12303,
    "contratio": 1.71807182,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5387770498397701760"
   },
   "147430118": {
    "tmag": 10.3559,
@@ -1520,7 +1671,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.0804748163,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2948509548514786688"
   },
   "148004811": {
    "tmag": 13.2899,
@@ -1530,7 +1682,8 @@
    "rho": 0.581199,
    "logg": 4.28382,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5577525005390356992"
   },
   "148233571": {
    "tmag": 12.2082,
@@ -1540,7 +1693,8 @@
    "rho": 0.808518,
    "logg": 4.3736,
    "contratio": 0.0901533142,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5575485342601960832"
   },
   "149845414": {
    "tmag": 8.90594,
@@ -1550,7 +1704,8 @@
    "rho": 0.535981,
    "logg": 4.26525,
    "contratio": 0.000227411248,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5762607889340459008"
   },
   "150098860": {
    "tmag": 9.6878,
@@ -1560,7 +1715,8 @@
    "rho": 1.31374,
    "logg": 4.50182,
    "contratio": 0.0173394009,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5481210874877547904"
   },
   "150151262": {
    "tmag": 9.9059,
@@ -1570,7 +1726,8 @@
    "rho": 1.89857,
    "logg": 4.5741,
    "contratio": 0.03746708,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5284358990266469760"
   },
   "150428135": {
    "tmag": 10.9102,
@@ -1580,7 +1737,8 @@
    "rho": 5.59967,
    "logg": 4.80892,
    "contratio": 0.0109307412,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5284517766615492736"
   },
   "151724385": {
    "tmag": 10.1872,
@@ -1590,7 +1748,8 @@
    "rho": 0.877468,
    "logg": 4.40266,
    "contratio": 0.006635313,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4216036349838071424"
   },
   "151759246": {
    "tmag": 8.6133,
@@ -1600,7 +1759,8 @@
    "rho": 1.43012,
    "logg": 4.50568,
    "contratio": 0.00600834424,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4216059714460162944"
   },
   "151825527": {
    "tmag": 11.6739,
@@ -1610,7 +1770,8 @@
    "rho": 3.35231,
    "logg": 4.69906,
    "contratio": 0.0956793,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5396580575830873728"
   },
   "153651591": {
    "tmag": 10.5259,
@@ -1620,7 +1781,8 @@
    "rho": 0.108681,
    "logg": 3.92164,
    "contratio": 0.6194735,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5697187948233837312"
   },
   "153896150": {
    "tmag": 11.8522,
@@ -1630,7 +1792,8 @@
    "rho": 1.52919,
    "logg": 4.55054,
    "contratio": 0.0123449648,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1124896774281611392"
   },
   "153951307": {
    "tmag": 11.2582,
@@ -1640,7 +1803,8 @@
    "rho": 2.50577,
    "logg": 4.63168,
    "contratio": 0.00445519667,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1685195530290375168"
   },
   "154089169": {
    "tmag": 10.2549,
@@ -1650,7 +1814,8 @@
    "rho": 1.94668,
    "logg": 4.6074,
    "contratio": 0.0003521422,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1674293361400214272"
   },
   "154220877": {
    "tmag": 14.6877,
@@ -1660,7 +1825,8 @@
    "rho": 2.25802,
    "logg": 4.60691,
    "contratio": 0.000205182369,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1545570133528453888"
   },
   "154459165": {
    "tmag": 10.4259,
@@ -1670,7 +1836,8 @@
    "rho": 1.61963,
    "logg": 4.54355,
    "contratio": 0.1631492,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5693753348782558336"
   },
   "154872375": {
    "tmag": 9.02855,
@@ -1680,7 +1847,8 @@
    "rho": 0.751276,
    "logg": 4.37613,
    "contratio": 0.0128814811,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1726858366624544640"
   },
   "155005217": {
    "tmag": 10.4216,
@@ -1690,7 +1858,8 @@
    "rho": 0.39454,
    "logg": 4.29,
    "contratio": 0.04178694,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1931395738738987520"
   },
   "155044736": {
    "tmag": 10.7069,
@@ -1700,7 +1869,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "5693723176622854528"
   },
   "155491828": {
    "tmag": 11.1169,
@@ -1710,7 +1880,8 @@
    "rho": 0.318105,
    "logg": 4.14443,
    "contratio": 0.168686315,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5697796768429439488"
   },
   "155947004": {
    "tmag": 11.8993,
@@ -1720,7 +1891,8 @@
    "rho": 2.37869,
    "logg": 4.63897,
    "contratio": 0.0340254344,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1585997939125414272"
   },
   "155995204": {
    "tmag": 13.5281,
@@ -1730,7 +1902,8 @@
    "rho": 0.460311,
    "logg": 4.22187,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4925896243732869376"
   },
   "156648452": {
    "tmag": 11.8747,
@@ -1740,7 +1913,8 @@
    "rho": 0.361117,
    "logg": 4.14884,
    "contratio": 0.0008806567,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1255520718461480960"
   },
   "156991337": {
    "tmag": 10.234,
@@ -1750,7 +1924,8 @@
    "rho": 0.84363,
    "logg": 4.39727,
    "contratio": 0.0346151851,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5569479810090831104"
   },
   "158241252": {
    "tmag": 7.9147,
@@ -1760,7 +1935,8 @@
    "rho": 0.997244,
    "logg": 4.44433,
    "contratio": 0.003660242,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4529634417760144896"
   },
   "158916431": {
    "tmag": 9.9094,
@@ -1770,7 +1946,8 @@
    "rho": 0.170382,
    "logg": 3.9973,
    "contratio": 0.0234386474,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4584649753353926272"
   },
   "159334269": {
    "tmag": 13.3675,
@@ -1780,7 +1957,8 @@
    "rho": 0.776427,
    "logg": 4.40166,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1708859017681062272"
   },
   "159781361": {
    "tmag": 9.6087,
@@ -1790,7 +1968,8 @@
    "rho": 0.169879,
    "logg": 3.92293,
    "contratio": 0.0004601939,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1402405129651594624"
   },
   "159873822": {
    "tmag": 10.7545,
@@ -1800,7 +1979,8 @@
    "rho": 1.88374,
    "logg": 4.59531,
    "contratio": 0.001285577,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1404488390652463872"
   },
   "160390955": {
    "tmag": 12.0729,
@@ -1810,7 +1990,8 @@
    "rho": 1.63226,
    "logg": 4.54617,
    "contratio": 0.785975039,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1950477552581609984"
   },
   "161156159": {
    "tmag": 10.1854,
@@ -1820,7 +2001,8 @@
    "rho": 0.10008,
    "logg": 3.77163,
    "contratio": 0.156469136,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6127994505409607808"
   },
   "162577466": {
    "tmag": 13.1815,
@@ -1830,7 +2012,8 @@
    "rho": 0.744385,
    "logg": 4.35828,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1399138033928999552"
   },
   "162802770": {
    "tmag": 11.1897,
@@ -1840,7 +2023,8 @@
    "rho": 0.603466,
    "logg": 4.32298,
    "contratio": 0.05007254,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5382970374226953600"
   },
   "163539739": {
    "tmag": 11.7819,
@@ -1850,7 +2034,8 @@
    "rho": 3.2729,
    "logg": 4.69364,
    "contratio": 0.326394856,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1867491607542113536"
   },
   "164150539": {
    "tmag": 10.3126,
@@ -1860,7 +2045,8 @@
    "rho": 0.279575,
    "logg": 4.07391,
    "contratio": 0.0689873248,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1894826016359425792"
   },
   "164173105": {
    "tmag": 8.51017,
@@ -1870,7 +2056,8 @@
    "rho": 0.422559,
    "logg": 4.25661,
    "contratio": 0.00326562859,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1905671319879758464"
   },
   "164280385": {
    "tmag": 13.2513,
@@ -1880,7 +2067,8 @@
    "rho": 0.53398,
    "logg": 4.25642,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1901857255778669184"
   },
   "164767175": {
    "tmag": 9.45661,
@@ -1890,7 +2078,8 @@
    "rho": 1.33644,
    "logg": 4.52729,
    "contratio": 0.0000242789447,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5140454049422547200"
   },
   "165464482": {
    "tmag": 11.323,
@@ -1900,7 +2089,8 @@
    "rho": 0.410814,
    "logg": 4.20809,
    "contratio": 0.000404401741,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1562935820172427392"
   },
   "165598669": {
    "tmag": 13.4832,
@@ -1910,7 +2100,8 @@
    "rho": 1.7447,
    "logg": 4.52283,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1600846431341704704"
   },
   "166648874": {
    "tmag": 12.6196,
@@ -1920,7 +2111,8 @@
    "rho": 6.07264,
    "logg": 4.82521,
    "contratio": 0.000007601407,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "733540939112687104"
   },
   "169532369": {
    "tmag": 11.5781,
@@ -1930,7 +2122,8 @@
    "rho": 0.251198,
    "logg": 4.09385,
    "contratio": 0.007743915,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2988427421239442432"
   },
   "169765334": {
    "tmag": 10.6929,
@@ -1940,7 +2133,8 @@
    "rho": 0.234183,
    "logg": 4.01485,
    "contratio": 0.00369505468,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2407507535105410944"
   },
   "172464366": {
    "tmag": 11.0913,
@@ -1950,7 +2144,8 @@
    "rho": 0.415723,
    "logg": 4.19995,
    "contratio": 0.180396408,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2919669912573091840"
   },
   "172518755": {
    "tmag": 9.1824,
@@ -1960,7 +2155,8 @@
    "rho": 0.0957218,
    "logg": 3.77254,
    "contratio": 0.003566829,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "646125297938578944"
   },
   "174328045": {
    "tmag": 9.60892,
@@ -1970,7 +2166,8 @@
    "rho": 0.178874,
    "logg": 3.94641,
    "contratio": 0.003697167,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "363314964355784192"
   },
   "175079720": {
    "tmag": 12.4698,
@@ -1980,7 +2177,8 @@
    "rho": 1.48037,
    "logg": 4.55733,
    "contratio": 0.382440418,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5538615006876247040"
   },
   "175180796": {
    "tmag": 11.143,
@@ -1990,7 +2188,8 @@
    "rho": 2.79171,
    "logg": 4.67295,
    "contratio": 0.114198342,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5586963793023755136"
   },
   "176778112": {
    "tmag": 9.6114,
@@ -2000,7 +2199,8 @@
    "rho": 1.05303,
    "logg": 4.45303,
    "contratio": 0.005537017,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5047972477144240512"
   },
   "176956893": {
    "tmag": 11.4057,
@@ -2010,7 +2210,8 @@
    "rho": 0.0325911,
    "logg": 3.44967,
    "contratio": 0.0103604645,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5280444557068991616"
   },
   "177126182": {
    "tmag": 10.3075,
@@ -2020,7 +2221,8 @@
    "rho": 0.0718839,
    "logg": 3.78392,
    "contratio": 0.06285653,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3045756958247989632"
   },
   "178155732": {
    "tmag": 5.9053,
@@ -2030,7 +2232,8 @@
    "rho": 0.585079,
    "logg": 4.31402,
    "contratio": 0.00112629565,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5064574720469473792"
   },
   "178819686": {
    "tmag": 9.5275,
@@ -2040,7 +2243,8 @@
    "rho": 1.30105,
    "logg": 4.50985,
    "contratio": 0.02126365,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6140553127216043648"
   },
   "181804752": {
    "tmag": 13.5571,
@@ -2050,7 +2254,8 @@
    "rho": 28.1241,
    "logg": 5.12123,
    "contratio": 0.0139234839,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3562427951852172288"
   },
   "184869170": {
    "tmag": 12.3467,
@@ -2060,7 +2265,8 @@
    "rho": 0.0375224,
    "logg": 3.50139,
    "contratio": 0.4406324,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3362861677969560192"
   },
   "186936449": {
    "tmag": 10.3716,
@@ -2070,7 +2276,8 @@
    "rho": 0.52049,
    "logg": 4.26924,
    "contratio": 0.06030598,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5627550104398594816"
   },
   "189620016": {
    "tmag": 12.2186,
@@ -2080,7 +2287,8 @@
    "rho": 0.0655581,
    "logg": 3.67064,
    "contratio": 0.017383609,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5661901905662171264"
   },
   "192372961": {
    "tmag": 9.1222,
@@ -2090,7 +2298,8 @@
    "rho": 0.0131892,
    "logg": 3.23666,
    "contratio": 0.007153398,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "432518221914467968"
   },
   "192790476": {
    "tmag": 9.3951,
@@ -2100,7 +2309,8 @@
    "rho": 2.14512,
    "logg": 4.59888,
    "contratio": 0.06857762,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4807503030677131392"
   },
   "193634953": {
    "tmag": 14.2085,
@@ -2110,7 +2320,8 @@
    "rho": 2.95097,
    "logg": 4.66993,
    "contratio": 0.0365305468,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1363205856494897024"
   },
   "193641523": {
    "tmag": 10.0732,
@@ -2120,7 +2331,8 @@
    "rho": 1.80211,
    "logg": 4.55695,
    "contratio": 0.417924076,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5880886001621564928"
   },
   "193708920": {
    "tmag": 11.9635,
@@ -2130,7 +2342,8 @@
    "rho": 2.17925,
    "logg": 4.6872,
    "contratio": 0.464071572,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2083182013295086464"
   },
   "194179013": {
    "tmag": 12.7825,
@@ -2140,7 +2353,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "4042184693721031040"
   },
   "194795551": {
    "tmag": 11.3208,
@@ -2150,7 +2364,8 @@
    "rho": 1.12036,
    "logg": 4.46805,
    "contratio": 1.71664357,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4042548116644168832"
   },
   "198008005": {
    "tmag": 10.6444,
@@ -2160,7 +2375,8 @@
    "rho": 0.485302,
    "logg": 4.23718,
    "contratio": 1.14741242,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4683737294569921664"
   },
   "198153540": {
    "tmag": 10.5191,
@@ -2170,7 +2386,8 @@
    "rho": 1.80941,
    "logg": 4.59026,
    "contratio": 0.00121557515,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1505890751741673856"
   },
   "198241702": {
    "tmag": 10.9897,
@@ -2180,7 +2397,8 @@
    "rho": 1.58396,
    "logg": 4.56667,
    "contratio": 0.0247454662,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1635108588053258752"
   },
   "198356533": {
    "tmag": 8.69378,
@@ -2190,7 +2408,8 @@
    "rho": 0.626305,
    "logg": 4.32207,
    "contratio": 0.00270146085,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1433416717674304640"
   },
   "198385543": {
    "tmag": 11.8467,
@@ -2200,7 +2419,8 @@
    "rho": 5.80494,
    "logg": 4.81618,
    "contratio": 0.00816788152,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1420011162670761600"
   },
   "201177276": {
    "tmag": 13.6521,
@@ -2210,7 +2430,8 @@
    "rho": 2.3725,
    "logg": 4.61871,
    "contratio": 0.00157894962,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6521531466699512064"
   },
   "201793781": {
    "tmag": 8.4642,
@@ -2220,7 +2441,8 @@
    "rho": 0.723142,
    "logg": 4.34708,
    "contratio": 0.00993255,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4743138925656526976"
   },
   "204650483": {
    "tmag": 9.02765,
@@ -2230,7 +2452,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "3476605537386300032"
   },
   "207141131": {
    "tmag": 8.1796,
@@ -2240,7 +2463,8 @@
    "rho": 1.64387,
    "logg": 4.55845,
    "contratio": 0.00233342149,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4728513943538448512"
   },
   "207468071": {
    "tmag": 9.29416,
@@ -2250,7 +2474,8 @@
    "rho": 0.296665,
    "logg": 4.11982,
    "contratio": 0.03179666,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1428639816392087552"
   },
   "209459275": {
    "tmag": 10.5704,
@@ -2260,7 +2485,8 @@
    "rho": 0.622835,
    "logg": 4.31478,
    "contratio": 0.001016692,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5057924844082070016"
   },
   "212957629": {
    "tmag": 14.3109,
@@ -2270,7 +2496,8 @@
    "rho": 21.7997,
    "logg": 5.0701,
    "contratio": 0.000201287447,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2528453161326406016"
   },
   "219015370": {
    "tmag": 10.9458,
@@ -2280,7 +2507,8 @@
    "rho": 0.2579,
    "logg": 4.04857,
    "contratio": 0.0035580683,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1695343683312903168"
   },
   "219189765": {
    "tmag": 14.7599,
@@ -2290,7 +2518,8 @@
    "rho": 2.57811,
    "logg": 4.6384,
    "contratio": 0.00695011625,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3545653561942122368"
   },
   "219239945": {
    "tmag": 10.966,
@@ -2300,7 +2529,8 @@
    "rho": 1.05276,
    "logg": 4.45723,
    "contratio": 0.00288573024,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4779298186602189440"
   },
   "219850915": {
    "tmag": 11.0157,
@@ -2310,7 +2540,8 @@
    "rho": 1.94598,
    "logg": 4.58487,
    "contratio": 0.009321362,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1649087121757063040"
   },
   "219852584": {
    "tmag": 10.7973,
@@ -2320,7 +2551,8 @@
    "rho": 0.323995,
    "logg": 4.15195,
    "contratio": 0.0101527516,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1636690613486307840"
   },
   "219854185": {
    "tmag": 10.8041,
@@ -2330,7 +2562,8 @@
    "rho": 0.178231,
    "logg": 3.93327,
    "contratio": 0.0193477161,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1650851223740149504"
   },
   "219875976": {
    "tmag": 12.4896,
@@ -2340,7 +2573,8 @@
    "rho": 6.85076,
    "logg": 4.84899,
    "contratio": 0.0114696249,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1637184500366418432"
   },
   "220396259": {
    "tmag": 9.9124,
@@ -2350,7 +2584,8 @@
    "rho": 0.228581,
    "logg": 4.02056,
    "contratio": 0.00310562178,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4775627123435383168"
   },
   "220518305": {
    "tmag": 10.294,
@@ -2360,7 +2595,8 @@
    "rho": 0.582041,
    "logg": 4.30897,
    "contratio": 0.041001007,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4720986721294105216"
   },
   "224245334": {
    "tmag": 11.5166,
@@ -2370,7 +2606,8 @@
    "rho": 0.813017,
    "logg": 4.40086,
    "contratio": 0.03278919,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6535747220036134272"
   },
   "229285649": {
    "tmag": 10.7669,
@@ -2380,7 +2617,8 @@
    "rho": 0.438061,
    "logg": 4.22906,
    "contratio": 0.136101454,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3331155817074924288"
   },
   "229400092": {
    "tmag": 11.2086,
@@ -2390,7 +2628,8 @@
    "rho": 0.639332,
    "logg": 4.3068,
    "contratio": 0.021518508,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2241743203599727744"
   },
   "229536616": {
    "tmag": 10.9873,
@@ -2400,7 +2639,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.000283439,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1679498552524609664"
   },
   "229650439": {
    "tmag": 10.3237,
@@ -2410,7 +2650,8 @@
    "rho": 1.65689,
    "logg": 4.56901,
    "contratio": 0.053155642,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2268101727131230464"
   },
   "230017325": {
    "tmag": 10.3843,
@@ -2420,7 +2661,8 @@
    "rho": 0.0257501,
    "logg": 3.39369,
    "contratio": 0.766376555,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2240116441786135680"
   },
   "230127302": {
    "tmag": 11.1802,
@@ -2430,7 +2672,8 @@
    "rho": 1.29056,
    "logg": 4.49143,
    "contratio": 0.05373519,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1650110904522335744"
   },
   "231076038": {
    "tmag": 12.0635,
@@ -2440,7 +2683,8 @@
    "rho": 0.389815,
    "logg": 4.23061,
    "contratio": 0.0419481322,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4656474246629229056"
   },
   "231077395": {
    "tmag": 10.7188,
@@ -2450,7 +2694,8 @@
    "rho": 0.392548,
    "logg": 4.18756,
    "contratio": 0.00657824753,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4655671573080397056"
   },
   "232967440": {
    "tmag": 10.2938,
@@ -2460,7 +2705,8 @@
    "rho": 1.05151,
    "logg": 4.44007,
    "contratio": 0.008397127,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1686171213716517504"
   },
   "232976128": {
    "tmag": 10.2108,
@@ -2470,7 +2716,8 @@
    "rho": 0.953213,
    "logg": 4.41707,
    "contratio": 0.00424458,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1678371724905519744"
   },
   "232982938": {
    "tmag": 11.1315,
@@ -2480,7 +2727,8 @@
    "rho": 0.272742,
    "logg": 4.06758,
    "contratio": 0.0477862246,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1647053819815671808"
   },
   "233087860": {
    "tmag": 9.9469,
@@ -2490,7 +2738,8 @@
    "rho": 2.13903,
    "logg": 4.60863,
    "contratio": 0.00782357,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2158781336134901760"
   },
   "233390838": {
    "tmag": 9.53591,
@@ -2500,7 +2749,8 @@
    "rho": 0.291319,
    "logg": 4.13041,
    "contratio": 0.0114143882,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2236532858514382336"
   },
   "233503636": {
    "tmag": 11.5906,
@@ -2510,7 +2760,8 @@
    "rho": 0.252878,
    "logg": 4.06274,
    "contratio": 0.371915042,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1705768084336603008"
   },
   "233602827": {
    "tmag": 12.2574,
@@ -2520,7 +2771,8 @@
    "rho": 3.13947,
    "logg": 4.68416,
    "contratio": 0.09147449,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2253774094189458432"
   },
   "233684822": {
    "tmag": 9.89947,
@@ -2530,7 +2782,8 @@
    "rho": 0.327497,
    "logg": 4.11487,
    "contratio": 0.08390835,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1632890460783011584"
   },
   "236387002": {
    "tmag": 10.3978,
@@ -2540,7 +2793,8 @@
    "rho": 4.01177,
    "logg": 4.73889,
    "contratio": 0.0233376082,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1303675097215915264"
   },
   "237101326": {
    "tmag": 13.0273,
@@ -2550,7 +2804,8 @@
    "rho": 0.842317,
    "logg": 4.36486,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1648020771572869888"
   },
   "238197709": {
    "tmag": 10.3001,
@@ -2560,7 +2815,8 @@
    "rho": 0.177575,
    "logg": 3.95789,
    "contratio": 0.08009818,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4641589646622686720"
   },
   "238374636": {
    "tmag": 9.697,
@@ -2570,7 +2826,8 @@
    "rho": 0.0403067,
    "logg": 3.51946,
    "contratio": 0.0521831065,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5513717974811809792"
   },
   "238597883": {
    "tmag": 9.1355,
@@ -2580,7 +2837,8 @@
    "rho": 0.235321,
    "logg": 4.14225,
    "contratio": 0.03574883,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5514577414951631488"
   },
   "239372503": {
    "tmag": 8.71629,
@@ -2590,7 +2848,8 @@
    "rho": 0.233364,
    "logg": 4.18217,
    "contratio": 0.0417225473,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2066929852738261760"
   },
   "240148934": {
    "tmag": 10.3135,
@@ -2600,7 +2859,8 @@
    "rho": 0.424149,
    "logg": 4.23532,
    "contratio": 0.0458984077,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "936985224869093504"
   },
   "240823272": {
    "tmag": 11.419,
@@ -2610,7 +2870,8 @@
    "rho": 1.73819,
    "logg": 4.58077,
    "contratio": 0.11188709,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "404433018447476096"
   },
   "240968774": {
    "tmag": 10.5977,
@@ -2620,7 +2881,8 @@
    "rho": 4.13626,
    "logg": 4.74552,
    "contratio": 0.0208807755,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "403141126645929728"
   },
   "247873937": {
    "tmag": 12.1359,
@@ -2630,7 +2892,8 @@
    "rho": 0.407805,
    "logg": 4.29831,
    "contratio": 0.12467128,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3346453391071304192"
   },
   "249812036": {
    "tmag": 9.624,
@@ -2640,7 +2903,8 @@
    "rho": 0.0808527,
    "logg": 3.81165,
    "contratio": 0.376479268,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1987206055618079744"
   },
   "251848941": {
    "tmag": 10.42,
@@ -2650,7 +2914,8 @@
    "rho": 2.35661,
    "logg": 4.63043,
    "contratio": 0.009163799,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2318295979126499200"
   },
   "254113311": {
    "tmag": 10.1429,
@@ -2660,7 +2925,8 @@
    "rho": 1.61611,
    "logg": 4.5169,
    "contratio": 0.0311784614,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6715688452614516736"
   },
   "256621916": {
    "tmag": 10.4243,
@@ -2670,7 +2936,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2237333887095024512"
   },
   "256783784": {
    "tmag": 9.4653,
@@ -2680,7 +2947,8 @@
    "rho": 1.29947,
    "logg": 4.51246,
    "contratio": 0.021362491,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1949538745751215232"
   },
   "257060897": {
    "tmag": 11.2633,
@@ -2690,7 +2958,8 @@
    "rho": 0.165393,
    "logg": 3.93219,
    "contratio": 0.0005874649,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1697129530714536320"
   },
   "257605131": {
    "tmag": 10.2666,
@@ -2700,7 +2969,8 @@
    "rho": 1.52935,
    "logg": 4.55516,
    "contratio": 0.0352675319,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4844691297067063424"
   },
   "258776466": {
    "tmag": 12.7294,
@@ -2710,7 +2980,8 @@
    "rho": 5.66877,
    "logg": 4.8114,
    "contratio": 0.00141417526,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2262793662949277056"
   },
   "258801269": {
    "tmag": 10.938,
@@ -2720,7 +2991,8 @@
    "rho": 0.259995,
    "logg": 4.06315,
    "contratio": 0.04963252,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2254612639308455296"
   },
   "258920431": {
    "tmag": 11.7489,
@@ -2730,7 +3002,8 @@
    "rho": 0.19537,
    "logg": 3.96385,
    "contratio": 0.09655947,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2254929887069708160"
   },
   "259172249": {
    "tmag": 14.5179,
@@ -2740,7 +3013,8 @@
    "rho": 2.09412,
    "logg": 4.58883,
    "contratio": 0.05176688,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2263568371970517120"
   },
   "259377017": {
    "tmag": 10.4981,
@@ -2750,7 +3024,8 @@
    "rho": 6.90519,
    "logg": 4.85053,
    "contratio": 0.0103179086,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4781196115469953024"
   },
   "259502942": {
    "tmag": 14.4594,
@@ -2760,7 +3035,8 @@
    "rho": 3.46027,
    "logg": 4.7062,
    "contratio": 0.214090958,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "255515511474443008"
   },
   "260004324": {
    "tmag": 10.1428,
@@ -2770,7 +3046,8 @@
    "rho": 3.92004,
    "logg": 4.73385,
    "contratio": 0.00410931464,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5500061456275483776"
   },
   "260609205": {
    "tmag": 12.7222,
@@ -2780,7 +3057,8 @@
    "rho": 0.106031,
    "logg": 3.81354,
    "contratio": 0.053306,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5495203195428412416"
   },
   "261136679": {
    "tmag": 5.1054,
@@ -2790,7 +3068,8 @@
    "rho": 0.725369,
    "logg": 4.3589,
    "contratio": 0.000374727068,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4623036865373793408"
   },
   "261867566": {
    "tmag": 10.5721,
@@ -2800,7 +3079,8 @@
    "rho": 0.929501,
    "logg": 4.4064,
    "contratio": 0.125608087,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5795534040654879744"
   },
   "262781201": {
    "tmag": 9.34567,
@@ -2810,7 +3090,8 @@
    "rho": 0.485191,
    "logg": 4.27572,
    "contratio": 0.00536537124,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3845758148275527936"
   },
   "263003176": {
    "tmag": 7.4371,
@@ -2820,7 +3101,8 @@
    "rho": 0.835877,
    "logg": 4.41613,
    "contratio": 0.008120243,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4617759514501503616"
   },
   "264678534": {
    "tmag": 7.5825,
@@ -2830,7 +3112,8 @@
    "rho": 1.78884,
    "logg": 4.58292,
    "contratio": 0.00821350049,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2300641567596591488"
   },
   "266688542": {
    "tmag": 10.1894,
@@ -2840,7 +3123,8 @@
    "rho": 0.259506,
    "logg": 4.10464,
    "contratio": 0.274472654,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1972151435025978240"
   },
   "266980320": {
    "tmag": 9.179,
@@ -2850,7 +3134,8 @@
    "rho": 0.833917,
    "logg": 4.38107,
    "contratio": 0.00084635854,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6492940453524576128"
   },
   "267215820": {
    "tmag": 12.4559,
@@ -2860,7 +3145,8 @@
    "rho": 1.66291,
    "logg": 4.52516,
    "contratio": 0.00021786592,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2642766361608754432"
   },
   "267527924": {
    "tmag": 10.1853,
@@ -2870,7 +3156,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "5506543244822990976"
   },
   "268042363": {
    "tmag": 12.9858,
@@ -2880,7 +3167,8 @@
    "rho": 0.638135,
    "logg": 4.36671,
    "contratio": 0.05080559,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5489679352092654336"
   },
   "268334473": {
    "tmag": 9.52636,
@@ -2890,7 +3178,8 @@
    "rho": 1.01807,
    "logg": 4.44767,
    "contratio": 0.00139353017,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2303587361109316224"
   },
   "268439377": {
    "tmag": 13.1591,
@@ -2900,7 +3189,8 @@
    "rho": 0.217644,
    "logg": 4.02175,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5518067054395835648"
   },
   "268914377": {
    "tmag": 15.8953,
@@ -2910,7 +3200,8 @@
    "rho": 4.25576,
    "logg": 4.75166,
    "contratio": 1.32368588,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5518190925553638016"
   },
   "269269740": {
    "tmag": 12.5769,
@@ -2920,7 +3211,8 @@
    "rho": 0.34835,
    "logg": 4.17511,
    "contratio": 0.227842748,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2085193947769230976"
   },
   "269859655": {
    "tmag": 12.4041,
@@ -2930,7 +3222,8 @@
    "rho": 0.884096,
    "logg": 4.38715,
    "contratio": 0.207811,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5249550994759610624"
   },
   "270604417": {
    "tmag": 10.8165,
@@ -2940,7 +3233,8 @@
    "rho": 0.187559,
    "logg": 3.98216,
    "contratio": 0.00296151824,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "579084083968560256"
   },
   "271478281": {
    "tmag": 7.4259,
@@ -2950,7 +3244,8 @@
    "rho": 2.24355,
    "logg": 4.62844,
    "contratio": 0.0017109405,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6748283784056800384"
   },
   "271971130": {
    "tmag": 13.5308,
@@ -2960,7 +3255,8 @@
    "rho": 16.4232,
    "logg": 5.01492,
    "contratio": 0.0201626271,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5262666416118954368"
   },
   "274122380": {
    "tmag": 11.8225,
@@ -2970,7 +3266,8 @@
    "rho": 0.770008,
    "logg": 4.37056,
    "contratio": 0.411183536,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2078560628480188800"
   },
   "274170255": {
    "tmag": 9.32845,
@@ -2980,7 +3277,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2165112053529598976"
   },
   "277014266": {
    "tmag": 10.6168,
@@ -2990,7 +3288,8 @@
    "rho": 0.0655797,
    "logg": 3.68097,
    "contratio": 0.118396573,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2184857972373671296"
   },
   "278866211": {
    "tmag": 10.2638,
@@ -3000,7 +3299,8 @@
    "rho": 1.07283,
    "logg": 4.48602,
    "contratio": 0.4478228,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5497106965452682752"
   },
   "279982557": {
    "tmag": 11.6685,
@@ -3010,7 +3310,8 @@
    "rho": 1.81691,
    "logg": 4.59586,
    "contratio": 0.0222411882,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2248604224877067264"
   },
   "280212554": {
    "tmag": 13.3574,
@@ -3020,7 +3321,8 @@
    "rho": 0.142983,
    "logg": 4.00699,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3106998999999238272"
   },
   "280437559": {
    "tmag": 10.5424,
@@ -3030,7 +3332,8 @@
    "rho": 1.18034,
    "logg": 4.42592,
    "contratio": 0.01733961,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3087206553745290624"
   },
   "280655495": {
    "tmag": 10.8137,
@@ -3040,7 +3343,8 @@
    "rho": 0.342272,
    "logg": 4.13333,
    "contratio": 0.591699362,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5409268527708808320"
   },
   "283015592": {
    "tmag": 12.5696,
@@ -3050,7 +3354,8 @@
    "rho": 0.252138,
    "logg": 4.11851,
    "contratio": 0.430428177,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "432141093729340544"
   },
   "284564230": {
    "tmag": 10.2182,
@@ -3060,7 +3365,8 @@
    "rho": 0.30098,
    "logg": 4.13705,
    "contratio": 0.01736522,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2142573229072032128"
   },
   "285233023": {
    "tmag": 12.4487,
@@ -3070,7 +3376,8 @@
    "rho": 0.393216,
    "logg": 4.19542,
    "contratio": 0.291999936,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "427351930317834112"
   },
   "285666479": {
    "tmag": 10.424,
@@ -3080,7 +3387,8 @@
    "rho": 0.0158311,
    "logg": 3.28119,
    "contratio": 0.0330463,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "440705876990532096"
   },
   "285677945": {
    "tmag": 10.2353,
@@ -3090,7 +3398,8 @@
    "rho": 0.151044,
    "logg": 3.92194,
    "contratio": 0.0894859061,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "442000758088682624"
   },
   "287256467": {
    "tmag": 8.8975,
@@ -3100,7 +3409,8 @@
    "rho": 1.21056,
    "logg": 4.49483,
    "contratio": 0.00204279041,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4548496986402688384"
   },
   "287329267": {
    "tmag": 9.9959,
@@ -3110,7 +3420,8 @@
    "rho": 0.0478882,
    "logg": 3.58701,
    "contratio": 0.310957283,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5485544840475249920"
   },
   "287591638": {
    "tmag": 11.2287,
@@ -3120,7 +3431,8 @@
    "rho": 1.34827,
    "logg": 4.481,
    "contratio": 0.0133979395,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1947514613564280704"
   },
   "288144647": {
    "tmag": 12.6758,
@@ -3130,7 +3442,8 @@
    "rho": 2.7314,
    "logg": 4.65196,
    "contratio": 0.004646026,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2872039996566868480"
   },
   "288391628": {
    "tmag": 8.36544,
@@ -3140,7 +3453,8 @@
    "rho": 0.048733,
    "logg": 3.59171,
    "contratio": 0.004237069,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1711283750057562880"
   },
   "288421619": {
    "tmag": 13.123,
@@ -3150,7 +3464,8 @@
    "rho": 17.2842,
    "logg": 5.02476,
    "contratio": 0.00297124917,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1740534092250753920"
   },
   "289125016": {
    "tmag": 11.429,
@@ -3160,7 +3475,8 @@
    "rho": 0.0752111,
    "logg": 3.71041,
    "contratio": 0.0815674141,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1813419820406830592"
   },
   "289316336": {
    "tmag": 11.2834,
@@ -3170,7 +3486,8 @@
    "rho": 0.677402,
    "logg": 4.34926,
    "contratio": 0.0155913169,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2110039302778802944"
   },
   "289988797": {
    "tmag": 10.0415,
@@ -3180,7 +3497,8 @@
    "rho": 0.352943,
    "logg": 4.13884,
    "contratio": 0.0033525445,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3528720292598617344"
   },
   "293607057": {
    "tmag": 10.6311,
@@ -3190,7 +3508,8 @@
    "rho": 0.0811166,
    "logg": 3.7636,
    "contratio": 0.00430585351,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3751877374435102720"
   },
   "293853437": {
    "tmag": 8.69437,
@@ -3200,7 +3519,8 @@
    "rho": 0.171655,
    "logg": 4.04973,
    "contratio": 0.0192385372,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3123364264204562944"
   },
   "294176967": {
    "tmag": 10.349,
@@ -3210,7 +3530,8 @@
    "rho": 0.0424205,
    "logg": 3.60981,
    "contratio": 0.04426871,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2089189573023214464"
   },
   "294500964": {
    "tmag": 10.7757,
@@ -3220,7 +3541,8 @@
    "rho": 1.3304,
    "logg": 4.5243,
    "contratio": 0.9960263,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "650072785203431936"
   },
   "295354126": {
    "tmag": 8.1773,
@@ -3230,7 +3552,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5877772322132290816"
   },
   "295413003": {
    "tmag": 12.9875,
@@ -3240,7 +3563,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2184649516141021568"
   },
   "297967252": {
    "tmag": 5.5324,
@@ -3250,7 +3574,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.008365039,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5312912791851427840"
   },
   "298495970": {
    "tmag": 10.7033,
@@ -3260,7 +3585,8 @@
    "rho": 1.26141,
    "logg": 4.50958,
    "contratio": 0.109917566,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4570820611494681984"
   },
   "299780329": {
    "tmag": 10.9679,
@@ -3270,7 +3596,8 @@
    "rho": 0.395899,
    "logg": 4.17959,
    "contratio": 0.07241718,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4632142191744789888"
   },
   "299798795": {
    "tmag": 11.556,
@@ -3280,7 +3607,8 @@
    "rho": 5.99427,
    "logg": 4.82262,
    "contratio": 0.0121618127,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4620009665047355520"
   },
   "300710077": {
    "tmag": 11.9802,
@@ -3290,7 +3618,8 @@
    "rho": 7.01409,
    "logg": 4.85358,
    "contratio": 0.08253233,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5264306681309492864"
   },
   "303883880": {
    "tmag": 13.3733,
@@ -3300,7 +3629,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5333105975771372544"
   },
   "304025075": {
    "tmag": 13.417,
@@ -3310,7 +3640,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "5246767168747121408"
   },
   "305048087": {
    "tmag": 13.4102,
@@ -3320,7 +3651,8 @@
    "rho": 19.1106,
    "logg": 5.04424,
    "contratio": 0.00004511671,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2329387852426700800"
   },
   "305424003": {
    "tmag": 9.9444,
@@ -3330,7 +3662,8 @@
    "rho": 0.137312,
    "logg": 3.8896,
    "contratio": 0.6010902,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5910312231273215872"
   },
   "305506996": {
    "tmag": 14.5249,
@@ -3340,7 +3673,8 @@
    "rho": 4.22231,
    "logg": 4.74997,
    "contratio": 0.0838325545,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1741429438313012608"
   },
   "305550963": {
    "tmag": 13.2445,
@@ -3350,7 +3684,8 @@
    "rho": 0.149655,
    "logg": 3.91452,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2196442190665141504"
   },
   "306204904": {
    "tmag": 12.4887,
@@ -3360,7 +3695,8 @@
    "rho": 1.27716,
    "logg": 4.45243,
    "contratio": 0.04208137,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "93730381266212352"
   },
   "306955329": {
    "tmag": 10.5508,
@@ -3370,7 +3706,8 @@
    "rho": 1.3498,
    "logg": 4.50257,
    "contratio": 0.0332865976,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "402396521052843264"
   },
   "307377219": {
    "tmag": 12.4151,
@@ -3380,7 +3717,8 @@
    "rho": 0.167082,
    "logg": 3.93513,
    "contratio": 0.3517591,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3356111222034530688"
   },
   "307809773": {
    "tmag": 7.89863,
@@ -3390,7 +3728,8 @@
    "rho": 4.58846,
    "logg": 4.76771,
    "contratio": 0.009614914,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3359074685047632640"
   },
   "308034948": {
    "tmag": 8.6014,
@@ -3400,7 +3739,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "6070859208338354688"
   },
   "308073360": {
    "tmag": 11.366,
@@ -3410,7 +3750,8 @@
    "rho": 0.574449,
    "logg": 4.28185,
    "contratio": 0.00326862861,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "726500525642401536"
   },
   "310483807": {
    "tmag": 8.3854,
@@ -3420,7 +3761,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "5301898674629223424"
   },
   "312899686": {
    "tmag": 12.7821,
@@ -3430,7 +3772,8 @@
    "rho": 1.02441,
    "logg": 4.46003,
    "contratio": 1.24216545,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2056881351553143040"
   },
   "313408643": {
    "tmag": 11.9114,
@@ -3440,7 +3783,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "2056621798082974592"
   },
   "313506357": {
    "tmag": 9.5621,
@@ -3450,7 +3794,8 @@
    "rho": 0.451655,
    "logg": 4.23613,
    "contratio": 0.8435509,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1941338416230703872"
   },
   "313891529": {
    "tmag": 10.2845,
@@ -3460,7 +3805,8 @@
    "rho": 0.0895054,
    "logg": 3.76326,
    "contratio": 0.003909622,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2333107053587898368"
   },
   "316916655": {
    "tmag": 9.19901,
@@ -3470,7 +3816,8 @@
    "rho": 0.467444,
    "logg": 4.27386,
    "contratio": 0.0156076634,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2987545475475708416"
   },
   "317548889": {
    "tmag": 6.7799,
@@ -3480,7 +3827,8 @@
    "rho": 0.355529,
    "logg": 4.16504,
    "contratio": 0.00230491138,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2992025233741516928"
   },
   "317597583": {
    "tmag": 8.9943,
@@ -3490,7 +3838,8 @@
    "rho": 1.6542,
    "logg": 4.57637,
    "contratio": 0.07273492,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2233231540491361408"
   },
   "320004517": {
    "tmag": 8.0888,
@@ -3500,7 +3849,8 @@
    "rho": 1.12321,
    "logg": 4.47739,
    "contratio": 0.00127865945,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6641996571978861440"
   },
   "320411045": {
    "tmag": 12.3239,
@@ -3510,7 +3860,8 @@
    "rho": 1.22358,
    "logg": 4.50763,
    "contratio": 0.346636,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5590921485126584832"
   },
   "321668398": {
    "tmag": 11.5429,
@@ -3520,7 +3871,8 @@
    "rho": 0.283232,
    "logg": 4.10397,
    "contratio": 0.12925832,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1416731285125373184"
   },
   "321669174": {
    "tmag": 11.642,
@@ -3530,7 +3882,8 @@
    "rho": 3.74532,
    "logg": 4.72382,
    "contratio": 0.0294573288,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1416730563570869376"
   },
   "321857016": {
    "tmag": 11.2287,
@@ -3540,7 +3893,8 @@
    "rho": 1.12558,
    "logg": 4.46259,
    "contratio": 0.0182649549,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2221164434736927360"
   },
   "324395151": {
    "tmag": 10.2581,
@@ -3550,7 +3904,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5332594393607179776"
   },
   "326732851": {
    "tmag": 10.5365,
@@ -3560,7 +3915,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2013013277155431296"
   },
   "328750515": {
    "tmag": 10.7387,
@@ -3570,7 +3926,8 @@
    "rho": 0.196032,
    "logg": 4.04804,
    "contratio": 0.6613847,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2199483268036425728"
   },
   "328934463": {
    "tmag": 10.9687,
@@ -3580,7 +3937,8 @@
    "rho": 0.218016,
    "logg": 4.01217,
    "contratio": 0.004179474,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1443530261848942336"
   },
   "329864959": {
    "tmag": 8.437,
@@ -3590,7 +3948,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": null
   },
   "330468175": {
    "tmag": 10.0146,
@@ -3600,7 +3959,8 @@
    "rho": 0.173176,
    "logg": 4.04907,
    "contratio": 0.126842409,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2163960108934075520"
   },
   "334597566": {
    "tmag": 12.0471,
@@ -3610,7 +3970,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.503479958,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2218068072558681088"
   },
   "334911765": {
    "tmag": 10.4877,
@@ -3620,7 +3981,8 @@
    "rho": 0.822209,
    "logg": 4.39908,
    "contratio": 0.463133276,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5853828394877790592"
   },
   "335483600": {
    "tmag": 8.7514,
@@ -3630,7 +3992,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "2206061061984055168"
   },
   "340700241": {
    "tmag": 13.3106,
@@ -3640,7 +4003,8 @@
    "rho": 0.409461,
    "logg": 4.21068,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5295562704512589824"
   },
   "341544930": {
    "tmag": 10.0049,
@@ -3650,7 +4014,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1666179068666885248"
   },
   "343628284": {
    "tmag": 13.1717,
@@ -3660,7 +4025,8 @@
    "rho": 6.66919,
    "logg": 4.84373,
    "contratio": 0.028478248,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2189711770761074816"
   },
   "347011522": {
    "tmag": 12.0205,
@@ -3670,7 +4036,8 @@
    "rho": 0.222649,
    "logg": 4.03312,
    "contratio": 0.111071326,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "420272724698281472"
   },
   "347332255": {
    "tmag": 7.6621,
@@ -3680,7 +4047,8 @@
    "rho": 1.89943,
    "logg": 4.61016,
    "contratio": 0.008241345,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3948424496764080640"
   },
   "350044062": {
    "tmag": 12.3391,
@@ -3690,7 +4058,8 @@
    "rho": 0.249689,
    "logg": 4.05274,
    "contratio": 0.150377616,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3876428887693553152"
   },
   "350332997": {
    "tmag": 11.7611,
@@ -3700,7 +4069,8 @@
    "rho": 0.10585,
    "logg": 3.78345,
    "contratio": 0.473251671,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4768613025228556416"
   },
   "353893493": {
    "tmag": 11.8443,
@@ -3710,7 +4080,8 @@
    "rho": 1.64644,
    "logg": 4.50848,
    "contratio": 0.00361643126,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "102403908806478848"
   },
   "354151219": {
    "tmag": 11.5917,
@@ -3720,7 +4091,8 @@
    "rho": 0.10815,
    "logg": 3.8547,
    "contratio": 0.0732658654,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "406861191095721856"
   },
   "356919658": {
    "tmag": 11.2542,
@@ -3730,7 +4102,8 @@
    "rho": 0.561632,
    "logg": 4.3079,
    "contratio": 0.133578628,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2152187053802823296"
   },
   "357501308": {
    "tmag": 8.962,
@@ -3740,7 +4113,8 @@
    "rho": 2.7359,
    "logg": 4.66932,
    "contratio": 0.0036502697,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1272123859439770368"
   },
   "358070912": {
    "tmag": 12.4923,
@@ -3750,7 +4124,8 @@
    "rho": 1.35471,
    "logg": 4.50581,
    "contratio": 0.00656633265,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4640654168385886592"
   },
   "359271092": {
    "tmag": 7.66874,
@@ -3760,7 +4135,8 @@
    "rho": 3.60497,
    "logg": 4.71536,
    "contratio": 0.0317084379,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5299440441521812992"
   },
   "360286627": {
    "tmag": 9.718,
@@ -3770,7 +4146,8 @@
    "rho": 0.0588043,
    "logg": 3.75262,
    "contratio": 1.02710676,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5299081107374317184"
   },
   "360630575": {
    "tmag": 8.7215,
@@ -3780,7 +4157,8 @@
    "rho": 1.11522,
    "logg": 4.47808,
    "contratio": 0.0253508966,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5838450865699668736"
   },
   "360816293": {
    "tmag": 12.2077,
@@ -3790,7 +4168,8 @@
    "rho": 0.586364,
    "logg": 4.25999,
    "contratio": 1.002984,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5789192087638234368"
   },
   "361711730": {
    "tmag": 10.9097,
@@ -3800,7 +4179,8 @@
    "rho": 1.20497,
    "logg": 4.50049,
    "contratio": 0.153037518,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5820908638718592256"
   },
   "364107753": {
    "tmag": 7.0514,
@@ -3810,7 +4190,8 @@
    "rho": 0.504228,
    "logg": 4.25751,
    "contratio": 0.03090569,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5806162435437141888"
   },
   "364186197": {
    "tmag": 8.82374,
@@ -3820,7 +4201,8 @@
    "rho": 0.419845,
    "logg": 4.23289,
    "contratio": 0.0033035602,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2275130045974715904"
   },
   "365733349": {
    "tmag": 9.93119,
@@ -3830,7 +4212,8 @@
    "rho": 1.5001,
    "logg": 4.57956,
    "contratio": 0.0286656488,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2245652826430109184"
   },
   "366074069": {
    "tmag": 9.78876,
@@ -3840,7 +4223,8 @@
    "rho": 0.0952017,
    "logg": 3.7794,
    "contratio": 0.6171894,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2214199475249349376"
   },
   "366602797": {
    "tmag": 13.0581,
@@ -3850,7 +4234,8 @@
    "rho": 0.460038,
    "logg": 4.24557,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "157236454901120384"
   },
   "366622912": {
    "tmag": 13.7988,
@@ -3860,7 +4245,8 @@
    "rho": 1.94713,
    "logg": 4.60227,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "602466302541172736"
   },
   "366804698": {
    "tmag": 10.8829,
@@ -3870,7 +4256,8 @@
    "rho": 0.154828,
    "logg": 3.91308,
    "contratio": 0.00212875032,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3717138824247066112"
   },
   "366989877": {
    "tmag": 8.4362,
@@ -3880,7 +4267,8 @@
    "rho": 0.710115,
    "logg": 4.35792,
    "contratio": 0.0012499789,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6473033932942902528"
   },
   "367099243": {
    "tmag": 10.4849,
@@ -3890,7 +4278,8 @@
    "rho": 0.804715,
    "logg": 4.43231,
    "contratio": 0.0129477689,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2273540427038914944"
   },
   "367102581": {
    "tmag": 9.39575,
@@ -3900,7 +4289,8 @@
    "rho": 0.338486,
    "logg": 4.24368,
    "contratio": 0.07729764,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2296860072230979712"
   },
   "367287018": {
    "tmag": 11.3896,
@@ -3910,7 +4300,8 @@
    "rho": 0.0759659,
    "logg": 3.7133,
    "contratio": 0.18225877,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2281105101398480384"
   },
   "368287008": {
    "tmag": 12.8387,
@@ -3920,7 +4311,8 @@
    "rho": 8.93528,
    "logg": 4.89993,
    "contratio": 0.136710241,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1270814787767025408"
   },
   "368435330": {
    "tmag": 8.6259,
@@ -3930,7 +4322,8 @@
    "rho": 0.935511,
    "logg": 4.42991,
    "contratio": 0.0017354372,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "729899906357408768"
   },
   "368739874": {
    "tmag": 12.9463,
@@ -3940,7 +4333,8 @@
    "rho": 1.99475,
    "logg": 4.61102,
    "contratio": 0.0242956355,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1159042833731813760"
   },
   "371711170": {
    "tmag": 12.1158,
@@ -3950,7 +4344,8 @@
    "rho": 0.0321085,
    "logg": 3.46397,
    "contratio": 0.0479719564,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "557540528012082944"
   },
   "372172128": {
    "tmag": 11.3643,
@@ -3960,7 +4355,8 @@
    "rho": 0.935714,
    "logg": 4.4217,
    "contratio": 0.00242434815,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6375983988633147392"
   },
   "372596796": {
    "tmag": 12.298,
@@ -3970,7 +4366,8 @@
    "rho": 0.746828,
    "logg": 4.36735,
    "contratio": 1.1594857,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5244968986206799488"
   },
   "372913430": {
    "tmag": 8.3502,
@@ -3980,7 +4377,8 @@
    "rho": 0.0682261,
    "logg": 3.80233,
    "contratio": 0.2326344,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5290721997195236480"
   },
   "373424049": {
    "tmag": 8.6333,
@@ -3990,7 +4388,8 @@
    "rho": 0.351435,
    "logg": 4.24408,
    "contratio": 0.222477853,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5311609320829656704"
   },
   "374400599": {
    "tmag": 10.0188,
@@ -4000,7 +4399,8 @@
    "rho": 0.20193,
    "logg": 4.05338,
    "contratio": 0.0698879,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "515206654589680256"
   },
   "375199523": {
    "tmag": 11.6866,
@@ -4010,7 +4410,8 @@
    "rho": 0.0744249,
    "logg": 3.67537,
    "contratio": 0.367559165,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1747824266661548032"
   },
   "375225453": {
    "tmag": 10.11,
@@ -4020,7 +4421,8 @@
    "rho": 0.056292,
    "logg": 3.64954,
    "contratio": 0.02127727,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5217369801231356032"
   },
   "375850439": {
    "tmag": 10.6234,
@@ -4030,7 +4432,8 @@
    "rho": 0.165138,
    "logg": 4.07373,
    "contratio": 0.0300738718,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2225153870941863040"
   },
   "376353509": {
    "tmag": 9.5831,
@@ -4040,7 +4443,8 @@
    "rho": 1.29335,
    "logg": 4.47658,
    "contratio": 0.0107980948,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "540977282990133888"
   },
   "376524552": {
    "tmag": 11.1237,
@@ -4050,7 +4454,8 @@
    "rho": 1.41161,
    "logg": 4.49738,
    "contratio": 0.00279505737,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3962403923821595264"
   },
   "377144784": {
    "tmag": 10.0552,
@@ -4060,7 +4465,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2225349553951111168"
   },
   "378291076": {
    "tmag": 9.53523,
@@ -4070,7 +4476,8 @@
    "rho": 0.414761,
    "logg": 4.22937,
    "contratio": 0.0306376684,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2011939088651937664"
   },
   "379931600": {
    "tmag": 9.5967,
@@ -4080,7 +4487,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2032540672367775616"
   },
   "382302241": {
    "tmag": 11.0264,
@@ -4090,7 +4498,8 @@
    "rho": 1.94065,
    "logg": 4.60987,
    "contratio": 0.2480358,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4760166237602380032"
   },
   "383531859": {
    "tmag": 9.5918,
@@ -4100,7 +4509,8 @@
    "rho": null,
    "logg": null,
    "contratio": 0.109263487,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5878699210401287808"
   },
   "384045439": {
    "tmag": 10.0478,
@@ -4110,7 +4520,8 @@
    "rho": 2.72331,
    "logg": 4.7063,
    "contratio": 0.114678673,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2173621483246634624"
   },
   "384888319": {
    "tmag": 10.1406,
@@ -4120,7 +4531,8 @@
    "rho": 4.1025,
    "logg": 4.74375,
    "contratio": 0.00184684247,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2584622022068408576"
   },
   "384984325": {
    "tmag": 10.3622,
@@ -4130,7 +4542,8 @@
    "rho": 1.1915,
    "logg": 4.49336,
    "contratio": 0.022303069,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "241035591876195328"
   },
   "387342052": {
    "tmag": 11.5829,
@@ -4140,7 +4553,8 @@
    "rho": 0.254471,
    "logg": 4.10433,
    "contratio": 0.09092419,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3166196736096450816"
   },
   "387413037": {
    "tmag": 10.3197,
@@ -4150,7 +4564,8 @@
    "rho": 0.402947,
    "logg": 4.22769,
    "contratio": 0.04793219,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2271258974771973888"
   },
   "387690507": {
    "tmag": 13.5287,
@@ -4160,7 +4575,8 @@
    "rho": 3.34333,
    "logg": 4.69846,
    "contratio": 0.245958164,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3353218995355814656"
   },
   "387834907": {
    "tmag": 8.4239,
@@ -4170,7 +4586,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2271546325263538944"
   },
   "388076422": {
    "tmag": 13.2297,
@@ -4180,7 +4597,8 @@
    "rho": 4.01814,
    "logg": 4.73924,
    "contratio": 0.7313831,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2270404997834401664"
   },
   "388624270": {
    "tmag": 9.9138,
@@ -4190,7 +4608,8 @@
    "rho": 1.62219,
    "logg": 4.57958,
    "contratio": 0.102391772,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5322417520110230400"
   },
   "389525208": {
    "tmag": 10.0704,
@@ -4200,7 +4619,8 @@
    "rho": 0.0688186,
    "logg": 3.68593,
    "contratio": 0.0611918,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6774883616031582208"
   },
   "391903064": {
    "tmag": 8.7843,
@@ -4210,7 +4630,8 @@
    "rho": 0.940387,
    "logg": 4.42027,
    "contratio": 0.009630736,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5212899427468919296"
   },
   "391949880": {
    "tmag": 7.9849,
@@ -4220,7 +4641,8 @@
    "rho": 0.787793,
    "logg": 4.3867,
    "contratio": 0.137439355,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4621607053580909568"
   },
   "392681545": {
    "tmag": 7.4961,
@@ -4230,7 +4652,8 @@
    "rho": 0.274484,
    "logg": 4.08398,
    "contratio": 0.00318604568,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "474143193821024256"
   },
   "393818343": {
    "tmag": 8.9797,
@@ -4240,7 +4663,8 @@
    "rho": 0.751455,
    "logg": 4.35534,
    "contratio": 0.279887319,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4233021433662981760"
   },
   "394050135": {
    "tmag": 10.9461,
@@ -4250,7 +4674,8 @@
    "rho": 0.346443,
    "logg": 4.14795,
    "contratio": 0.00256002718,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2296342614570999552"
   },
   "394137592": {
    "tmag": 7.1062,
@@ -4260,7 +4685,8 @@
    "rho": 0.0753058,
    "logg": 3.68338,
    "contratio": 0.00104705233,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4707634458245031552"
   },
   "394287035": {
    "tmag": 11.584,
@@ -4270,7 +4696,8 @@
    "rho": 1.1584,
    "logg": 4.47168,
    "contratio": 0.135244787,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4619939536821435904"
   },
   "394561119": {
    "tmag": 10.0068,
@@ -4280,7 +4707,8 @@
    "rho": 0.248862,
    "logg": 4.07666,
    "contratio": 0.0107102087,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5192364501633274880"
   },
   "394657039": {
    "tmag": 10.5132,
@@ -4290,7 +4718,8 @@
    "rho": 0.382456,
    "logg": 4.22135,
    "contratio": 0.01220639,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4626444453769772160"
   },
   "395393265": {
    "tmag": 10.7053,
@@ -4300,7 +4729,8 @@
    "rho": 0.27237,
    "logg": 4.11186,
    "contratio": 0.2549864,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "562109759036198272"
   },
   "396740648": {
    "tmag": 10.7424,
@@ -4310,7 +4740,8 @@
    "rho": 1.54195,
    "logg": 4.53907,
    "contratio": 0.008085548,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1104269596843209472"
   },
   "397058826": {
    "tmag": 6.33044,
@@ -4320,7 +4751,8 @@
    "rho": 0.0290214,
    "logg": 3.53807,
    "contratio": 0.000715662551,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3703635962465099776"
   },
   "397362481": {
    "tmag": 6.7213,
@@ -4330,7 +4762,8 @@
    "rho": 2.94939,
    "logg": 4.70763,
    "contratio": 0.00246983231,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5378886891122066560"
   },
   "398912927": {
    "tmag": 10.8154,
@@ -4340,7 +4773,8 @@
    "rho": 0.276495,
    "logg": 4.07429,
    "contratio": 0.0041601276,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2786834060230525440"
   },
   "399444057": {
    "tmag": 11.6433,
@@ -4350,7 +4784,8 @@
    "rho": 0.104486,
    "logg": 3.84848,
    "contratio": 0.158509433,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "512069537451334144"
   },
   "399642071": {
    "tmag": 11.1567,
@@ -4360,7 +4795,8 @@
    "rho": 2.63059,
    "logg": 4.6489,
    "contratio": 9.640236,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5231593594752514304"
   },
   "399870368": {
    "tmag": 9.3371,
@@ -4370,7 +4806,8 @@
    "rho": 0.28629,
    "logg": 4.18942,
    "contratio": 0.318402737,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3291455819447952768"
   },
   "400323948": {
    "tmag": 11.0897,
@@ -4380,7 +4817,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "5237910838802694400"
   },
   "401125028": {
    "tmag": 11.6955,
@@ -4390,7 +4828,8 @@
    "rho": 1.23705,
    "logg": 4.48115,
    "contratio": 0.0667374954,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5325498111172934784"
   },
   "401604346": {
    "tmag": 11.3996,
@@ -4400,7 +4839,8 @@
    "rho": 0.665474,
    "logg": 4.33912,
    "contratio": 0.0352563038,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6373308503181838592"
   },
   "404610583": {
    "tmag": 10.5332,
@@ -4410,7 +4850,8 @@
    "rho": 1.00637,
    "logg": 4.45887,
    "contratio": 0.275037825,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2737201972209515392"
   },
   "405904232": {
    "tmag": 10.1098,
@@ -4420,7 +4861,8 @@
    "rho": 0.197258,
    "logg": 4.00155,
    "contratio": 0.06585844,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2089158924136160256"
   },
   "407126408": {
    "tmag": 9.6181,
@@ -4430,7 +4872,8 @@
    "rho": 2.08607,
    "logg": 4.62222,
    "contratio": 0.0288607385,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5772195974332632192"
   },
   "407966340": {
    "tmag": 6.4386,
@@ -4440,7 +4883,8 @@
    "rho": 0.43001,
    "logg": 4.22602,
    "contratio": 0.000937589852,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3301771025223950336"
   },
   "408469564": {
    "tmag": 8.1891,
@@ -4450,7 +4894,8 @@
    "rho": 0.485713,
    "logg": 4.25172,
    "contratio": 0.000268394942,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2759270957286443008"
   },
   "408549705": {
    "tmag": 12.9177,
@@ -4460,7 +4905,8 @@
    "rho": 0.864371,
    "logg": 4.41098,
    "contratio": 0.0331125967,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1152177929805383296"
   },
   "408618999": {
    "tmag": 8.3302,
@@ -4470,7 +4916,8 @@
    "rho": 0.35818,
    "logg": 4.1408,
    "contratio": 0.005434655,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "541725187117160960"
   },
   "408729765": {
    "tmag": 12.9551,
@@ -4480,7 +4927,8 @@
    "rho": 0.715723,
    "logg": 4.35634,
    "contratio": 0.0276283268,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "565822156968529536"
   },
   "409459226": {
    "tmag": 10.5816,
@@ -4490,7 +4938,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "3034682878989275904"
   },
   "410214986": {
    "tmag": 7.8541,
@@ -4500,7 +4949,8 @@
    "rho": 1.08952,
    "logg": 4.45393,
    "contratio": 0.425872922,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6387058411482257536"
   },
   "411608801": {
    "tmag": 10.3002,
@@ -4510,7 +4960,8 @@
    "rho": 0.402418,
    "logg": 4.2125,
    "contratio": 0.000290979253,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2790691147020786816"
   },
   "415741431": {
    "tmag": 10.471,
@@ -4520,7 +4971,8 @@
    "rho": 0.0354979,
    "logg": 3.57545,
    "contratio": 0.218789235,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2008325681123031552"
   },
   "415969574": {
    "tmag": 12.8691,
@@ -4530,7 +4982,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2402974759764634496"
   },
   "417931607": {
    "tmag": 8.9989,
@@ -4540,7 +4993,8 @@
    "rho": 0.955872,
    "logg": 4.43068,
    "contratio": 0.002311731,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1581799694493008384"
   },
   "417948359": {
    "tmag": 11.0244,
@@ -4550,7 +5004,8 @@
    "rho": 1.55796,
    "logg": 4.53859,
    "contratio": 0.020494841,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1556242405699527424"
   },
   "418959198": {
    "tmag": 10.5152,
@@ -4560,7 +5015,8 @@
    "rho": 1.3869,
    "logg": 4.48318,
    "contratio": 0.0346216336,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1915640389946957312"
   },
   "419419534": {
    "tmag": 10.9144,
@@ -4570,7 +5026,8 @@
    "rho": 0.0918863,
    "logg": 3.7733,
    "contratio": 0.2952121,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5545850721105940864"
   },
   "420112589": {
    "tmag": 12.295,
@@ -4580,7 +5037,8 @@
    "rho": 11.915,
    "logg": 4.95407,
    "contratio": 0.8522838,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2264839957167921024"
   },
   "422838133": {
    "tmag": 9.68129,
@@ -4590,7 +5048,8 @@
    "rho": 0.336851,
    "logg": 4.18288,
    "contratio": 0.0197206121,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "534656328082308736"
   },
   "423903685": {
    "tmag": 12.266,
@@ -4600,7 +5059,8 @@
    "rho": 0.256605,
    "logg": 4.03833,
    "contratio": 0.646919847,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1794845186364346368"
   },
   "425997655": {
    "tmag": 8.7513,
@@ -4610,7 +5070,8 @@
    "rho": 2.36024,
    "logg": 4.65074,
    "contratio": 0.005562642,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "4674216245427964416"
   },
   "428787891": {
    "tmag": 10.6611,
@@ -4620,7 +5081,8 @@
    "rho": 0.453288,
    "logg": 4.23658,
    "contratio": 0.005515935,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "570653411060484480"
   },
   "429304876": {
    "tmag": 9.2231,
@@ -4630,7 +5092,8 @@
    "rho": 0.666704,
    "logg": 4.29716,
    "contratio": 0.000713517657,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3538925100535948416"
   },
   "432008938": {
    "tmag": 13.7006,
@@ -4640,7 +5103,8 @@
    "rho": 7.54387,
    "logg": 4.86766,
    "contratio": 0.232862,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5698870063579265024"
   },
   "437011608": {
    "tmag": 7.6253,
@@ -4650,7 +5114,8 @@
    "rho": 1.23674,
    "logg": 4.50103,
    "contratio": 0.00831943,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3368214650329888512"
   },
   "437740083": {
    "tmag": 11.0999,
@@ -4660,7 +5125,8 @@
    "rho": 0.348286,
    "logg": 4.13697,
    "contratio": 0.07112578,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2859788722613818112"
   },
   "437856897": {
    "tmag": 8.6554,
@@ -4670,7 +5136,8 @@
    "rho": 0.0610431,
    "logg": 3.65196,
    "contratio": 0.029234834,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3402980516507429888"
   },
   "438295981": {
    "tmag": 9.52621,
@@ -4680,7 +5147,8 @@
    "rho": 0.235835,
    "logg": 4.07568,
    "contratio": 0.0432144962,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3332303565476622464"
   },
   "439943973": {
    "tmag": 9.65566,
@@ -4690,7 +5158,8 @@
    "rho": 0.286068,
    "logg": 4.0773,
    "contratio": 0.0103909113,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "384783100688683776"
   },
   "440887364": {
    "tmag": 8.6486,
@@ -4700,7 +5169,8 @@
    "rho": 2.00013,
    "logg": 4.57862,
    "contratio": 0.00257049361,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6230733559097425152"
   },
   "441462736": {
    "tmag": 7.3566,
@@ -4710,7 +5180,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "2388463203438164096"
   },
   "441739020": {
    "tmag": 9.4682,
@@ -4720,7 +5191,8 @@
    "rho": 0.556706,
    "logg": 4.30171,
    "contratio": 0.0203641336,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1651911084230149248"
   },
   "445496795": {
    "tmag": 12.1497,
@@ -4730,7 +5202,8 @@
    "rho": 0.0838011,
    "logg": 3.79273,
    "contratio": 0.666473269,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "505253909692306176"
   },
   "445586472": {
    "tmag": 10.5704,
@@ -4740,7 +5213,8 @@
    "rho": 0.112329,
    "logg": 3.86944,
    "contratio": 0.103944592,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5295349601116616064"
   },
   "445822015": {
    "tmag": 10.7014,
@@ -4750,7 +5224,8 @@
    "rho": 1.55004,
    "logg": 4.53084,
    "contratio": 1.01503944,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5409559279817308800"
   },
   "445859771": {
    "tmag": 10.418,
@@ -4760,7 +5235,8 @@
    "rho": 0.837966,
    "logg": 4.38904,
    "contratio": 0.00298626954,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1611685760565507840"
   },
   "449197831": {
    "tmag": 8.71008,
@@ -4770,7 +5246,8 @@
    "rho": 0.486108,
    "logg": 4.24857,
    "contratio": 0.0280802529,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3233785128901216128"
   },
   "449549170": {
    "tmag": 11.2925,
@@ -4780,7 +5257,8 @@
    "rho": 0.172782,
    "logg": 3.9326,
    "contratio": 0.399004042,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5868278107931807360"
   },
   "450327768": {
    "tmag": 10.1883,
@@ -4790,7 +5268,8 @@
    "rho": 0.516391,
    "logg": 4.2517,
    "contratio": 0.0005000894,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "751544445585226496"
   },
   "451645081": {
    "tmag": 9.9222,
@@ -4800,7 +5279,8 @@
    "rho": 2.37807,
    "logg": 4.6393,
    "contratio": 0.11118409,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5346489781022102400"
   },
   "452006073": {
    "tmag": 11.8706,
@@ -4810,7 +5290,8 @@
    "rho": 0.49128,
    "logg": 4.26226,
    "contratio": 0.615790844,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5342880462319699200"
   },
   "452483795": {
    "tmag": 13.0008,
@@ -4820,7 +5301,8 @@
    "rho": 0.69096,
    "logg": 4.39817,
    "contratio": null,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1832209722526995328"
   },
   "453211454": {
    "tmag": 7.9259,
@@ -4830,7 +5312,8 @@
    "rho": 1.09967,
    "logg": 4.46265,
    "contratio": 0.0034412134,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "3145754895088191744"
   },
   "453230066": {
    "tmag": 10.9469,
@@ -4840,7 +5323,8 @@
    "rho": 0.366279,
    "logg": 4.2526,
    "contratio": 0.113905922,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "409144876748083712"
   },
   "453464017": {
    "tmag": 10.248,
@@ -4850,7 +5334,8 @@
    "rho": 0.457236,
    "logg": 4.26825,
    "contratio": 0.05883777,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5230095205216110080"
   },
   "454248975": {
    "tmag": 11.4848,
@@ -4860,7 +5345,8 @@
    "rho": 0.201898,
    "logg": 3.97041,
    "contratio": 0.121269517,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5227928170880093568"
   },
   "457138169": {
    "tmag": 9.22437,
@@ -4870,7 +5356,8 @@
    "rho": 0.40251,
    "logg": 4.20385,
    "contratio": 0.0128136789,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1019092973660283648"
   },
   "458419328": {
    "tmag": 12.4963,
@@ -4880,7 +5367,8 @@
    "rho": 4.01614,
    "logg": 4.73913,
    "contratio": 0.05831859,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "1044013542142711296"
   },
   "458856474": {
    "tmag": 5.666,
@@ -4890,7 +5378,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5350357313186767104"
   },
   "458876004": {
    "tmag": 11.9814,
@@ -4900,7 +5389,8 @@
    "rho": 1.59045,
    "logg": 4.6801,
    "contratio": 0.0458166674,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "513437226835967744"
   },
   "460205581": {
    "tmag": 9.9322,
@@ -4910,7 +5400,8 @@
    "rho": 1.12641,
    "logg": 4.49276,
    "contratio": 0.129885986,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "5251470948229949568"
   },
   "461538935": {
    "tmag": 11.5576,
@@ -4920,7 +5411,8 @@
    "rho": 1.03761,
    "logg": 4.49747,
    "contratio": 0.0163946711,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2300993441380715520"
   },
   "461662295": {
    "tmag": 9.92871,
@@ -4930,7 +5422,8 @@
    "rho": 1.01021,
    "logg": 4.42862,
    "contratio": 0.0029525822,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "932236090550183296"
   },
   "462162963": {
    "tmag": 12.3935,
@@ -4940,7 +5433,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5256717749007641344"
   },
   "464646604": {
    "tmag": 7.7582,
@@ -4950,7 +5444,8 @@
    "rho": 0.85039,
    "logg": 4.40494,
    "contratio": 0.00288256444,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "6632318361397624960"
   },
   "466382581": {
    "tmag": 9.937,
@@ -4960,7 +5455,8 @@
    "rho": 1.96238,
    "logg": 4.6131,
    "contratio": 0.00379180675,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2700166125618717696"
   },
   "467331291": {
    "tmag": 11.2473,
@@ -4970,7 +5466,8 @@
    "rho": 1.34635,
    "logg": 4.54616,
    "contratio": 0.0367702469,
-   "lumclass": "DWARF"
+   "lumclass": "DWARF",
+   "gaiaDr2": "2283857930619750144"
   },
   "468977648": {
    "tmag": 13.0698,
@@ -4980,7 +5477,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5312585274825481600"
   },
   "469184909": {
    "tmag": 12.4794,
@@ -4990,7 +5488,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": null
+   "lumclass": null,
+   "gaiaDr2": "5259476904708794368"
   },
   "470911286": {
    "tmag": 12.5225,
@@ -5000,7 +5499,8 @@
    "rho": null,
    "logg": null,
    "contratio": null,
-   "lumclass": "GIANT"
+   "lumclass": "GIANT",
+   "gaiaDr2": "528409762006619392"
   }
  }
 }

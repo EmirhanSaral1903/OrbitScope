@@ -7,15 +7,16 @@
     "redNoise": true,
     "decimate": "mean",
     "stellarDensity": 1.41,
-    "densityFraction": 0.3
+    "densityFraction": 0.3,
+    "eventConsistency": true
   },
   "summary": {
     "n": 720,
     "observable": 190,
     "recovered": 20,
-    "inAliasSet": 76,
-    "aliasTop1": 33,
-    "aliasTop3": 40,
+    "inAliasSet": 75,
+    "aliasTop1": 32,
+    "aliasTop3": 39,
     "rate": 0.027777777777777776,
     "conditionalRate": 0.10526315789473684,
     "descriptiveInterval": [
@@ -65,9 +66,9 @@
       "n": 48,
       "observable": 38,
       "recovered": 14,
-      "inAliasSet": 27,
-      "aliasTop1": 16,
-      "aliasTop3": 19,
+      "inAliasSet": 26,
+      "aliasTop1": 15,
+      "aliasTop3": 18,
       "rate": 0.2916666666666667,
       "conditionalRate": 0.3684210526315789,
       "descriptiveInterval": [
@@ -351,9 +352,9 @@
       "n": 90,
       "observable": 23,
       "recovered": 2,
-      "inAliasSet": 7,
-      "aliasTop1": 3,
-      "aliasTop3": 4,
+      "inAliasSet": 6,
+      "aliasTop1": 2,
+      "aliasTop3": 3,
       "rate": 0.022222222222222223,
       "conditionalRate": 0.08695652173913043,
       "descriptiveInterval": [

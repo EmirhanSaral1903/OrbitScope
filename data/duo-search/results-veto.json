@@ -1,0 +1,5341 @@
+{
+ "preregistration": "docs/preregistration-duo.md",
+ "summary": {
+  "stars": 30,
+  "errors": 0,
+  "signals": 51,
+  "candidates": 1,
+  "ebLike": 0,
+  "rejected": 50,
+  "starsWithCandidate": 1
+ },
+ "rows": [
+  {
+   "tic": "40802388",
+   "tmag": 9.9858,
+   "sectors": 34,
+   "nullSnr": 8.526170207156742,
+   "signals": [
+    {
+     "period": 105.19948726005678,
+     "epoch": 3006.9142924179705,
+     "durationHours": 7.199999999999999,
+     "depth": 0.0009944251152842725,
+     "snr": 10.680728530554541,
+     "events": 2,
+     "nullSnr": 8.526170207156742,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (8.5)",
+      "event check: 2/4 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 105.19948726005678,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 105.19948726005678,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1428.9219835171186,
+        "dip": 0.0002902368969719197,
+        "dipError": 8.678363702860875e-05,
+        "centroidDip": -1.97697636553393e-05,
+        "explained": -0.06811595583332059,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.34849665939646,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 2060.1189070774594,
+        "dip": 0.0016901814794106752,
+        "dipError": 0.00011681418194036145,
+        "centroidDip": 0.0002007993131177043,
+        "explained": 0.1188034039916933,
+        "qualityFraction": 0.4772727272727273,
+        "gapEdgeDays": 0.04513883790514228,
+        "flag": true,
+        "sector": 27
+       },
+       {
+        "epoch": 3006.9142924179705,
+        "dip": 0.0028281279180793497,
+        "dipError": 0.000134280003223733,
+        "centroidDip": 0.0002734167542471034,
+        "explained": 0.0966776476054122,
+        "qualityFraction": 0.023076923076923078,
+        "gapEdgeDays": 3.8512913802360345,
+        "flag": false,
+        "sector": 62
+       },
+       {
+        "epoch": 3112.113779678027,
+        "dip": -0.0009248019511652154,
+        "dipError": 0.00015152540720421735,
+        "centroidDip": -0.0003851534084906044,
+        "explained": null,
+        "qualityFraction": 0.07692307692307693,
+        "gapEdgeDays": 0.5800272757060156,
+        "flag": true,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0009144245251105527,
+       "chi2": 446.27424535501433,
+       "dof": 3,
+       "p": 2.0916537478860596e-96,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 244.9977845732131,
+     "epoch": 3067.9336620035842,
+     "durationHours": 5.3999999999999995,
+     "depth": 0.0010225878283606606,
+     "snr": 9.033281254229246,
+     "events": 2,
+     "nullSnr": 8.526170207156742,
+     "status": "rejected",
+     "reasons": [
+      "SNR 9.0 < 10.0",
+      "SNR < 1.5 x null (8.5)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 244.9977845732131,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 244.9977845732131,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1352.9491699910925,
+        "dip": 0.0009703986771476954,
+        "dipError": 0.00010451447328611369,
+        "centroidDip": 0.0006747349858977663,
+        "explained": 0.6953172977121352,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.20820998491012688,
+        "flag": true,
+        "sector": 1
+       },
+       {
+        "epoch": 3067.9336620035842,
+        "dip": 0.0016430830190426401,
+        "dipError": 0.00012967760283605925,
+        "centroidDip": 2.2807984454070397e-05,
+        "explained": 0.013881212446197461,
+        "qualityFraction": 0.2777777777777778,
+        "gapEdgeDays": 0.09509316770163423,
+        "flag": true,
+        "sector": 64
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0012352881437160987,
+       "chi2": 16.312598047162233,
+       "dof": 1,
+       "p": 5.37057160428497e-05,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 166.60469394974592,
+     "epoch": 3015.7774407872316,
+     "durationHours": 1.44,
+     "depth": 0.0008564404626805264,
+     "snr": 7.5518729438095695,
+     "events": 2,
+     "nullSnr": 8.526170207156742,
+     "status": "rejected",
+     "reasons": [
+      "SNR 7.6 < 10.0",
+      "SNR < 1.5 x null (8.5)",
+      "event check: 2/4 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 166.60469394974598,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 166.60469394974598,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2182.7539710385017,
+        "dip": 0.00034661044610001323,
+        "dipError": 0.00018449628138462006,
+        "centroidDip": 6.453530053870646e-06,
+        "explained": 0.018618971604821462,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.9577813047812924,
+        "flag": false,
+        "sector": 32
+       },
+       {
+        "epoch": 2349.358664988248,
+        "dip": 0.0003919984894266294,
+        "dipError": 0.00018391212297410144,
+        "centroidDip": -1.4228972287060991e-05,
+        "explained": -0.03629853856802741,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.0702142398963588,
+        "flag": false,
+        "sector": 38
+       },
+       {
+        "epoch": 3015.7774407872316,
+        "dip": 0.0016105036251782862,
+        "dipError": 0.00014487905287795944,
+        "centroidDip": 0.00023474217741621645,
+        "explained": 0.14575700032356648,
+        "qualityFraction": 0.11538461538461539,
+        "gapEdgeDays": 0.022250276915656286,
+        "flag": true,
+        "sector": 63
+       },
+       {
+        "epoch": 3182.3821347369776,
+        "dip": 0.0015569019698151532,
+        "dipError": 0.00019364572087400068,
+        "centroidDip": -0.00038013710576777866,
+        "explained": -0.24416251834591188,
+        "qualityFraction": 0.038461538461538464,
+        "gapEdgeDays": 0.026501288604322326,
+        "flag": true,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0010507739543063645,
+       "chi2": 49.155262019355646,
+       "dof": 3,
+       "p": 1.2088589585936843e-10,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "40719527",
+   "tmag": 8.0916,
+   "sectors": 32,
+   "nullSnr": 5.663595137102447,
+   "signals": []
+  },
+  {
+   "tic": "294781073",
+   "tmag": 10.0746,
+   "sectors": 33,
+   "nullSnr": 11.00521061374376,
+   "signals": [
+    {
+     "period": 262.1173571940496,
+     "epoch": 2227.5487700040144,
+     "durationHours": 2.025,
+     "depth": 0.0010390969472303144,
+     "snr": 8.11318135180042,
+     "events": 2,
+     "nullSnr": 11.00521061374376,
+     "status": "rejected",
+     "reasons": [
+      "SNR 8.1 < 10.0",
+      "SNR < 1.5 x null (11.0)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 262.1173571940496,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 262.1173571940496,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2227.5487700040144,
+        "dip": 0.0015556824888124183,
+        "dipError": 0.00017579793285438456,
+        "centroidDip": 0.0007526600617225063,
+        "explained": 0.48381341767051333,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.01687499999979991,
+        "flag": true,
+        "sector": 33
+       },
+       {
+        "epoch": 3013.900841586163,
+        "dip": 0.0009854393808408043,
+        "dipError": 0.00018091650338565113,
+        "centroidDip": 0.00028584998959084283,
+        "explained": 0.2900736414115576,
+        "qualityFraction": 0.40540540540540543,
+        "gapEdgeDays": 0.011469293518985069,
+        "flag": true,
+        "sector": 62
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0012787417887781712,
+       "chi2": 5.109981203003146,
+       "dof": 1,
+       "p": 0.02378857793651554,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 232.87511097359814,
+     "epoch": 3146.8313905168693,
+     "durationHours": 14.399999999999999,
+     "depth": 0.00036242328785641536,
+     "snr": 7.345456463511995,
+     "events": 2,
+     "nullSnr": 11.00521061374376,
+     "status": "rejected",
+     "reasons": [
+      "SNR 7.3 < 10.0",
+      "SNR < 1.5 x null (11.0)",
+      "event check: 1/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 232.8751109735981,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 232.8751109735981,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2215.330946622477,
+        "dip": 0.00010725169043930091,
+        "dipError": 8.777333225611553e-05,
+        "centroidDip": -0.00031707536774745396,
+        "explained": -2.9563670880031747,
+        "qualityFraction": 0.034482758620689655,
+        "gapEdgeDays": 0.10982821414017963,
+        "flag": true,
+        "sector": 33
+       },
+       {
+        "epoch": 3146.8313905168693,
+        "dip": 0.000490735211296451,
+        "dipError": 6.744657344340015e-05,
+        "centroidDip": 4.521659302708853e-05,
+        "explained": 0.09214051078102359,
+        "qualityFraction": 0.3269230769230769,
+        "gapEdgeDays": 4.017382577829721,
+        "flag": false,
+        "sector": 67
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00034836568774543846,
+       "chi2": 12.001732876070337,
+       "dof": 1,
+       "p": 0.000531511062120569,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 224.54321811489768,
+     "epoch": 3178.1249431725396,
+     "durationHours": 14.580000000000002,
+     "depth": 0.0002131042155330748,
+     "snr": 6.827939254887905,
+     "events": 2,
+     "nullSnr": 11.00521061374376,
+     "status": "rejected",
+     "reasons": [
+      "SNR 6.8 < 10.0",
+      "SNR < 1.5 x null (11.0)",
+      "event check: 2/4 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 81.65207931450827,
+       "weight": 0.586489820340653
+      },
+      {
+       "period": 224.54321811489774,
+       "weight": 0.4135101796593469
+      }
+     ],
+     "mostProbable": 81.65207931450827,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1606.3224163682557,
+        "dip": -1.4132263984815401e-05,
+        "dipError": 5.0230831279527525e-05,
+        "centroidDip": -6.338725507550202e-05,
+        "explained": null,
+        "qualityFraction": 0.034482758620689655,
+        "gapEdgeDays": 3.3548574690578334,
+        "flag": true,
+        "sector": 11
+       },
+       {
+        "epoch": 2055.4088525980515,
+        "dip": 3.3282713244943864e-05,
+        "dipError": 5.90336556341761e-05,
+        "centroidDip": -6.334075216215106e-05,
+        "explained": -1.9031126367611708,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.755261289833015,
+        "flag": false,
+        "sector": 27
+       },
+       {
+        "epoch": 2279.9520707129486,
+        "dip": 0.0011204489049874262,
+        "dipError": 7.259655713331548e-05,
+        "centroidDip": 0.0007580612513259944,
+        "explained": 0.6765692285936961,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.02306721415470747,
+        "flag": true,
+        "sector": 35
+       },
+       {
+        "epoch": 3178.1249431725396,
+        "dip": 0.0005930830548100884,
+        "dipError": 4.802861318261155e-05,
+        "centroidDip": -9.149411852876601e-06,
+        "explained": -0.015426864380413534,
+        "qualityFraction": 0.003816793893129771,
+        "gapEdgeDays": 1.1382949729868415,
+        "flag": false,
+        "sector": 68
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0003625285607587991,
+       "chi2": 219.3753300735873,
+       "dof": 3,
+       "p": 2.740012992221073e-47,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "40897656",
+   "tmag": 9.4126,
+   "sectors": 31,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 295.54975967382325,
+     "epoch": 3195.5256959861554,
+     "durationHours": 3.6450000000000005,
+     "depth": 0.0009984205574880259,
+     "snr": 11.508555567201435,
+     "events": 2,
+     "nullSnr": null,
+     "status": "rejected",
+     "reasons": [
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 295.54975967382325,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 295.54975967382325,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2308.8764169646856,
+        "dip": 0.0012991653827334638,
+        "dipError": 0.00011178226194440877,
+        "centroidDip": 0.0002868961133761892,
+        "explained": 0.22083109447740626,
+        "qualityFraction": 0.13636363636363635,
+        "gapEdgeDays": 0.05362796258123126,
+        "flag": true,
+        "sector": 37
+       },
+       {
+        "epoch": 3195.5256959861554,
+        "dip": 0.0007587681036834867,
+        "dipError": 9.233933224878804e-05,
+        "centroidDip": -1.6340463410198425e-05,
+        "explained": -0.021535517018800125,
+        "qualityFraction": 0.045454545454545456,
+        "gapEdgeDays": 0.06828701172435103,
+        "flag": true,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.000977955798022941,
+       "chi2": 13.891714931250823,
+       "dof": 1,
+       "p": 0.00019365022732603147,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 291.30653704173676,
+     "epoch": 3015.7864433046184,
+     "durationHours": 2.16,
+     "depth": 0.0008297699753199461,
+     "snr": 9.342828290496415,
+     "events": 2,
+     "nullSnr": null,
+     "status": "rejected",
+     "reasons": [
+      "SNR 9.3 < 10.0",
+      "event check: 1/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 291.30653704173676,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 291.30653704173676,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1559.2537580959347,
+        "dip": 0.00010130033976017263,
+        "dipError": 0.00012660599207660843,
+        "centroidDip": -2.151950628981771e-05,
+        "explained": -0.21243271583061704,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.284938826336429,
+        "flag": false,
+        "sector": 9
+       },
+       {
+        "epoch": 3015.7864433046184,
+        "dip": 0.001168295965323728,
+        "dipError": 0.00010895999413932796,
+        "centroidDip": 0.00013619897510844017,
+        "explained": 0.11657917099003268,
+        "qualityFraction": 0.13157894736842105,
+        "gapEdgeDays": 0.0312502352608135,
+        "flag": true,
+        "sector": 63
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0007142796635691993,
+       "chi2": 40.80373733886411,
+       "dof": 1,
+       "p": 1.6831089595044848e-10,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 193.0942340880848,
+     "epoch": 3179.4669080951116,
+     "durationHours": 4.05,
+     "depth": 0.0002900198558888853,
+     "snr": 5.006305962486734,
+     "events": 2,
+     "nullSnr": null,
+     "status": "rejected",
+     "reasons": [
+      "SNR 5.0 < 10.0"
+     ],
+     "aliases": [
+      {
+       "period": 193.0942340880848,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 193.0942340880848,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1441.6188013023486,
+        "dip": 2.546709588739881e-05,
+        "dipError": 0.00010433059882064944,
+        "centroidDip": 7.088997169196629e-05,
+        "explained": 2.783590716640873,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.3787194940157406,
+        "flag": true,
+        "sector": 5
+       },
+       {
+        "epoch": 1634.7130353904333,
+        "dip": 0.00033109602191795217,
+        "dipError": 0.00010394483488417652,
+        "centroidDip": 2.5612492067665607e-06,
+        "explained": 0.007735668921450393,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.256394948337402,
+        "flag": false,
+        "sector": 12
+       },
+       {
+        "epoch": 2986.372674007027,
+        "dip": 0.0004503170014452826,
+        "dipError": 8.625640983205438e-05,
+        "centroidDip": 5.109357018043063e-05,
+        "explained": 0.11346133949295037,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.3731882746042174,
+        "flag": false,
+        "sector": 61
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0002932879277029911,
+       "chi2": 10.03618595486187,
+       "dof": 2,
+       "p": 0.006617133707902192,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "140690389",
+   "tmag": 9.2656,
+   "sectors": 32,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "231084221",
+   "tmag": 10.2639,
+   "sectors": 35,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "141026959",
+   "tmag": 9.5284,
+   "sectors": 35,
+   "nullSnr": 54.78784889036,
+   "signals": [
+    {
+     "period": 53.12941041673313,
+     "epoch": 2105.9173473263386,
+     "durationHours": 23.04,
+     "depth": 0.024287253284883892,
+     "snr": 203.52355124099813,
+     "events": 17,
+     "nullSnr": 54.78784889036,
+     "status": "candidate",
+     "reasons": [],
+     "aliases": [
+      {
+       "period": 53.12941041673314,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 53.12941041673314,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1362.1056014920748,
+        "dip": 0.053835172550614666,
+        "dipError": 0.0004838549360524625,
+        "centroidDip": 0.004940153544987443,
+        "explained": 0.09176442297724258,
+        "qualityFraction": 0.021739130434782608,
+        "gapEdgeDays": 5.030903893541563,
+        "flag": false,
+        "sector": 2
+       },
+       {
+        "epoch": 1415.2350119088078,
+        "dip": 0.034369770448393996,
+        "dipError": 0.00047256729491336295,
+        "centroidDip": -0.012106428557812953,
+        "explained": -0.3522405998023956,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.234145393283825,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 1468.364422325541,
+        "dip": 0.045725779855716985,
+        "dipError": 0.0006205068021163596,
+        "centroidDip": -0.02577629827806579,
+        "explained": -0.5637147875749797,
+        "qualityFraction": 0.07142857142857142,
+        "gapEdgeDays": 0.0624996245485363,
+        "flag": true,
+        "sector": 6
+       },
+       {
+        "epoch": 1521.4938327422742,
+        "dip": 0.014216948647698844,
+        "dipError": 0.0005538479840054567,
+        "centroidDip": -0.032906916326226596,
+        "explained": -2.3146258132931297,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.316979634885911,
+        "flag": false,
+        "sector": 8
+       },
+       {
+        "epoch": 1574.6232431590074,
+        "dip": 0.041176295794237275,
+        "dipError": 0.0005347327456127789,
+        "centroidDip": -0.006739798360094722,
+        "explained": -0.16368151214412963,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.1333835370901397,
+        "flag": false,
+        "sector": 10
+       },
+       {
+        "epoch": 1680.8820639924736,
+        "dip": 0.03642314386051911,
+        "dipError": 0.0005536783571127284,
+        "centroidDip": -0.011540651612182129,
+        "explained": -0.3168494091662314,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.4629357057856396,
+        "flag": false,
+        "sector": 13
+       },
+       {
+        "epoch": 2052.7879369096054,
+        "dip": 0.04763033931848679,
+        "dipError": 0.0002898446477245553,
+        "centroidDip": -0.0005507915376664727,
+        "explained": -0.011563880197945464,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.630598387538157,
+        "flag": false,
+        "sector": 27
+       },
+       {
+        "epoch": 2105.9173473263386,
+        "dip": 0.04823295330900523,
+        "dipError": 0.00046555908886579747,
+        "centroidDip": 0.0008519246519836437,
+        "explained": 0.01766270969405033,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.5867659851369353,
+        "flag": false,
+        "sector": 29
+       },
+       {
+        "epoch": 2159.046757743072,
+        "dip": 0.03378768089074071,
+        "dipError": 0.0002801116359752207,
+        "centroidDip": 0.0032044493098154023,
+        "explained": 0.0948407592748859,
+        "qualityFraction": 0.020833333333333332,
+        "gapEdgeDays": 0.18222435112784297,
+        "flag": true,
+        "sector": 31
+       },
+       {
+        "epoch": 2212.176168159805,
+        "dip": 0.056477955752125324,
+        "dipError": 0.00035015791651973616,
+        "centroidDip": 0.008703045651912664,
+        "explained": 0.15409632901922374,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.6809064524982205,
+        "flag": false,
+        "sector": 33
+       },
+       {
+        "epoch": 2265.305578576538,
+        "dip": 0.047397246721352475,
+        "dipError": 0.0002933286507952611,
+        "centroidDip": 4.624090790004304e-05,
+        "explained": 0.0009756032491062713,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.8363539387723904,
+        "flag": false,
+        "sector": 35
+       },
+       {
+        "epoch": 2318.434988993271,
+        "dip": 0.05379464298384085,
+        "dipError": 0.00027423786301496893,
+        "centroidDip": 0.015403742916782485,
+        "explained": 0.28634343611890034,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.5894945283484958,
+        "flag": false,
+        "sector": 37
+       },
+       {
+        "epoch": 2371.564399410004,
+        "dip": 0.047838650236099796,
+        "dipError": 0.00041000395878877714,
+        "centroidDip": -0.00011307599389347438,
+        "explained": -0.0023636953245003024,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.28709550844178,
+        "flag": false,
+        "sector": 39
+       },
+       {
+        "epoch": 3009.1173244108018,
+        "dip": 0.048820317360063356,
+        "dipError": 0.00019857073496566503,
+        "centroidDip": 0.0014311724236076846,
+        "explained": 0.029315098733430835,
+        "qualityFraction": 0.0024154589371980675,
+        "gapEdgeDays": 4.802215687876924,
+        "flag": false,
+        "sector": 62
+       },
+       {
+        "epoch": 3062.246734827535,
+        "dip": 0.04629381098427138,
+        "dipError": 0.00026190275179389575,
+        "centroidDip": -0.00022485155839693514,
+        "explained": -0.004857054401361122,
+        "qualityFraction": 0.030864197530864196,
+        "gapEdgeDays": 5.782288311256707,
+        "flag": false,
+        "sector": 64
+       },
+       {
+        "epoch": 3115.376145244268,
+        "dip": 0.04621918296333775,
+        "dipError": 0.00012242919004187453,
+        "centroidDip": -0.0002450452922715626,
+        "explained": -0.005301809261014823,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.8420687053694564,
+        "flag": false,
+        "sector": 66
+       },
+       {
+        "epoch": 3168.5055556610014,
+        "dip": 0.019852273172107374,
+        "dipError": 0.0006352639938853249,
+        "centroidDip": 0.012836252227655784,
+        "explained": 0.6465885350444823,
+        "qualityFraction": 0.4660493827160494,
+        "gapEdgeDays": 0.08175173889867438,
+        "flag": true,
+        "sector": 68
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.045722991523363184,
+       "chi2": 10128.4264036534,
+       "dof": 16,
+       "p": 0.0,
+       "missing": 6,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 3,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 53.128639482424724,
+     "epoch": 2126.0038851280024,
+     "durationHours": 6.48,
+     "depth": 0.004889438685550861,
+     "snr": 21.10242847498972,
+     "events": 13,
+     "nullSnr": 54.78784889036,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (54.8)"
+     ],
+     "aliases": [
+      {
+       "period": 53.128639482424724,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 53.128639482424724,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1329.0742928916316,
+        "dip": 0.006160115566895118,
+        "dipError": 0.0008054813646679714,
+        "centroidDip": -0.0012545308819975351,
+        "explained": -0.20365378999372508,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.7291578124820717,
+        "flag": false,
+        "sector": 1
+       },
+       {
+        "epoch": 1435.3315718564809,
+        "dip": 0.007534510611671274,
+        "dipError": 0.0007972033534189897,
+        "centroidDip": -0.0019811597802551336,
+        "explained": -0.2629447196193783,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.0540101341725858,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 1488.4602113389055,
+        "dip": 4.067683563748486e-05,
+        "dipError": 0.0008636664427678754,
+        "centroidDip": -0.007360895513638815,
+        "explained": -180.96037703718378,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.57077644580977,
+        "flag": false,
+        "sector": 6
+       },
+       {
+        "epoch": 1541.5888508213304,
+        "dip": 0.006292340041176671,
+        "dipError": 0.0006922070601066127,
+        "centroidDip": -0.0002329789269713298,
+        "explained": -0.03702580048864661,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.40067459747388057,
+        "flag": true,
+        "sector": 8
+       },
+       {
+        "epoch": 1594.717490303755,
+        "dip": 0.01709803008595703,
+        "dipError": 0.0010682911835236853,
+        "centroidDip": 0.003531665514080032,
+        "explained": 0.20655394196438234,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.939356334650256,
+        "flag": false,
+        "sector": 10
+       },
+       {
+        "epoch": 1647.84612978618,
+        "dip": 0.006208476875522118,
+        "dipError": 0.0008576017888492522,
+        "centroidDip": -0.000306653103996491,
+        "explained": -0.04939264656127147,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.751263641347805,
+        "flag": false,
+        "sector": 12
+       },
+       {
+        "epoch": 2126.0038851280024,
+        "dip": 0.006847752156988058,
+        "dipError": 0.0005226096592282772,
+        "centroidDip": -0.000863840248115638,
+        "explained": -0.1261494616498493,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.4722001532609283,
+        "flag": false,
+        "sector": 30
+       },
+       {
+        "epoch": 2179.132524610427,
+        "dip": 0.006084554482693915,
+        "dipError": 0.00048497069676548086,
+        "centroidDip": -0.000252728910265756,
+        "explained": -0.041536140564536646,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.8931833094184185,
+        "flag": false,
+        "sector": 32
+       },
+       {
+        "epoch": 2232.2611640928517,
+        "dip": 0.008278337592228001,
+        "dipError": 0.0007226375165387454,
+        "centroidDip": -0.0013965879855746702,
+        "explained": -0.16870391790808784,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.119394527134773,
+        "flag": false,
+        "sector": 34
+       },
+       {
+        "epoch": 2285.3898035752763,
+        "dip": 0.006710793375254431,
+        "dipError": 0.0007017279309621352,
+        "centroidDip": -0.001548016594958251,
+        "explained": -0.23067564569436022,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.171331721410297,
+        "flag": false,
+        "sector": 36
+       },
+       {
+        "epoch": 2338.5184430577015,
+        "dip": 0.006172728705357203,
+        "dipError": 0.0006018597983947566,
+        "centroidDip": -0.0004883960158460384,
+        "explained": -0.07912157477813145,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.146532872874559,
+        "flag": false,
+        "sector": 38
+       },
+       {
+        "epoch": 3029.1907563292225,
+        "dip": 0.0030558032791973655,
+        "dipError": 0.0002964813437816202,
+        "centroidDip": 0.0005093927452247548,
+        "explained": 0.16669683833788917,
+        "qualityFraction": 0.3247863247863248,
+        "gapEdgeDays": 0.046492013599618076,
+        "flag": true,
+        "sector": 63
+       },
+       {
+        "epoch": 3082.319395811647,
+        "dip": 0.0072894821704432,
+        "dipError": 0.00047498866339842753,
+        "centroidDip": -0.0003192529627692264,
+        "explained": -0.04379638433902855,
+        "qualityFraction": 0.23275862068965517,
+        "gapEdgeDays": 0.07029763877517325,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3135.4480352940723,
+        "dip": 0.005810270366315733,
+        "dipError": 0.0005521814194550257,
+        "centroidDip": -0.00026400032903954276,
+        "explained": -0.04543684069678572,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.194926296520407,
+        "flag": false,
+        "sector": 67
+       },
+       {
+        "epoch": 3188.576674776497,
+        "dip": 0.0047388748731140625,
+        "dipError": 0.0002229330940267881,
+        "centroidDip": 0.0002692038145424798,
+        "explained": 0.056807538023382655,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.41550773647532,
+        "flag": false,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0053812298794551384,
+       "chi2": 287.35791121980856,
+       "dof": 14,
+       "p": 5.086734627287964e-53,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 3,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 218.09346973053863,
+     "epoch": 1366.949008005525,
+     "durationHours": 12.96,
+     "depth": 0.005067533296065647,
+     "snr": 13.136241448397554,
+     "events": 2,
+     "nullSnr": 54.78784889036,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (54.8)",
+      "event check: 3/3 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 218.09346973053863,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 218.09346973053863,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1366.949008005525,
+        "dip": 0.026541051895016817,
+        "dipError": 0.001294060303383508,
+        "centroidDip": -0.002408398748375812,
+        "explained": -0.09074240003381319,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.18749738009137218,
+        "flag": true,
+        "sector": 2
+       },
+       {
+        "epoch": 2239.3228869276795,
+        "dip": -0.0028953145132001794,
+        "dipError": 0.00041135412874835915,
+        "centroidDip": -0.0037820470135984945,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.5758401982238865,
+        "flag": true,
+        "sector": 34
+       },
+       {
+        "epoch": 3111.6967658498343,
+        "dip": 0.004321485910161798,
+        "dipError": 0.000436623574166612,
+        "centroidDip": 0.0009145339577841053,
+        "explained": 0.21162488477253066,
+        "qualityFraction": 0.36909871244635195,
+        "gapEdgeDays": 0.16268931093554784,
+        "flag": true,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0018215028501732207,
+       "chi2": 529.1643485664521,
+       "dof": 2,
+       "p": 1.2400000390256232e-115,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 3,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "231073416",
+   "tmag": 10.1084,
+   "sectors": 33,
+   "nullSnr": 23.063227299848606,
+   "signals": [
+    {
+     "period": 244.68961815657556,
+     "epoch": 3027.74834377818,
+     "durationHours": 12.96,
+     "depth": 0.0006170472210807598,
+     "snr": 15.139503150610821,
+     "events": 2,
+     "nullSnr": 23.063227299848606,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (23.1)",
+      "event check: 2/3 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 244.68961815657556,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 244.68961815657556,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1559.6106348387264,
+        "dip": 0.00061371707898568,
+        "dipError": 4.875071852315413e-05,
+        "centroidDip": -3.842394693132739e-06,
+        "explained": -0.006260856711830884,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.6422138925045147,
+        "flag": false,
+        "sector": 9
+       },
+       {
+        "epoch": 2048.9898711518777,
+        "dip": -0.0002072250927734669,
+        "dipError": 0.0001092818456624373,
+        "centroidDip": 2.097150124796045e-05,
+        "explained": null,
+        "qualityFraction": 0.06666666666666667,
+        "gapEdgeDays": 0.16736340124771232,
+        "flag": true,
+        "sector": 27
+       },
+       {
+        "epoch": 3027.74834377818,
+        "dip": 0.002224042453639513,
+        "dipError": 6.054798710303261e-05,
+        "centroidDip": 0.00016570398600459404,
+        "explained": 0.07450576572107666,
+        "qualityFraction": 0.12222222222222222,
+        "gapEdgeDays": 0.22410194213443901,
+        "flag": true,
+        "sector": 63
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0010903998536828433,
+       "chi2": 587.155493038918,
+       "dof": 2,
+       "p": 3.168142277525515e-128,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 51.00752451833068,
+     "epoch": 3080.412866126022,
+     "durationHours": 9.72,
+     "depth": 4.8480279153694074e-05,
+     "snr": 2.7625648978965422,
+     "events": 2,
+     "nullSnr": 23.063227299848606,
+     "status": "rejected",
+     "reasons": [
+      "SNR 2.8 < 10.0",
+      "SNR < 1.5 x null (23.1)",
+      "event check: 13/15 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 51.00752451833068,
+       "weight": 0.3130599231283766
+      },
+      {
+       "period": 25.50376225916534,
+       "weight": 0.24841102695868617
+      },
+      {
+       "period": 17.002508172776896,
+       "weight": 0.2309688902673613
+      },
+      {
+       "period": 12.75188112958267,
+       "weight": 0.20756015964557584
+      }
+     ],
+     "mostProbable": 51.00752451833068,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1346.1570325027787,
+        "dip": -6.07969324941629e-05,
+        "dipError": 6.0689292319646355e-05,
+        "centroidDip": -1.4826914102458008e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 6.478517312838221,
+        "flag": true,
+        "sector": 1
+       },
+       {
+        "epoch": 1397.1645570211094,
+        "dip": -3.665660991099203e-05,
+        "dipError": 5.405935252316894e-05,
+        "centroidDip": -8.806888992533045e-05,
+        "explained": null,
+        "qualityFraction": 0.05,
+        "gapEdgeDays": 0.48622055093687777,
+        "flag": true,
+        "sector": 3
+       },
+       {
+        "epoch": 1499.1796060577708,
+        "dip": -0.00016490236263302628,
+        "dipError": 5.415629118985482e-05,
+        "centroidDip": -0.0001810981997382364,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.830616255506129,
+        "flag": true,
+        "sector": 7
+       },
+       {
+        "epoch": 1550.1871305761015,
+        "dip": 0.00011165407160769332,
+        "dipError": 7.361672376658586e-05,
+        "centroidDip": 4.3993635415679095e-05,
+        "explained": 0.3940172962993657,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.343779148851354,
+        "flag": false,
+        "sector": 9
+       },
+       {
+        "epoch": 1652.2021796127628,
+        "dip": 0.00029692472908138083,
+        "dipError": 6.919539448757916e-05,
+        "centroidDip": 0.00022039319606564556,
+        "explained": 0.742252747851259,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.6632013407775048,
+        "flag": true,
+        "sector": 12
+       },
+       {
+        "epoch": 2111.269900277739,
+        "dip": -9.261029858802374e-05,
+        "dipError": 6.53317684006738e-05,
+        "centroidDip": 1.3770081248038794e-07,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.4776848637179683,
+        "flag": true,
+        "sector": 29
+       },
+       {
+        "epoch": 2162.2774247960697,
+        "dip": -4.049082273412569e-05,
+        "dipError": 6.411338555827591e-05,
+        "centroidDip": -2.447895682974569e-07,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.4123066494585146,
+        "flag": true,
+        "sector": 31
+       },
+       {
+        "epoch": 2213.2849493144004,
+        "dip": -0.00023620911332313202,
+        "dipError": 6.259131502202216e-05,
+        "centroidDip": -0.00023642110641689917,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.5723918367775696,
+        "flag": true,
+        "sector": 33
+       },
+       {
+        "epoch": 2315.2999983510617,
+        "dip": 6.114188743779616e-06,
+        "dipError": 5.9396636973595104e-05,
+        "centroidDip": 2.848248558814193e-05,
+        "explained": 4.6584243276950055,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.723899141676611,
+        "flag": true,
+        "sector": 37
+       },
+       {
+        "epoch": 2366.3075228693924,
+        "dip": 3.9796192574320446e-05,
+        "dipError": 6.231624101148729e-05,
+        "centroidDip": -2.500960695477664e-06,
+        "explained": -0.06284422035618241,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.526104826371466,
+        "flag": false,
+        "sector": 39
+       },
+       {
+        "epoch": 2978.3978170893606,
+        "dip": -7.9318834588886e-05,
+        "dipError": 5.546352526539598e-05,
+        "centroidDip": 1.0452301642090116e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.3142727121412463,
+        "flag": true,
+        "sector": 61
+       },
+       {
+        "epoch": 3029.4053416076913,
+        "dip": 0.000506888536571648,
+        "dipError": 7.322777122004621e-05,
+        "centroidDip": -0.0003866104292587941,
+        "explained": -0.7627129070103703,
+        "qualityFraction": 0.32,
+        "gapEdgeDays": 0.07176966832912512,
+        "flag": true,
+        "sector": 63
+       },
+       {
+        "epoch": 3080.412866126022,
+        "dip": 0.0009212685408968101,
+        "dipError": 6.620142115494676e-05,
+        "centroidDip": -4.9354004702657035e-05,
+        "explained": -0.05357178988724972,
+        "qualityFraction": 0.02857142857142857,
+        "gapEdgeDays": 0.18980738809432296,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3131.4203906443527,
+        "dip": -0.0001352571714901259,
+        "dipError": 5.712424219825678e-05,
+        "centroidDip": 3.164167495746886e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.7754162102241935,
+        "flag": true,
+        "sector": 67
+       },
+       {
+        "epoch": 3182.4279151626833,
+        "dip": 0.00011047378028308441,
+        "dipError": 8.31777964677561e-05,
+        "centroidDip": -6.653895898136158e-05,
+        "explained": -0.6023054412626987,
+        "qualityFraction": 0.2644628099173554,
+        "gapEdgeDays": 0.07193948859594457,
+        "flag": true,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 4.4839704849651426e-05,
+       "chi2": 291.8418059697614,
+       "dof": 14,
+       "p": 5.92697868047228e-54,
+       "missing": 3,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 13,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "55525364",
+   "tmag": 9.6257,
+   "sectors": 32,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "55451784",
+   "tmag": 10.0411,
+   "sectors": 34,
+   "nullSnr": 9.988762638137356,
+   "signals": [
+    {
+     "period": 294.5399090912751,
+     "epoch": 1568.447522010432,
+     "durationHours": 11.52,
+     "depth": 0.010144812047197268,
+     "snr": 9.935264778415176,
+     "events": 2,
+     "nullSnr": 9.988762638137356,
+     "status": "rejected",
+     "reasons": [
+      "SNR 9.9 < 10.0",
+      "SNR < 1.5 x null (10.0)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 294.5399090912751,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 294.5399090912751,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1568.447522010432,
+        "dip": 0.13196583417514263,
+        "dipError": 0.0013961155356252953,
+        "centroidDip": 0.14305405637817606,
+        "explained": 1.0840234313096324,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.0,
+        "flag": true,
+        "sector": 9
+       },
+       {
+        "epoch": 3041.1470674668076,
+        "dip": -0.03253145548152025,
+        "dipError": 0.0009270166040767674,
+        "centroidDip": -0.040346994151570066,
+        "explained": null,
+        "qualityFraction": 0.024793388429752067,
+        "gapEdgeDays": 0.031250089840796136,
+        "flag": true,
+        "sector": 64
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.017802330253593915,
+       "chi2": 9634.813594361454,
+       "dof": 1,
+       "p": 0.0,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 153.72191076568424,
+     "epoch": 3040.4065664270297,
+     "durationHours": 17.28,
+     "depth": 0.006845260791518788,
+     "snr": 11.06066701164601,
+     "events": 4,
+     "nullSnr": 9.988762638137356,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (10.0)",
+      "event check: 4/4 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 153.72191076568424,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 153.72191076568424,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1349.465548004503,
+        "dip": 0.0019302572617693437,
+        "dipError": 0.001410382649129172,
+        "centroidDip": 0.0020714495329098156,
+        "explained": 1.0731468669679034,
+        "qualityFraction": 0.4,
+        "gapEdgeDays": 3.691918638701054,
+        "flag": true,
+        "sector": 1
+       },
+       {
+        "epoch": 1503.1874587701873,
+        "dip": 0.0284712428600103,
+        "dipError": 0.0023793920800411843,
+        "centroidDip": 0.052386114530393976,
+        "explained": 1.8399658486273411,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.1767334164676413,
+        "flag": true,
+        "sector": 7
+       },
+       {
+        "epoch": 2271.7970125986085,
+        "dip": 0.0020754400148035057,
+        "dipError": 0.0020996349458782177,
+        "centroidDip": -0.00795478119997258,
+        "explained": -3.8328167247588247,
+        "qualityFraction": 0.7980769230769231,
+        "gapEdgeDays": 0.2198208931577028,
+        "flag": true,
+        "sector": 35
+       },
+       {
+        "epoch": 3040.4065664270297,
+        "dip": -0.036790302675908215,
+        "dipError": 0.0005488370856569973,
+        "centroidDip": -0.00025728111256277794,
+        "explained": null,
+        "qualityFraction": 0.5755627009646302,
+        "gapEdgeDays": 0.4893427981428431,
+        "flag": true,
+        "sector": 63
+       }
+      ],
+      "consistency": {
+       "meanDip": -0.02737027737157961,
+       "chi2": 1473.6490926815306,
+       "dof": 3,
+       "p": 0.0,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 4,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 222.59845724580813,
+     "epoch": 2169.986112124173,
+     "durationHours": 17.28,
+     "depth": 0.005883386482303736,
+     "snr": 9.764279033329307,
+     "events": 3,
+     "nullSnr": 9.988762638137356,
+     "status": "rejected",
+     "reasons": [
+      "SNR 9.8 < 10.0",
+      "SNR < 1.5 x null (10.0)",
+      "event check: 1/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 222.59845724580813,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 222.59845724580813,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1502.1907403867485,
+        "dip": 0.07012755442966398,
+        "dipError": 0.0010024731769672822,
+        "centroidDip": 0.05690662315802977,
+        "explained": 0.8114730881583153,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.8199849669711057,
+        "flag": true,
+        "sector": 7
+       },
+       {
+        "epoch": 3060.3799411074056,
+        "dip": 0.004608876965115159,
+        "dipError": 0.0009278746188569847,
+        "centroidDip": 0.00026967418003260137,
+        "explained": 0.05851190692955788,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 7.6479955315212464,
+        "flag": false,
+        "sector": 64
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.03484001306204798,
+       "chi2": 2300.5993906776694,
+       "dof": 1,
+       "p": 0.0,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "370100001",
+   "tmag": 10.1343,
+   "sectors": 32,
+   "nullSnr": null,
+   "signals": [
+    {
+     "period": 67.54728390140481,
+     "epoch": 3179.010953076276,
+     "durationHours": 13.77,
+     "depth": 9.942557877312489e-05,
+     "snr": 2.9094964131202548,
+     "events": 2,
+     "nullSnr": null,
+     "status": "rejected",
+     "reasons": [
+      "SNR 2.9 < 10.0",
+      "event check: 7/10 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 67.54728390140463,
+       "weight": 0.431065603690734
+      },
+      {
+       "period": 22.51576130046821,
+       "weight": 0.30235545240639805
+      },
+      {
+       "period": 13.509456780280924,
+       "weight": 0.2665789439028679
+      }
+     ],
+     "mostProbable": 67.54728390140463,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1355.2342877383462,
+        "dip": 0.00012420387585418261,
+        "dipError": 5.159692224678855e-05,
+        "centroidDip": -8.150695749861756e-05,
+        "explained": -0.6562352176055123,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.097354766740409,
+        "flag": false,
+        "sector": 2
+       },
+       {
+        "epoch": 1557.8761394425605,
+        "dip": 0.0003789729927099559,
+        "dipError": 5.929400216627516e-05,
+        "centroidDip": 1.526248327256306e-05,
+        "explained": 0.040273274260058126,
+        "qualityFraction": 0.6428571428571429,
+        "gapEdgeDays": 0.09222085448004691,
+        "flag": true,
+        "sector": 9
+       },
+       {
+        "epoch": 2098.254410653799,
+        "dip": 8.95627990326243e-05,
+        "dipError": 4.7463477140817236e-05,
+        "centroidDip": 7.209848434709833e-06,
+        "explained": 0.08050048136708593,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.5558032379067299,
+        "flag": false,
+        "sector": 29
+       },
+       {
+        "epoch": 2165.801694555204,
+        "dip": -3.962922791609152e-05,
+        "dipError": 5.675496071470367e-05,
+        "centroidDip": 1.754117770436553e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.139680646438592,
+        "flag": true,
+        "sector": 31
+       },
+       {
+        "epoch": 2233.3489784566086,
+        "dip": -0.00018664807858161016,
+        "dipError": 6.081007575573499e-05,
+        "centroidDip": -1.2364724911081973e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.144614907879713,
+        "flag": true,
+        "sector": 34
+       },
+       {
+        "epoch": 2300.8962623580137,
+        "dip": 1.8417246032034955e-05,
+        "dipError": 4.836973614408714e-05,
+        "centroidDip": -8.941793040077512e-06,
+        "explained": -0.48551195029507443,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.085778005957309,
+        "flag": false,
+        "sector": 36
+       },
+       {
+        "epoch": 2368.4435462594183,
+        "dip": -6.80013066779298e-05,
+        "dipError": 4.937161134873156e-05,
+        "centroidDip": -1.784116379363355e-06,
+        "explained": null,
+        "qualityFraction": 0.04878048780487805,
+        "gapEdgeDays": 6.4074843918574516,
+        "flag": true,
+        "sector": 39
+       },
+       {
+        "epoch": 3043.9163852734664,
+        "dip": -4.6739300512065455e-05,
+        "dipError": 4.7278431695520975e-05,
+        "centroidDip": 2.0674318481803466e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.8003742517189494,
+        "flag": true,
+        "sector": 64
+       },
+       {
+        "epoch": 3111.4636691748715,
+        "dip": 0.000722062391621934,
+        "dipError": 0.00011017915088485962,
+        "centroidDip": -0.00011727553195603958,
+        "explained": -0.16241744940158037,
+        "qualityFraction": 0.7338709677419355,
+        "gapEdgeDays": 0.06999055773940199,
+        "flag": true,
+        "sector": 66
+       },
+       {
+        "epoch": 3179.010953076276,
+        "dip": 0.0005165428684308365,
+        "dipError": 5.42062819881544e-05,
+        "centroidDip": -6.797243042446527e-06,
+        "explained": -0.013159107322680337,
+        "qualityFraction": 0.056451612903225805,
+        "gapEdgeDays": 0.2524812942601784,
+        "flag": true,
+        "sector": 68
+       }
+      ],
+      "consistency": {
+       "meanDip": 9.602299930785407e-05,
+       "chi2": 165.60703586992526,
+       "dof": 9,
+       "p": 5.069164775909395e-31,
+       "missing": 3,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 7,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "30531008",
+   "tmag": 10.1657,
+   "sectors": 33,
+   "nullSnr": 8.641053257837397,
+   "signals": [
+    {
+     "period": 271.8583913711091,
+     "epoch": 2218.945374525872,
+     "durationHours": 19.44,
+     "depth": 0.0002932366861524537,
+     "snr": 8.823526095463146,
+     "events": 3,
+     "nullSnr": 8.641053257837397,
+     "status": "rejected",
+     "reasons": [
+      "SNR 8.8 < 10.0",
+      "SNR < 1.5 x null (8.6)"
+     ],
+     "aliases": [
+      {
+       "period": 271.8583913711091,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 271.8583913711091,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1403.3702004125446,
+        "dip": 0.0003608049850964888,
+        "dipError": 6.245918322438021e-05,
+        "centroidDip": -0.00022978019454143397,
+        "explained": -0.6368542676315425,
+        "qualityFraction": 0.02564102564102564,
+        "gapEdgeDays": 2.828642198727948,
+        "flag": false,
+        "sector": 3
+       },
+       {
+        "epoch": 1675.2285917836539,
+        "dip": 0.0005135790113211025,
+        "dipError": 6.573643329106008e-05,
+        "centroidDip": -1.1809131361247799e-05,
+        "explained": -0.022993796671851204,
+        "qualityFraction": 0.02564102564102564,
+        "gapEdgeDays": 6.1547627017837385,
+        "flag": false,
+        "sector": 13
+       },
+       {
+        "epoch": 2218.945374525872,
+        "dip": 0.0009337316265301984,
+        "dipError": 5.988221832045692e-05,
+        "centroidDip": -7.449257404774031e-05,
+        "explained": -0.0797794269050938,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.504640537325031,
+        "flag": false,
+        "sector": 33
+       },
+       {
+        "epoch": 3034.5205486391997,
+        "dip": -0.000624320368430378,
+        "dipError": 5.9920098231972736e-05,
+        "centroidDip": 0.00022676575829488256,
+        "explained": null,
+        "qualityFraction": 0.007407407407407408,
+        "gapEdgeDays": 5.4367207404206965,
+        "flag": true,
+        "sector": 63
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00028497830419890903,
+       "chi2": 361.2250873836133,
+       "dof": 3,
+       "p": 5.533440636123554e-78,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 271.77279761916327,
+     "epoch": 1387.4073315809692,
+     "durationHours": 19.44,
+     "depth": 0.00025264415885314966,
+     "snr": 7.936802762500957,
+     "events": 3,
+     "nullSnr": 8.641053257837397,
+     "status": "rejected",
+     "reasons": [
+      "SNR 7.9 < 10.0",
+      "SNR < 1.5 x null (8.6)"
+     ],
+     "aliases": [
+      {
+       "period": 271.7727976191633,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 271.7727976191633,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1387.4073315809692,
+        "dip": 0.0007561654095049364,
+        "dipError": 4.637546488943902e-05,
+        "centroidDip": 1.2232811540073566e-05,
+        "explained": 0.01617742809484293,
+        "qualityFraction": 0.05128205128205128,
+        "gapEdgeDays": 1.437491687154079,
+        "flag": false,
+        "sector": 3
+       },
+       {
+        "epoch": 1659.1801292001323,
+        "dip": 0.0004168747600293658,
+        "dipError": 4.9845841420757384e-05,
+        "centroidDip": -4.333207393850793e-06,
+        "explained": -0.010394506478505799,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.1480583177001336,
+        "flag": false,
+        "sector": 13
+       },
+       {
+        "epoch": 2202.725724438459,
+        "dip": 0.0003605729565496054,
+        "dipError": 4.6079075919143866e-05,
+        "centroidDip": -0.0002711263690935584,
+        "explained": -0.7519320685833479,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.9862519635134959,
+        "flag": false,
+        "sector": 33
+       },
+       {
+        "epoch": 3018.044117295949,
+        "dip": 0.0004330965357269545,
+        "dipError": 5.4491336657329236e-05,
+        "centroidDip": 0.00010914870701910244,
+        "explained": 0.25201934907167023,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.2890621681540324,
+        "flag": false,
+        "sector": 63
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0004984809042663111,
+       "chi2": 43.95178090325286,
+       "dof": 3,
+       "p": 1.5451990250243324e-09,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 0,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 16.168575962412238,
+     "epoch": 1669.2746625851937,
+     "durationHours": 28.799999999999997,
+     "depth": 5.55587222392661e-05,
+     "snr": 7.004398972095907,
+     "events": 5,
+     "nullSnr": 8.641053257837397,
+     "status": "rejected",
+     "reasons": [
+      "SNR 7.0 < 10.0",
+      "SNR < 1.5 x null (8.6)"
+     ],
+     "aliases": [
+      {
+       "period": 16.168575962412238,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 16.168575962412238,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1329.7345673745367,
+        "dip": 0.00016205829548768087,
+        "dipError": 3.802206150110988e-05,
+        "centroidDip": 0.00010604395141452475,
+        "explained": 0.6543568232370175,
+        "qualityFraction": 0.05172413793103448,
+        "gapEdgeDays": 4.389634469092925,
+        "flag": true,
+        "sector": 1
+       },
+       {
+        "epoch": 1345.903143336949,
+        "dip": 0.00010727251222857505,
+        "dipError": 4.0688909089025264e-05,
+        "centroidDip": 6.430357162498166e-06,
+        "explained": 0.05994412761394488,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 6.224839861135024,
+        "flag": false,
+        "sector": 1
+       },
+       {
+        "epoch": 1426.7460231490102,
+        "dip": 0.0002318583443208076,
+        "dipError": 4.5249095980252697e-05,
+        "centroidDip": -0.001746271851928192,
+        "explained": -7.5316325450508135,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.1723797452364124,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 1442.9145991114224,
+        "dip": -9.87640440213195e-05,
+        "dipError": 2.9816300648107637e-05,
+        "centroidDip": 3.608344277617204e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.653611098411147,
+        "flag": true,
+        "sector": 5
+       },
+       {
+        "epoch": 1459.0831750738346,
+        "dip": 0.000239531129880622,
+        "dipError": 3.935263603423546e-05,
+        "centroidDip": 0.00045478396861620845,
+        "explained": 1.8986424388465273,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.552530048718609,
+        "flag": true,
+        "sector": 5
+       },
+       {
+        "epoch": 1475.2517510362468,
+        "dip": 0.00011549095410892284,
+        "dipError": 2.208979839756561e-05,
+        "centroidDip": -4.1991506658616895e-05,
+        "explained": -0.36359130446713167,
+        "qualityFraction": 0.034482758620689655,
+        "gapEdgeDays": 1.7379852576746089,
+        "flag": false,
+        "sector": 6
+       },
+       {
+        "epoch": 1507.5889029610714,
+        "dip": 0.00011447005821629112,
+        "dipError": 3.3147783544036206e-05,
+        "centroidDip": 0.00011795827484380655,
+        "explained": 1.0304727426706157,
+        "qualityFraction": 0.017241379310344827,
+        "gapEdgeDays": 2.682710735906994,
+        "flag": true,
+        "sector": 7
+       },
+       {
+        "epoch": 1588.4317827731325,
+        "dip": -9.904078151103075e-06,
+        "dipError": 6.030558678202671e-05,
+        "centroidDip": 1.700107538990732e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.9212471770051707,
+        "flag": true,
+        "sector": 10
+       },
+       {
+        "epoch": 1604.6003587355447,
+        "dip": -6.60992060187165e-06,
+        "dipError": 5.768091131608503e-05,
+        "centroidDip": 1.1215289712600794e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.2355072984764774,
+        "flag": true,
+        "sector": 11
+       },
+       {
+        "epoch": 1620.768934697957,
+        "dip": 7.449778825455968e-05,
+        "dipError": 3.174131590348465e-05,
+        "centroidDip": -0.0002606248156553918,
+        "explained": -3.498423533928742,
+        "qualityFraction": 0.017241379310344827,
+        "gapEdgeDays": 3.096146457729674,
+        "flag": false,
+        "sector": 11
+       },
+       {
+        "epoch": 1636.9375106603693,
+        "dip": -7.478817031953849e-05,
+        "dipError": 4.548499784854179e-05,
+        "centroidDip": -0.00013845413415301583,
+        "explained": null,
+        "qualityFraction": 0.05172413793103448,
+        "gapEdgeDays": 2.031889879862547,
+        "flag": true,
+        "sector": 12
+       },
+       {
+        "epoch": 2041.1519097206751,
+        "dip": 0.0008048347067663719,
+        "dipError": 3.5775187573519605e-05,
+        "centroidDip": 0.0005837873503621687,
+        "explained": 0.7253506160385191,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.862948336098498,
+        "flag": true,
+        "sector": 27
+       },
+       {
+        "epoch": 2057.3204856830876,
+        "dip": 8.724527799399032e-05,
+        "dipError": 4.122781871226636e-05,
+        "centroidDip": -6.211866011432895e-05,
+        "explained": -0.7120002542556841,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.843593686431632,
+        "flag": false,
+        "sector": 27
+       },
+       {
+        "epoch": 2089.657637607912,
+        "dip": 4.787387286638389e-05,
+        "dipError": 2.9752534267919184e-05,
+        "centroidDip": 8.081166578006279e-05,
+        "explained": 1.688011872480181,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.4102096194746991,
+        "flag": true,
+        "sector": 29
+       },
+       {
+        "epoch": 2105.826213570324,
+        "dip": 0.00014869546615995142,
+        "dipError": 3.888996547877032e-05,
+        "centroidDip": -3.0240695973134418e-05,
+        "explained": -0.20337335598789918,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.4954983325847024,
+        "flag": false,
+        "sector": 29
+       },
+       {
+        "epoch": 2121.9947895327364,
+        "dip": 0.00046639037238065806,
+        "dipError": 6.436316218669111e-05,
+        "centroidDip": 1.1460144632486057e-05,
+        "explained": 0.024572000862686176,
+        "qualityFraction": 0.023121387283236993,
+        "gapEdgeDays": 5.481591054340697,
+        "flag": false,
+        "sector": 30
+       },
+       {
+        "epoch": 2138.1633654951484,
+        "dip": 0.00040379883861127653,
+        "dipError": 4.060263749897058e-05,
+        "centroidDip": -3.2912092217904854e-05,
+        "explained": -0.08150615868805955,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.6948248257276646,
+        "flag": false,
+        "sector": 30
+       },
+       {
+        "epoch": 2154.331941457561,
+        "dip": 5.3018616905728534e-05,
+        "dipError": 3.4026663502123614e-05,
+        "centroidDip": 2.1744377836549653e-05,
+        "explained": 0.41012721767549964,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.2413684451239533,
+        "flag": false,
+        "sector": 31
+       },
+       {
+        "epoch": 2186.669093382385,
+        "dip": 0.0017748558324238216,
+        "dipError": 0.00024306128821886133,
+        "centroidDip": 0.0019451617892250633,
+        "explained": 1.095954811478217,
+        "qualityFraction": 0.851063829787234,
+        "gapEdgeDays": 0.556643858561074,
+        "flag": true,
+        "sector": 32
+       },
+       {
+        "epoch": 2202.8376693447976,
+        "dip": 0.0002347460702593932,
+        "dipError": 4.107366377402054e-05,
+        "centroidDip": -9.473583383604132e-05,
+        "explained": -0.40356728328341646,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.0981968698520177,
+        "flag": false,
+        "sector": 33
+       },
+       {
+        "epoch": 2219.0062453072096,
+        "dip": 0.0010324457963253287,
+        "dipError": 3.434288224040884e-05,
+        "centroidDip": 0.00018382107308796,
+        "explained": 0.17804428449630405,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.5655113186626295,
+        "flag": false,
+        "sector": 33
+       },
+       {
+        "epoch": 2235.174821269622,
+        "dip": 0.0007509738264623505,
+        "dipError": 2.6892382788101712e-05,
+        "centroidDip": 0.0002591668205220971,
+        "explained": 0.34510766073295396,
+        "qualityFraction": 0.023121387283236993,
+        "gapEdgeDays": 5.724078925188223,
+        "flag": false,
+        "sector": 34
+       },
+       {
+        "epoch": 2251.3433972320345,
+        "dip": 0.0007664294961791648,
+        "dipError": 3.163745260794018e-05,
+        "centroidDip": -6.947705565573695e-07,
+        "explained": -0.0009065028942922573,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.715185309248227,
+        "flag": false,
+        "sector": 34
+       },
+       {
+        "epoch": 2267.5119731944465,
+        "dip": -0.011351016001925994,
+        "dipError": 0.00011590844731886961,
+        "centroidDip": -0.009442586917693235,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.3700633677835867,
+        "flag": true,
+        "sector": 35
+       },
+       {
+        "epoch": 2283.680549156859,
+        "dip": 0.00018891618672247127,
+        "dipError": 4.362752643909583e-05,
+        "centroidDip": -9.188580042510339e-05,
+        "explained": -0.4863839463374777,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.4622123715707858,
+        "flag": false,
+        "sector": 36
+       },
+       {
+        "epoch": 2299.849125119271,
+        "dip": 0.0005701618956010446,
+        "dipError": 4.575390440084757e-05,
+        "centroidDip": 0.00012136736925500615,
+        "explained": 0.21286474980420242,
+        "qualityFraction": 0.023121387283236993,
+        "gapEdgeDays": 4.54044879623234,
+        "flag": false,
+        "sector": 36
+       },
+       {
+        "epoch": 2316.0177010816833,
+        "dip": 1.1262572609232675e-05,
+        "dipError": 3.027467521689503e-05,
+        "centroidDip": -0.00024358481800218422,
+        "explained": -21.627813329478705,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.00642385519086,
+        "flag": false,
+        "sector": 37
+       },
+       {
+        "epoch": 2332.1862770440957,
+        "dip": -0.00031791756198328616,
+        "dipError": 2.566087263018766e-05,
+        "centroidDip": -0.0014122185748497635,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.38658645270561465,
+        "flag": true,
+        "sector": 37
+       },
+       {
+        "epoch": 2364.5234289689197,
+        "dip": 0.000255889179405948,
+        "dipError": 5.918239045828659e-05,
+        "centroidDip": 7.855686745714003e-05,
+        "explained": 0.30699565975986715,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.741929008393072,
+        "flag": false,
+        "sector": 39
+       },
+       {
+        "epoch": 2380.692004931332,
+        "dip": 0.0001386213464619312,
+        "dipError": 4.594248975822205e-05,
+        "centroidDip": 0.00014644300762342108,
+        "explained": 1.0564246514777427,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.827033008831222,
+        "flag": true,
+        "sector": 39
+       },
+       {
+        "epoch": 2978.929315540585,
+        "dip": 0.0002045200413088147,
+        "dipError": 4.368252223833953e-05,
+        "centroidDip": 1.7147034389380158e-05,
+        "explained": 0.08384036243904831,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.8941864202934084,
+        "flag": false,
+        "sector": 61
+       },
+       {
+        "epoch": 2995.0978915029973,
+        "dip": -0.0001292340835827369,
+        "dipError": 4.942741427397183e-05,
+        "centroidDip": -0.0002890421814938419,
+        "explained": null,
+        "qualityFraction": 0.004672897196261682,
+        "gapEdgeDays": 5.1669541649757775,
+        "flag": true,
+        "sector": 62
+       },
+       {
+        "epoch": 3011.2664674654097,
+        "dip": 0.0002797898368140834,
+        "dipError": 3.531883348353955e-05,
+        "centroidDip": 8.733060847321123e-05,
+        "explained": 0.31212930915443243,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.652925539075568,
+        "flag": false,
+        "sector": 62
+       },
+       {
+        "epoch": 3027.4350434278217,
+        "dip": 0.005748176541594713,
+        "dipError": 3.6708477221375584e-05,
+        "centroidDip": 0.000732567066347116,
+        "explained": 0.12744338331402055,
+        "qualityFraction": 0.06791569086651054,
+        "gapEdgeDays": 0.5376619201388166,
+        "flag": false,
+        "sector": 63
+       },
+       {
+        "epoch": 3043.6036193902337,
+        "dip": 3.626396647334512e-05,
+        "dipError": 4.4645478241818824e-05,
+        "centroidDip": -6.420979294128689e-05,
+        "explained": -1.7706224438653893,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.487303962617716,
+        "flag": false,
+        "sector": 64
+       },
+       {
+        "epoch": 3059.772195352646,
+        "dip": 0.000136131565683034,
+        "dipError": 3.0144946140610084e-05,
+        "centroidDip": 4.338229091847424e-05,
+        "explained": 0.31867914469950853,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 8.256403160383343,
+        "flag": false,
+        "sector": 64
+       },
+       {
+        "epoch": 3075.9407713150586,
+        "dip": -0.0003056894586436383,
+        "dipError": 4.9360348932537664e-05,
+        "centroidDip": -2.0918707285754848e-05,
+        "explained": null,
+        "qualityFraction": 0.007009345794392523,
+        "gapEdgeDays": 5.324074978929275,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3092.1093472774705,
+        "dip": 1.704948284459615e-05,
+        "dipError": 4.0769411132513276e-05,
+        "centroidDip": 3.0120984687804646e-05,
+        "explained": 1.766680254313492,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.7598080249858867,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3108.277923239883,
+        "dip": -0.0003001321442739926,
+        "dipError": 0.00023739283210450662,
+        "centroidDip": -1.966512389048271e-06,
+        "explained": null,
+        "qualityFraction": 0.9633204633204633,
+        "gapEdgeDays": 0.5567866144874642,
+        "flag": true,
+        "sector": 66
+       },
+       {
+        "epoch": 3140.6150751647074,
+        "dip": 0.001602259452173113,
+        "dipError": 3.920570550005649e-05,
+        "centroidDip": -0.0007261042967833562,
+        "explained": -0.45317523063980386,
+        "qualityFraction": 0.24299065420560748,
+        "gapEdgeDays": 0.14831967851978334,
+        "flag": true,
+        "sector": 67
+       },
+       {
+        "epoch": 3189.1208030519438,
+        "dip": 0.0020895088873971886,
+        "dipError": 5.726322507444445e-05,
+        "centroidDip": -0.0008327656856716693,
+        "explained": -0.398546132392387,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.871472818782422,
+        "flag": false,
+        "sector": 69
+       },
+       {
+        "epoch": 3205.289379014356,
+        "dip": 0.0004651865129663439,
+        "dipError": 3.382489367972756e-05,
+        "centroidDip": -9.65037235196593e-06,
+        "explained": -0.02074516797666516,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.0940350423961718,
+        "flag": false,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00037209769054048417,
+       "chi2": 37026.337572092576,
+       "dof": 41,
+       "p": 0.0,
+       "missing": 27,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 18,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "370221017",
+   "tmag": 10.0264,
+   "sectors": 33,
+   "nullSnr": 7.707556768761525,
+   "signals": [
+    {
+     "period": 243.78547873754346,
+     "epoch": 3080.5951170550097,
+     "durationHours": 9.72,
+     "depth": 0.0003118264466351437,
+     "snr": 9.485620337883153,
+     "events": 2,
+     "nullSnr": 7.707556768761525,
+     "status": "rejected",
+     "reasons": [
+      "SNR 9.5 < 10.0",
+      "SNR < 1.5 x null (7.7)",
+      "event check: 3/5 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 243.78547873754346,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 243.78547873754346,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1374.0967658922054,
+        "dip": 0.00018511714594401406,
+        "dipError": 4.918973265020703e-05,
+        "centroidDip": 8.566313190924047e-06,
+        "explained": 0.04627509325103144,
+        "qualityFraction": 0.05263157894736842,
+        "gapEdgeDays": 5.480961946385378,
+        "flag": false,
+        "sector": 2
+       },
+       {
+        "epoch": 1617.882244629749,
+        "dip": -6.292667369786396e-05,
+        "dipError": 5.177458606338262e-05,
+        "centroidDip": -8.859537725091069e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.9751621807515676,
+        "flag": true,
+        "sector": 11
+       },
+       {
+        "epoch": 2105.453202104836,
+        "dip": 0.00010633290852107334,
+        "dipError": 6.633603890106477e-05,
+        "centroidDip": 2.2093545061700398e-05,
+        "explained": 0.20777711593698991,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.1224726134955745,
+        "flag": false,
+        "sector": 29
+       },
+       {
+        "epoch": 2349.2386808423794,
+        "dip": 0.0004511379368795193,
+        "dipError": 6.017885707640649e-05,
+        "centroidDip": 3.280709485816823e-05,
+        "explained": 0.07272076271193677,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.22077120332642153,
+        "flag": true,
+        "sector": 38
+       },
+       {
+        "epoch": 3080.5951170550097,
+        "dip": 0.0018511900161687727,
+        "dipError": 8.12356918586892e-05,
+        "centroidDip": 6.6352573933805835e-06,
+        "explained": 0.003584319997097288,
+        "qualityFraction": 0.4540229885057471,
+        "gapEdgeDays": 0.017380831190166646,
+        "flag": true,
+        "sector": 65
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0003346295841397798,
+       "chi2": 432.3101121519393,
+       "dof": 4,
+       "p": 2.8961553672213374e-92,
+       "missing": 3,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 3,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 98.56957161266972,
+     "epoch": 3094.3190937443264,
+     "durationHours": 8.64,
+     "depth": 0.00019960935774759458,
+     "snr": 6.345311036294359,
+     "events": 2,
+     "nullSnr": 7.707556768761525,
+     "status": "rejected",
+     "reasons": [
+      "SNR 6.3 < 10.0",
+      "SNR < 1.5 x null (7.7)",
+      "event check: 5/7 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 98.56957161266972,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 98.56957161266972,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1615.7755195542807,
+        "dip": -8.310013325910164e-05,
+        "dipError": 9.874578746236317e-05,
+        "centroidDip": -6.684837440480706e-05,
+        "explained": null,
+        "qualityFraction": 0.8235294117647058,
+        "gapEdgeDays": 0.13156289471680793,
+        "flag": true,
+        "sector": 11
+       },
+       {
+        "epoch": 2108.623377617629,
+        "dip": 2.827610587875461e-05,
+        "dipError": 6.429273729107287e-05,
+        "centroidDip": -6.1543319296033574e-06,
+        "explained": -0.21765132568086204,
+        "qualityFraction": 0.07692307692307693,
+        "gapEdgeDays": 4.123877333769997,
+        "flag": false,
+        "sector": 29
+       },
+       {
+        "epoch": 2207.192949230299,
+        "dip": -5.7377796700723354e-05,
+        "dipError": 6.573239220401163e-05,
+        "centroidDip": 1.010749018634098e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.45394074424712,
+        "flag": true,
+        "sector": 33
+       },
+       {
+        "epoch": 2305.7625208429686,
+        "dip": -0.0001857441472958315,
+        "dipError": 6.482093160115808e-05,
+        "centroidDip": -0.00026688811036695,
+        "explained": null,
+        "qualityFraction": 0.019230769230769232,
+        "gapEdgeDays": 0.22000943032071518,
+        "flag": true,
+        "sector": 36
+       },
+       {
+        "epoch": 2995.7495221316567,
+        "dip": 0.0006959946778123277,
+        "dipError": 6.019785957692979e-05,
+        "centroidDip": 0.00014689466582033564,
+        "explained": 0.21105716825602686,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.172046756522377,
+        "flag": false,
+        "sector": 62
+       },
+       {
+        "epoch": 3094.3190937443264,
+        "dip": 0.0012944715697987823,
+        "dipError": 5.942564376683718e-05,
+        "centroidDip": -2.2119784224949807e-05,
+        "explained": -0.01708788724374085,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.21025155391180306,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3192.888665356996,
+        "dip": -2.330205352340673e-05,
+        "dipError": 6.35398181699424e-05,
+        "centroidDip": 7.633320402007339e-07,
+        "explained": null,
+        "qualityFraction": 0.2064516129032258,
+        "gapEdgeDays": 0.10366963670639961,
+        "flag": true,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00030460477401566,
+       "chi2": 467.8068482468502,
+       "dof": 6,
+       "p": 7.20759166822964e-98,
+       "missing": 5,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 5,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "55400261",
+   "tmag": 8.4212,
+   "sectors": 34,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "55399514",
+   "tmag": 9.1279,
+   "sectors": 34,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "294979328",
+   "tmag": 10.0232,
+   "sectors": 33,
+   "nullSnr": 4.211117703836591,
+   "signals": [
+    {
+     "period": 217.10012140105235,
+     "epoch": 3082.3983213738334,
+     "durationHours": 8.64,
+     "depth": 0.0004625274189804128,
+     "snr": 11.026849217734743,
+     "events": 2,
+     "nullSnr": 4.211117703836591,
+     "status": "rejected",
+     "reasons": [
+      "event check: 2/4 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 217.10012140105235,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 217.10012140105235,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1345.5973501654146,
+        "dip": 6.794749405081227e-05,
+        "dipError": 5.968636995328604e-05,
+        "centroidDip": -1.4587878230282235e-05,
+        "explained": -0.21469339574721,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.919008635236423,
+        "flag": false,
+        "sector": 1
+       },
+       {
+        "epoch": 1562.697471566467,
+        "dip": 0.0002888960857131903,
+        "dipError": 7.420353205489543e-05,
+        "centroidDip": -4.7380208465855245e-05,
+        "explained": -0.16400432823064717,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.728893941985689,
+        "flag": false,
+        "sector": 9
+       },
+       {
+        "epoch": 2213.997835769624,
+        "dip": -3.451226589341722e-05,
+        "dipError": 0.00021094198014885785,
+        "centroidDip": -0.00023125415724138337,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.14037966032401528,
+        "flag": true,
+        "sector": 33
+       },
+       {
+        "epoch": 3082.3983213738334,
+        "dip": 0.0016319702685411144,
+        "dipError": 7.258629772557062e-05,
+        "centroidDip": 5.3410540009919626e-05,
+        "explained": 0.032727642800542876,
+        "qualityFraction": 0.08333333333333333,
+        "gapEdgeDays": 0.1497871033488991,
+        "flag": true,
+        "sector": 65
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0005640596845329089,
+       "chi2": 307.3435414703215,
+       "dof": 3,
+       "p": 2.560685714772906e-66,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 222.80993194738963,
+     "epoch": 3119.3720457304953,
+     "durationHours": 6.48,
+     "depth": 0.0003687398604188724,
+     "snr": 7.6767074850247035,
+     "events": 2,
+     "nullSnr": 4.211117703836591,
+     "status": "rejected",
+     "reasons": [
+      "SNR 7.7 < 10.0"
+     ],
+     "aliases": [
+      {
+       "period": 222.80993194738963,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 222.80993194738963,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1336.8925901513783,
+        "dip": 0.00024225205106058017,
+        "dipError": 8.982603118677562e-05,
+        "centroidDip": 3.85723694201753e-06,
+        "explained": 0.015922411905825093,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.6190833685286634,
+        "flag": false,
+        "sector": 1
+       },
+       {
+        "epoch": 1559.702522098768,
+        "dip": 0.00042605062076351695,
+        "dipError": 7.948390366172639e-05,
+        "centroidDip": 6.246524119453089e-05,
+        "explained": 0.14661459965153475,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.7339444742867727,
+        "flag": false,
+        "sector": 9
+       },
+       {
+        "epoch": 3119.3720457304953,
+        "dip": 0.0005171229176397598,
+        "dipError": 8.699219650196059e-05,
+        "centroidDip": 1.5331645674505923e-05,
+        "explained": 0.02964797179069583,
+        "qualityFraction": 0.017699115044247787,
+        "gapEdgeDays": 3.119997328265981,
+        "flag": false,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0004001198951712523,
+       "chi2": 5.004162113245357,
+       "dof": 2,
+       "p": 0.08191435271737298,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 0,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 72.87170776365575,
+     "epoch": 2987.7384584481897,
+     "durationHours": 1.62,
+     "depth": 0.00041400036236152884,
+     "snr": 6.577638879989155,
+     "events": 2,
+     "nullSnr": 4.211117703836591,
+     "status": "rejected",
+     "reasons": [
+      "SNR 6.6 < 10.0"
+     ],
+     "aliases": [
+      {
+       "period": 72.8717077636558,
+       "weight": 0.8201766244734584
+      },
+      {
+       "period": 109.3075616454837,
+       "weight": 0.1742715469278119
+      },
+      {
+       "period": 218.6151232909674,
+       "weight": 0.005551828598729779
+      }
+     ],
+     "mostProbable": 72.8717077636558,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1603.1760109387305,
+        "dip": 0.0002686702790099861,
+        "dipError": 0.00018263021658531848,
+        "centroidDip": -2.486611951064146e-05,
+        "explained": -0.09255255029424829,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.8112877839255361,
+        "flag": false,
+        "sector": 11
+       },
+       {
+        "epoch": 1676.0477187023862,
+        "dip": 2.7021333341346196e-05,
+        "dipError": 0.000146495854265674,
+        "centroidDip": 9.782711021406917e-06,
+        "explained": 0.36203657672355055,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 6.265588166295174,
+        "flag": false,
+        "sector": 13
+       },
+       {
+        "epoch": 2040.406257520665,
+        "dip": -8.999318347166697e-05,
+        "dipError": 0.00017361968955304007,
+        "centroidDip": 3.486262071883496e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.117331693285678,
+        "flag": true,
+        "sector": 27
+       },
+       {
+        "epoch": 2331.893088575288,
+        "dip": 0.00012675655783645363,
+        "dipError": 0.00017428135328544913,
+        "centroidDip": 3.373183094899514e-05,
+        "explained": 0.26611507542290075,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.6796457658442705,
+        "flag": false,
+        "sector": 37
+       },
+       {
+        "epoch": 2987.7384584481897,
+        "dip": 0.001218326138113217,
+        "dipError": 0.00019282205420872913,
+        "centroidDip": -9.334876012923386e-05,
+        "explained": -0.07662050185822994,
+        "qualityFraction": 0.3793103448275862,
+        "gapEdgeDays": 0.007236074073261989,
+        "flag": true,
+        "sector": 61
+       },
+       {
+        "epoch": 3060.6101662118454,
+        "dip": 0.0005157767498931499,
+        "dipError": 0.00014633031963365864,
+        "centroidDip": -1.8621304284159091e-07,
+        "explained": -0.00036103419334075734,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 7.418304436182552,
+        "flag": false,
+        "sector": 64
+       },
+       {
+        "epoch": 3133.481873975501,
+        "dip": 0.0003127344374234655,
+        "dipError": 0.00014165710703413023,
+        "centroidDip": 9.480367128784485e-06,
+        "explained": 0.03031443293194912,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.0496503197950915,
+        "flag": false,
+        "sector": 67
+       },
+       {
+        "epoch": 3206.353581739157,
+        "dip": 0.0007374461628476409,
+        "dipError": 0.00014742196217712417,
+        "centroidDip": -1.7649474613706893e-05,
+        "explained": -0.0239332381167374,
+        "qualityFraction": 0.034482758620689655,
+        "gapEdgeDays": 0.029938391976884304,
+        "flag": true,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00037445390654585673,
+       "chi2": 41.47456475577455,
+       "dof": 7,
+       "p": 6.562891601019259e-07,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 3,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "30192406",
+   "tmag": 9.0729,
+   "sectors": 33,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "55452503",
+   "tmag": 9.4744,
+   "sectors": 34,
+   "nullSnr": 16.956628636077298,
+   "signals": [
+    {
+     "period": 289.9767879147081,
+     "epoch": 2389.6494236030817,
+     "durationHours": 2.88,
+     "depth": 0.0017408644620716313,
+     "snr": 15.221387981650855,
+     "events": 2,
+     "nullSnr": 16.956628636077298,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (17.0)"
+     ],
+     "aliases": [
+      {
+       "period": 289.9767879147081,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 289.9767879147081,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1519.7190598589573,
+        "dip": 0.00025752443565482864,
+        "dipError": 0.00015849874898581757,
+        "centroidDip": -0.0001614799102657417,
+        "explained": -0.6270469435458946,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.3753308592461053,
+        "flag": false,
+        "sector": 8
+       },
+       {
+        "epoch": 2389.6494236030817,
+        "dip": 0.0027915701377217834,
+        "dipError": 0.00011494237375526147,
+        "centroidDip": 0.0003735005088038498,
+        "explained": 0.13379585336468233,
+        "qualityFraction": 0.17647058823529413,
+        "gapEdgeDays": 0.06250087479929789,
+        "flag": true,
+        "sector": 39
+       },
+       {
+        "epoch": 2969.602999432498,
+        "dip": 0.0029214099808547427,
+        "dipError": 0.00013019731862520424,
+        "centroidDip": 0.0013107931309074125,
+        "explained": 0.4486851005157113,
+        "qualityFraction": 0.038461538461538464,
+        "gapEdgeDays": 5.323453447500469,
+        "flag": false,
+        "sector": 61
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.002257376897858775,
+       "chi2": 206.81166604639503,
+       "dof": 2,
+       "p": 1.2342903154323461e-45,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 166.44178154840043,
+     "epoch": 3140.513418252327,
+     "durationHours": 2.16,
+     "depth": 0.0012263255520321525,
+     "snr": 10.370675936630372,
+     "events": 2,
+     "nullSnr": 16.956628636077298,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (17.0)",
+      "event check: 1/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 166.44178154840043,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 166.44178154840043,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2974.0716367039267,
+        "dip": 0.0002835259855693419,
+        "dipError": 0.00012809656096103637,
+        "centroidDip": 0.00013379893416580734,
+        "explained": 0.47191065713828245,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.8548161760718358,
+        "flag": false,
+        "sector": 61
+       },
+       {
+        "epoch": 3140.513418252327,
+        "dip": 0.0016562184631381887,
+        "dipError": 0.00011823011665172791,
+        "centroidDip": -6.362477946296328e-05,
+        "explained": -0.03841569266315724,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.046935625376590906,
+        "flag": true,
+        "sector": 67
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0010247664006093101,
+       "chi2": 62.00938208762366,
+       "dof": 1,
+       "p": 3.4182482480549844e-15,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 181.33815029568336,
+     "epoch": 3107.6774747925692,
+     "durationHours": 2.16,
+     "depth": 0.0030701403155640196,
+     "snr": 20.168419090183583,
+     "events": 2,
+     "nullSnr": 16.956628636077298,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (17.0)",
+      "event check: 1/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 181.33815029568336,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 181.33815029568336,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2382.324873609836,
+        "dip": 0.0012624575578932663,
+        "dipError": 0.00023386977989763418,
+        "centroidDip": 0.00011132228948711767,
+        "explained": 0.08817903524050932,
+        "qualityFraction": 0.07692307692307693,
+        "gapEdgeDays": 6.4603521028016075,
+        "flag": false,
+        "sector": 39
+       },
+       {
+        "epoch": 3107.6774747925692,
+        "dip": 0.0016326206017285138,
+        "dipError": 0.0001517154847180419,
+        "centroidDip": 3.4349187950259794e-06,
+        "explained": 0.0021039295911060465,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.043213567204020364,
+        "flag": true,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0015229826057945183,
+       "chi2": 1.7631705702733682,
+       "dof": 1,
+       "p": 0.18422953811212128,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "55651876",
+   "tmag": 9.9971,
+   "sectors": 33,
+   "nullSnr": 10.326455134966519,
+   "signals": [
+    {
+     "period": 182.0872017828926,
+     "epoch": 3096.495584245369,
+     "durationHours": 6.48,
+     "depth": 0.00038384162178245544,
+     "snr": 7.799962425613651,
+     "events": 2,
+     "nullSnr": 10.326455134966519,
+     "status": "rejected",
+     "reasons": [
+      "SNR 7.8 < 10.0",
+      "SNR < 1.5 x null (10.3)"
+     ],
+     "aliases": [
+      {
+       "period": 182.0872017828926,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 182.0872017828926,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1457.7107681993357,
+        "dip": 0.00018142551965968305,
+        "dipError": 9.768987645051521e-05,
+        "centroidDip": 6.29201446674073e-06,
+        "explained": 0.0346809780594442,
+        "qualityFraction": 0.07692307692307693,
+        "gapEdgeDays": 5.904980507893015,
+        "flag": false,
+        "sector": 5
+       },
+       {
+        "epoch": 2368.1467771137986,
+        "dip": 0.00039262807486481553,
+        "dipError": 8.15066232283907e-05,
+        "centroidDip": -3.986079290296922e-07,
+        "explained": -0.0010152303274974302,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.1508444136143225,
+        "flag": false,
+        "sector": 39
+       },
+       {
+        "epoch": 3096.495584245369,
+        "dip": 0.0009710897225965976,
+        "dipError": 0.00010496316043715853,
+        "centroidDip": -2.48714511062208e-05,
+        "explained": -0.025611898187653564,
+        "qualityFraction": 0.3163265306122449,
+        "gapEdgeDays": 0.09027850576285346,
+        "flag": true,
+        "sector": 65
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.000480394352020183,
+       "chi2": 32.380431085037,
+       "dof": 2,
+       "p": 9.304193396977608e-08,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "30469454",
+   "tmag": 9.336,
+   "sectors": 33,
+   "nullSnr": 7.321730521920682,
+   "signals": [
+    {
+     "period": 133.21755954164112,
+     "epoch": 3120.965149432266,
+     "durationHours": 9.18,
+     "depth": 0.00011818332745946786,
+     "snr": 4.359088662951947,
+     "events": 2,
+     "nullSnr": 7.321730521920682,
+     "status": "rejected",
+     "reasons": [
+      "SNR 4.4 < 10.0",
+      "SNR < 1.5 x null (7.3)"
+     ],
+     "aliases": [
+      {
+       "period": 44.405853180547034,
+       "weight": 0.8693224306939424
+      },
+      {
+       "period": 133.2175595416411,
+       "weight": 0.13067756930605762
+      }
+     ],
+     "mostProbable": 44.405853180547034,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1389.1368753909314,
+        "dip": 7.217415622986829e-05,
+        "dipError": 5.573184322010031e-05,
+        "centroidDip": -4.0265595931248164e-05,
+        "explained": -0.5578949312965407,
+        "qualityFraction": 0.05263157894736842,
+        "gapEdgeDays": 3.166943631865024,
+        "flag": false,
+        "sector": 3
+       },
+       {
+        "epoch": 1522.3544349325725,
+        "dip": -3.848135421760136e-05,
+        "dipError": 4.606801039640568e-05,
+        "centroidDip": -6.7687080880457345e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.031458136199035,
+        "flag": true,
+        "sector": 8
+       },
+       {
+        "epoch": 2055.2246730991374,
+        "dip": 5.6779180708745954e-05,
+        "dipError": 4.755250011113669e-05,
+        "centroidDip": 1.9664259321265643e-05,
+        "explained": 0.34632869083009976,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.9391976495267045,
+        "flag": false,
+        "sector": 27
+       },
+       {
+        "epoch": 2188.4422326407785,
+        "dip": 1.770126545600077e-07,
+        "dipError": 4.722304098492629e-05,
+        "centroidDip": -0.00016269227766554432,
+        "explained": -919.0996997923178,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.2231137713843054,
+        "flag": false,
+        "sector": 32
+       },
+       {
+        "epoch": 3120.965149432266,
+        "dip": 0.00033002474553812114,
+        "dipError": 4.321470796864566e-05,
+        "centroidDip": -8.992134607513429e-06,
+        "explained": -0.02724684960472077,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.526632098972641,
+        "flag": false,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 9.327904388901669e-05,
+       "chi2": 42.812282654062884,
+       "dof": 4,
+       "p": 1.1318738171176423e-08,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "38811249",
+   "tmag": 9.5468,
+   "sectors": 33,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "38943958",
+   "tmag": 10.4486,
+   "sectors": 34,
+   "nullSnr": 29.137614379402397,
+   "signals": [
+    {
+     "period": 174.19074399872628,
+     "epoch": 3178.095310131649,
+     "durationHours": 12.96,
+     "depth": 0.0006730200506270934,
+     "snr": 10.73725385510339,
+     "events": 3,
+     "nullSnr": 29.137614379402397,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (29.1)"
+     ],
+     "aliases": [
+      {
+       "period": 174.19074399872628,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 174.19074399872628,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1436.1878701443864,
+        "dip": 0.0026227838241612055,
+        "dipError": 8.366956136446964e-05,
+        "centroidDip": 0.0016423128427135707,
+        "explained": 0.6261716377783442,
+        "qualityFraction": 0.11538461538461539,
+        "gapEdgeDays": 0.19882548214377493,
+        "flag": true,
+        "sector": 4
+       },
+       {
+        "epoch": 3003.904566132923,
+        "dip": 0.0007857506314039057,
+        "dipError": 5.9632953352496543e-05,
+        "centroidDip": -1.3339177753228927e-05,
+        "explained": -0.016976350027738105,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.6172585639947101,
+        "flag": false,
+        "sector": 62
+       },
+       {
+        "epoch": 3178.095310131649,
+        "dip": 0.0029335408257271886,
+        "dipError": 9.216221851204857e-05,
+        "centroidDip": -2.6636965430733398e-06,
+        "explained": -0.0009080141376294098,
+        "qualityFraction": 0.004273504273504274,
+        "gapEdgeDays": 0.9618132570853959,
+        "flag": false,
+        "sector": 68
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0017368192396476343,
+       "chi2": 535.0939612017108,
+       "dof": 2,
+       "p": 6.394736815463276e-117,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 150.91601819885784,
+     "epoch": 1381.407696292856,
+     "durationHours": 4.86,
+     "depth": 0.0005976662059273168,
+     "snr": 8.433024136196842,
+     "events": 2,
+     "nullSnr": 29.137614379402397,
+     "status": "rejected",
+     "reasons": [
+      "SNR 8.4 < 10.0",
+      "SNR < 1.5 x null (29.1)",
+      "event check: 3/4 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 150.91601819885784,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 150.91601819885784,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1381.407696292856,
+        "dip": 0.0007458221756986657,
+        "dipError": 0.00010967352548021725,
+        "centroidDip": 1.03299932313938e-05,
+        "explained": 0.013850477456931267,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.08333345230676059,
+        "flag": true,
+        "sector": 2
+       },
+       {
+        "epoch": 2286.903805486003,
+        "dip": 0.00015097770578808312,
+        "dipError": 9.905206631723703e-05,
+        "centroidDip": -1.75770754325284e-06,
+        "explained": -0.011642166199822983,
+        "qualityFraction": 0.10344827586206896,
+        "gapEdgeDays": 4.345417574252679,
+        "flag": false,
+        "sector": 36
+       },
+       {
+        "epoch": 3041.483896480292,
+        "dip": -0.00013660367617643774,
+        "dipError": 0.00010617876235497856,
+        "centroidDip": -0.0008288093009144608,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.3680941168854588,
+        "flag": true,
+        "sector": 64
+       },
+       {
+        "epoch": 3192.3999146791502,
+        "dip": 0.000288209287121217,
+        "dipError": 9.661239024234112e-05,
+        "centroidDip": 4.765743349879642e-07,
+        "explained": 0.0016535703611366395,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.3101114302062342,
+        "flag": true,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0002524427791082444,
+       "chi2": 34.849351824992866,
+       "dof": 3,
+       "p": 1.3108771712129252e-07,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 3,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 140.20099726767052,
+     "epoch": 1412.7726979299762,
+     "durationHours": 10.799999999999999,
+     "depth": 0.00047036449164996474,
+     "snr": 8.176246871134676,
+     "events": 3,
+     "nullSnr": 29.137614379402397,
+     "status": "rejected",
+     "reasons": [
+      "SNR 8.2 < 10.0",
+      "SNR < 1.5 x null (29.1)",
+      "event check: 2/4 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 140.20099726767052,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 140.20099726767052,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1412.7726979299762,
+        "dip": 0.00021468835606814802,
+        "dipError": 0.00013450581387642078,
+        "centroidDip": -1.1345286703770046e-05,
+        "explained": -0.05284537508950294,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.823328335115093,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 1552.9736951976467,
+        "dip": 0.0007595415337575702,
+        "dipError": 6.9090676801658e-05,
+        "centroidDip": 0.0003914079340630124,
+        "explained": 0.5153213045857498,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.5572096684904864,
+        "flag": true,
+        "sector": 9
+       },
+       {
+        "epoch": 2253.9786815359994,
+        "dip": 0.00021569328348146599,
+        "dipError": 0.00011066501460198364,
+        "centroidDip": -6.154606816352167e-06,
+        "explained": -0.028534067992344408,
+        "qualityFraction": 0.022727272727272728,
+        "gapEdgeDays": 0.08000969842760242,
+        "flag": true,
+        "sector": 34
+       },
+       {
+        "epoch": 3095.1846651420224,
+        "dip": 0.0008249046390292688,
+        "dipError": 8.140290732799115e-05,
+        "centroidDip": -4.2490471222449636e-06,
+        "explained": -0.005150955542261414,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.4014072824757022,
+        "flag": false,
+        "sector": 65
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0006295274795032548,
+       "chi2": 32.79786937166785,
+       "dof": 3,
+       "p": 3.552868114747827e-07,
+       "missing": 2,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "55605074",
+   "tmag": 10.4304,
+   "sectors": 32,
+   "nullSnr": 11.841463850752929,
+   "signals": [
+    {
+     "period": 105.35728509830862,
+     "epoch": 3006.9141653898164,
+     "durationHours": 11.52,
+     "depth": 0.0003299664388305641,
+     "snr": 10.098393902119174,
+     "events": 3,
+     "nullSnr": 11.841463850752929,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (11.8)"
+     ],
+     "aliases": [
+      {
+       "period": 105.35728509830862,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 105.35728509830862,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1426.5548889151871,
+        "dip": -1.8679628294607817e-05,
+        "dipError": 6.334873263216037e-05,
+        "centroidDip": -0.0002010885854766935,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.9806111207417416,
+        "flag": true,
+        "sector": 4
+       },
+       {
+        "epoch": 1637.2694591118043,
+        "dip": 0.00013096890307219797,
+        "dipError": 6.780013903514702e-05,
+        "centroidDip": 2.2990266827391624e-06,
+        "explained": 0.01755398899135469,
+        "qualityFraction": 0.043478260869565216,
+        "gapEdgeDays": 1.6991849792132143,
+        "flag": false,
+        "sector": 12
+       },
+       {
+        "epoch": 2164.0558846033473,
+        "dip": 2.5030879339635347e-05,
+        "dipError": 6.940722550563956e-05,
+        "centroidDip": 2.3265958247484497e-06,
+        "explained": 0.09294902480970306,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.190276560805614,
+        "flag": false,
+        "sector": 31
+       },
+       {
+        "epoch": 2374.7704547999647,
+        "dip": 0.0017183622238985204,
+        "dipError": 9.444088029535858e-05,
+        "centroidDip": 0.00038586083767620463,
+        "explained": 0.2245515132431077,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.07986192868656872,
+        "flag": true,
+        "sector": 39
+       },
+       {
+        "epoch": 3006.9141653898164,
+        "dip": 0.0008804363769241395,
+        "dipError": 6.803787031905756e-05,
+        "centroidDip": -1.9317189758926696e-05,
+        "explained": -0.02194047209454535,
+        "qualityFraction": 0.01932367149758454,
+        "gapEdgeDays": 3.7956799449671053,
+        "flag": false,
+        "sector": 62
+       },
+       {
+        "epoch": 3112.271450488125,
+        "dip": 0.001147131569006294,
+        "dipError": 7.627852242181099e-05,
+        "centroidDip": 8.088403010965802e-05,
+        "explained": 0.07050981098857217,
+        "qualityFraction": 0.02127659574468085,
+        "gapEdgeDays": 0.6667702590229965,
+        "flag": false,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0005186352965229677,
+       "chi2": 412.75613823279514,
+       "dof": 5,
+       "p": 5.280258906356219e-87,
+       "missing": 3,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 38.28199092114718,
+     "epoch": 3134.8538325948816,
+     "durationHours": 9.72,
+     "depth": 5.527236810538387e-05,
+     "snr": 2.9403473554073174,
+     "events": 2,
+     "nullSnr": 11.841463850752929,
+     "status": "rejected",
+     "reasons": [
+      "SNR 2.9 < 10.0",
+      "SNR < 1.5 x null (11.8)"
+     ],
+     "aliases": [
+      {
+       "period": 12.760663640382367,
+       "weight": 0.8712607600859384
+      },
+      {
+       "period": 38.2819909211471,
+       "weight": 0.1287392399140616
+      }
+     ],
+     "mostProbable": 12.760663640382367,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1335.6002593009644,
+        "dip": -0.00022477908491035634,
+        "dipError": 6.024364319558544e-05,
+        "centroidDip": -4.786356093047004e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.9110424468160545,
+        "flag": true,
+        "sector": 1
+       },
+       {
+        "epoch": 1373.8822502221115,
+        "dip": 2.227009165522519e-05,
+        "dipError": 7.261672197678646e-05,
+        "centroidDip": -1.4296708313527555e-05,
+        "explained": -0.6419689929822604,
+        "qualityFraction": 0.05263157894736842,
+        "gapEdgeDays": 5.2664483223964,
+        "flag": false,
+        "sector": 2
+       },
+       {
+        "epoch": 1412.1642411432588,
+        "dip": 7.406384952269527e-05,
+        "dipError": 5.574038637407386e-05,
+        "centroidDip": 7.909823555651648e-06,
+        "explained": 0.10679735939498869,
+        "qualityFraction": 0.1,
+        "gapEdgeDays": 1.214928024380697,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 1488.728222985553,
+        "dip": 0.00017472061990012804,
+        "dipError": 6.589507472002177e-05,
+        "centroidDip": -1.6353175807570023e-06,
+        "explained": -0.009359614118194895,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.3036864445055016,
+        "flag": false,
+        "sector": 6
+       },
+       {
+        "epoch": 1527.0102139067003,
+        "dip": 0.00015356551812733272,
+        "dipError": 7.534361842651243e-05,
+        "centroidDip": -4.407087150539788e-05,
+        "explained": -0.28698416182762726,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.0419572107030035,
+        "flag": false,
+        "sector": 8
+       },
+       {
+        "epoch": 1565.2922048278474,
+        "dip": 3.6258762308592326e-06,
+        "dipError": 6.924020501701193e-05,
+        "centroidDip": -2.1422984055905795e-05,
+        "explained": -5.908360542916033,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.1554142192374,
+        "flag": false,
+        "sector": 9
+       },
+       {
+        "epoch": 1603.5741957489945,
+        "dip": -9.276984999844887e-05,
+        "dipError": 7.842363691678321e-05,
+        "centroidDip": -3.288245727220442e-05,
+        "explained": null,
+        "qualityFraction": 0.05263157894736842,
+        "gapEdgeDays": 2.2099589045863013,
+        "flag": true,
+        "sector": 11
+       },
+       {
+        "epoch": 1680.138177591289,
+        "dip": 1.4220859739559597e-05,
+        "dipError": 6.5339709062439e-05,
+        "centroidDip": -3.1624482154323636e-05,
+        "explained": -2.223809441446823,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.2060131539360555,
+        "flag": false,
+        "sector": 13
+       },
+       {
+        "epoch": 2062.9580868027606,
+        "dip": 1.930788332313609e-05,
+        "dipError": 8.032364671545099e-05,
+        "centroidDip": -3.235972427666481e-05,
+        "explained": -1.6759850748574328,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.099974011382983,
+        "flag": false,
+        "sector": 28
+       },
+       {
+        "epoch": 2139.522068645055,
+        "dip": 5.898940967833243e-05,
+        "dipError": 6.783738152341825e-05,
+        "centroidDip": -1.1871318938783038e-05,
+        "explained": -0.20124491842717196,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.267203572240305,
+        "flag": false,
+        "sector": 30
+       },
+       {
+        "epoch": 2177.8040595662023,
+        "dip": -6.13980182630888e-05,
+        "dipError": 7.986282008241042e-05,
+        "centroidDip": -7.244830518373386e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.5635566370710876,
+        "flag": true,
+        "sector": 32
+       },
+       {
+        "epoch": 2216.0860504873494,
+        "dip": 4.239189304870682e-06,
+        "dipError": 7.720718555807507e-05,
+        "centroidDip": 2.9941087298308973e-05,
+        "explained": 7.062927636637434,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.6446659116927549,
+        "flag": true,
+        "sector": 33
+       },
+       {
+        "epoch": 2292.6500323296436,
+        "dip": 0.0005265868743448651,
+        "dipError": 7.149436548680058e-05,
+        "centroidDip": 6.837015238267402e-05,
+        "explained": 0.12983641581977218,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.20007614911037308,
+        "flag": true,
+        "sector": 36
+       },
+       {
+        "epoch": 2369.2140141719383,
+        "dip": 1.3685208992044362e-05,
+        "dipError": 8.400809759732473e-05,
+        "centroidDip": -2.8467017123817887e-05,
+        "explained": -2.0801302442926994,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.9054523507907106,
+        "flag": false,
+        "sector": 39
+       },
+       {
+        "epoch": 2981.725868910293,
+        "dip": 4.290561398411553e-06,
+        "dipError": 7.632656282297316e-05,
+        "centroidDip": -2.7684517047189712e-05,
+        "explained": -6.452422999339677,
+        "qualityFraction": 0.26285714285714284,
+        "gapEdgeDays": 4.651024215821053,
+        "flag": false,
+        "sector": 61
+       },
+       {
+        "epoch": 3020.0078598314403,
+        "dip": -2.2757574283046142e-05,
+        "dipError": 7.309568281352057e-05,
+        "centroidDip": 4.726980488308339e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.667278374451598,
+        "flag": true,
+        "sector": 63
+       },
+       {
+        "epoch": 3096.5718416737345,
+        "dip": 0.00040219064253298317,
+        "dipError": 0.0001273521211735716,
+        "centroidDip": 1.7797640949412213e-07,
+        "explained": 0.0004425175294313977,
+        "qualityFraction": 0.32978723404255317,
+        "gapEdgeDays": 0.014158095553739258,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3134.8538325948816,
+        "dip": 0.0005656508356054138,
+        "dipError": 7.103073077422073e-05,
+        "centroidDip": 2.831892372246944e-05,
+        "explained": 0.05006431872793013,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.434032856779595,
+        "flag": true,
+        "sector": 67
+       },
+       {
+        "epoch": 3173.1358235160287,
+        "dip": -1.8007802620337897e-05,
+        "dipError": 7.246869261418359e-05,
+        "centroidDip": -2.527457483486495e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.581313394947301,
+        "flag": true,
+        "sector": 68
+       }
+      ],
+      "consistency": {
+       "meanDip": 7.25490748753374e-05,
+       "chi2": 138.48162373045722,
+       "dof": 18,
+       "p": 1.2557472481885242e-20,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 9,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "140633209",
+   "tmag": 10.4332,
+   "sectors": 33,
+   "nullSnr": 43.51545758859591,
+   "signals": [
+    {
+     "period": 190.9613329517066,
+     "epoch": 1436.3648936215745,
+     "durationHours": 1.44,
+     "depth": 0.007244723706384963,
+     "snr": 28.145981901464737,
+     "events": 2,
+     "nullSnr": 43.51545758859591,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (43.5)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 190.9613329517066,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 190.9613329517066,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1436.3648936215745,
+        "dip": 0.010820748704585326,
+        "dipError": 0.0002397923764272844,
+        "centroidDip": 0.002529471193017883,
+        "explained": 0.23376119916231045,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.02083296774981136,
+        "flag": true,
+        "sector": 4
+       },
+       {
+        "epoch": 3155.016890186934,
+        "dip": 0.003145024686978876,
+        "dipError": 0.0002427015036881246,
+        "centroidDip": -0.0015125304313665295,
+        "explained": -0.480927999588923,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.03125010584926713,
+        "flag": true,
+        "sector": 68
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0070291646843391575,
+       "chi2": 506.13840481355624,
+       "dof": 1,
+       "p": 4.389281284923269e-112,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 272.34863816138915,
+     "epoch": 3097.692843603409,
+     "durationHours": 2.16,
+     "depth": 0.006979644176232086,
+     "snr": 24.39200722289999,
+     "events": 2,
+     "nullSnr": 43.51545758859591,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (43.5)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 272.34863816138915,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 272.34863816138915,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1463.601014635074,
+        "dip": 0.010774253618416005,
+        "dipError": 0.00020168500422722117,
+        "centroidDip": 0.00598559737376074,
+        "explained": 0.5555463594740145,
+        "qualityFraction": 0.25,
+        "gapEdgeDays": 0.03433302911116698,
+        "flag": true,
+        "sector": 5
+       },
+       {
+        "epoch": 3097.692843603409,
+        "dip": 0.005845657361124779,
+        "dipError": 0.00020209195213298305,
+        "centroidDip": -0.0006476074751678494,
+        "explained": -0.11078437122822428,
+        "qualityFraction": 0.06666666666666667,
+        "gapEdgeDays": 0.017750502785474964,
+        "flag": true,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.008314922786334378,
+       "chi2": 297.9840237656929,
+       "dof": 1,
+       "p": 9.057108086620154e-67,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 227.24882502432126,
+     "epoch": 2199.9744595082075,
+     "durationHours": 1.62,
+     "depth": 0.0032403829562791995,
+     "snr": 13.597146848833702,
+     "events": 2,
+     "nullSnr": 43.51545758859591,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (43.5)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 227.24882502432123,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 227.24882502432123,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1518.2279844352438,
+        "dip": 0.0034736142482430696,
+        "dipError": 0.0002645348003468973,
+        "centroidDip": 0.0006693915501197181,
+        "explained": 0.19270750932067132,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.05127052094098872,
+        "flag": true,
+        "sector": 8
+       },
+       {
+        "epoch": 2199.9744595082075,
+        "dip": 0.003190765099988671,
+        "dipError": 0.00022101209760089677,
+        "centroidDip": 0.0012071952796675928,
+        "explained": 0.37834037976405066,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.028554917048495554,
+        "flag": true,
+        "sector": 32
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.003307038163812586,
+       "chi2": 0.6732895885745087,
+       "dof": 1,
+       "p": 0.41190705239437253,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "294872166",
+   "tmag": 10.1618,
+   "sectors": 32,
+   "nullSnr": 14.158044420943881,
+   "signals": [
+    {
+     "period": 290.0105112216974,
+     "epoch": 3178.2531515894234,
+     "durationHours": 10.799999999999999,
+     "depth": 0.0009684181147816738,
+     "snr": 11.89222152550961,
+     "events": 2,
+     "nullSnr": 14.158044420943881,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (14.2)"
+     ],
+     "aliases": [
+      {
+       "period": 217.50788341627305,
+       "weight": 0.6490286782273108
+      },
+      {
+       "period": 290.0105112216974,
+       "weight": 0.35097132177268914
+      }
+     ],
+     "mostProbable": 217.50788341627305,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 3178.2531515894234,
+        "dip": 0.001418321340560904,
+        "dipError": 6.848122712813615e-05,
+        "centroidDip": 3.809179716115826e-06,
+        "explained": 0.002685695834351197,
+        "qualityFraction": 0.005154639175257732,
+        "gapEdgeDays": 1.0100468872910824,
+        "flag": false,
+        "sector": 68
+       }
+      ],
+      "consistency": null,
+      "flagged": 0,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 40.18793875738463,
+     "epoch": 3084.0111556742545,
+     "durationHours": 9.72,
+     "depth": 0.00021144001845932394,
+     "snr": 8.2748558959493,
+     "events": 2,
+     "nullSnr": 14.158044420943881,
+     "status": "rejected",
+     "reasons": [
+      "SNR 8.3 < 10.0",
+      "SNR < 1.5 x null (14.2)",
+      "event check: 8/14 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 40.1879387573847,
+       "weight": 0.8269825351577431
+      },
+      {
+       "period": 80.3758775147694,
+       "weight": 0.17301746484225694
+      }
+     ],
+     "mostProbable": 40.1879387573847,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1436.3056666214848,
+        "dip": 1.6666464296445918e-05,
+        "dipError": 6.546165178957068e-05,
+        "centroidDip": -0.000373773120028682,
+        "explained": -22.426659511003077,
+        "qualityFraction": 0.2631578947368421,
+        "gapEdgeDays": 0.08059717073274442,
+        "flag": true,
+        "sector": 4
+       },
+       {
+        "epoch": 1476.4936053788692,
+        "dip": -0.00018403780052728496,
+        "dipError": 4.08557340929052e-05,
+        "centroidDip": -0.00022342176707075236,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.49630416618219897,
+        "flag": true,
+        "sector": 6
+       },
+       {
+        "epoch": 1677.4332991657925,
+        "dip": 1.6990421820442664e-06,
+        "dipError": 8.526796974869219e-05,
+        "centroidDip": -4.0968314815210594e-05,
+        "explained": -24.11259428881161,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.911351564879396,
+        "flag": false,
+        "sector": 13
+       },
+       {
+        "epoch": 2039.1247479822541,
+        "dip": 9.029101682828584e-05,
+        "dipError": 7.385392786057273e-05,
+        "centroidDip": 3.943759839147635e-06,
+        "explained": 0.04367831903640892,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.8359234536089843,
+        "flag": false,
+        "sector": 27
+       },
+       {
+        "epoch": 2079.3126867396386,
+        "dip": 0.00019303502887143382,
+        "dipError": 5.7483247848461994e-05,
+        "centroidDip": 2.5641072727613364e-05,
+        "explained": 0.1328311906783041,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.148559393350752,
+        "flag": false,
+        "sector": 28
+       },
+       {
+        "epoch": 2119.5006254970235,
+        "dip": -4.495557241917671e-05,
+        "dipError": 5.777899734727869e-05,
+        "centroidDip": -4.310943485990671e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.6073122235461597,
+        "flag": true,
+        "sector": 30
+       },
+       {
+        "epoch": 2159.688564254408,
+        "dip": 0.00017463468408984083,
+        "dipError": 7.345521026081488e-05,
+        "centroidDip": 1.3798104444064367e-05,
+        "explained": 0.07901124863011709,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.8233629357432619,
+        "flag": false,
+        "sector": 31
+       },
+       {
+        "epoch": 2199.876503011793,
+        "dip": 0.0009910204148479253,
+        "dipError": 6.920521221340805e-05,
+        "centroidDip": 0.0010291433901549062,
+        "explained": 1.038468405631009,
+        "qualityFraction": 0.10344827586206896,
+        "gapEdgeDays": 0.15484477243990113,
+        "flag": true,
+        "sector": 32
+       },
+       {
+        "epoch": 2240.0644417691774,
+        "dip": -3.738449765034667e-05,
+        "dipError": 6.865271737713516e-05,
+        "centroidDip": -2.33810247117501e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.8345011111732674,
+        "flag": true,
+        "sector": 34
+       },
+       {
+        "epoch": 3003.635278159485,
+        "dip": 9.103876452294752e-05,
+        "dipError": 7.499492731537261e-05,
+        "centroidDip": 1.9576524144726116e-06,
+        "explained": 0.021503503751735993,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.477577104885313,
+        "flag": true,
+        "sector": 62
+       },
+       {
+        "epoch": 3043.82321691687,
+        "dip": -7.783974823312337e-05,
+        "dipError": 7.059224993529667e-05,
+        "centroidDip": 3.86338867888976e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.7071215958194443,
+        "flag": true,
+        "sector": 64
+       },
+       {
+        "epoch": 3084.0111556742545,
+        "dip": 0.004620676253371768,
+        "dipError": 8.603490357117813e-05,
+        "centroidDip": 0.0001528446977290886,
+        "explained": 0.03307842604587496,
+        "qualityFraction": 0.3275862068965517,
+        "gapEdgeDays": 0.06828810482420522,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3164.387033189024,
+        "dip": 0.000706345984466139,
+        "dipError": 6.932334321638279e-05,
+        "centroidDip": 1.4567025248694655e-05,
+        "explained": 0.020623073633956466,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.994161007209641,
+        "flag": false,
+        "sector": 68
+       },
+       {
+        "epoch": 3204.5749719464084,
+        "dip": 8.179107380534946e-05,
+        "dipError": 6.628049040539932e-05,
+        "centroidDip": -7.358235541740836e-06,
+        "explained": -0.08996379677386725,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.8085999918721427,
+        "flag": false,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.000295110955411907,
+       "chi2": 2948.852959204817,
+       "dof": 13,
+       "p": 0.0,
+       "missing": 7,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 8,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 23.342818944418468,
+     "epoch": 3094.613128114085,
+     "durationHours": 5.76,
+     "depth": 0.00017888025631660674,
+     "snr": 8.072322547567747,
+     "events": 3,
+     "nullSnr": 14.158044420943881,
+     "status": "rejected",
+     "reasons": [
+      "SNR 8.1 < 10.0",
+      "SNR < 1.5 x null (14.2)"
+     ],
+     "aliases": [
+      {
+       "period": 23.342818944418468,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 23.342818944418468,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1343.9017072827,
+        "dip": 0.00012856898655907696,
+        "dipError": 6.985025484641897e-05,
+        "centroidDip": -1.0712434306849561e-05,
+        "explained": -0.0833205160400579,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.223402536445747,
+        "flag": false,
+        "sector": 1
+       },
+       {
+        "epoch": 1390.587345171537,
+        "dip": 6.0810683490179915e-05,
+        "dipError": 9.299865407373501e-05,
+        "centroidDip": -9.063962625235674e-07,
+        "explained": -0.014905214191021842,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.820135736430302,
+        "flag": false,
+        "sector": 3
+       },
+       {
+        "epoch": 1413.9301641159554,
+        "dip": 0.00012048266423514404,
+        "dipError": 0.00010163749902720479,
+        "centroidDip": -2.265498975788058e-05,
+        "explained": -0.1880352655023067,
+        "qualityFraction": 0.2727272727272727,
+        "gapEdgeDays": 2.9811393134170885,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 1460.6158020047924,
+        "dip": -0.00013231698838481271,
+        "dipError": 9.561729458980326e-05,
+        "centroidDip": -0.00016833148536472858,
+        "explained": null,
+        "qualityFraction": 0.09090909090909091,
+        "gapEdgeDays": 2.9992805016054263,
+        "flag": true,
+        "sector": 5
+       },
+       {
+        "epoch": 1483.9586209492109,
+        "dip": -0.00010207251061764297,
+        "dipError": 9.141764935156653e-05,
+        "centroidDip": -0.0001426387679041402,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.5312320010357325,
+        "flag": true,
+        "sector": 6
+       },
+       {
+        "epoch": 1507.3014398936293,
+        "dip": 0.00011964925484358165,
+        "dipError": 0.00010623047468623855,
+        "centroidDip": 7.850072150630392e-05,
+        "explained": 0.6560903501566181,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.39517973773809,
+        "flag": true,
+        "sector": 7
+       },
+       {
+        "epoch": 1553.9870777824663,
+        "dip": 0.00034137476995147256,
+        "dipError": 7.29502962928241e-05,
+        "centroidDip": 0.0002462557549958826,
+        "explained": 0.7213648361619946,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.5439480663044378,
+        "flag": true,
+        "sector": 9
+       },
+       {
+        "epoch": 1577.3298967268847,
+        "dip": 4.9843174316889045e-05,
+        "dipError": 0.00010066802354256322,
+        "centroidDip": -4.1587475785232684e-05,
+        "explained": -0.8343665176866761,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.430386661457533,
+        "flag": false,
+        "sector": 10
+       },
+       {
+        "epoch": 1670.7011725045586,
+        "dip": 0.0008594748102241888,
+        "dipError": 9.911599912491997e-05,
+        "centroidDip": 0.0005674054153226908,
+        "explained": 0.6601768993959073,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.35663807006426396,
+        "flag": true,
+        "sector": 13
+       },
+       {
+        "epoch": 2044.186275615254,
+        "dip": 6.133694130470341e-05,
+        "dipError": 8.41695750353661e-05,
+        "centroidDip": -6.808622032234159e-07,
+        "explained": -0.011100361197358993,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.5193250047379934,
+        "flag": false,
+        "sector": 27
+       },
+       {
+        "epoch": 2067.5290945596726,
+        "dip": -3.705865930530711e-05,
+        "dipError": 8.425965262081017e-05,
+        "centroidDip": 2.642277446077996e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.28779502533871,
+        "flag": true,
+        "sector": 28
+       },
+       {
+        "epoch": 2137.557551392928,
+        "dip": 0.00010332966641676728,
+        "dipError": 6.81249518836861e-05,
+        "centroidDip": 4.816469300066735e-06,
+        "explained": 0.04661264733634297,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.300874588822808,
+        "flag": false,
+        "sector": 30
+       },
+       {
+        "epoch": 2160.9003703373464,
+        "dip": -0.00013612455221543454,
+        "dipError": 9.120001502818271e-05,
+        "centroidDip": -1.2180177701116917e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.0351690186816995,
+        "flag": true,
+        "sector": 31
+       },
+       {
+        "epoch": 2184.243189281765,
+        "dip": 6.889242005592916e-05,
+        "dipError": 0.00010372156857054331,
+        "centroidDip": 3.2385124475908922e-06,
+        "explained": 0.04700825497147233,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.4619573905497418,
+        "flag": false,
+        "sector": 32
+       },
+       {
+        "epoch": 2207.5860082261834,
+        "dip": 6.467653682730238e-05,
+        "dipError": 9.28879564253434e-05,
+        "centroidDip": -3.533451264235706e-06,
+        "explained": -0.054632660274786145,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.846345968258902,
+        "flag": false,
+        "sector": 33
+       },
+       {
+        "epoch": 2230.928827170602,
+        "dip": -1.643307104606795e-05,
+        "dipError": 8.196084103048272e-05,
+        "centroidDip": -3.0096196866971985e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.7172691379109892,
+        "flag": true,
+        "sector": 34
+       },
+       {
+        "epoch": 2277.6144650594388,
+        "dip": 0.0002307222111782752,
+        "dipError": 0.00010148851488164954,
+        "centroidDip": 1.1489905218816591e-05,
+        "explained": 0.04979973605548767,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.3606799145168225,
+        "flag": false,
+        "sector": 35
+       },
+       {
+        "epoch": 2300.9572840038572,
+        "dip": -5.15631381146203e-05,
+        "dipError": 9.47522288738126e-05,
+        "centroidDip": 1.1223171184880577e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.0248607424568945,
+        "flag": true,
+        "sector": 36
+       },
+       {
+        "epoch": 2324.3001029482757,
+        "dip": 8.796682946632666e-05,
+        "dipError": 8.49181068029061e-05,
+        "centroidDip": -3.052338813090498e-06,
+        "explained": -0.034698747603025985,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.9289592875661583,
+        "flag": false,
+        "sector": 37
+       },
+       {
+        "epoch": 2370.9857408371126,
+        "dip": -1.858142826816352e-05,
+        "dipError": 7.607135237960431e-05,
+        "centroidDip": -6.632196386454465e-06,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.86511352442767,
+        "flag": true,
+        "sector": 39
+       },
+       {
+        "epoch": 2977.899033391993,
+        "dip": 9.37991305389398e-05,
+        "dipError": 8.333122605151117e-05,
+        "centroidDip": 1.2412968805280959e-05,
+        "explained": 0.13233564889098662,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.8361096779799482,
+        "flag": false,
+        "sector": 61
+       },
+       {
+        "epoch": 3024.5846712808298,
+        "dip": -0.0001486072462992715,
+        "dipError": 7.699003607238224e-05,
+        "centroidDip": -2.984683033960232e-05,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 3.3878486834141768,
+        "flag": true,
+        "sector": 63
+       },
+       {
+        "epoch": 3047.927490225248,
+        "dip": 0.0007137466596770017,
+        "dipError": 8.434741938397497e-05,
+        "centroidDip": -9.399520677675521e-05,
+        "explained": -0.13169267484809205,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 6.811394904197641,
+        "flag": false,
+        "sector": 64
+       },
+       {
+        "epoch": 3071.2703091696667,
+        "dip": 3.054562045321293e-05,
+        "dipError": 8.237051335574001e-05,
+        "centroidDip": 9.995129429337004e-06,
+        "explained": 0.3272197218794968,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 2.5289951531954102,
+        "flag": false,
+        "sector": 65
+       },
+       {
+        "epoch": 3094.613128114085,
+        "dip": 0.002697107889503141,
+        "dipError": 9.442239739140196e-05,
+        "centroidDip": -5.0455059484314065e-05,
+        "explained": -0.01870709721353003,
+        "qualityFraction": 0.25,
+        "gapEdgeDays": 0.05902833845993882,
+        "flag": true,
+        "sector": 65
+       },
+       {
+        "epoch": 3117.9559470585036,
+        "dip": -6.311472225070628e-05,
+        "dipError": 8.480974495169357e-05,
+        "centroidDip": -1.5559613649682123e-06,
+        "explained": null,
+        "qualityFraction": 0.028846153846153848,
+        "gapEdgeDays": 4.535980651794944,
+        "flag": true,
+        "sector": 66
+       },
+       {
+        "epoch": 3141.298766002922,
+        "dip": 0.00012161943355344948,
+        "dipError": 8.963310073603826e-05,
+        "centroidDip": 0.00018582225466477504,
+        "explained": 1.5278993597935944,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.8321183645580277,
+        "flag": true,
+        "sector": 67
+       },
+       {
+        "epoch": 3164.6415849473406,
+        "dip": 0.0005087090192359232,
+        "dipError": 9.068940915210415e-05,
+        "centroidDip": 9.393830058934848e-06,
+        "explained": 0.01846601830068652,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.7396092488929753,
+        "flag": false,
+        "sector": 68
+       },
+       {
+        "epoch": 3187.984403891759,
+        "dip": 0.00045607040437793493,
+        "dipError": 8.477087116517657e-05,
+        "centroidDip": 6.185759715985026e-05,
+        "explained": 0.13563168441991316,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.007981818627741,
+        "flag": false,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00019694983475119216,
+       "chi2": 925.6965764870745,
+       "dof": 28,
+       "p": 7.183061152616123e-177,
+       "missing": 5,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 14,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "38843180",
+   "tmag": 9.4995,
+   "sectors": 34,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "55850719",
+   "tmag": 8.9374,
+   "sectors": 33,
+   "nullSnr": null,
+   "signals": []
+  },
+  {
+   "tic": "30106967",
+   "tmag": 9.6186,
+   "sectors": 33,
+   "nullSnr": 7.131196336330586,
+   "signals": [
+    {
+     "period": 270.8115560120841,
+     "epoch": 3055.06886994688,
+     "durationHours": 17.28,
+     "depth": 0.0002993917716586473,
+     "snr": 9.747097290918337,
+     "events": 2,
+     "nullSnr": 7.131196336330586,
+     "status": "rejected",
+     "reasons": [
+      "SNR 9.7 < 10.0",
+      "SNR < 1.5 x null (7.1)"
+     ],
+     "aliases": [
+      {
+       "period": 270.8115560120841,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 270.8115560120841,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1430.1995338743754,
+        "dip": 0.00045107500947260987,
+        "dipError": 3.8177536052963734e-05,
+        "centroidDip": 0.00019597528804055347,
+        "explained": 0.43446274771392196,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.625773867341877,
+        "flag": false,
+        "sector": 4
+       },
+       {
+        "epoch": 2242.634201910628,
+        "dip": -8.708925488402126e-05,
+        "dipError": 6.401437467383593e-05,
+        "centroidDip": -0.0001031585230829751,
+        "explained": null,
+        "qualityFraction": 0.3883495145631068,
+        "gapEdgeDays": 0.07555682057318336,
+        "flag": true,
+        "sector": 34
+       },
+       {
+        "epoch": 3055.06886994688,
+        "dip": 0.000840356282994524,
+        "dipError": 4.4961597174314215e-05,
+        "centroidDip": -6.056476631528212e-05,
+        "explained": -0.07207034390159582,
+        "qualityFraction": 0.02727272727272727,
+        "gapEdgeDays": 12.959608917944934,
+        "flag": false,
+        "sector": 64
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0004940547715779015,
+       "chi2": 143.0068887130811,
+       "dof": 2,
+       "p": 8.839927005056474e-32,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 291.6711302164322,
+     "epoch": 2987.699259453281,
+     "durationHours": 4.05,
+     "depth": 0.0008100839199744503,
+     "snr": 9.81121059481184,
+     "events": 2,
+     "nullSnr": 7.131196336330586,
+     "status": "rejected",
+     "reasons": [
+      "SNR 9.8 < 10.0",
+      "SNR < 1.5 x null (7.1)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 291.6711302164322,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 291.6711302164322,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2112.6858688039842,
+        "dip": 0.0005120831134604005,
+        "dipError": 9.411612972423138e-05,
+        "centroidDip": -1.7664713462882396e-06,
+        "explained": -0.0034495793746279067,
+        "qualityFraction": 0.12,
+        "gapEdgeDays": 0.06152761001703766,
+        "flag": true,
+        "sector": 29
+       },
+       {
+        "epoch": 2987.699259453281,
+        "dip": 0.0008317917514046451,
+        "dipError": 9.051264990043118e-05,
+        "centroidDip": -3.4584440990577056e-05,
+        "explained": -0.04157824471350476,
+        "qualityFraction": 0.2191780821917808,
+        "gapEdgeDays": 0.046481453794058325,
+        "flag": true,
+        "sector": 61
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.0006781749482735719,
+       "chi2": 5.994797723455042,
+       "dof": 1,
+       "p": 0.014348126186156404,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 207.62050122163612,
+     "epoch": 3098.1063444650035,
+     "durationHours": 10.799999999999999,
+     "depth": 0.0002989693357946117,
+     "snr": 7.88899615212732,
+     "events": 2,
+     "nullSnr": 7.131196336330586,
+     "status": "rejected",
+     "reasons": [
+      "SNR 7.9 < 10.0",
+      "SNR < 1.5 x null (7.1)",
+      "event check: 2/3 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 207.6205012216361,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 207.6205012216361,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1644.7628359135506,
+        "dip": 0.00016004809658529118,
+        "dipError": 5.172616142706981e-05,
+        "centroidDip": -4.241498240238097e-06,
+        "explained": -0.026501397584430264,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.6684997507225034,
+        "flag": false,
+        "sector": 12
+       },
+       {
+        "epoch": 2060.003838356823,
+        "dip": 0.0006242463206161463,
+        "dipError": 5.844641848651698e-05,
+        "centroidDip": -6.744804616276492e-05,
+        "explained": -0.10804716653546641,
+        "qualityFraction": 0.26153846153846155,
+        "gapEdgeDays": 0.16021165251913771,
+        "flag": true,
+        "sector": 27
+       },
+       {
+        "epoch": 3098.1063444650035,
+        "dip": -0.0002809503214366786,
+        "dipError": 4.934575076557287e-05,
+        "centroidDip": -0.0007423200001414963,
+        "explained": null,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.4317194027153164,
+        "flag": true,
+        "sector": 66
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00011806956166352145,
+       "chi2": 141.0500587835619,
+       "dof": 2,
+       "p": 2.3516294974525567e-31,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "141024724",
+   "tmag": 10.2862,
+   "sectors": 33,
+   "nullSnr": 25.81290042400298,
+   "signals": [
+    {
+     "period": 292.9478959500784,
+     "epoch": 2994.799042378583,
+     "durationHours": 3.24,
+     "depth": 0.004226000496664188,
+     "snr": 21.713387269412728,
+     "events": 2,
+     "nullSnr": 25.81290042400298,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (25.8)",
+      "event check: 1/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 292.9478959500784,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 292.9478959500784,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2115.955354528348,
+        "dip": 0.003850136206374038,
+        "dipError": 0.00015431416950712596,
+        "centroidDip": 0.0012168166708892625,
+        "explained": 0.31604509702144534,
+        "qualityFraction": 0.15789473684210525,
+        "gapEdgeDays": 0.06241670647796127,
+        "flag": true,
+        "sector": 30
+       },
+       {
+        "epoch": 2994.799042378583,
+        "dip": 0.004922448320631332,
+        "dipError": 0.00026639716456621713,
+        "centroidDip": -0.00040201599577068887,
+        "explained": -0.08166992715509669,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 4.851866627664549,
+        "flag": false,
+        "sector": 62
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.004119546812666315,
+       "chi2": 12.131773399960062,
+       "dof": 1,
+       "p": 0.0004956995907385411,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 1,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 251.70270793613125,
+     "epoch": 3021.0862915225366,
+     "durationHours": 4.86,
+     "depth": 0.003591496881998701,
+     "snr": 22.557641543447986,
+     "events": 2,
+     "nullSnr": 25.81290042400298,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (25.8)"
+     ],
+     "aliases": [
+      {
+       "period": 251.7027079361313,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 251.7027079361313,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 2265.9781677141427,
+        "dip": 0.0019032846988508983,
+        "dipError": 0.0001299331047712737,
+        "centroidDip": 3.4340566323465e-05,
+        "explained": 0.018042790100817812,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 1.1638145936890396,
+        "flag": false,
+        "sector": 35
+       },
+       {
+        "epoch": 3021.0862915225366,
+        "dip": 0.005120494655127845,
+        "dipError": 0.0001806046515395173,
+        "centroidDip": -0.0011258798361841456,
+        "explained": -0.21987716265979296,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 5.291724493836227,
+        "flag": false,
+        "sector": 63
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.00300054108727566,
+       "chi2": 209.09704238397194,
+       "dof": 1,
+       "p": 2.162058986018555e-47,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 0,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 264.1786413777054,
+     "epoch": 3021.4670719440683,
+     "durationHours": 3.24,
+     "depth": 0.004862353701121779,
+     "snr": 24.203728727532337,
+     "events": 2,
+     "nullSnr": 25.81290042400298,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (25.8)"
+     ],
+     "aliases": [
+      {
+       "period": 264.1786413777054,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 264.1786413777054,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 3021.4670719440683,
+        "dip": 0.004722992185176413,
+        "dipError": 0.00026396356994178017,
+        "centroidDip": 0.00027369985626417065,
+        "explained": 0.0579505206727221,
+        "qualityFraction": 0.017241379310344827,
+        "gapEdgeDays": 5.672504915367881,
+        "flag": false,
+        "sector": 63
+       }
+      ],
+      "consistency": null,
+      "flagged": 0,
+      "systematic": false,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  },
+  {
+   "tic": "471015740",
+   "tmag": 10.328,
+   "sectors": 33,
+   "nullSnr": 41.59902805712885,
+   "signals": [
+    {
+     "period": 231.47577018521517,
+     "epoch": 3206.046776504238,
+     "durationHours": 2.025,
+     "depth": 0.03875296559291228,
+     "snr": 50.852889871811044,
+     "events": 2,
+     "nullSnr": 41.59902805712885,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (41.6)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 231.47577018521517,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 231.47577018521517,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1354.2406150225167,
+        "dip": 0.04054833873313885,
+        "dipError": 0.0008160727742106962,
+        "centroidDip": 0.03824283209117988,
+        "explained": 0.9431417731529712,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.10416804691749348,
+        "flag": true,
+        "sector": 2
+       },
+       {
+        "epoch": 3206.046776504238,
+        "dip": 0.036621215500589006,
+        "dipError": 0.0007502281799908775,
+        "centroidDip": -0.0003905569057555104,
+        "explained": -0.010664771783700865,
+        "qualityFraction": 0.25,
+        "gapEdgeDays": 0.019676025924127316,
+        "flag": true,
+        "sector": 69
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.03841997885474428,
+       "chi2": 12.550522732909425,
+       "dof": 1,
+       "p": 0.0003960954842130775,
+       "missing": 0,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 258.577390755528,
+     "epoch": 1368.6794479956807,
+     "durationHours": 3.24,
+     "depth": 0.03703220616940202,
+     "snr": 48.0039942776147,
+     "events": 2,
+     "nullSnr": 41.59902805712885,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (41.6)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 258.577390755528,
+       "weight": 1.0
+      }
+     ],
+     "mostProbable": 258.577390755528,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1368.6794479956807,
+        "dip": 0.0429818396205595,
+        "dipError": 0.0008998718879762846,
+        "centroidDip": 0.043310160591429725,
+        "explained": 1.0076385974581037,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.06366784275519421,
+        "flag": true,
+        "sector": 2
+       },
+       {
+        "epoch": 3178.7211832843764,
+        "dip": 0.022223792033274316,
+        "dipError": 0.0009311314726734626,
+        "centroidDip": 0.0004113634699579453,
+        "explained": 0.0185100485705606,
+        "qualityFraction": 0.3220338983050847,
+        "gapEdgeDays": 0.023223097251047875,
+        "flag": true,
+        "sector": 68
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.03295710183582372,
+       "chi2": 256.9793081709632,
+       "dof": 1,
+       "p": 7.81572677396569e-58,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    },
+    {
+     "period": 272.59285230379976,
+     "epoch": 2989.969389854078,
+     "durationHours": 2.025,
+     "depth": 0.04283890544605188,
+     "snr": 47.79371960048201,
+     "events": 2,
+     "nullSnr": 41.59902805712885,
+     "status": "rejected",
+     "reasons": [
+      "SNR < 1.5 x null (41.6)",
+      "event check: 2/2 events flagged"
+     ],
+     "aliases": [
+      {
+       "period": 136.29642615189988,
+       "weight": 0.7668422030821163
+      },
+      {
+       "period": 272.59285230379976,
+       "weight": 0.23315779691788374
+      }
+     ],
+     "mostProbable": 136.29642615189988,
+     "eventCheck": {
+      "events": [
+       {
+        "epoch": 1354.4122760312796,
+        "dip": 0.0379559168736305,
+        "dipError": 0.001124544327912677,
+        "centroidDip": 0.03714450924725961,
+        "explained": 0.9786223679150639,
+        "qualityFraction": 0.0,
+        "gapEdgeDays": 0.2758290556803331,
+        "flag": true,
+        "sector": 2
+       },
+       {
+        "epoch": 2989.969389854078,
+        "dip": 0.04400436212613831,
+        "dipError": 0.0006763241839235587,
+        "centroidDip": -0.00029564759142555036,
+        "explained": -0.0067185973649175465,
+        "qualityFraction": 0.1111111111111111,
+        "gapEdgeDays": 0.031249652011865692,
+        "flag": true,
+        "sector": 62
+       }
+      ],
+      "consistency": {
+       "meanDip": 0.042397728609262546,
+       "chi2": 21.244706835375727,
+       "dof": 1,
+       "p": 4.042250992098508e-06,
+       "missing": 1,
+       "note": "White-noise errors; red noise makes p too small, so use p only as a ranking."
+      },
+      "flagged": 2,
+      "systematic": true,
+      "note": "An event is flagged if centroid motion explains > 50 % of its dip, it lies < 0.5 d from a data gap, most in-event cadences carry quality flags, or no dip remains after detrending. The signal is marked systematic if at least half of its events are flagged."
+     }
+    }
+   ]
+  }
+ ]
+}

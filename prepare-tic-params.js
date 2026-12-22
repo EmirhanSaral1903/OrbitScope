@@ -18,7 +18,8 @@ for (let i = 0; i < ids.length; i += 25) {
       rho: r.rho,
       logg: r.logg,
       contratio: r.contratio,
-      lumclass: r.lumclass
+      lumclass: r.lumclass,
+      gaiaDr2: r.GAIA ?? null
     };
   console.log(Object.keys(out).length, '/', ids.length);
 }
