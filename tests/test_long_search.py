@@ -62,6 +62,24 @@ class LongSearchTests(unittest.TestCase):
         vetoed = module.search(dict(req, eventConsistency=True))["found"]
         self.assertTrue(vetoed is None or abs(vetoed["period"] - 50) > 0.5, vetoed)
 
+    def test_folded_seeds_find_shallow_periodic_signal(self):
+        # 20 transits of 0.12 d at P = 17.3 d, single-event SNR ~2.5: no event pair reaches SNR 5,
+        # but the folded signal does.
+        rng = np.random.default_rng(21)
+        period, epoch, depth = 17.3, 3.1, 0.0012
+        sectors = []
+        for start in range(0, 360, 30):
+            t = np.arange(start, start + 26, 0.02)
+            phase = np.abs((t - epoch + period / 2) % period - period / 2)
+            y = 1 + rng.normal(0, 0.0012, len(t)) - depth * (phase < 0.06)
+            sectors.append(dict(points=np.column_stack((t, y)).tolist()))
+        req = dict(sectors=sectors, minPeriod=10, maxPeriod=60)
+        plain = module.search(dict(req, foldedSeeds=False))["found"]
+        self.assertTrue(plain is None or abs(plain["period"] - period) > 0.1, plain)
+        folded = module.search(dict(req, foldedSeeds=True))["found"]
+        self.assertIsNotNone(folded)
+        self.assertAlmostEqual(folded["period"], period, delta=0.05)
+
     def test_decimate_averages_instead_of_dropping(self):
         rng = np.random.default_rng(1)
         t = np.arange(0, 27, 2 / 1440)

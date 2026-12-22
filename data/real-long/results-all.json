@@ -2,27 +2,27 @@
  "method": "Blind long-search.py (10-300 d, defaults) on SPOC curves of confirmed planets. 'blind': nothing masked. 'siblingsMasked': other known planets of the system masked. Host density from the archive feeds the alias ranking only. With --signals N the strongest signal is masked and the search repeated; 'AnySignal' counts use all N. Recovered: period within 1% and epoch within max(0.5 d, 3 x propagated archive timing error).",
  "blind": {
   "targets": 30,
-  "recovered": 12,
+  "recovered": 13,
   "harmonic": 0,
   "otherPlanet": 4,
-  "inAliasSet": 14,
+  "inAliasSet": 15,
   "aliasTop1": 13,
   "aliasTop3": 14,
-  "inAlternatives": 15,
+  "inAlternatives": 18,
   "recoveredAnySignal": 15,
-  "aliasTop1AnySignal": 16,
+  "aliasTop1AnySignal": 15,
   "errors": 0
  },
  "siblingsMasked": {
   "targets": 30,
-  "recovered": 15,
+  "recovered": 16,
   "harmonic": 0,
   "otherPlanet": 0,
-  "inAliasSet": 18,
+  "inAliasSet": 19,
   "aliasTop1": 16,
   "aliasTop3": 17,
-  "inAlternatives": 17,
-  "recoveredAnySignal": 16,
+  "inAlternatives": 18,
+  "recoveredAnySignal": 17,
   "aliasTop1AnySignal": 17,
   "errors": 0
  },
@@ -50,19 +50,19 @@
      "systematics": null
     },
     {
-     "period": 35.612696754876794,
-     "epoch": 1421.5750995674575,
-     "snr": 39.52867516820443,
+     "period": 35.61332723378438,
+     "epoch": 1350.3104027643067,
+     "snr": 43.269033693076665,
      "systematics": null
     },
     {
-     "period": 277.7711716196804,
-     "epoch": 1436.4273800129085,
-     "snr": 24.529475391164663,
+     "period": 279.4046571105572,
+     "epoch": 1421.7350414862751,
+     "snr": 24.95489835866932,
      "systematics": null
     }
    ],
-   "inAlternatives": false,
+   "inAlternatives": true,
    "found": {
     "period": 289.6440576417612,
     "epoch": 3154.856423734802,
@@ -86,7 +86,7 @@
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": null,
+   "nullSnr": 6.2982089480020615,
    "signals": [
     {
      "period": 245.92102787580572,
@@ -120,41 +120,29 @@
    "masked": false,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 0.20930773119904078,
+   "epochOffsetDays": 0.5047201758240947,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": 8.439346642479222,
+   "nullSnr": 11.157466814611645,
    "signals": [
     {
-     "period": 13.54709913291642,
-     "epoch": 4305.09064428272,
-     "snr": 7.732301598808851,
-     "systematics": null
-    },
-    {
-     "period": 14.120700331208628,
-     "epoch": 4304.803911071668,
-     "snr": 10.187833791648435,
-     "systematics": null
-    },
-    {
-     "period": 37.12165063883616,
-     "epoch": 4331.906511433918,
-     "snr": 6.437145794537971,
+     "period": 13.595467512206662,
+     "epoch": 1422.794008215085,
+     "snr": 11.685805719808842,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 13.54709913291642,
-    "epoch": 4305.09064428272,
-    "snr": 7.732301598808851,
-    "durationHours": 3.24
+    "period": 13.595467512206662,
+    "epoch": 1422.794008215085,
+    "snr": 11.685805719808842,
+    "durationHours": 6.48
    },
    "aliasCount": 1,
-   "mostProbable": 13.54709913291642
+   "mostProbable": 13.595467512206662
   },
   {
    "tic": "302773669",
@@ -165,7 +153,7 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.007381566958457597,
+   "epochOffsetDays": 0.007745918865412094,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -173,33 +161,33 @@
    "nullSnr": 8.354535945337378,
    "signals": [
     {
-     "period": 21.21654056025389,
-     "epoch": 1830.2795289931512,
-     "snr": 268.616455819793,
+     "period": 21.21670545403644,
+     "epoch": 3463.9656494958326,
+     "snr": 269.0913523166784,
      "systematics": null
     },
     {
      "period": 251.31327008321094,
      "epoch": 3299.4726517550816,
-     "snr": 8.98360568338492,
+     "snr": 8.95926493971522,
      "systematics": null
     },
     {
      "period": 180.24452144265703,
      "epoch": 2911.7415917996245,
-     "snr": 8.109310844290432,
+     "snr": 8.160344009614578,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 21.21654056025389,
-    "epoch": 1830.2795289931512,
-    "snr": 268.616455819793,
+    "period": 21.21670545403644,
+    "epoch": 3463.9656494958326,
+    "snr": 269.0913523166784,
     "durationHours": 2.88
    },
    "aliasCount": 1,
-   "mostProbable": 21.21654056025389
+   "mostProbable": 21.21670545403644
   },
   {
    "tic": "269701147",
@@ -210,41 +198,41 @@
    "masked": false,
    "match": "otherPlanet",
    "otherPlanet": "HD 191939 b",
-   "epochOffsetDays": 8.125646929798537,
+   "epochOffsetDays": 8.1336272321411,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": 14.198940888997528,
+   "nullSnr": 14.053183954165679,
    "signals": [
     {
-     "period": 17.760685565668634,
-     "epoch": 3633.5069715356276,
-     "snr": 90.22179255962214,
+     "period": 17.760836495521847,
+     "epoch": 1715.338912946944,
+     "snr": 87.24696835758681,
      "systematics": null
     },
     {
      "period": 17.760804001434938,
      "epoch": 2843.1563469238163,
-     "snr": 83.99454460885832,
+     "snr": 83.85427642752855,
      "systematics": null
     },
     {
      "period": 28.58021339061084,
      "epoch": 3469.4421339550586,
-     "snr": 73.88586584288247,
+     "snr": 73.80135496738191,
      "systematics": null
     }
    ],
-   "inAlternatives": false,
+   "inAlternatives": true,
    "found": {
-    "period": 17.760685565668634,
-    "epoch": 3633.5069715356276,
-    "snr": 90.22179255962214,
-    "durationHours": 2.88
+    "period": 17.760836495521847,
+    "epoch": 1715.338912946944,
+    "snr": 87.24696835758681,
+    "durationHours": 2.16
    },
    "aliasCount": 1,
-   "mostProbable": 17.760685565668634
+   "mostProbable": 17.760836495521847
   },
   {
    "tic": "304142124",
@@ -255,35 +243,35 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.02322003409746287,
+   "epochOffsetDays": 0.01708088098358118,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 11.720019689828517,
+   "nullSnr": 12.445480481661274,
    "signals": [
     {
-     "period": 55.083278249903145,
+     "period": 55.083042128629536,
      "epoch": 3017.422884463285,
-     "snr": 77.74854227167191,
+     "snr": 77.63510881787226,
      "systematics": null
     },
     {
-     "period": 75.59993079925925,
+     "period": 86.02750746122605,
      "epoch": 1578.3315207411622,
-     "snr": 8.986616982064682,
+     "snr": 9.727654626353337,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 55.083278249903145,
+    "period": 55.083042128629536,
     "epoch": 3017.422884463285,
-    "snr": 77.74854227167191,
-    "durationHours": 5.76
+    "snr": 77.63510881787226,
+    "durationHours": 4.32
    },
    "aliasCount": 1,
-   "mostProbable": 55.083278249903145
+   "mostProbable": 55.083042128629536
   },
   {
    "tic": "306263608",
@@ -294,7 +282,7 @@
    "masked": false,
    "match": "otherPlanet",
    "otherPlanet": "HIP 9618 b",
-   "epochOffsetDays": 8.99727199782917,
+   "epochOffsetDays": 9.01215335929757,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": 2,
@@ -302,33 +290,27 @@
    "nullSnr": 10.907669347047019,
    "signals": [
     {
-     "period": 20.773109760091124,
-     "epoch": 3242.305355204404,
-     "snr": 41.72082412200128,
+     "period": 20.77267156758532,
+     "epoch": 1767.4298817919082,
+     "snr": 41.54971880803931,
      "systematics": null
     },
     {
      "period": 52.56271698710852,
      "epoch": 3250.9650735780756,
-     "snr": 30.464747501295268,
-     "systematics": null
-    },
-    {
-     "period": 182.09995238521407,
-     "epoch": 3259.4532728923537,
-     "snr": 6.691137888866081,
+     "snr": 30.337395919916485,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 20.773109760091124,
-    "epoch": 3242.305355204404,
-    "snr": 41.72082412200128,
+    "period": 20.77267156758532,
+    "epoch": 1767.4298817919082,
+    "snr": 41.54971880803931,
     "durationHours": 4.32
    },
    "aliasCount": 1,
-   "mostProbable": 20.773109760091124
+   "mostProbable": 20.77267156758532
   },
   {
    "tic": "388804061",
@@ -339,7 +321,7 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.0008955210098520183,
+   "epochOffsetDays": 0.12025643695951516,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -347,21 +329,27 @@
    "nullSnr": 7.279933940487294,
    "signals": [
     {
-     "period": 32.94002089016021,
-     "epoch": 2570.192006790124,
-     "snr": 10.589217523199723,
+     "period": 32.93812729437066,
+     "epoch": 2537.2424797484546,
+     "snr": 10.83866525585694,
+     "systematics": null
+    },
+    {
+     "period": 16.795625576726167,
+     "epoch": 2536.5669797484547,
+     "snr": 4.370028433853976,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 32.94002089016021,
-    "epoch": 2570.192006790124,
-    "snr": 10.589217523199723,
+    "period": 32.93812729437066,
+    "epoch": 2537.2424797484546,
+    "snr": 10.83866525585694,
     "durationHours": 2.16
    },
    "aliasCount": 1,
-   "mostProbable": 32.94002089016021
+   "mostProbable": 32.93812729437059
   },
   {
    "tic": "121865656",
@@ -417,35 +405,35 @@
    "masked": false,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 0.16806462621289597,
+   "epochOffsetDays": 0.03660838918005993,
    "inAliasSet": true,
-   "aliasRank": 2,
+   "aliasRank": 3,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": 26.45810311417032,
+   "nullSnr": 26.45896731968351,
    "signals": [
     {
-     "period": 272.29861920111597,
-     "epoch": 2428.4239525917947,
-     "snr": 47.57933485163601,
+     "period": 272.2929251700632,
+     "epoch": 2428.4643043319834,
+     "snr": 48.57910393648223,
      "systematics": null
     },
     {
      "period": 204.2553734661028,
      "epoch": 3327.5321849590914,
-     "snr": 9.0486087572627,
+     "snr": 9.063178096712205,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 272.29861920111597,
-    "epoch": 2428.4239525917947,
-    "snr": 47.57933485163601,
-    "durationHours": 19.44
+    "period": 272.2929251700632,
+    "epoch": 2428.4643043319834,
+    "snr": 48.57910393648223,
+    "durationHours": 17.28
    },
    "aliasCount": 4,
-   "mostProbable": 272.298619201116
+   "mostProbable": 108.91717006802529
   },
   {
    "tic": "417660218",
@@ -456,35 +444,35 @@
    "masked": false,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 24.455432464032597,
+   "epochOffsetDays": 25.223344431263968,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": 10.095569913782493,
+   "nullSnr": 10.295500727967772,
    "signals": [
     {
-     "period": 213.33354270505194,
-     "epoch": 3527.125329090514,
-     "snr": 16.943260930675564,
+     "period": 213.3037444434308,
+     "epoch": 1820.7183289697693,
+     "snr": 17.515918058292833,
      "systematics": null
     },
     {
      "period": 216.45134244203018,
      "epoch": 3532.3443193758494,
-     "snr": 9.174581335423417,
+     "snr": 9.160390552779496,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 213.33354270505194,
-    "epoch": 3527.125329090514,
-    "snr": 16.943260930675564,
-    "durationHours": 9.72
+    "period": 213.3037444434308,
+    "epoch": 1820.7183289697693,
+    "snr": 17.515918058292833,
+    "durationHours": 11.52
    },
    "aliasCount": 1,
-   "mostProbable": 213.33354270505197
+   "mostProbable": 213.30374444343124
   },
   {
    "tic": "120255950",
@@ -495,29 +483,35 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 1.255380564678779,
+   "epochOffsetDays": 1.2901964059826891,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 7.600415848852057,
+   "nullSnr": 7.692070920071116,
    "signals": [
     {
-     "period": 31.578591524065278,
-     "epoch": 2747.0033480453176,
-     "snr": 19.577328813566513,
+     "period": 31.578832445440245,
+     "epoch": 3504.8966491008255,
+     "snr": 19.831630647001838,
+     "systematics": null
+    },
+    {
+     "period": 15.790182583518646,
+     "epoch": 2399.5892962819844,
+     "snr": 3.395702211279553,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 31.578591524065278,
-    "epoch": 2747.0033480453176,
-    "snr": 19.577328813566513,
-    "durationHours": 1.62
+    "period": 31.578832445440245,
+    "epoch": 3504.8966491008255,
+    "snr": 19.831630647001838,
+    "durationHours": 2.16
    },
    "aliasCount": 1,
-   "mostProbable": 31.57859152406528
+   "mostProbable": 31.578832445440238
   },
   {
    "tic": "137099260",
@@ -542,9 +536,9 @@
      "systematics": null
     },
     {
-     "period": 14.72240003085426,
-     "epoch": 3354.5884812101967,
-     "snr": 5.420470212986775,
+     "period": 114.52898112498923,
+     "epoch": 1751.131346319236,
+     "snr": 7.575059688596516,
      "systematics": null
     }
    ],
@@ -612,17 +606,41 @@
    "masked": false,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": null,
+   "epochOffsetDays": 0.19122051716327704,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
    "nullSnr": 10.115288972668889,
-   "signals": [],
+   "signals": [
+    {
+     "period": 48.496087903337674,
+     "epoch": 1718.8559480398549,
+     "snr": 5.780218750457973,
+     "systematics": null
+    },
+    {
+     "period": 66.35094186225142,
+     "epoch": 1748.9639480398548,
+     "snr": 5.6437193619765464,
+     "systematics": null
+    },
+    {
+     "period": 15.149063003436924,
+     "epoch": 1691.9759480398548,
+     "snr": 4.580871297525683,
+     "systematics": null
+    }
+   ],
    "inAlternatives": false,
-   "found": null,
-   "aliasCount": 0,
-   "mostProbable": null
+   "found": {
+    "period": 48.496087903337674,
+    "epoch": 1718.8559480398549,
+    "snr": 5.780218750457973,
+    "durationHours": 8.64
+   },
+   "aliasCount": 1,
+   "mostProbable": 48.496087903337866
   },
   {
    "tic": "27534138",
@@ -638,12 +656,24 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 6.856601201678743,
    "signals": [
     {
      "period": 28.455229330833067,
      "epoch": 3387.7295315527817,
      "snr": 13.799253303942875,
+     "systematics": null
+    },
+    {
+     "period": 41.58801035531943,
+     "epoch": 1708.8780801767225,
+     "snr": 2.286128300186608,
+     "systematics": null
+    },
+    {
+     "period": 14.226104775504748,
+     "epoch": 1694.7140801767225,
+     "snr": 1.9654228031562038,
      "systematics": null
     }
    ],
@@ -664,18 +694,42 @@
    "transitsCovered": 6,
    "depthPercent": 0.1244,
    "masked": false,
-   "match": "missed",
+   "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": null,
-   "inAliasSet": false,
+   "epochOffsetDays": 0.36283097718946067,
+   "inAliasSet": true,
    "aliasRank": null,
-   "recoveredInSignal": null,
+   "recoveredInSignal": 1,
    "aliasRank1InSignal": null,
-   "nullSnr": null,
-   "signals": [],
-   "inAlternatives": false,
-   "found": null,
-   "aliasCount": 0,
+   "nullSnr": 4.904876303206324,
+   "signals": [
+    {
+     "period": 38.5819834050192,
+     "epoch": 1712.0666838588038,
+     "snr": 6.928875714367003,
+     "systematics": null
+    },
+    {
+     "period": 23.711134664393974,
+     "epoch": 1686.7866838588038,
+     "snr": 5.454033719332053,
+     "systematics": null
+    },
+    {
+     "period": 42.10908566796398,
+     "epoch": 1700.766683858804,
+     "snr": 4.58166541061474,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 38.5819834050192,
+    "epoch": 1712.0666838588038,
+    "snr": 6.928875714367003,
+    "durationHours": 6.48
+   },
+   "aliasCount": 1,
    "mostProbable": null
   },
   {
@@ -687,7 +741,7 @@
    "masked": false,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 25.2830331465816,
+   "epochOffsetDays": 26.478186638605564,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
@@ -695,33 +749,33 @@
    "nullSnr": 14.187886515580583,
    "signals": [
     {
-     "period": 187.17625140905784,
-     "epoch": 3485.8733730092163,
-     "snr": 15.978415035438381,
+     "period": 187.13624757695277,
+     "epoch": 2550.22717748543,
+     "snr": 17.039088549348364,
      "systematics": null
     },
     {
      "period": 103.19536559319197,
      "epoch": 3492.1217614258344,
-     "snr": 12.14004655586604,
+     "snr": 12.099181008795933,
      "systematics": null
     },
     {
      "period": 278.75719215585417,
      "epoch": 3505.7211257828494,
-     "snr": 11.955425427056914,
+     "snr": 11.885446080126773,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 187.17625140905784,
-    "epoch": 3485.8733730092163,
-    "snr": 15.978415035438381,
-    "durationHours": 8.1
+    "period": 187.13624757695277,
+    "epoch": 2550.22717748543,
+    "snr": 17.039088549348364,
+    "durationHours": 5.76
    },
    "aliasCount": 1,
-   "mostProbable": 187.17625140905784
+   "mostProbable": 187.13624757695288
   },
   {
    "tic": "158933249",
@@ -732,29 +786,29 @@
    "masked": false,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 10.582466073004262,
+   "epochOffsetDays": 11.262575432530468,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": null,
+   "nullSnr": 8.568556404958926,
    "signals": [
     {
-     "period": 122.49219204467208,
-     "epoch": 2429.576951681271,
-     "snr": 9.929675156268397,
+     "period": 73.4850765394259,
+     "epoch": 2429.642739798156,
+     "snr": 10.716876692084954,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 122.49219204467208,
-    "epoch": 2429.576951681271,
-    "snr": 9.929675156268397,
-    "durationHours": 8.64
+    "period": 73.4850765394259,
+    "epoch": 2429.642739798156,
+    "snr": 10.716876692084954,
+    "durationHours": 11.52
    },
    "aliasCount": 3,
-   "mostProbable": 40.83073068155737
+   "mostProbable": 40.82504252190327
   },
   {
    "tic": "159303995",
@@ -770,12 +824,24 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 6.107711568954308,
    "signals": [
     {
      "period": 46.151540080817796,
      "epoch": 2393.9682545805354,
      "snr": 13.006168344787888,
+     "systematics": null
+    },
+    {
+     "period": 11.538472929255112,
+     "epoch": 1690.1226301901763,
+     "snr": 2.730141341198036,
+     "systematics": null
+    },
+    {
+     "period": 19.780536774497737,
+     "epoch": 1701.7186301901763,
+     "snr": 2.170365670966753,
      "systematics": null
     }
    ],
@@ -798,7 +864,7 @@
    "masked": false,
    "match": "otherPlanet",
    "otherPlanet": "KOI-94 d",
-   "epochOffsetDays": 6.061397114619183,
+   "epochOffsetDays": 6.049054394177475,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
@@ -806,27 +872,27 @@
    "nullSnr": 16.8936117022808,
    "signals": [
     {
-     "period": 22.342576473364375,
-     "epoch": 3350.3948564928965,
-     "snr": 20.304446184606466,
+     "period": 22.342529337831223,
+     "epoch": 1697.0487156858712,
+     "snr": 20.181392128704623,
      "systematics": null
     },
     {
      "period": 265.21282420064136,
      "epoch": 1721.6874124545404,
-     "snr": 9.90036602377416,
+     "snr": 9.876880702963316,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 22.342576473364375,
-    "epoch": 3350.3948564928965,
-    "snr": 20.304446184606466,
+    "period": 22.342529337831223,
+    "epoch": 1697.0487156858712,
+    "snr": 20.181392128704623,
     "durationHours": 5.76
    },
    "aliasCount": 1,
-   "mostProbable": 22.34257647336437
+   "mostProbable": 22.342529337831223
   },
   {
    "tic": "92226327",
@@ -837,41 +903,41 @@
    "masked": false,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 0.0029891787226006272,
+   "epochOffsetDays": 0.0011324736349394016,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": null,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 9.319777550193985,
    "signals": [
     {
-     "period": 239.1258505978417,
-     "epoch": 1399.9329891788902,
-     "snr": 23.01572956149952,
+     "period": 239.1264694995376,
+     "epoch": 2117.3105409724153,
+     "snr": 23.206719303947448,
      "systematics": null
     },
     {
      "period": 11.333801884966398,
      "epoch": 1404.4134343668036,
-     "snr": 12.26165569597238,
+     "snr": 12.259019449123384,
      "systematics": null
     },
     {
      "period": 11.333760056512533,
      "epoch": 2122.2299668948554,
-     "snr": 10.876414275749811,
+     "snr": 10.870363703275517,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 239.1258505978417,
-    "epoch": 1399.9329891788902,
-    "snr": 23.01572956149952,
+    "period": 239.1264694995376,
+    "epoch": 2117.3105409724153,
+    "snr": 23.206719303947448,
     "durationHours": 2.16
    },
    "aliasCount": 27,
-   "mostProbable": 24.737156958397417
+   "mostProbable": 24.737220982710785
   },
   {
    "tic": "54002556",
@@ -882,7 +948,7 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.0005612055945221073,
+   "epochOffsetDays": 0.0026102594158601278,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -890,33 +956,33 @@
    "nullSnr": null,
    "signals": [
     {
-     "period": 35.456132693549044,
-     "epoch": 1390.703738794272,
-     "snr": 56.1860840885204,
+     "period": 35.45604546418261,
+     "epoch": 1390.7069102592825,
+     "snr": 56.93870879959856,
      "systematics": null
     },
     {
      "period": 25.545408029828344,
      "epoch": 3957.112200356647,
-     "snr": 16.214656847065346,
+     "snr": 16.20469778744106,
      "systematics": null
     },
     {
      "period": 187.52071428433948,
      "epoch": 3936.5404772704333,
-     "snr": 13.28757973654067,
+     "snr": 13.30988237371467,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 35.456132693549044,
-    "epoch": 1390.703738794272,
-    "snr": 56.1860840885204,
+    "period": 35.45604546418261,
+    "epoch": 1390.7069102592825,
+    "snr": 56.93870879959856,
     "durationHours": 2.16
    },
    "aliasCount": 1,
-   "mostProbable": 35.456132693549044
+   "mostProbable": 35.45604546418261
   },
   {
    "tic": "245076932",
@@ -927,7 +993,7 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.02580158304921021,
+   "epochOffsetDays": 0.022280864340091355,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -935,33 +1001,33 @@
    "nullSnr": 9.677332411233742,
    "signals": [
     {
-     "period": 21.61389103441194,
-     "epoch": 2336.022007382594,
-     "snr": 48.11843109274906,
+     "period": 21.613648386406187,
+     "epoch": 1622.8199357265848,
+     "snr": 48.463150632984245,
      "systematics": null
     },
     {
-     "period": 53.14158825639515,
-     "epoch": 4074.194370591227,
-     "snr": 18.456446137823356,
+     "period": 41.05148130793885,
+     "epoch": 1622.9279357265848,
+     "snr": 27.70124814827574,
      "systematics": null
     },
     {
-     "period": 11.182235647843221,
-     "epoch": 4074.7582300634585,
-     "snr": 10.48475011086098,
+     "period": 13.459181662098473,
+     "epoch": 4074.203370591227,
+     "snr": 9.94256527578333,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 21.61389103441194,
-    "epoch": 2336.022007382594,
-    "snr": 48.11843109274906,
+    "period": 21.613648386406187,
+    "epoch": 1622.8199357265848,
+    "snr": 48.463150632984245,
     "durationHours": 8.64
    },
    "aliasCount": 1,
-   "mostProbable": 21.61389103441194
+   "mostProbable": 21.613648386406183
   },
   {
    "tic": "447061717",
@@ -972,41 +1038,41 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.014364718944275268,
+   "epochOffsetDays": 0.013429742504630582,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 9.339751685623904,
+   "nullSnr": 9.482703200307062,
    "signals": [
     {
-     "period": 24.245305878263984,
-     "epoch": 1588.1494412057662,
-     "snr": 64.06540098428805,
+     "period": 24.245334833776603,
+     "epoch": 2291.2631005867975,
+     "snr": 63.450827984719005,
      "systematics": null
     },
     {
      "period": 64.38707096534851,
      "epoch": 3773.9529989282455,
-     "snr": 8.130057720321863,
+     "snr": 8.137106192628114,
      "systematics": null
     },
     {
      "period": 188.0932539926738,
      "epoch": 1544.109577641094,
-     "snr": 7.9981375998766655,
+     "snr": 8.063167328530913,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 24.245305878263984,
-    "epoch": 1588.1494412057662,
-    "snr": 64.06540098428805,
+    "period": 24.245334833776603,
+    "epoch": 2291.2631005867975,
+    "snr": 63.450827984719005,
     "durationHours": 2.88
    },
    "aliasCount": 1,
-   "mostProbable": 24.245305878263984
+   "mostProbable": 24.245334833776603
   },
   {
    "tic": "230127302",
@@ -1017,41 +1083,41 @@
    "masked": false,
    "match": "otherPlanet",
    "otherPlanet": "TOI-1246 d",
-   "epochOffsetDays": 6.9117066348341645,
+   "epochOffsetDays": 6.913297658583085,
    "inAliasSet": false,
    "aliasRank": null,
-   "recoveredInSignal": 2,
-   "aliasRank1InSignal": 2,
-   "nullSnr": 6.677061420208551,
+   "recoveredInSignal": null,
+   "aliasRank1InSignal": null,
+   "nullSnr": 8.069074597699865,
    "signals": [
     {
-     "period": 18.65556046145364,
-     "epoch": 3461.2301900113466,
-     "snr": 27.243689355970695,
+     "period": 18.655764236727418,
+     "epoch": 1688.953333421726,
+     "snr": 27.271107723080952,
      "systematics": null
     },
     {
-     "period": 37.92493153412983,
-     "epoch": 2724.6506231098892,
-     "snr": 17.945019897177037,
+     "period": 12.922297491888632,
+     "epoch": 1690.873333421726,
+     "snr": 23.783328307423602,
      "systematics": null
     },
     {
-     "period": 219.3245181398537,
-     "epoch": 3434.2359820327697,
-     "snr": 7.947676670036159,
+     "period": 11.80822256328142,
+     "epoch": 1683.473333421726,
+     "snr": 17.53148952375728,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 18.65556046145364,
-    "epoch": 3461.2301900113466,
-    "snr": 27.243689355970695,
-    "durationHours": 2.88
+    "period": 18.655764236727418,
+    "epoch": 1688.953333421726,
+    "snr": 27.271107723080952,
+    "durationHours": 3.24
    },
    "aliasCount": 1,
-   "mostProbable": 18.655560461453636
+   "mostProbable": 18.655764236727418
   },
   {
    "tic": "260128333",
@@ -1112,12 +1178,18 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 7.1088223937694215,
    "signals": [
     {
      "period": 25.838460635299402,
      "epoch": 3380.1474643356487,
      "snr": 48.6637874256126,
+     "systematics": null
+    },
+    {
+     "period": 12.920439967831802,
+     "epoch": 1739.518803623234,
+     "snr": 1.8315210420096095,
      "systematics": null
     }
    ],
@@ -1145,7 +1217,7 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 10.253774348032357,
+   "nullSnr": 11.331508654775789,
    "signals": [
     {
      "period": 40.75060015557812,
@@ -1185,41 +1257,41 @@
    "masked": false,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.012413079120326742,
+   "epochOffsetDays": 0.011808756640332874,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 9.215748378865968,
+   "nullSnr": 9.283967927963042,
    "signals": [
     {
-     "period": 24.28301795102993,
-     "epoch": 2929.7109388267086,
-     "snr": 80.30202401413143,
+     "period": 24.28293874207571,
+     "epoch": 2395.482038566669,
+     "snr": 79.8519496659901,
      "systematics": null
     },
     {
      "period": 230.99511505800496,
      "epoch": 3473.3866502778696,
-     "snr": 11.202302542242261,
+     "snr": 11.212163501653347,
      "systematics": null
     },
     {
      "period": 213.70959694765622,
-     "epoch": 3459.3551461253273,
-     "snr": 8.619673633182074,
+     "epoch": 3459.324771125327,
+     "snr": 8.630489808328619,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 24.28301795102993,
-    "epoch": 2929.7109388267086,
-    "snr": 80.30202401413143,
+    "period": 24.28293874207571,
+    "epoch": 2395.482038566669,
+    "snr": 79.8519496659901,
     "durationHours": 4.32
    },
    "aliasCount": 1,
-   "mostProbable": 24.28301795102993
+   "mostProbable": 24.28293874207571
   },
   {
    "tic": "279741379",
@@ -1280,7 +1352,7 @@
    "aliasRank": 19,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": null,
+   "nullSnr": 6.389745369655068,
    "signals": [
     {
      "period": 244.25601067646204,
@@ -1314,41 +1386,29 @@
    "masked": true,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 3.8651354095749575,
+   "epochOffsetDays": 0.5047201758240947,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": 8.7235677762482,
+   "nullSnr": 11.399598489357379,
    "signals": [
     {
-     "period": 13.607321771754435,
-     "epoch": 4305.051169540262,
-     "snr": 5.7676851500695285,
-     "systematics": null
-    },
-    {
-     "period": 39.793044325083414,
-     "epoch": 4304.79202052736,
-     "snr": 10.472108726124217,
-     "systematics": null
-    },
-    {
-     "period": 288.25103375942376,
-     "epoch": 4318.935749279188,
-     "snr": 7.605476879640235,
+     "period": 13.595467512206662,
+     "epoch": 1422.794008215085,
+     "snr": 12.182252476428006,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 13.607321771754435,
-    "epoch": 4305.051169540262,
-    "snr": 5.7676851500695285,
-    "durationHours": 3.24
+    "period": 13.595467512206662,
+    "epoch": 1422.794008215085,
+    "snr": 12.182252476428006,
+    "durationHours": 6.48
    },
    "aliasCount": 1,
-   "mostProbable": 13.607321771754435
+   "mostProbable": 13.595467512206662
   },
   {
    "tic": "302773669",
@@ -1359,7 +1419,7 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.007381566958457597,
+   "epochOffsetDays": 0.007745918865412094,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -1367,33 +1427,33 @@
    "nullSnr": 8.354535945337378,
    "signals": [
     {
-     "period": 21.21654056025389,
-     "epoch": 1830.2795289931512,
-     "snr": 268.616455819793,
+     "period": 21.21670545403644,
+     "epoch": 3463.9656494958326,
+     "snr": 269.0913523166784,
      "systematics": null
     },
     {
      "period": 251.31327008321094,
      "epoch": 3299.4726517550816,
-     "snr": 8.98360568338492,
+     "snr": 8.95926493971522,
      "systematics": null
     },
     {
      "period": 180.24452144265703,
      "epoch": 2911.7415917996245,
-     "snr": 8.109310844290432,
+     "snr": 8.160344009614578,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 21.21654056025389,
-    "epoch": 1830.2795289931512,
-    "snr": 268.616455819793,
+    "period": 21.21670545403644,
+    "epoch": 3463.9656494958326,
+    "snr": 269.0913523166784,
     "durationHours": 2.88
    },
    "aliasCount": 1,
-   "mostProbable": 21.21654056025389
+   "mostProbable": 21.21670545403644
   },
   {
    "tic": "269701147",
@@ -1422,6 +1482,12 @@
      "epoch": 2912.512445555217,
      "snr": 7.310626359767379,
      "systematics": null
+    },
+    {
+     "period": 28.76212626097499,
+     "epoch": 1724.3139129469441,
+     "snr": 2.8664345788837804,
+     "systematics": null
     }
    ],
    "inAlternatives": true,
@@ -1443,35 +1509,35 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.02322003409746287,
+   "epochOffsetDays": 0.01708088098358118,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 11.720019689828517,
+   "nullSnr": 12.445480481661274,
    "signals": [
     {
-     "period": 55.083278249903145,
+     "period": 55.083042128629536,
      "epoch": 3017.422884463285,
-     "snr": 77.74854227167191,
+     "snr": 77.63510881787226,
      "systematics": null
     },
     {
-     "period": 75.59993079925925,
+     "period": 86.02750746122605,
      "epoch": 1578.3315207411622,
-     "snr": 8.986616982064682,
+     "snr": 9.727654626353337,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 55.083278249903145,
+    "period": 55.083042128629536,
     "epoch": 3017.422884463285,
-    "snr": 77.74854227167191,
-    "durationHours": 5.76
+    "snr": 77.63510881787226,
+    "durationHours": 4.32
    },
    "aliasCount": 1,
-   "mostProbable": 55.083278249903145
+   "mostProbable": 55.083042128629536
   },
   {
    "tic": "306263608",
@@ -1487,12 +1553,18 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 11.339160010612265,
+   "nullSnr": 11.087765391170986,
    "signals": [
     {
      "period": 52.56271698710852,
      "epoch": 3250.9650735780756,
      "snr": 30.58765465803976,
+     "systematics": null
+    },
+    {
+     "period": 17.52254149232733,
+     "epoch": 1779.2838817919082,
+     "snr": 1.7924936275217458,
      "systematics": null
     }
    ],
@@ -1515,7 +1587,7 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.0008955210098520183,
+   "epochOffsetDays": 0.12025643695951516,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -1523,21 +1595,27 @@
    "nullSnr": 7.279933940487294,
    "signals": [
     {
-     "period": 32.94002089016021,
-     "epoch": 2570.192006790124,
-     "snr": 10.589217523199723,
+     "period": 32.93812729437066,
+     "epoch": 2537.2424797484546,
+     "snr": 10.83866525585694,
+     "systematics": null
+    },
+    {
+     "period": 16.795625576726167,
+     "epoch": 2536.5669797484547,
+     "snr": 4.370028433853976,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 32.94002089016021,
-    "epoch": 2570.192006790124,
-    "snr": 10.589217523199723,
+    "period": 32.93812729437066,
+    "epoch": 2537.2424797484546,
+    "snr": 10.83866525585694,
     "durationHours": 2.16
    },
    "aliasCount": 1,
-   "mostProbable": 32.94002089016021
+   "mostProbable": 32.93812729437059
   },
   {
    "tic": "121865656",
@@ -1593,35 +1671,35 @@
    "masked": true,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 0.16806462621289597,
+   "epochOffsetDays": 0.03660838918005993,
    "inAliasSet": true,
-   "aliasRank": 2,
+   "aliasRank": 3,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": 26.525961006014196,
+   "nullSnr": 26.52755795973364,
    "signals": [
     {
-     "period": 272.29861920111597,
-     "epoch": 2428.4239525917947,
-     "snr": 47.95597542002599,
+     "period": 272.2929251700632,
+     "epoch": 2428.4643043319834,
+     "snr": 48.89170054238873,
      "systematics": null
     },
     {
      "period": 204.2553734661028,
      "epoch": 3327.5321849590914,
-     "snr": 9.102599284732946,
+     "snr": 9.113734158731173,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 272.29861920111597,
-    "epoch": 2428.4239525917947,
-    "snr": 47.95597542002599,
-    "durationHours": 19.44
+    "period": 272.2929251700632,
+    "epoch": 2428.4643043319834,
+    "snr": 48.89170054238873,
+    "durationHours": 17.28
    },
    "aliasCount": 4,
-   "mostProbable": 272.298619201116
+   "mostProbable": 108.91717006802529
   },
   {
    "tic": "417660218",
@@ -1632,35 +1710,35 @@
    "masked": true,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 24.455432464032597,
+   "epochOffsetDays": 25.223344431263968,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": 10.095569913782493,
+   "nullSnr": 10.295500727967772,
    "signals": [
     {
-     "period": 213.33354270505194,
-     "epoch": 3527.125329090514,
-     "snr": 16.943260930675564,
+     "period": 213.3037444434308,
+     "epoch": 1820.7183289697693,
+     "snr": 17.515918058292833,
      "systematics": null
     },
     {
      "period": 216.45134244203018,
      "epoch": 3532.3443193758494,
-     "snr": 9.174581335423417,
+     "snr": 9.160390552779496,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 213.33354270505194,
-    "epoch": 3527.125329090514,
-    "snr": 16.943260930675564,
-    "durationHours": 9.72
+    "period": 213.3037444434308,
+    "epoch": 1820.7183289697693,
+    "snr": 17.515918058292833,
+    "durationHours": 11.52
    },
    "aliasCount": 1,
-   "mostProbable": 213.33354270505197
+   "mostProbable": 213.30374444343124
   },
   {
    "tic": "120255950",
@@ -1671,29 +1749,35 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 1.255380564678779,
+   "epochOffsetDays": 1.2901964059826891,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 7.600415848852057,
+   "nullSnr": 7.692070920071116,
    "signals": [
     {
-     "period": 31.578591524065278,
-     "epoch": 2747.0033480453176,
-     "snr": 19.577328813566513,
+     "period": 31.578832445440245,
+     "epoch": 3504.8966491008255,
+     "snr": 19.831630647001838,
+     "systematics": null
+    },
+    {
+     "period": 15.790182583518646,
+     "epoch": 2399.5892962819844,
+     "snr": 3.395702211279553,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 31.578591524065278,
-    "epoch": 2747.0033480453176,
-    "snr": 19.577328813566513,
-    "durationHours": 1.62
+    "period": 31.578832445440245,
+    "epoch": 3504.8966491008255,
+    "snr": 19.831630647001838,
+    "durationHours": 2.16
    },
    "aliasCount": 1,
-   "mostProbable": 31.57859152406528
+   "mostProbable": 31.578832445440238
   },
   {
    "tic": "137099260",
@@ -1718,9 +1802,9 @@
      "systematics": null
     },
     {
-     "period": 14.72240003085426,
-     "epoch": 3354.5884812101967,
-     "snr": 5.420470212986775,
+     "period": 114.52898112498923,
+     "epoch": 1751.131346319236,
+     "snr": 7.575059688596516,
      "systematics": null
     }
    ],
@@ -1788,16 +1872,40 @@
    "masked": true,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": null,
+   "epochOffsetDays": 7.8841517222892765,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
    "nullSnr": 9.990294474340349,
-   "signals": [],
+   "signals": [
+    {
+     "period": 18.692179395789584,
+     "epoch": 1696.707948039855,
+     "snr": 5.939699981681475,
+     "systematics": null
+    },
+    {
+     "period": 48.49430198641635,
+     "epoch": 1719.0399480398548,
+     "snr": 5.775597210225149,
+     "systematics": null
+    },
+    {
+     "period": 15.151371193392428,
+     "epoch": 1691.9219480398547,
+     "snr": 5.150860961365354,
+     "systematics": null
+    }
+   ],
    "inAlternatives": false,
-   "found": null,
-   "aliasCount": 0,
+   "found": {
+    "period": 18.692179395789584,
+    "epoch": 1696.707948039855,
+    "snr": 5.939699981681475,
+    "durationHours": 6.48
+   },
+   "aliasCount": 1,
    "mostProbable": null
   },
   {
@@ -1814,12 +1922,18 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 6.906643750704374,
    "signals": [
     {
      "period": 28.455087724602876,
      "epoch": 1708.8670119343458,
      "snr": 13.7753302743387,
+     "systematics": null
+    },
+    {
+     "period": 14.226104775504748,
+     "epoch": 1694.7140801767225,
+     "snr": 2.0311579217570706,
      "systematics": null
     }
    ],
@@ -1840,18 +1954,42 @@
    "transitsCovered": 6,
    "depthPercent": 0.1244,
    "masked": true,
-   "match": "missed",
+   "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": null,
-   "inAliasSet": false,
+   "epochOffsetDays": 0.36283097718946067,
+   "inAliasSet": true,
    "aliasRank": null,
-   "recoveredInSignal": null,
+   "recoveredInSignal": 1,
    "aliasRank1InSignal": null,
-   "nullSnr": null,
-   "signals": [],
-   "inAlternatives": false,
-   "found": null,
-   "aliasCount": 0,
+   "nullSnr": 4.904876303206324,
+   "signals": [
+    {
+     "period": 38.5819834050192,
+     "epoch": 1712.0666838588038,
+     "snr": 6.928875714367003,
+     "systematics": null
+    },
+    {
+     "period": 23.711134664393974,
+     "epoch": 1686.7866838588038,
+     "snr": 5.454033719332053,
+     "systematics": null
+    },
+    {
+     "period": 42.10908566796398,
+     "epoch": 1700.766683858804,
+     "snr": 4.58166541061474,
+     "systematics": null
+    }
+   ],
+   "inAlternatives": true,
+   "found": {
+    "period": 38.5819834050192,
+    "epoch": 1712.0666838588038,
+    "snr": 6.928875714367003,
+    "durationHours": 6.48
+   },
+   "aliasCount": 1,
    "mostProbable": null
   },
   {
@@ -1863,7 +2001,7 @@
    "masked": true,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 25.2830331465816,
+   "epochOffsetDays": 26.478186638605564,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
@@ -1871,33 +2009,33 @@
    "nullSnr": 14.187886515580583,
    "signals": [
     {
-     "period": 187.17625140905784,
-     "epoch": 3485.8733730092163,
-     "snr": 15.978415035438381,
+     "period": 187.13624757695277,
+     "epoch": 2550.22717748543,
+     "snr": 17.039088549348364,
      "systematics": null
     },
     {
      "period": 103.19536559319197,
      "epoch": 3492.1217614258344,
-     "snr": 12.14004655586604,
+     "snr": 12.099181008795933,
      "systematics": null
     },
     {
      "period": 278.75719215585417,
      "epoch": 3505.7211257828494,
-     "snr": 11.955425427056914,
+     "snr": 11.885446080126773,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 187.17625140905784,
-    "epoch": 3485.8733730092163,
-    "snr": 15.978415035438381,
-    "durationHours": 8.1
+    "period": 187.13624757695277,
+    "epoch": 2550.22717748543,
+    "snr": 17.039088549348364,
+    "durationHours": 5.76
    },
    "aliasCount": 1,
-   "mostProbable": 187.17625140905784
+   "mostProbable": 187.13624757695288
   },
   {
    "tic": "158933249",
@@ -1908,29 +2046,29 @@
    "masked": true,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 8.465033460145186,
+   "epochOffsetDays": 11.837530159379149,
    "inAliasSet": false,
    "aliasRank": null,
    "recoveredInSignal": null,
    "aliasRank1InSignal": null,
-   "nullSnr": null,
+   "nullSnr": 8.644542442574172,
    "signals": [
     {
-     "period": 122.54910145293952,
-     "epoch": 2429.508257766039,
-     "snr": 7.056514972093427,
+     "period": 73.4754939606451,
+     "epoch": 2429.642739798156,
+     "snr": 7.1659004529313295,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 122.54910145293952,
-    "epoch": 2429.508257766039,
-    "snr": 7.056514972093427,
-    "durationHours": 4.86
+    "period": 73.4754939606451,
+    "epoch": 2429.642739798156,
+    "snr": 7.1659004529313295,
+    "durationHours": 11.52
    },
-   "aliasCount": 3,
-   "mostProbable": 40.84970048431316
+   "aliasCount": 2,
+   "mostProbable": 73.47549396064514
   },
   {
    "tic": "159303995",
@@ -1946,12 +2084,24 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 6.107711568954308,
    "signals": [
     {
      "period": 46.151540080817796,
      "epoch": 2393.9682545805354,
      "snr": 13.006168344787888,
+     "systematics": null
+    },
+    {
+     "period": 11.538472929255112,
+     "epoch": 1690.1226301901763,
+     "snr": 2.730141341198036,
+     "systematics": null
+    },
+    {
+     "period": 19.780536774497737,
+     "epoch": 1701.7186301901763,
+     "snr": 2.170365670966753,
      "systematics": null
     }
    ],
@@ -1986,6 +2136,18 @@
      "epoch": 1721.6804680988587,
      "snr": 10.302756854789067,
      "systematics": null
+    },
+    {
+     "period": 162.14170742401774,
+     "epoch": 1735.6007156858714,
+     "snr": 6.854528926040362,
+     "systematics": null
+    },
+    {
+     "period": 36.28086528831904,
+     "epoch": 1687.9767156858713,
+     "snr": 4.989985909484114,
+     "systematics": null
     }
    ],
    "inAlternatives": false,
@@ -2007,29 +2169,29 @@
    "masked": true,
    "match": "missed",
    "otherPlanet": null,
-   "epochOffsetDays": 0.0029891787226006272,
+   "epochOffsetDays": 0.00113262431634098,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": null,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 9.542846325680504,
    "signals": [
     {
-     "period": 239.1258505978417,
-     "epoch": 1399.9329891788902,
-     "snr": 24.429500777823662,
+     "period": 143.47588166958627,
+     "epoch": 2117.3105409724153,
+     "snr": 24.62549758577397,
      "systematics": null
     }
    ],
    "inAlternatives": false,
    "found": {
-    "period": 239.1258505978417,
-    "epoch": 1399.9329891788902,
-    "snr": 24.429500777823662,
+    "period": 143.47588166958627,
+    "epoch": 2117.3105409724153,
+    "snr": 24.62549758577397,
     "durationHours": 2.16
    },
    "aliasCount": 27,
-   "mostProbable": 24.737156958397417
+   "mostProbable": 24.737220977514873
   },
   {
    "tic": "54002556",
@@ -2040,7 +2202,7 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.0005612055945221073,
+   "epochOffsetDays": 0.0026102594158601278,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -2048,33 +2210,33 @@
    "nullSnr": null,
    "signals": [
     {
-     "period": 35.456132693549044,
-     "epoch": 1390.703738794272,
-     "snr": 56.1860840885204,
+     "period": 35.45604546418261,
+     "epoch": 1390.7069102592825,
+     "snr": 56.93870879959856,
      "systematics": null
     },
     {
      "period": 25.545408029828344,
      "epoch": 3957.112200356647,
-     "snr": 16.214656847065346,
+     "snr": 16.20469778744106,
      "systematics": null
     },
     {
      "period": 187.52071428433948,
      "epoch": 3936.5404772704333,
-     "snr": 13.28757973654067,
+     "snr": 13.30988237371467,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 35.456132693549044,
-    "epoch": 1390.703738794272,
-    "snr": 56.1860840885204,
+    "period": 35.45604546418261,
+    "epoch": 1390.7069102592825,
+    "snr": 56.93870879959856,
     "durationHours": 2.16
    },
    "aliasCount": 1,
-   "mostProbable": 35.456132693549044
+   "mostProbable": 35.45604546418261
   },
   {
    "tic": "245076932",
@@ -2085,7 +2247,7 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.02580158304921021,
+   "epochOffsetDays": 0.022280864340091355,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
@@ -2093,33 +2255,33 @@
    "nullSnr": 9.677332411233742,
    "signals": [
     {
-     "period": 21.61389103441194,
-     "epoch": 2336.022007382594,
-     "snr": 48.11843109274906,
+     "period": 21.613648386406187,
+     "epoch": 1622.8199357265848,
+     "snr": 48.463150632984245,
      "systematics": null
     },
     {
-     "period": 53.14158825639515,
-     "epoch": 4074.194370591227,
-     "snr": 18.456446137823356,
+     "period": 41.05148130793885,
+     "epoch": 1622.9279357265848,
+     "snr": 27.70124814827574,
      "systematics": null
     },
     {
-     "period": 11.182235647843221,
-     "epoch": 4074.7582300634585,
-     "snr": 10.48475011086098,
+     "period": 13.459181662098473,
+     "epoch": 4074.203370591227,
+     "snr": 9.94256527578333,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 21.61389103441194,
-    "epoch": 2336.022007382594,
-    "snr": 48.11843109274906,
+    "period": 21.613648386406187,
+    "epoch": 1622.8199357265848,
+    "snr": 48.463150632984245,
     "durationHours": 8.64
    },
    "aliasCount": 1,
-   "mostProbable": 21.61389103441194
+   "mostProbable": 21.613648386406183
   },
   {
    "tic": "447061717",
@@ -2130,41 +2292,41 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.014364718944275268,
+   "epochOffsetDays": 0.013429742504630582,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 9.339751685623904,
+   "nullSnr": 9.482703200307062,
    "signals": [
     {
-     "period": 24.245305878263984,
-     "epoch": 1588.1494412057662,
-     "snr": 64.06540098428805,
+     "period": 24.245334833776603,
+     "epoch": 2291.2631005867975,
+     "snr": 63.450827984719005,
      "systematics": null
     },
     {
      "period": 64.38707096534851,
      "epoch": 3773.9529989282455,
-     "snr": 8.130057720321863,
+     "snr": 8.137106192628114,
      "systematics": null
     },
     {
      "period": 188.0932539926738,
      "epoch": 1544.109577641094,
-     "snr": 7.9981375998766655,
+     "snr": 8.063167328530913,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 24.245305878263984,
-    "epoch": 1588.1494412057662,
-    "snr": 64.06540098428805,
+    "period": 24.245334833776603,
+    "epoch": 2291.2631005867975,
+    "snr": 63.450827984719005,
     "durationHours": 2.88
    },
    "aliasCount": 1,
-   "mostProbable": 24.245305878263984
+   "mostProbable": 24.245334833776603
   },
   {
    "tic": "230127302",
@@ -2180,7 +2342,7 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 8.006879657390856,
+   "nullSnr": 8.682592344859787,
    "signals": [
     {
      "period": 37.92400834459827,
@@ -2189,15 +2351,15 @@
      "systematics": null
     },
     {
-     "period": 292.62260827303766,
-     "epoch": 3375.7115153784334,
-     "snr": 8.145831849257114,
+     "period": 296.95289397156415,
+     "epoch": 3384.311236029356,
+     "snr": 7.949991249660917,
      "systematics": null
     },
     {
-     "period": 141.81290571060865,
-     "epoch": 3384.311236029356,
-     "snr": 6.865454007966176,
+     "period": 290.400396083698,
+     "epoch": 3434.29448203277,
+     "snr": 7.220535714514735,
      "systematics": null
     }
    ],
@@ -2270,12 +2432,18 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": null,
+   "nullSnr": 7.1088223937694215,
    "signals": [
     {
      "period": 25.838460635299402,
      "epoch": 3380.1474643356487,
      "snr": 48.6637874256126,
+     "systematics": null
+    },
+    {
+     "period": 12.920439967831802,
+     "epoch": 1739.518803623234,
+     "snr": 1.8315210420096095,
      "systematics": null
     }
    ],
@@ -2303,7 +2471,7 @@
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 10.329149308322123,
+   "nullSnr": 10.923969412240107,
    "signals": [
     {
      "period": 40.7501767510989,
@@ -2343,41 +2511,41 @@
    "masked": true,
    "match": "recovered",
    "otherPlanet": null,
-   "epochOffsetDays": 0.012413079120326742,
+   "epochOffsetDays": 0.011808756640332874,
    "inAliasSet": true,
    "aliasRank": 1,
    "recoveredInSignal": 1,
    "aliasRank1InSignal": 1,
-   "nullSnr": 9.215748378865968,
+   "nullSnr": 9.283967927963042,
    "signals": [
     {
-     "period": 24.28301795102993,
-     "epoch": 2929.7109388267086,
-     "snr": 80.30202401413143,
+     "period": 24.28293874207571,
+     "epoch": 2395.482038566669,
+     "snr": 79.8519496659901,
      "systematics": null
     },
     {
      "period": 230.99511505800496,
      "epoch": 3473.3866502778696,
-     "snr": 11.202302542242261,
+     "snr": 11.212163501653347,
      "systematics": null
     },
     {
      "period": 213.70959694765622,
-     "epoch": 3459.3551461253273,
-     "snr": 8.619673633182074,
+     "epoch": 3459.324771125327,
+     "snr": 8.630489808328619,
      "systematics": null
     }
    ],
    "inAlternatives": true,
    "found": {
-    "period": 24.28301795102993,
-    "epoch": 2929.7109388267086,
-    "snr": 80.30202401413143,
+    "period": 24.28293874207571,
+    "epoch": 2395.482038566669,
+    "snr": 79.8519496659901,
     "durationHours": 4.32
    },
    "aliasCount": 1,
-   "mostProbable": 24.28301795102993
+   "mostProbable": 24.28293874207571
   }
  ]
 }

@@ -26,7 +26,7 @@ def main():
     parser.add_argument("--detrend-window", type=float, default=2.0)
     parser.add_argument("--white-noise", action="store_true")
     parser.add_argument("--stride", action="store_true")
-    parser.add_argument("--tag", default="v4")
+    parser.add_argument("--tag", default="v5")
     parser.add_argument("--out", default="data/validation5/results.json")
     args = parser.parse_args()
     options = {
@@ -36,6 +36,7 @@ def main():
         "stellarDensity": 1.41,
         "densityFraction": 0.3,
         "eventConsistency": True,
+        "foldedSeeds": True,
     }
     hosts = json.loads(Path("data/validation5/hosts.json").read_text(encoding="utf8"))["hosts"]
     if not hosts or any(len(h["sectors"]) < 2 for h in hosts):
