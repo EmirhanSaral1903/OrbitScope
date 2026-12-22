@@ -6,6 +6,7 @@ authors:
   - family-names: Saral
     given-names: Emirhan
 version: 4.8.0
+license: MIT
 date-released: 2026-12-22
 repository-code: 'https://github.com/EmirhanSaral1903/OrbitScope'
 keywords:
