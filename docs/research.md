@@ -14,6 +14,49 @@ OrbitScope, ışık eğrilerindeki geçiş sinyallerini inceler. Bir sinyalin ad
 
 ## Sonuçları nasıl okumalı?
 
+### OrbitScope 4.8: katlamalı BLS tohumları ve aranabilirlik işareti
+
+**Katlamalı BLS tohumları** (`long-search.py`, `foldedSeeds`, `search()` içinde varsayılan açık). 4.7'nin tamlık testi, uzun aramanın periyodu yalnızca tek başına SNR ≥ 5 olan olay çiftlerinden kurduğunu gösterdi. Bu yüzden çok sayıda sığ geçişi olan sinyaller kaçıyordu. Değişiklikler:
+
+- Her `search()` çağrısında bir kez, 0,04 günlük binlenmiş eğri üzerinde astropy BLS çalışır. Periyot aralığı, gözlem süresinin üçte biriyle sınırlıdır (en az 3 geçiş).
+- Periyot adımı: epoch, gözlem süresi boyunca Güneş benzeri yıldızda merkezi geçiş süresinin %25'i kadar kayabilir. 35 sektörde yaklaşık 74 bin periyot ve yaklaşık 18 saniye sürer.
+- En güçlü 20 farklı tepe, çift tohumlarıyla birlikte aynı skorlama, veto ve iyileştirme adımlarından geçer. Sonraki sinyaller ve null araması da aynı tohumları kullanır; null için BLS ters çevrilmiş eğride ayrıca çalışır.
+- Katlamalı tohumlar açıkken, en az 3 kapsanan olayı olan bir sinyal, "en az iki olay 3σ'yı geçmeli" koşulunu sağlamasa da kabul edilir. Kör taramanın "iki olay" ölçütü de bu sürümde aynı biçimde gevşer (`criteria(..., folded=True)`).
+
+**Aranabilirlik işareti.** Arama sonucu artık 6 saatlik gürültüyü (`noise6hPpm`: bin saçılması × 0,24 günlük kırmızı gürültü β'sı) ve `searchable` alanını içerir (≤ 500 ppm). 4.7 tamlık testinde 600 ppm üstündeki 6 yıldızın hiçbirinde enjeksiyon bulunamamıştı. 500 ppm, bu gözleme dayanan yuvarlak bir eşiktir, kalibre edilmiş değildir. Kör taramada 30 yıldızın 6'sı aranamaz çıkıyor; tek aday olan TIC 141026959 (tutulan çift, 913 ppm) da bunlardan biri.
+
+**Kör tarama.** `duo-search.py` artık üç sürümü çalıştırabilir: `--pipeline registered` (varsayılan, ön kayıtlı), `4.7` (veto) ve `current` (veto ve katlamalı tohumlar). Kayıtlı ve 4.7 sonuçları değişmedi; yalnızca `noise6hPpm` ve `searchable` alanları eklendi. Güncel sürüm 87 sinyal üretiyor; aday yine yalnızca TIC 141026959. Medyan null SNR 7,5'ten 9,2'ye çıktı. 4.7'de 12 yıldızın null değeri yoktu, çünkü ters çevrilmiş eğride hiçbir çift yeterince güçlü değildi; katlamalı arama bu yıldızlarda da null üretiyor.
+
+**Tamlık** ([data/duo-search/completeness.json](../data/duo-search/completeness.json), [şekil](figures/completeness.png)). Aynı 1440 deneme, aynı tohumla:
+
+| P \ R | 2 R⊕ | 3 R⊕ | 4 R⊕ | 6 R⊕ |
+| --- | --- | --- | --- | --- |
+| 25 gün | 0 → 3 | 6 → 14 | 30 → 38 | 55 → 63 |
+| 50 gün | 1 → 3 | 9 → 9 | 22 → 24 | 57 → 57 |
+| 100 gün | 1 → 1 | 6 → 6 | 14 → 14 | 52 → 45 |
+| 200 gün | 0 → 0 | 4 → 3 | 8 → 7 | 30 → 28 |
+
+(4.7 → 4.8, 90 deneme üzerinden; 200 gün 3 R⊕ hücresinde 89.)
+
+- Toplam geri bulma 295'ten 315'e çıktı. Kazanç 25 günde (3–6 R⊕, her hücrede +8) toplanıyor, yani beklenen yerde: çok geçişli, sığ sinyaller.
+- 100 günlük 6 R⊕ hücresinde 7 kayıp var. Nedeni null düzeyinin yükselmesi.
+- Bulunup kayıtlı ölçütlerde elenen deneme sayısı 80'den 203'e çıktı; elenme nedenleri SNR < 1,5 × null 198, SNR < 10 73, olay kontrolü 5. Olay başına SNR < 5 olan denemelerde bulunma 10'dan 33'e çıktı, ama 101'i SNR < 10 veya null ölçütüyle eleniyor. Darboğaz artık algılama değil, sabit SNR ≥ 10 ve 1,5 × null eşikleri.
+- Aranabilir 24 yıldızla sınırlayınca oranlar yükselir (25 gün 6 R⊕: 63/72 = %88), çünkü değişken yıldızlarda neredeyse hiçbir enjeksiyon bulunmuyor.
+
+**Diğer testler (4.7 → 4.8):**
+
+| Test | 4.7 | 4.8 |
+| --- | --- | --- |
+| Uzun enjeksiyon (973): doğru periyot / 1. sırada / ilk 3'te / alias listesinde | 199 / 219 / 260 / 333 | 210 / 220 / 261 / 342 |
+| validation5 (190): doğru periyot / 1. sırada / ilk 3'te / alias listesinde | 20 / 32 / 39 / 75 | 23 / 24 / 30 / 86 |
+| Bilinen 30 gezegen, ilk 14 sektör: kör / 3 sinyalden birinde / kardeşler maskeli | 10 / 13 / 12 | 10 / 12 / 13 |
+| Bilinen 30 gezegen, tüm sektörler: kör / 3 sinyalden birinde / kardeşler maskeli | 12 / 15 / 15 | 13 / 15 / 16 |
+| Uzun null testi: %90 / %99 / en büyük | 8,9 / 11,1 / 15,8 | 9,6 / 13,7 / 17,7 |
+
+validation5'te "1. sırada" sayısındaki düşüşün (32 → 24) 11 denemelik kaybı tek yıldızdan (TIC 374829238, 30 gün) geliyor. Bu denemelerde 4.7 de enjeksiyonu bulamamıştı: periyodu 30,2 gün olan ama epoch'u tutmayan bir çift raporluyordu ve periyot toleransı içinde kaldığı için "1. sırada" sayılıyordu. 4.8'de bu yıldızda 30,39 günlük, 2,2 saatlik, SNR 9,4 bir sistematik çift öne çıkıyor. Uzun null testinin en büyük değeri (17,7) de bu yıldızdan geliyor.
+
+Bilinen gezegen testinde (ilk 14 sektör, kör, 3 sinyal) 75 sinyalin 31'i bilinen bir gezegene karşılık geliyor (4.7: 62'nin 26'sı). Null ve olay kontrolü filtreleri birlikte bunların 17'sini, karşılık gelmeyen 44 sinyalin 6'sını tutuyor.
+
 ### OrbitScope 4.7: eksik olay vetosu, tamlık, Gaia RUWE ve TESS EB kataloğu
 
 **Eksik olay vetosu** (`long-search.py`, `eventConsistency`, varsayılan açık). Bir periyot adayı, iyi kapsanan ama düşüş göstermeyen öngörülen olayları artık hesaba katar:
@@ -45,7 +88,7 @@ Kalan aday yine TIC 141026959 (tutulan çift). Veto, kapsaması kısmi olan olay
 
 Ön kayıtlı analiz vetodan önce yazıldığı için birincil sonuç (`data/duo-search/results.json`) vetosuz kalır; vetolu sürüm `results-veto.json` dosyasındadır.
 
-**Kör taramanın tamlığı** (`completeness.py`, [data/duo-search/completeness.json](../data/duo-search/completeness.json)). Aynı 30 yıldızın aynı TESS-SPOC eğrilerine yapay geçiş eklendi ve kayıtlı ölçütler (`duo-search.py` içindeki `criteria`) değiştirilmeden uygulandı.
+**Kör taramanın tamlığı** (`completeness.py --pipeline 4.7`, [data/duo-search/completeness-4.7.json](../data/duo-search/completeness-4.7.json)). Aynı 30 yıldızın aynı TESS-SPOC eğrilerine yapay geçiş eklendi ve kayıtlı ölçütler (`duo-search.py` içindeki `criteria`) değiştirilmeden uygulandı.
 
 - Izgara: P = 25, 50, 100, 200 gün; R = 2, 3, 4, 6 R⊕; yıldız ve hücre başına 3 deneme (1440 deneme).
 - Derinlik (R/R★)², R★ TIC'den. Süre, merkezi geçiş süresinin √(1 − b²) katı; b ~ U(0; 0,9), yoğunluk TIC'den. Epoch tekdüze.
@@ -414,7 +457,9 @@ node prepare-tic-params.js
 python fp-features.py
 node prepare-duo-search.js
 python duo-search.py
-python duo-search.py --consistency
+python duo-search.py --pipeline 4.7
+python duo-search.py --pipeline current
+python completeness.py --pipeline 4.7
 python completeness.py
 python prepare-gaia-ruwe.py
 node external-checks.js

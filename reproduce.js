@@ -1,4 +1,4 @@
-// Reproduces the 4.3-4.7 measurements with one command.
+// Reproduces the 4.3-4.8 measurements with one command.
 //
 //   node reproduce.js                 analysis stage (needs the caches the prepare stage fills)
 //   node reproduce.js --stage all     prepare (network) + analysis
@@ -135,10 +135,22 @@ const steps = [
     out: ['data/duo-search/results.json']
   },
   {
-    name: 'duo-search-veto',
+    name: 'duo-search-4.7',
     stage: 'analysis',
-    cmd: [python, 'duo-search.py', '--consistency', '--workers', workers],
+    cmd: [python, 'duo-search.py', '--pipeline', '4.7', '--workers', workers],
     out: ['data/duo-search/results-veto.json']
+  },
+  {
+    name: 'duo-search-current',
+    stage: 'analysis',
+    cmd: [python, 'duo-search.py', '--pipeline', 'current', '--workers', workers],
+    out: ['data/duo-search/results-current.json']
+  },
+  {
+    name: 'completeness-4.7',
+    stage: 'analysis',
+    cmd: [python, 'completeness.py', '--pipeline', '4.7', '--workers', workers],
+    out: ['data/duo-search/completeness-4.7.json']
   },
   {
     name: 'completeness',
@@ -152,7 +164,9 @@ const steps = [
     cmd: ['node', 'external-checks.js'],
     out: ['data/external/checks.json']
   },
-  { name: 'site', stage: 'analysis', cmd: ['node', 'build-site.js'], out: [] }
+  { name: 'site', stage: 'analysis', cmd: ['node', 'build-site.js'], out: [] },
+  // Needs requirements-figures.txt (matplotlib).
+  { name: 'figures', stage: 'analysis', cmd: [python, 'make-figures.py'], out: ['docs/figures/completeness.png'] }
 ];
 
 const args = process.argv.slice(2);

@@ -65,8 +65,9 @@ All deviations were made after the first run (commit `11dfbfd` is the registrati
 
 These were added after the registered analysis and do not change it. `data/duo-search/results.json` stays the registered analysis (with deviation 1).
 
-- **Missing-event veto (OrbitScope 4.7).** The long search can now reject a period whose well-covered predicted events show clearly less than half the mean depth. Run with it (`python duo-search.py --consistency`, output `results-veto.json`), the candidate list is the same: TIC 141026959 only.
-- **Completeness.** `completeness.py` injects transits into the same light curves and applies the registered criteria unchanged, with the 4.7 search (veto on). Output: `completeness.json`.
+- **Missing-event veto (OrbitScope 4.7).** The long search can now reject a period whose well-covered predicted events show clearly less than half the mean depth. Run with it (`python duo-search.py --pipeline 4.7`, output `results-veto.json`), the candidate list is the same: TIC 141026959 only.
+- **Folded BLS seeds (OrbitScope 4.8).** `python duo-search.py --pipeline current` (output `results-current.json`) adds folded seeds and accepts three or more covered events in the event criterion. 87 signals; the candidate list is the same. Each row now also reports the 6 h noise and a `searchable` flag; 6 of 30 stars, TIC 141026959 among them, are not searchable.
+- **Completeness.** `completeness.py` injects transits into the same light curves and applies the registered criteria unchanged, with the 4.7 search (`completeness-4.7.json`) and the 4.8 search (`completeness.json`).
 - **External catalogues.** None of the 30 stars is in the TESS eclipsing-binary catalogue (Prša et al. 2022, sectors 1–26), TIC 141026959 included. Gaia DR3 RUWE is in `data/external/gaia-ruwe.json`.
 
 ## Result

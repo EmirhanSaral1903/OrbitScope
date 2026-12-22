@@ -8,43 +8,43 @@
  "realisations": 210,
  "errors": 0,
  "thresholds": {
-  "fap10": 8.938204841854565,
-  "fap5": 9.63517523563078,
-  "fap1": 11.127206722044791,
-  "max": 15.788440481654845
+  "fap10": 9.634893396350362,
+  "fap5": 11.68651188725907,
+  "fap1": 13.662781613139428,
+  "max": 17.6891139365353
  },
  "perHost": {
   "389371332": {
-   "max": 7.281369108862483,
-   "inverted": 0.0
+   "max": 9.205139991256077,
+   "inverted": 5.741993201526804
   },
   "167009792": {
-   "max": 0.0,
-   "inverted": 0.0
+   "max": 8.968767177958343,
+   "inverted": 4.22742284364634
   },
   "277103955": {
-   "max": 0.0,
-   "inverted": 0.0
+   "max": 7.5244853844198225,
+   "inverted": 5.924315648201955
   },
   "374829238": {
-   "max": 15.788440481654845,
-   "inverted": 5.932927007499748
+   "max": 17.6891139365353,
+   "inverted": 9.603540113673077
   },
   "41227743": {
-   "max": 0.0,
-   "inverted": 0.0
+   "max": 8.953455939712677,
+   "inverted": 6.584734805254379
   },
   "150428135": {
-   "max": 0.0,
-   "inverted": 0.0
+   "max": 7.43194691609896,
+   "inverted": 5.329059980806124
   },
   "149349867": {
-   "max": 9.121108770529156,
-   "inverted": 0.0
+   "max": 10.312621987617154,
+   "inverted": 7.120973794863635
   },
   "219821826": {
-   "max": 0.0,
-   "inverted": 0.0
+   "max": 7.038224895770448,
+   "inverted": 6.956947839542049
   },
   "88863718": {
    "max": 10.373448247556366,
@@ -61,65 +61,65 @@
    "tic": "389371332",
    "kind": "inverted",
    "seed": 0,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.741993201526804,
+   "period": 16.502813145916406,
+   "events": 1
   },
   {
    "tic": "167009792",
    "kind": "inverted",
    "seed": 0,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 4.22742284364634,
+   "period": 37.36387505395002,
+   "events": 1
   },
   {
    "tic": "277103955",
    "kind": "inverted",
    "seed": 0,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.924315648201955,
+   "period": 24.732874520054523,
+   "events": 2
   },
   {
    "tic": "374829238",
    "kind": "inverted",
    "seed": 0,
-   "snr": 5.932927007499748,
-   "period": 28.924567808361978,
+   "snr": 9.603540113673077,
+   "period": 29.12837697567816,
    "events": 2
   },
   {
    "tic": "41227743",
    "kind": "inverted",
    "seed": 0,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.584734805254379,
+   "period": 28.717061184553778,
+   "events": 2
   },
   {
    "tic": "150428135",
    "kind": "inverted",
    "seed": 0,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.329059980806124,
+   "period": 28.28503105992316,
+   "events": 1
   },
   {
    "tic": "149349867",
    "kind": "inverted",
    "seed": 0,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.120973794863635,
+   "period": 32.90783853703233,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "inverted",
    "seed": 0,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.956947839542049,
+   "period": 98.41722797467878,
+   "events": 2
   },
   {
    "tic": "88863718",
@@ -141,49 +141,49 @@
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1000,
-   "snr": 7.281369108862483,
-   "period": 14.921396781449248,
+   "snr": 7.698049277987146,
+   "period": 13.536275039254281,
    "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1001,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.85336886870404,
+   "period": 108.93824612670365,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1002,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.74469875803079,
+   "period": 14.903932975652692,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1003,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.8293476237209045,
+   "period": 14.832952411984389,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1004,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.838185967435523,
+   "period": 72.39685315273627,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1005,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.756516189257193,
+   "period": 109.41155308715082,
+   "events": 2
   },
   {
    "tic": "389371332",
@@ -197,25 +197,25 @@
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1007,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.883900214103362,
+   "period": 64.5943704410271,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.469649938313685,
+   "period": 15.805195237343904,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.885731907892415,
+   "period": 14.91862074017003,
+   "events": 2
   },
   {
    "tic": "389371332",
@@ -237,9 +237,9 @@
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1012,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 9.205139991256077,
+   "period": 14.883811030438599,
+   "events": 2
   },
   {
    "tic": "389371332",
@@ -261,33 +261,33 @@
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1015,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.768660704220855,
+   "period": 14.726228614358211,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1016,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.186709528581355,
+   "period": 14.948877011768962,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1017,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.599669313562517,
+   "period": 50.9190803150458,
+   "events": 2
   },
   {
    "tic": "389371332",
    "kind": "shifted",
    "seed": 1018,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 4.134890434314776,
+   "period": 22.37128738289199,
+   "events": 1
   },
   {
    "tic": "389371332",
@@ -301,30 +301,150 @@
    "tic": "167009792",
    "kind": "shifted",
    "seed": 1000,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.558797262481118,
+   "period": 38.83744378711836,
+   "events": 1
   },
   {
    "tic": "167009792",
    "kind": "shifted",
    "seed": 1001,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.038134530372092,
+   "period": 16.082370931109246,
+   "events": 2
   },
   {
    "tic": "167009792",
    "kind": "shifted",
    "seed": 1002,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.063151534484062,
+   "period": 10.152723655177763,
+   "events": 1
   },
   {
    "tic": "167009792",
    "kind": "shifted",
    "seed": 1003,
+   "snr": 7.63474771368876,
+   "period": 22.93883151147319,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 7.60139059256336,
+   "period": 64.23374673696779,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1005,
+   "snr": 6.848625272860191,
+   "period": 13.321855597821761,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1006,
+   "snr": 5.135915242008439,
+   "period": 11.80131366180364,
+   "events": 0
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1007,
+   "snr": 7.7291659193607,
+   "period": 31.06604455920248,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1008,
+   "snr": 6.847956599333483,
+   "period": 129.2244494938604,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1009,
+   "snr": 5.939419777394807,
+   "period": 36.536038762977554,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1010,
+   "snr": 7.052501757806812,
+   "period": 77.8724564807666,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1011,
+   "snr": 5.879110168649968,
+   "period": 12.757693701924424,
+   "events": 1
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1012,
+   "snr": 7.985234505521916,
+   "period": 27.3882619648627,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1013,
+   "snr": 6.834152355215521,
+   "period": 21.74313381147058,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1014,
+   "snr": 7.3225993504565166,
+   "period": 30.595806753023048,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1015,
+   "snr": 6.010166778422316,
+   "period": 17.639872237354236,
+   "events": 1
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1016,
+   "snr": 8.503501746581364,
+   "period": 45.85466963864053,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1017,
+   "snr": 7.901431393661721,
+   "period": 17.768478809132255,
+   "events": 2
+  },
+  {
+   "tic": "167009792",
+   "kind": "shifted",
+   "seed": 1018,
    "snr": 0.0,
    "period": null,
    "events": 0
@@ -332,13 +452,53 @@
   {
    "tic": "167009792",
    "kind": "shifted",
-   "seed": 1004,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "seed": 1019,
+   "snr": 8.968767177958343,
+   "period": 35.872233177475565,
+   "events": 2
   },
   {
-   "tic": "167009792",
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1000,
+   "snr": 6.555810539713825,
+   "period": 11.338106996454036,
+   "events": 2
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 6.950387228411867,
+   "period": 10.956440701841782,
+   "events": 1
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 5.787498758764474,
+   "period": 15.89821220172914,
+   "events": 2
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 6.622690790426364,
+   "period": 16.390955349573414,
+   "events": 2
+  },
+  {
+   "tic": "277103955",
+   "kind": "shifted",
+   "seed": 1004,
+   "snr": 6.694863371016476,
+   "period": 15.334506237286591,
+   "events": 2
+  },
+  {
+   "tic": "277103955",
    "kind": "shifted",
    "seed": 1005,
    "snr": 0.0,
@@ -346,355 +506,195 @@
    "events": 0
   },
   {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1006,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1007,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1008,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1009,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1010,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1011,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1012,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1013,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1014,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1015,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1016,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1017,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1018,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "167009792",
-   "kind": "shifted",
-   "seed": 1019,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "277103955",
-   "kind": "shifted",
-   "seed": 1000,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "277103955",
-   "kind": "shifted",
-   "seed": 1001,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "277103955",
-   "kind": "shifted",
-   "seed": 1002,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "277103955",
-   "kind": "shifted",
-   "seed": 1003,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "277103955",
-   "kind": "shifted",
-   "seed": 1004,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "277103955",
-   "kind": "shifted",
-   "seed": 1005,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1006,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.129760138726269,
+   "period": 18.073756376744967,
+   "events": 3
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1007,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.041864338827619,
+   "period": 31.52465930905004,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.435819612604778,
+   "period": 21.218291050666057,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.141283689607328,
+   "period": 107.9218981578974,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1010,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.24654436406383,
+   "period": 16.972731887484223,
+   "events": 1
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1011,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.7085624111891065,
+   "period": 14.762362428261024,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1012,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.4166433235011615,
+   "period": 71.91162298154474,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1013,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.760297944040692,
+   "period": 185.13516413098122,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1014,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.047123900548084,
+   "period": 51.605688530022476,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1015,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.5244853844198225,
+   "period": 24.387005170581773,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1016,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.366645743110232,
+   "period": 18.257942941932196,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1017,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.4182163550678375,
+   "period": 15.855612732825447,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1018,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.207506298113738,
+   "period": 44.83830397358818,
+   "events": 2
   },
   {
    "tic": "277103955",
    "kind": "shifted",
    "seed": 1019,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "374829238",
-   "kind": "shifted",
-   "seed": 1000,
-   "snr": 9.49227776689792,
-   "period": 26.222899173350726,
-   "events": 2
-  },
-  {
-   "tic": "374829238",
-   "kind": "shifted",
-   "seed": 1001,
-   "snr": 9.363426010528528,
-   "period": 19.643406813080944,
-   "events": 2
-  },
-  {
-   "tic": "374829238",
-   "kind": "shifted",
-   "seed": 1002,
-   "snr": 15.12676923525347,
-   "period": 49.85965958385623,
-   "events": 2
-  },
-  {
-   "tic": "374829238",
-   "kind": "shifted",
-   "seed": 1003,
-   "snr": 10.166763018132974,
-   "period": 21.701910521879086,
+   "snr": 7.19022815659734,
+   "period": 14.138675404438601,
    "events": 3
   },
   {
    "tic": "374829238",
    "kind": "shifted",
+   "seed": 1000,
+   "snr": 11.63783264134748,
+   "period": 26.24419597514479,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1001,
+   "snr": 12.955420449652072,
+   "period": 19.473433027055524,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1002,
+   "snr": 17.6891139365353,
+   "period": 26.23156897746126,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
+   "seed": 1003,
+   "snr": 12.36173359576539,
+   "period": 19.490927678319345,
+   "events": 2
+  },
+  {
+   "tic": "374829238",
+   "kind": "shifted",
    "seed": 1004,
-   "snr": 7.223035435068744,
-   "period": 24.100495958060037,
+   "snr": 10.482056127543633,
+   "period": 31.318176593128516,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1005,
-   "snr": 10.574978047773781,
-   "period": 39.23884294406025,
+   "snr": 12.899548183847442,
+   "period": 39.11825906506703,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1006,
-   "snr": 8.09492700333207,
-   "period": 35.71936063585052,
+   "snr": 8.611569909029308,
+   "period": 35.56730453531615,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1007,
-   "snr": 8.37011725583265,
-   "period": 30.42566990228298,
+   "snr": 9.31722726761582,
+   "period": 18.70727220772827,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 6.474628446433102,
-   "period": 46.90459809974594,
-   "events": 2
+   "snr": 8.266165206301812,
+   "period": 15.649001257557149,
+   "events": 3
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 10.862245456709573,
-   "period": 43.519389785486055,
+   "snr": 11.24008681730865,
+   "period": 26.246942046985687,
    "events": 2
   },
   {
@@ -709,129 +709,129 @@
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1011,
-   "snr": 10.704990979691793,
-   "period": 26.30135293951571,
+   "snr": 12.72593123095847,
+   "period": 26.269074523481184,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1012,
-   "snr": 8.793452219068776,
-   "period": 25.959457862696457,
+   "snr": 12.934340789750923,
+   "period": 26.282425573750206,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1013,
-   "snr": 9.085922530188503,
-   "period": 19.637940210085123,
+   "snr": 9.421516760999696,
+   "period": 19.751819696935506,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1014,
-   "snr": 8.937636618819884,
-   "period": 26.076319594232384,
+   "snr": 12.368548739144401,
+   "period": 43.49782508553504,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1015,
-   "snr": 7.974746727654403,
-   "period": 41.61493602807347,
+   "snr": 10.600513555848853,
+   "period": 41.383392289741195,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1016,
-   "snr": 9.531136057380564,
-   "period": 36.50395236163799,
+   "snr": 10.131578487490119,
+   "period": 33.769022563991456,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1017,
-   "snr": 10.123986648170298,
-   "period": 43.48752313429797,
+   "snr": 11.726340361186738,
+   "period": 26.274736378187367,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1018,
-   "snr": 11.147184056835945,
-   "period": 36.06086011407438,
+   "snr": 12.498671144428352,
+   "period": 19.486951743511447,
    "events": 2
   },
   {
    "tic": "374829238",
    "kind": "shifted",
    "seed": 1019,
-   "snr": 10.925213670267572,
-   "period": 25.80103662925021,
+   "snr": 13.73274040952829,
+   "period": 19.475835358269407,
    "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1000,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.126465585194043,
+   "period": 21.482650240071443,
+   "events": 1
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1001,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.450172957345679,
+   "period": 43.416100855370125,
+   "events": 3
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1002,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.3666541400808345,
+   "period": 58.258335541958544,
+   "events": 1
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1003,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.733979166919278,
+   "period": 61.07893973688908,
+   "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1004,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.775669145445818,
+   "period": 40.40671658710717,
+   "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1005,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.953455939712677,
+   "period": 37.55036003671817,
+   "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1006,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.656655272134382,
+   "period": 34.6063283042949,
+   "events": 1
   },
   {
    "tic": "41227743",
@@ -845,41 +845,41 @@
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.901112847104635,
+   "period": 41.50197545755191,
+   "events": 1
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.876066714357913,
+   "period": 166.79892381756164,
+   "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1010,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.714436503912757,
+   "period": 30.5776395018369,
+   "events": 1
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1011,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.322476015812997,
+   "period": 26.007030402904654,
+   "events": 1
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1012,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.594108465596557,
+   "period": 25.50003254352074,
+   "events": 1
   },
   {
    "tic": "41227743",
@@ -893,57 +893,57 @@
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1014,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.766569777294176,
+   "period": 43.12910717000112,
+   "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1015,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.405685025371858,
+   "period": 151.0960298516324,
+   "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1016,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.258092935550772,
+   "period": 26.0899755243589,
+   "events": 1
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1017,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.660494644714468,
+   "period": 16.85010941382899,
+   "events": 1
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1018,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.460768343299769,
+   "period": 14.897174431885938,
+   "events": 2
   },
   {
    "tic": "41227743",
    "kind": "shifted",
    "seed": 1019,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.015547831934654,
+   "period": 69.18865043945247,
+   "events": 2
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1000,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.43194691609896,
+   "period": 129.5758116733245,
+   "events": 2
   },
   {
    "tic": "150428135",
@@ -957,17 +957,17 @@
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1002,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.314615151458126,
+   "period": 44.77139298793382,
+   "events": 2
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1003,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.72673253995083,
+   "period": 25.727027233352647,
+   "events": 2
   },
   {
    "tic": "150428135",
@@ -981,41 +981,41 @@
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1005,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.985319660169297,
+   "period": 24.23016191262561,
+   "events": 1
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1006,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.363621527838972,
+   "period": 27.575524231231295,
+   "events": 1
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1007,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.1006229379712575,
+   "period": 12.425838300484262,
+   "events": 2
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.773483867258483,
+   "period": 28.41952581355306,
+   "events": 2
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.731744406016041,
+   "period": 27.637254097236543,
+   "events": 2
   },
   {
    "tic": "150428135",
@@ -1029,9 +1029,9 @@
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1011,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.073197016253454,
+   "period": 34.483310647189846,
+   "events": 2
   },
   {
    "tic": "150428135",
@@ -1053,33 +1053,33 @@
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1014,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 4.631615525800965,
+   "period": 81.44966461537834,
+   "events": 1
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1015,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.980504967821298,
+   "period": 20.204648018179213,
+   "events": 2
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1016,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.116701887277504,
+   "period": 28.73558013750997,
+   "events": 1
   },
   {
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1017,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.839487664780798,
+   "period": 49.54543740929257,
+   "events": 2
   },
   {
    "tic": "150428135",
@@ -1093,105 +1093,105 @@
    "tic": "150428135",
    "kind": "shifted",
    "seed": 1019,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.152890345880493,
+   "period": 10.824540802240541,
+   "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1000,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.581212728540726,
+   "period": 14.50421822050321,
+   "events": 3
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1001,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.30028341737078,
+   "period": 10.209867770558168,
+   "events": 1
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1002,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.700179592160558,
+   "period": 14.845082962116052,
+   "events": 3
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1003,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.695856232837622,
+   "period": 57.13280647230999,
+   "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1004,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.958366684006238,
+   "period": 43.85888058794622,
+   "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1005,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.13664845270294,
+   "period": 14.351407274003336,
+   "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1006,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.217078892505092,
+   "period": 14.614827020008915,
+   "events": 3
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1007,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.609188617282172,
+   "period": 43.86307137146726,
+   "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 4.7063417392246505,
-   "period": 14.48049505150857,
+   "snr": 5.561382600734482,
+   "period": 29.094524764034617,
    "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.169156390913815,
+   "period": 28.73112729508527,
+   "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1010,
-   "snr": 9.121108770529156,
-   "period": 14.583555880933373,
+   "snr": 10.312621987617154,
+   "period": 14.371177784518224,
    "events": 3
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1011,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.818532569279851,
+   "period": 27.139625589039877,
+   "events": 1
   },
   {
    "tic": "149349867",
@@ -1205,32 +1205,32 @@
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1013,
-   "snr": 4.577075085788572,
-   "period": 15.078848174382868,
+   "snr": 7.776620982920104,
+   "period": 44.16209869066653,
    "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1014,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
-  },
-  {
-   "tic": "149349867",
-   "kind": "shifted",
-   "seed": 1015,
-   "snr": 6.6413240260209685,
-   "period": 14.62006451942716,
+   "snr": 8.099962516112301,
+   "period": 29.173116893773035,
    "events": 2
   },
   {
    "tic": "149349867",
    "kind": "shifted",
+   "seed": 1015,
+   "snr": 8.518185326783682,
+   "period": 28.22160537991674,
+   "events": 1
+  },
+  {
+   "tic": "149349867",
+   "kind": "shifted",
    "seed": 1016,
-   "snr": 6.214573053604021,
-   "period": 29.04915916832379,
+   "snr": 8.268041739036283,
+   "period": 29.522993465900452,
    "events": 2
   },
   {
@@ -1245,217 +1245,217 @@
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1018,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.8019809762045185,
+   "period": 26.4704144186957,
+   "events": 1
   },
   {
    "tic": "149349867",
    "kind": "shifted",
    "seed": 1019,
-   "snr": 6.4799569924582,
-   "period": 14.244331281978956,
+   "snr": 10.156076255152447,
+   "period": 43.0550627528405,
    "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1000,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.540645667822582,
+   "period": 19.2514703443052,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1001,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 7.038224895770448,
+   "period": 14.151764460211972,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1002,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.524416989276971,
+   "period": 30.400311332436385,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1003,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.50841769902843,
+   "period": 14.224185871180334,
+   "events": 3
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1004,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.037391453924068,
+   "period": 14.125699908817,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1005,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.456242926602473,
+   "period": 26.299152038392688,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1006,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.7514615818509975,
+   "period": 26.469998644941022,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1007,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.334757675818533,
+   "period": 16.120822887970874,
+   "events": 1
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.612305338815518,
+   "period": 12.166009649432983,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.69553094082399,
+   "period": 21.330380737990847,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1010,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.609012094219012,
+   "period": 34.4159250044256,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1011,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.4896594333739,
+   "period": 24.55339764559961,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1012,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.46078260508165,
+   "period": 107.16610914167052,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1013,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.39985257537934,
+   "period": 118.0318182773695,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1014,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 5.006240998172365,
+   "period": 25.678499836692566,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1015,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.464547904235585,
+   "period": 22.216498026155808,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1016,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.775427579559064,
+   "period": 16.741260693363873,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1017,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.815330746484728,
+   "period": 12.39088465094215,
+   "events": 3
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1018,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.973376493921167,
+   "period": 206.60573626749039,
+   "events": 2
   },
   {
    "tic": "219821826",
    "kind": "shifted",
    "seed": 1019,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 6.389180899462222,
+   "period": 46.864326543116114,
+   "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1000,
-   "snr": 6.670430026865581,
-   "period": 268.3072677118077,
+   "snr": 8.667522640069166,
+   "period": 134.15588145999783,
    "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1001,
-   "snr": 8.064156164809388,
-   "period": 276.01940015669385,
+   "snr": 9.933344469669775,
+   "period": 68.99464014483355,
    "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1002,
-   "snr": 5.677821695499608,
-   "period": 269.1630318913322,
+   "snr": 8.093786851034071,
+   "period": 71.7698114639733,
    "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1003,
-   "snr": 8.94331884916671,
-   "period": 270.8435946781864,
+   "snr": 9.066708176986543,
+   "period": 63.7274065302188,
    "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1004,
-   "snr": 5.099306297266032,
-   "period": 12.259402101901141,
-   "events": 3
+   "snr": 8.859180390201761,
+   "period": 154.18565558905837,
+   "events": 2
   },
   {
    "tic": "88863718",
@@ -1469,40 +1469,40 @@
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1006,
-   "snr": 8.849562803203373,
-   "period": 275.3736965817841,
+   "snr": 8.855989138768651,
+   "period": 57.97317950232622,
    "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1007,
-   "snr": 9.380590617960465,
-   "period": 271.6453896271818,
+   "snr": 9.625403973761104,
+   "period": 271.6525206792528,
    "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1008,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 8.728838711303363,
+   "period": 63.518536612850234,
+   "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1009,
-   "snr": 8.175226383054573,
-   "period": 272.26815144979275,
+   "snr": 8.28667402773558,
+   "period": 217.8151503101901,
    "events": 2
   },
   {
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1010,
-   "snr": 8.19369068269643,
-   "period": 266.16705704294395,
+   "snr": 8.597095388826588,
+   "period": 152.0965843096314,
    "events": 2
   },
   {
@@ -1525,9 +1525,9 @@
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1013,
-   "snr": 0.0,
-   "period": null,
-   "events": 0
+   "snr": 9.42317877507614,
+   "period": 108.41753389969571,
+   "events": 2
   },
   {
    "tic": "88863718",
@@ -1541,8 +1541,8 @@
    "tic": "88863718",
    "kind": "shifted",
    "seed": 1015,
-   "snr": 8.690477110608551,
-   "period": 273.0638823393068,
+   "snr": 8.805849276574232,
+   "period": 109.22883040506578,
    "events": 2
   },
   {
@@ -1550,7 +1550,7 @@
    "kind": "shifted",
    "seed": 1016,
    "snr": 9.506304021613534,
-   "period": 272.907955441982,
+   "period": 64.21393798006251,
    "events": 2
   },
   {
@@ -1558,7 +1558,7 @@
    "kind": "shifted",
    "seed": 1017,
    "snr": 9.297589698627272,
-   "period": 267.49870876678636,
+   "period": 213.9989670134291,
    "events": 2
   },
   {
@@ -1566,7 +1566,7 @@
    "kind": "shifted",
    "seed": 1018,
    "snr": 9.720298199653689,
-   "period": 270.8478698868448,
+   "period": 77.38554818196062,
    "events": 2
   },
   {
@@ -1709,9 +1709,9 @@
    "tic": "261136679",
    "kind": "shifted",
    "seed": 1016,
-   "snr": 4.160495356415796,
-   "period": 10.480352877033056,
-   "events": 2
+   "snr": 5.272072938170389,
+   "period": 10.48149443324854,
+   "events": 1
   },
   {
    "tic": "261136679",
