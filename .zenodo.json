@@ -7,13 +7,7 @@
     }
   ],
   "description": "Transit search (short- and long-period box search with red-noise SNR, alias ranking and a missing-event veto), event-level systematics checks, injection-recovery tests, a false-positive classifier with Gaia RUWE, and a pre-registered blind duo-transit search of 30 TESS CVZ stars with its completeness. All measurements are regenerated with `node reproduce.js`; see docs/report-en.md.",
-  "keywords": [
-    "exoplanets",
-    "transit search",
-    "TESS",
-    "injection-recovery",
-    "false positives"
-  ],
+  "keywords": ["exoplanets", "transit search", "TESS", "injection-recovery", "false positives"],
   "version": "4.8.0",
   "license": "MIT"
 }
