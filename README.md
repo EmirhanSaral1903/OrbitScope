@@ -1,5 +1,7 @@
 # OrbitScope
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25551826.svg)](https://doi.org/10.5281/zenodo.25551826)
+
 NASA Kepler ve TESS ışık eğrilerinde ötegezegen geçiş adaylarını araştırmak için geliştirilmiş bir web uygulaması. Işık düşüşlerini inceler, kataloglarla karşılaştırır ve araştırma raporu oluşturur. Bir adayın gezegen olarak doğrulanması bağımsız gözlem gerektirir.
 
 **[Canlı demo ve deney sonuçları](https://emirhansaral1903.github.io/OrbitScope/)** · [Kaynak kod](https://github.com/EmirhanSaral1903/OrbitScope) · [Yayın rehberi](docs/hosting.md)
@@ -112,4 +114,4 @@ Yöntemlerin kaynakları [araştırma belgesinde](docs/research.md#kaynaklar-ve-
 
 ## Lisans
 
-Kod [MIT lisansı](LICENSE) ile dağıtılır. Atıf bilgisi `CITATION.cff` dosyasındadır. `data/` altındaki katalog ve ışık eğrisi türevleri kendi kaynaklarının (NASA Exoplanet Archive, MAST, Gaia) kullanım koşullarına tabidir.
+Kod [MIT lisansı](LICENSE) ile dağıtılır. Atıf bilgisi `CITATION.cff` dosyasındadır. DOI (tüm sürümler): [10.5281/zenodo.25551826](https://doi.org/10.5281/zenodo.25551826); 4.8.0 sürümü: [10.5281/zenodo.25551827](https://doi.org/10.5281/zenodo.25551827). `data/` altındaki katalog ve ışık eğrisi türevleri kendi kaynaklarının (NASA Exoplanet Archive, MAST, Gaia) kullanım koşullarına tabidir.
