@@ -315,7 +315,7 @@ Recovery by expected single-event SNR (bin noise of the uninjected curve, red-no
 - In the TESS benchmark, catalogue features (contamination ratio, implied radius) carry almost all of the CP/FP separation. Light-curve features, ModShift included, add little. TFOPWG uses the same quantities, so part of the separation is circular.
 - The missing-event veto ignores partly covered events. Predicted events at gap edges can therefore still be missing without penalty (TIC 294979328 in the blind search). A softer penalty based on the scatter of event depths cost known planets (13 → 10 of 30), because red noise makes real event depths scatter by 4–5 times their formal errors.
 - Scattered light and data-gap edges are the dominant source of false long-period signals in the blind search.
-- Before 4.8 the long search needed each event to reach SNR 5 on its own. Folded seeds remove that limit, but the fixed SNR ≥ 10 and 1.5 × null thresholds now reject most of the extra detections. A per-star threshold calibrated by injection would be the next step.
+- Before 4.8 the long search needed each event to reach SNR 5 on its own. Folded seeds remove that limit, but the fixed SNR ≥ 10 and 1.5 × null thresholds now reject most of the extra detections. Per-star thresholds were not calibrated: the completeness rows do not store the SNR of rejected detections, and each star has a single null realisation, so a calibration on these 30 stars would be tuned on the same data it is meant to judge. Doing it properly needs many null realisations per star and a new pre-registered search on different stars.
 - Variable stars are not modelled; the search only marks them (`searchable`).
 
 ## 5. Reproducing the results
@@ -330,11 +330,17 @@ node reproduce.js --stage all
 `reproduce.js` runs every step in order and writes `data/reproduce-log.json` with the commit, the duration and the SHA-256 of every output. `--list` shows the steps, `--only a,b` runs a subset and `--dry-run` prints the commands.
 
 - **Prepare stage** (network: NASA Exoplanet Archive, MAST, Gaia archive). Builds the frozen target lists and fills `.cache/` with light curves. A step is skipped when its output exists, because re-running it can pick up new TESS sectors and change the sample. `--force` rebuilds.
-- **Analysis stage** (default, offline once the cache is filled). Null tests, the TESS benchmark, long-period injections, validation5, known planets, false-positive features, the blind search (registered and with the veto), completeness, catalogue cross-matches and the site.
+- **Analysis stage** (default, offline once the cache is filled). Null tests, the TESS benchmark, long-period injections, validation5, known planets, false-positive features, the blind search (registered, 4.7 and 4.8 pipelines), completeness (4.7 and 4.8), catalogue cross-matches, the site and the completeness figure.
 
-The full analysis stage was run end to end in this environment: 11 of 12 outputs were identical, and `evaluate-tess.js` differed only in its timestamp. The short null test used to read every curve in `.cache/tess`, so its sample grew with the cache (69 → 464 curves); its curve list is now pinned in `data/null-test/short-curves.json`.
+The full 4.7 analysis stage was run end to end in this environment (the 4.8 outputs were regenerated step by step with the same commands): 11 of 12 outputs were identical, and `evaluate-tess.js` differed only in its timestamp. The short null test used to read every curve in `.cache/tess`, so its sample grew with the cache (69 → 464 curves); its curve list is now pinned in `data/null-test/short-curves.json`.
 
 Raw light curves are cached under `.cache/` and are not committed. Interrupted injection and completeness runs resume from their caches. `pimen-pixels.py` needs the sector-4 target pixel file under `.cache/pixels` and is not part of the runner.
+
+## 6. Status and citation
+
+The project is finished at version 4.8. No further methods work is planned; the open problem (thresholds calibrated per star) needs a new pre-registered search rather than more tuning on these data.
+
+Cite the software with its Zenodo concept DOI, which resolves to the latest version: [10.5281/zenodo.25551826](https://doi.org/10.5281/zenodo.25551826). Version 4.8.0 is [10.5281/zenodo.25551827](https://doi.org/10.5281/zenodo.25551827). `CITATION.cff` holds the full record.
 
 ## References
 

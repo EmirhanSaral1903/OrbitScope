@@ -57,6 +57,8 @@ validation5'te "1. sırada" sayısındaki düşüşün (32 → 24) 11 denemelik 
 
 Bilinen gezegen testinde (ilk 14 sektör, kör, 3 sinyal) 75 sinyalin 31'i bilinen bir gezegene karşılık geliyor (4.7: 62'nin 26'sı). Null ve olay kontrolü filtreleri birlikte bunların 17'sini, karşılık gelmeyen 44 sinyalin 6'sını tutuyor.
 
+**Yapılmayan: yıldız başına eşik kalibrasyonu.** Tamlık satırları elenen tespitlerin SNR'ını saklamıyor ve her yıldızın tek bir null değeri var. Bu 30 yıldızda yapılacak bir kalibrasyon, değerlendireceği veriye göre ayarlanmış olur. Doğru yol, her yıldız için çok sayıda null üretmek ve farklı yıldızlarda yeni bir ön kayıtlı tarama yapmaktır. Proje bu noktada bitirildi.
+
 ### OrbitScope 4.7: eksik olay vetosu, tamlık, Gaia RUWE ve TESS EB kataloğu
 
 **Eksik olay vetosu** (`long-search.py`, `eventConsistency`, varsayılan açık). Bir periyot adayı, iyi kapsanan ama düşüş göstermeyen öngörülen olayları artık hesaba katar:

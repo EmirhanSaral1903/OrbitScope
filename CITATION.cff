@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Saral
     given-names: Emirhan
-version: 4.8.0
+version: 4.8.1
 license: MIT
 date-released: 2026-12-23
 doi: 10.5281/zenodo.25551826
