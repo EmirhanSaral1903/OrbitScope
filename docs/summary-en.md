@@ -1,6 +1,6 @@
 # OrbitScope: measuring a long-period transit search on TESS data
 
-Two-page summary of OrbitScope 4.8. Full methods and every number: [technical report](report-en.md). All results are regenerated with `node reproduce.js`.
+Two-page summary of OrbitScope 4.8. Full methods and every number: [technical report](report-en.md). All results are regenerated with `node reproduce.js`. Software DOI: [10.5281/zenodo.25551826](https://doi.org/10.5281/zenodo.25551826).
 
 ## What was built
 
@@ -78,4 +78,4 @@ The prepare stage needs network access to the NASA Exoplanet Archive, MAST and t
 
 ## Scope
 
-This is a methods project, not a discovery claim. No new planet was found, and the scores are rankings, not calibrated planet probabilities. Its value is that the method's limits are measured and stated.
+This is a methods project, not a discovery claim. No new planet was found, and the scores are rankings, not calibrated planet probabilities. Its value is that the method's limits are measured and stated. The next step would not be more tuning on these 30 stars but a new pre-registered search with thresholds calibrated per star from many null realisations.

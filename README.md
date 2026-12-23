@@ -68,6 +68,7 @@ Linux ve macOS üzerinde ortamı `python3.10 -m venv .venv-triceratops` ile olu�
 | OrbitScope 3.0 | TESS doğrulaması ve pilot karşılaştırması |
 | OrbitScope 4.0 | 2–300 gün aralığında çok sektörlü arama |
 | OrbitScope 4.2 | TLS, MCMC geçiş uydurma, TTV/O−C, ModShift, ExoFOP özeti, efemeris belirsizlikli gözlem planı |
+| OrbitScope 4.3–4.8 | Kırmızı gürültü SNR'ı, yıldıza özgü null, çok sinyalli arama, eksik olay vetosu, katlamalı BLS tohumları, aranabilirlik işareti, ön kayıtlı kör tarama ve tamlığı |
 
 ## Bilimsel sonuçlar
 
@@ -88,6 +89,10 @@ Bütün ölçümler `node reproduce.js` ile yeniden üretilir ([araştırma belg
 İlk uzun periyot deneyi iki yıldız içerir. Ek deney önceki örneklerden ayrı, yüksek ekliptik enlemdeki sekiz yıldızı kullanır. Aynı yıldızdaki denemeler ilişkilidir. Sonuçlar tüm TESS yıldızlarına genellenemez ve skorlar gezegen olasılığı değildir.
 
 [Yöntemler ve deney komutları](docs/research.md) · [Ek deney rehberi](docs/validation5.md) · [Ek deney sonuçları](data/validation5/results.json)
+
+## Proje durumu
+
+Proje 4.8 sürümüyle tamamlandı; yeni yöntem geliştirmesi planlanmıyor. Açık kalan sorun, karar eşiklerinin yıldız başına kalibre edilmesi. Bu, aynı 30 yıldız üzerinde ayar yapmakla değil, her yıldız için çok sayıda null üretip farklı yıldızlarda yeni bir ön kayıtlı taramayla çözülebilir. Ayrıntı: [teknik rapor, bölüm 4 ve 6](docs/report-en.md#4-limitations).
 
 ## Sunucu ve Docker
 
