@@ -1,5 +1,7 @@
 # OrbitScope
 
+**Türkçe** | [English](README.en.md)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25551826.svg)](https://doi.org/10.5281/zenodo.25551826)
 
 NASA Kepler ve TESS ışık eğrilerinde ötegezegen geçiş adaylarını araştırmak için geliştirilmiş bir web uygulaması. Işık düşüşlerini inceler, kataloglarla karşılaştırır ve araştırma raporu oluşturur. Bir adayın gezegen olarak doğrulanması bağımsız gözlem gerektirir.
