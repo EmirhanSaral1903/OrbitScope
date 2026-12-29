@@ -158,7 +158,7 @@ Ortak kod `long-search.py` içine taşındı: sektör yükleme (`load_sectors`) 
 
 ### OrbitScope 4.6: önceden kayıtlı kör tarama
 
-Yöntem, hedef seçimi ve aday ölçütleri [preregistration-duo.md](preregistration-duo.md) dosyasında aramadan önce yazıldı ve commit'lendi (`11dfbfd`). Kurallar:
+Yöntem, hedef seçimi ve aday ölçütleri [preregistration-duo.md](preregistration-duo.md) dosyasında aramadan önce yazıldı ve commit'lendi (`39e6e30`). Kurallar:
 
 - **Hedefler:** Güney sürekli gözlem bölgesinde (ekliptik enlemi ≤ −80°) Tmag 8–10,5 aralığındaki cüce yıldızlar. TOI'si veya bilinen gezegeni olanlar çıkarıldı; ilk 500 kayıttan 7 yıldız. En az 15 TESS-SPOC FFI sektörü olan ilk 30 yıldız alındı (31–35 sektör).
 - **Arama:** 10–300 gün, 3 sinyal, yıldıza özgü null ve olay kontrolü açık.

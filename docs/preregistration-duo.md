@@ -55,7 +55,7 @@ The null tests are descriptive, not calibrated. With 30 stars and up to 3 signal
 
 ## Deviations
 
-All deviations were made after the first run (commit `11dfbfd` is the registration). The first run is reported as well.
+All deviations were made after the first run (commit `39e6e30` is the registration). The first run is reported as well.
 
 1. **Bug fix in the data-gap check.** `event-systematics.py` measured gaps with the TIME column only. Quality-flagged cadences (e.g. scattered light) have a time but no usable flux, so those gaps were invisible. Gaps are now measured in usable data (QUALITY = 0 and finite flux). The fix was found while vetting a candidate (TIC 40897656) and it changes the result: 4 → 1 candidate. The same fix changed the known-planet validation (see research.md, 4.5).
 2. **Depth-consistency test added** to the event check (chi-square of per-event depths and a count of "missing" events). It is reported for information only and is not a selection criterion.
